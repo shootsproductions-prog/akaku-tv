@@ -1,15 +1,923 @@
 {
  "videos": [
   {
+   "id": "xltpleEW67I",
+   "title": "Maui County Council Passes Bridge, Wastewater & Lahaina Church Bills",
+   "publishedISO": "2026-11-26T13:20:27Z",
+   "durationSeconds": 4098,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "xltpleEW67I"
+  },
+  {
+   "id": "jB2ySenu18U",
+   "title": "Maui County Council: Kamoʻi Snack-N-Go Honored, Data Center Moratorium Testimony | Nov 25, 2026",
+   "publishedISO": "2026-11-26T09:18:46Z",
+   "durationSeconds": 6206,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "jB2ySenu18U"
+  },
+  {
+   "id": "4pzyDMFf7zM",
+   "title": "Christmas Monday on Maui: Holiday Events, Concerts & Community | Da Local Show",
+   "publishedISO": "2026-11-25T21:11:56Z",
+   "durationSeconds": 3599,
+   "kind": "vod"
+  },
+  {
+   "id": "iH_-JmPdjUM",
+   "title": "Commission on Children, Youth & Families: Mental Health Access & Family Needs | Nov 2026",
+   "publishedISO": "2026-11-25T21:09:58Z",
+   "durationSeconds": 3994,
+   "kind": "vod",
+   "series": "boards",
+   "meetingId": "iH_-JmPdjUM"
+  },
+  {
+   "id": "b0QxtwQUGSA",
+   "title": "Maui MPO Policy Board Approves TIP Revision 6, Releases Revision 7",
+   "publishedISO": "2026-11-25T21:08:50Z",
+   "durationSeconds": 3089,
+   "kind": "vod",
+   "series": "boards",
+   "meetingId": "b0QxtwQUGSA"
+  },
+  {
+   "id": "Yck10kuYfUc",
+   "title": "Holiday Boundaries, Teen Independence & Smart Gift Budgets | Talkative Radio",
+   "publishedISO": "2026-11-25T21:05:10Z",
+   "durationSeconds": 3599,
+   "kind": "vod"
+  },
+  {
+   "id": "O9-k38Td5FE",
+   "title": "Maui Council Fills Six Seats on New East Maui Water Board | Jun 23, 2023",
+   "publishedISO": "2026-11-25T21:04:49Z",
+   "durationSeconds": 20603,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "O9-k38Td5FE"
+  },
+  {
+   "id": "eq4TN0l0pqc",
+   "title": "Maui County ADEPT Committee: R1 Water Reuse & Bill 52 | Oct 19, 2023",
+   "publishedISO": "2026-11-25T21:04:25Z",
+   "durationSeconds": 9582,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "eq4TN0l0pqc"
+  },
+  {
+   "id": "PTqRX2LQMh4",
+   "title": "Maui Council Advances Lahaina Debris Landfill & Historic Lots Bill",
+   "publishedISO": "2026-11-25T21:04:14Z",
+   "durationSeconds": 8940,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "PTqRX2LQMh4"
+  },
+  {
+   "id": "cKpVnGJN8nM",
+   "title": "Housing and Land Use: Lānaʻi zoning bill and Kōʻele plan change move to Council | Aug 7, 2024",
+   "publishedISO": "2026-11-25T21:03:59Z",
+   "durationSeconds": 6144,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "cKpVnGJN8nM"
+  },
+  {
+   "id": "ujhadD60GAQ",
+   "title": "Housing & Land Use: Lahaina Rebuild Bill 105 Deferred | Oct 23, 2024",
+   "publishedISO": "2026-11-25T21:03:03Z",
+   "durationSeconds": 15267,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "ujhadD60GAQ"
+  },
+  {
+   "id": "GUjyqPfknDI",
+   "title": "Maui County Council Advances Bill 105: Wildfire Rebuild Extension",
+   "publishedISO": "2026-11-25T21:02:23Z",
+   "durationSeconds": 4247,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "GUjyqPfknDI"
+  },
+  {
+   "id": "w90QupH8FPw",
+   "title": "Maui Council Doubles Lahaina Land Trust Grant to $6M | BFED Apr 23, 2025",
+   "publishedISO": "2026-11-25T21:02:12Z",
+   "durationSeconds": 26773,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "w90QupH8FPw"
+  },
+  {
+   "id": "V2ih4OS-cHM",
+   "title": "Maui Council Adopts FY2026 Real Property Tax Rates | Jun 3, 2025",
+   "publishedISO": "2026-11-25T21:01:58Z",
+   "durationSeconds": 1954,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "V2ih4OS-cHM"
+  },
+  {
+   "id": "WeBZ0EbfDEw",
+   "title": "Maui County Council: Bill 88 Housing, Water Rates & Youth Summit | Aug 12, 2025",
+   "publishedISO": "2026-11-25T21:01:46Z",
+   "durationSeconds": 5422,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "WeBZ0EbfDEw"
+  },
+  {
+   "id": "z4K0SLxnQWc",
+   "title": "Maui County Tax Reform Committee Recesses After Website Error | Sep 16, 2025",
+   "publishedISO": "2026-11-25T21:01:24Z",
+   "durationSeconds": 2509,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "z4K0SLxnQWc"
+  },
+  {
+   "id": "fZbbQENVb14",
+   "title": "Maui Council Housing Committee Defers H3/H4 Hotel Zoning Plan",
+   "publishedISO": "2026-11-25T21:00:45Z",
+   "durationSeconds": 4120,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "fZbbQENVb14"
+  },
+  {
+   "id": "21XS3x8mANc",
+   "title": "Kōmike Aloha ʻĀina: Kalawao County Transition Hearing | Jan 29, 2026",
+   "publishedISO": "2026-11-25T21:00:24Z",
+   "durationSeconds": 10106,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "21XS3x8mANc"
+  },
+  {
+   "id": "zDzOGWp2_ms",
+   "title": "Maui Council Reviews Wastewater, R1 Water & Sewer Rates | Mar 9, 2026",
+   "publishedISO": "2026-11-25T21:00:03Z",
+   "durationSeconds": 5140,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "zDzOGWp2_ms"
+  },
+  {
+   "id": "okOiMxm1kSE",
+   "title": "Hawaii Immigration Report: Latino Voters Flip Counties, Trump's Midterm Fall",
+   "publishedISO": "2026-11-25T20:53:55Z",
+   "durationSeconds": 152,
+   "kind": "vod"
+  },
+  {
+   "id": "jIp8CFfCJ0c",
+   "title": "Kamaʻāina Credit Pilot: Helping Maui's ALICE Families | Maui Daily",
+   "publishedISO": "2026-11-25T20:51:22Z",
+   "durationSeconds": 247,
+   "kind": "vod",
+   "series": "maui-daily"
+  },
+  {
+   "id": "ibGYvzjMubo",
+   "title": "Molokaʻi Sports Report: Basketball Splits Series, Soccer Falls to Kīhei Charter",
+   "publishedISO": "2026-11-25T20:50:59Z",
+   "durationSeconds": 181,
+   "kind": "vod"
+  },
+  {
+   "id": "mECnai-GVa8",
+   "title": "30th Annual Lānaʻi Turkey Toss: 1,000 Turkeys for the Community",
+   "publishedISO": "2026-11-25T20:48:02Z",
+   "durationSeconds": 118,
+   "kind": "vod"
+  },
+  {
+   "id": "gLIx4pr-6OA",
+   "title": "Maui County Council · Nov 25, 2026 · Testimony on Resolution 26-193 data centers",
+   "publishedISO": "2026-11-25T20:47:19Z",
+   "durationSeconds": 330,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "gLIx4pr-6OA"
+  },
+  {
+   "id": "tpxZXIzjRug",
+   "title": "High Surf, Shark Bites & Waikapū Housing Vote | Maui Daily",
+   "publishedISO": "2026-11-25T20:46:37Z",
+   "durationSeconds": 1081,
+   "kind": "vod",
+   "series": "maui-daily"
+  },
+  {
+   "id": "e22eEtRQxOA",
+   "title": "Ranking Every Friday the 13th Movie: Late Halloween Special | Da Local Show",
+   "publishedISO": "2026-11-25T20:45:01Z",
+   "durationSeconds": 3583,
+   "kind": "vod"
+  },
+  {
+   "id": "oFA_Qv8Ovow",
+   "title": "Maui Salary Commission Defers Firefighter Raise Request | Nov 13, 2026",
+   "publishedISO": "2026-11-25T20:43:45Z",
+   "durationSeconds": 1217,
+   "kind": "vod",
+   "series": "boards",
+   "meetingId": "oFA_Qv8Ovow"
+  },
+  {
+   "id": "y7bLAwcODzk",
+   "title": "Sid Alpert on Lahaina, Front Street & Rebuilding Maui | The Neutral Zone",
+   "publishedISO": "2026-11-25T20:42:35Z",
+   "durationSeconds": 3599,
+   "kind": "vod"
+  },
+  {
+   "id": "GsNNru2dZ7o",
+   "title": "Chief Pelletier on the Hot Seat & Space Force Data Center Meeting | Maui Daily",
+   "publishedISO": "2026-11-25T20:41:59Z",
+   "durationSeconds": 1054,
+   "kind": "vod",
+   "series": "maui-daily"
+  },
+  {
+   "id": "xypxvkH_ff0",
+   "title": "Molinaʻs Hula Hālau: Molokaʻi Performance at Festivals of Aloha 2026",
+   "publishedISO": "2026-11-25T20:40:55Z",
+   "durationSeconds": 1008,
+   "kind": "vod"
+  },
+  {
+   "id": "XoZexfeHOjw",
+   "title": "Da Jukes Live on Molokaʻi: Festivals of Aloha 2026",
+   "publishedISO": "2026-11-25T20:40:20Z",
+   "durationSeconds": 2832,
+   "kind": "vod"
+  },
+  {
+   "id": "VFoRB0Ay3tQ",
+   "title": "Visibility vs. Traffic: Marketing Your Business on Maui | Student of Wealth",
+   "publishedISO": "2026-11-25T20:39:50Z",
+   "durationSeconds": 3599,
+   "kind": "vod"
+  },
+  {
+   "id": "GFk4EJCiNLY",
+   "title": "Weekend Fires, Data Center Moratorium & Reef Insurance | Maui Daily",
+   "publishedISO": "2026-11-25T20:39:27Z",
+   "durationSeconds": 1177,
+   "kind": "vod",
+   "series": "maui-daily"
+  },
+  {
+   "id": "TGyHLPVW3Nw",
+   "title": "Da Local Show with Tony Midnite: Kīhei Brush Fire, Macy's Parade & Holiday Music",
+   "publishedISO": "2026-11-25T20:38:05Z",
+   "durationSeconds": 3599,
+   "kind": "vod"
+  },
+  {
+   "id": "wjQD2OzGHTk",
+   "title": "Boards & Commissions Nominating Board: 2027 Mass Nominations Advanced",
+   "publishedISO": "2026-11-25T20:34:01Z",
+   "durationSeconds": 1949,
+   "kind": "vod",
+   "series": "boards",
+   "meetingId": "wjQD2OzGHTk"
+  },
+  {
+   "id": "5Xb9-GOYd30",
+   "title": "Akakū Funding Under Threat: DCCA Grants Spectrum 15-Year Maui Franchise",
+   "publishedISO": "2026-11-25T20:32:58Z",
+   "durationSeconds": 267,
+   "kind": "vod"
+  },
+  {
+   "id": "ac4lJksglSg",
+   "title": "Imu Cooking Tradition: Kālua Turkey for Thanksgiving on Maui",
+   "publishedISO": "2026-11-25T20:30:40Z",
+   "durationSeconds": 140,
+   "kind": "vod"
+  },
+  {
+   "id": "Y7acgeyCVhw",
+   "title": "Thanksgiving Imu at Kealuana Waʻa Society: 120 Turkeys for 120 Families",
+   "publishedISO": "2026-11-25T20:28:38Z",
+   "durationSeconds": 153,
+   "kind": "vod"
+  },
+  {
+   "id": "mMN0aTrvdyo",
+   "title": "Big Chief Thunder & Brother Franklin: Mana Lama Lama Album | Da Local Show",
+   "publishedISO": "2026-11-25T20:26:23Z",
+   "durationSeconds": 3283,
+   "kind": "vod"
+  },
+  {
+   "id": "St0SAq58DVo",
+   "title": "Bishop Marty on Baptist History, Baptism & Religious Freedom | Christian Talk Story",
+   "publishedISO": "2026-11-25T20:25:37Z",
+   "durationSeconds": 3562,
+   "kind": "vod"
+  },
+  {
+   "id": "pB0sWXnTQek",
+   "title": "Tied to the Land: Voices from Northwest Alaska · Replay",
+   "publishedISO": "2026-11-25T17:37:37Z",
+   "durationSeconds": 5179,
+   "kind": "vod"
+  },
+  {
+   "id": "8IZHtyCdM0w",
+   "title": "261123-LahainaEnergyPartnershipMeetings · Recorded live Nov 23, 2026",
+   "publishedISO": "2026-11-25T16:24:44Z",
+   "durationSeconds": 6774,
+   "kind": "vod"
+  },
+  {
+   "id": "v2foDPRLkuI",
+   "title": "261021-CC-AM-HLU-pt3.mp4 · Recorded live Oct 21, 2026",
+   "publishedISO": "2026-11-25T12:51:16Z",
+   "durationSeconds": 4061,
+   "kind": "vod"
+  },
+  {
+   "id": "KOFSvEEPT7Y",
+   "title": "MAPA's 'A Streetcar Named Desire' Reviewed | Curtain Call",
+   "publishedISO": "2026-11-25T03:14:10Z",
+   "durationSeconds": 488,
+   "kind": "vod"
+  },
+  {
+   "id": "gcHBgNAJYCU",
+   "title": "Kamaʻāina Credit for ALICE Households: Maui United Way Pilot Explained",
+   "publishedISO": "2026-11-25T01:52:21Z",
+   "durationSeconds": 2902,
+   "kind": "vod"
+  },
+  {
+   "id": "gqjsKZljAuw",
+   "title": "Federal Judge Blocks Student Visa Cap: Hawaiʻi Jobs Saved | Immigration Report",
+   "publishedISO": "2026-11-24T23:57:29Z",
+   "durationSeconds": 204,
+   "kind": "vod"
+  },
+  {
+   "id": "LNsAQJMBUbE",
+   "title": "Housing & Land Use Committee: Time Share Rezoning & Bills 169-176",
+   "publishedISO": "2026-11-24T16:53:24Z",
+   "durationSeconds": 4416,
+   "kind": "vod"
+  },
+  {
+   "id": "IFN4unPTz_8",
+   "title": "Maui County Council: West Maui Rezoning Bills 173, 175 & 176 Testimony",
+   "publishedISO": "2026-11-24T16:07:43Z",
+   "durationSeconds": 6906,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "IFN4unPTz_8"
+  },
+  {
+   "id": "EDKCI7xAKN4",
+   "title": "Housing Committee Debates Bill 9 Hotel Zoning & Time Share Loophole",
+   "publishedISO": "2026-11-24T12:44:36Z",
+   "durationSeconds": 2339,
+   "kind": "vod"
+  },
+  {
+   "id": "w40xwrimHUo",
+   "title": "Hōkūleʻa 50th Anniversary Celebration: Honoring the Voyagers | Replay",
+   "publishedISO": "2026-11-24T12:06:24Z",
+   "durationSeconds": 2667,
+   "kind": "vod"
+  },
+  {
+   "id": "hLeeAm_Ac-A",
+   "title": "Kamalani Kawaʻa Live at Molokaʻi Festivals of Aloha 2026",
+   "publishedISO": "2026-11-24T03:57:55Z",
+   "durationSeconds": 3086,
+   "kind": "vod"
+  },
+  {
+   "id": "WU-qJJad050",
+   "title": "Reggae Tuesday: Hiking Rescue, Vape Ban & Winter in Wailuku | Da Local Show",
+   "publishedISO": "2026-11-24T03:56:25Z",
+   "durationSeconds": 3599,
+   "kind": "vod"
+  },
+  {
+   "id": "wnJoJvBTfwo",
+   "title": "Donna Bianke on Inner Healing, Faith & Finding Wholeness | Christian Talk Story",
+   "publishedISO": "2026-11-24T03:56:07Z",
+   "durationSeconds": 3599,
+   "kind": "vod"
+  },
+  {
+   "id": "bScdMp2z2cs",
+   "title": "Maui Committee on the Status of Women: Maui Farm & 2026 Report",
+   "publishedISO": "2026-11-24T03:55:32Z",
+   "durationSeconds": 5591,
+   "kind": "vod",
+   "series": "boards",
+   "meetingId": "bScdMp2z2cs"
+  },
+  {
+   "id": "lB-GrScZBCQ",
+   "title": "Coquí Spread, Haʻikū Fire Station & Maliko Rescue | Maui Daily",
+   "publishedISO": "2026-11-24T03:54:58Z",
+   "durationSeconds": 1037,
+   "kind": "vod",
+   "series": "maui-daily"
+  },
+  {
+   "id": "OSxJbrwf_MA",
+   "title": "Biscuits & Gravy: McRib Conspiracy, Boneless Wings Lawsuit & Whopper Review",
+   "publishedISO": "2026-11-24T03:52:32Z",
+   "durationSeconds": 3719,
+   "kind": "vod"
+  },
+  {
+   "id": "v-zrJ50C4tY",
+   "title": "Oldies Wednesday: Maui Food Bank, Pūʻolo Saturdays & Utility Scam Alert | Da Local Show",
+   "publishedISO": "2026-11-24T03:49:37Z",
+   "durationSeconds": 3599,
+   "kind": "vod"
+  },
+  {
+   "id": "WGsWFWTN-2Q",
+   "title": "Lipoa Development Update: Housing, Traffic & Space Force Concerns | KCA Meeting",
+   "publishedISO": "2026-11-24T03:49:18Z",
+   "durationSeconds": 3503,
+   "kind": "vod"
+  },
+  {
+   "id": "5ikGfOXGjOo",
+   "title": "Kīhei Military Data Center, Chief Pelletier & USPS Delays | Maui Daily",
+   "publishedISO": "2026-11-24T03:46:52Z",
+   "durationSeconds": 993,
+   "kind": "vod",
+   "series": "maui-daily"
+  },
+  {
+   "id": "ngyIYWbmoek",
+   "title": "Thanksgiving Frights: The Devils, Godzilla Minus Zero & Christy | Da Local Show",
+   "publishedISO": "2026-11-24T03:44:30Z",
+   "durationSeconds": 3599,
+   "kind": "vod"
+  },
+  {
+   "id": "2VWDrNocSkU",
+   "title": "A Streetcar Named Desire at MAPA: Behind the Maui Production | Maui Daily",
+   "publishedISO": "2026-11-24T03:40:36Z",
+   "durationSeconds": 191,
+   "kind": "vod",
+   "series": "maui-daily"
+  },
+  {
+   "id": "CbfC0FY-mww",
+   "title": "Maui Board of Water Supply: Lahaina Water Permits & TIG Formed | Nov 19, 2026",
+   "publishedISO": "2026-11-24T03:40:00Z",
+   "durationSeconds": 3332,
+   "kind": "vod",
+   "series": "boards",
+   "meetingId": "CbfC0FY-mww"
+  },
+  {
+   "id": "tK1L6-GiI6E",
+   "title": "Filmmaker Amia Voluntad: 7 Short Films on Maui | Akakū Upstairs",
+   "publishedISO": "2026-11-24T03:39:04Z",
+   "durationSeconds": 5977,
+   "kind": "vod"
+  },
+  {
+   "id": "cw_sbUH0bLI",
+   "title": "Photo Finish 235 11 20 26",
+   "publishedISO": "2026-11-24T03:31:37Z",
+   "durationSeconds": 92,
+   "kind": "vod"
+  },
+  {
+   "id": "VfJubLqmh9M",
+   "title": "Molokaʻi Sports Report: Lady Farmers Open 2-0, Season Openers Ahead",
+   "publishedISO": "2026-11-24T03:30:53Z",
+   "durationSeconds": 178,
+   "kind": "vod"
+  },
+  {
+   "id": "foax5ZhCQFY",
+   "title": "La Conexión Latina: Overcoming Life's Challenges | Aloha Friday",
+   "publishedISO": "2026-11-24T03:30:27Z",
+   "durationSeconds": 3599,
+   "kind": "vod"
+  },
+  {
+   "id": "TSN3iXDnyuI",
+   "title": "Awakening a Christ-Driven Life: New Creation in Christ | Pastor Michael Winer",
+   "publishedISO": "2026-11-24T03:30:05Z",
+   "durationSeconds": 3599,
+   "kind": "vod"
+  },
+  {
+   "id": "eanS1I4jUXs",
+   "title": "Molokaʻi Sports Report: Lady Farmers Sweep, Hoops Wins | Nov 20, 2026",
+   "publishedISO": "2026-11-24T03:29:22Z",
+   "durationSeconds": 178,
+   "kind": "vod"
+  },
+  {
+   "id": "F9UB0HmS3Bo",
+   "title": "Photo Finish 235",
+   "publishedISO": "2026-11-24T02:02:11Z",
+   "durationSeconds": 92,
+   "kind": "vod"
+  },
+  {
+   "id": "ynq6pUFsGTY",
+   "title": "Protecting Hawaiʻi's Honeybees: The Bee Girls Full Series",
+   "publishedISO": "2026-11-24T01:59:44Z",
+   "durationSeconds": 407,
+   "kind": "vod"
+  },
+  {
+   "id": "g4e6yt03J_U",
+   "title": "Council Committee Recommends Bill 14: Workforce Housing Buyer Priority",
+   "publishedISO": "2026-11-24T01:29:51Z",
+   "durationSeconds": 1176,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "g4e6yt03J_U"
+  },
+  {
+   "id": "0pqnRJRn5nU",
+   "title": "Spirit Led Filmmaker Amia Voluntad : 7 Short Films at Akakū Upstairs Salon",
+   "publishedISO": "2026-11-24T01:27:38Z",
+   "durationSeconds": 5943,
+   "kind": "vod"
+  },
+  {
+   "id": "0IblT24Iuxg",
+   "title": "Kīhei Brush Fire, Oʻahu Fuel Leak & Varroa Mite Threat | Maui Daily",
+   "publishedISO": "2026-11-24T01:21:36Z",
+   "durationSeconds": 959,
+   "kind": "vod",
+   "series": "maui-daily"
+  },
+  {
+   "id": "ULg3E-eQqkg",
+   "title": "Waikapū Groundbreaking, Pelletier Denied & Kīhei Fire | Maui Daily",
+   "publishedISO": "2026-11-24T01:20:03Z",
+   "durationSeconds": 1048,
+   "kind": "vod",
+   "series": "maui-daily"
+  },
+  {
+   "id": "5YSnnPQctbk",
+   "title": "Maui County Council Caps Bond Loan at $150M After Debate",
+   "publishedISO": "2026-11-24T01:17:51Z",
+   "durationSeconds": 10505,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "5YSnnPQctbk"
+  },
+  {
+   "id": "3bSmU4_SmWE",
+   "title": "Maui County Housing and Land Use Committee Defers Housing Solutions | Oct 9, 2024",
+   "publishedISO": "2026-11-24T01:17:46Z",
+   "durationSeconds": 10538,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "3bSmU4_SmWE"
+  },
+  {
+   "id": "g-fqL2qZeIo",
+   "title": "Housing & Land Use Committee Votes to Remove 4 Properties from Hotel Rezoning | Maui County Council",
+   "publishedISO": "2026-11-24T01:17:43Z",
+   "durationSeconds": 4050,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "g-fqL2qZeIo"
+  },
+  {
+   "id": "0AWGHP1yQaI",
+   "title": "Connecting Kūpuna with Resources: 53rd Maui County Senior Fair",
+   "publishedISO": "2026-11-24T01:17:18Z",
+   "durationSeconds": 208,
+   "kind": "vod"
+  },
+  {
+   "id": "H-vXAJsdnL8",
+   "title": "Gemini Super Full Moon & December 2026 Forecast | Astrology Now",
+   "publishedISO": "2026-11-24T00:38:56Z",
+   "durationSeconds": 878,
+   "kind": "vod"
+  },
+  {
+   "id": "YoLYueWLo64",
+   "title": "Council GREAT Committee Approves Mitchell, Molitau 7-0 | July 9, 2024",
+   "publishedISO": "2026-11-24T00:35:59Z",
+   "durationSeconds": 10775,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "YoLYueWLo64"
+  },
+  {
+   "id": "t8zehwxq3_I",
+   "title": "Maui County Council: Lahaina Housing, Director Appointments & Zoning | Aug 13, 2024",
+   "publishedISO": "2026-11-24T00:35:55Z",
+   "durationSeconds": 15994,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "t8zehwxq3_I"
+  },
+  {
+   "id": "-P_2dqdm8Sw",
+   "title": "Lahaina Land Speculation Warning & Systemic Inequality | Maui County Council",
+   "publishedISO": "2026-11-24T00:35:52Z",
+   "durationSeconds": 9061,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "-P_2dqdm8Sw"
+  },
+  {
+   "id": "b7i_dpMcNBI",
+   "title": "Maui County Council Debates Arson Squad & Fire Prevention | DRIP",
+   "publishedISO": "2026-11-24T00:35:49Z",
+   "durationSeconds": 8531,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "b7i_dpMcNBI"
+  },
+  {
+   "id": "0hO2MHwFaDE",
+   "title": "Maui Council Passes MEO Wailuku Housing Bill 5–4 Amid Land Title Debate",
+   "publishedISO": "2026-11-24T00:35:45Z",
+   "durationSeconds": 10732,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "0hO2MHwFaDE"
+  },
+  {
+   "id": "UWEhCkCFer4",
+   "title": "Maui County BFED Committee: Maʻalaea Land Acquisition & Wildfire Tax Relief",
+   "publishedISO": "2026-11-24T00:35:42Z",
+   "durationSeconds": 5714,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "UWEhCkCFer4"
+  },
+  {
+   "id": "VQ3rP_lYdK0",
+   "title": "Maui County Council Passes Bill 142 on Fire Code Violations 7-0",
+   "publishedISO": "2026-11-24T00:35:38Z",
+   "durationSeconds": 8158,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "VQ3rP_lYdK0"
+  },
+  {
+   "id": "i1memqu-3o0",
+   "title": "Maui County Council GET Committee: Boards & Commissions Nominations | Feb 13, 2025",
+   "publishedISO": "2026-11-24T00:35:35Z",
+   "durationSeconds": 14289,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "i1memqu-3o0"
+  },
+  {
+   "id": "QahAEZG2GF8",
+   "title": "Maui County Council Debates Deed Restriction Length for Workforce Housing",
+   "publishedISO": "2026-11-24T00:35:32Z",
+   "durationSeconds": 9763,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "QahAEZG2GF8"
+  },
+  {
+   "id": "w08yuwxn_UI",
+   "title": "Maui County Council Reviews Mayor's Office Budget & 667 Vacancies",
+   "publishedISO": "2026-11-24T00:35:28Z",
+   "durationSeconds": 11352,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "w08yuwxn_UI"
+  },
+  {
+   "id": "-j6Mg9qbEDg",
+   "title": "Lānaʻi Residents Testify on Filipino Program, Shelter & Hunting | Maui County Budget",
+   "publishedISO": "2026-11-24T00:35:24Z",
+   "durationSeconds": 5451,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "-j6Mg9qbEDg"
+  },
+  {
+   "id": "UvNUu0jri6M",
+   "title": "Maui County Budget Hearing: Housing, Kūpuna Care & Homelessness | Apr 10, 2025",
+   "publishedISO": "2026-11-24T00:35:21Z",
+   "durationSeconds": 18310,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "UvNUu0jri6M"
+  },
+  {
+   "id": "VTv3fGzkpOA",
+   "title": "Maui County Budget Committee: Housing Grants & Affordable Housing Fund | Apr 11, 2025",
+   "publishedISO": "2026-11-24T00:35:18Z",
+   "durationSeconds": 8527,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "VTv3fGzkpOA"
+  },
+  {
+   "id": "hmLdw1EI8_A",
+   "title": "Housing & Land Use Committee: Bill 40 Workforce Housing Testimony | May 14, 2025",
+   "publishedISO": "2026-11-24T00:35:14Z",
+   "durationSeconds": 6176,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "hmLdw1EI8_A"
+  },
+  {
+   "id": "VN0Aq0yVnLg",
+   "title": "Maui County Council Backs PSYPACT for Telepsychology Access",
+   "publishedISO": "2026-11-24T00:35:10Z",
+   "durationSeconds": 1900,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "VN0Aq0yVnLg"
+  },
+  {
+   "id": "9jeJ-ObL5IE",
+   "title": "Maui County Council Passes Lahaina Tax Relief, Freshwater & Housing Bills",
+   "publishedISO": "2026-11-24T00:35:06Z",
+   "durationSeconds": 5337,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "9jeJ-ObL5IE"
+  },
+  {
+   "id": "HSRuDsy799k",
+   "title": "Maui Council Passes Factory-Built Housing Bill for Lahaina Burn Zone | Feb 6, 2026",
+   "publishedISO": "2026-11-24T00:35:02Z",
+   "durationSeconds": 10435,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "HSRuDsy799k"
+  },
+  {
+   "id": "ctuYMxLerZk",
+   "title": "Maui County Council Advances Bill 27 to Standardize ADU Sizes",
+   "publishedISO": "2026-11-24T00:34:59Z",
+   "durationSeconds": 1934,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "ctuYMxLerZk"
+  },
+  {
+   "id": "TkHgEq0mPU4",
+   "title": "Maui County Council Confirms Planning & Human Concerns Directors | Mar 10, 2026",
+   "publishedISO": "2026-11-24T00:34:55Z",
+   "durationSeconds": 11223,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "TkHgEq0mPU4"
+  },
+  {
+   "id": "qHMzbZ6lfFQ",
+   "title": "Council Confirms 5 Department Directors: DEM, Housing, Transportation, Ag, Parks",
+   "publishedISO": "2026-11-24T00:34:52Z",
+   "durationSeconds": 13391,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "qHMzbZ6lfFQ"
+  },
+  {
+   "id": "uel6Nf01Moo",
+   "title": "Maui County Budget Committee: Lānaʻi Housing Study, Molokaʻi Food Pantry Cut | Apr 25, 2023",
+   "publishedISO": "2026-11-24T00:34:48Z",
+   "durationSeconds": 8845,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "uel6Nf01Moo"
+  },
+  {
+   "id": "XGoQUbO2BFA",
+   "title": "Jason Schwarz on AI, Homelessness & Maui's Future | Neutral Zone",
+   "publishedISO": "2026-11-24T00:34:28Z",
+   "durationSeconds": 3202,
+   "kind": "vod"
+  },
+  {
+   "id": "LZ3nNnF0KBo",
+   "title": "Maui County Fire Prevention: Jet Ski Donation & Wildfire Code Enforcement",
+   "publishedISO": "2026-11-23T23:48:43Z",
+   "durationSeconds": 7984,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "LZ3nNnF0KBo"
+  },
+  {
+   "id": "L82Q9fNNRlc",
+   "title": "Hotel Zoning | Time Share | Bill9 11-19-2026 · Recorded live Nov 19, 2026",
+   "publishedISO": "2026-11-23T17:36:05Z",
+   "durationSeconds": 3621,
+   "kind": "vod"
+  },
+  {
+   "id": "gvsGDpClU88",
+   "title": "Channel 53 · Recorded live Nov 19, 2026",
+   "publishedISO": "2026-11-23T02:14:02Z",
+   "durationSeconds": 212,
+   "kind": "vod"
+  },
+  {
+   "id": "KCTnzg9QDp4",
+   "title": "Hotel Zoning | Time Share | Bill9 11-19-2026 · Recorded live Nov 19, 2026",
+   "publishedISO": "2026-11-23T02:06:42Z",
+   "durationSeconds": 397,
+   "kind": "vod"
+  },
+  {
+   "id": "OJ8W8GQY19A",
+   "title": "Pelletier Vote, Black Rock Drowning & Makahiki Season | Maui Daily",
+   "publishedISO": "2026-11-21T04:59:17Z",
+   "durationSeconds": 983,
+   "kind": "vod",
+   "series": "maui-daily"
+  },
+  {
+   "id": "TJBeV86sfVM",
+   "title": "Maui Police Commission Keeps Chief Pelletier on Leave in 6-1 Vote",
+   "publishedISO": "2026-11-21T04:55:26Z",
+   "durationSeconds": 18416,
+   "kind": "vod",
+   "series": "boards",
+   "meetingId": "TJBeV86sfVM"
+  },
+  {
+   "id": "XOl5jVMEvfo",
+   "title": "Channel 53 · Recorded live Nov 20, 2026",
+   "publishedISO": "2026-11-21T04:53:45Z",
+   "durationSeconds": 696,
+   "kind": "vod"
+  },
+  {
+   "id": "nJeYhn9cU1A",
+   "title": "Sally Sefton on Directing 'A Streetcar Named Desire' | Hittin' the Stage",
+   "publishedISO": "2026-11-20T20:16:51Z",
+   "durationSeconds": 997,
+   "kind": "vod"
+  },
+  {
+   "id": "SYAWopxMeW0",
+   "title": "Housing & Land Use Committee · Nov 19, 2026 · Part 2 · Bills 169–176 zoning",
+   "publishedISO": "2026-11-20T13:14:49Z",
+   "durationSeconds": 3760,
+   "kind": "vod"
+  },
+  {
+   "id": "-UunJUHQzU8",
+   "title": "Housing & Land Use Committee · Nov 19, 2026 · Part 1 · Timeshare and apartment zoning bills",
+   "publishedISO": "2026-11-20T12:21:21Z",
+   "durationSeconds": 5715,
+   "kind": "vod"
+  },
+  {
+   "id": "uozXHfLMoCg",
+   "title": "Channel 53",
+   "publishedISO": "2026-11-19T23:29:50Z",
+   "durationSeconds": 92,
+   "kind": "vod"
+  },
+  {
+   "id": "u_qyNGO4UZ0",
+   "title": "Lahaina Community Meeting · Nov 18, 2026 (part 2: closing questions)",
+   "publishedISO": "2026-11-19T18:55:54Z",
+   "durationSeconds": 1636,
+   "kind": "vod"
+  },
+  {
+   "id": "LJrRVh7RLHc",
+   "title": "Lahaina Community Meeting · Nov 18, 2026 (part 1) + Data Center Community Meeting replay",
+   "publishedISO": "2026-11-19T17:34:14Z",
+   "durationSeconds": 5932,
+   "kind": "vod"
+  },
+  {
    "id": "la_jCNMB42Y",
-   "title": "Housing & Land Use Committee · Nov 18, 2026 · Bills 167 and 168, Pāʻia project",
+   "title": "Housing & Land Use Committee Votes on Bills 167 & 168 for Pāʻia Project",
    "publishedISO": "2026-11-19T15:09:17Z",
    "durationSeconds": 2300,
    "kind": "vod"
   },
   {
    "id": "VUGsuTe-gGk",
-   "title": "Housing & Land Use Committee",
+   "title": "Housing & Land Use Committee: Pāʻia Gap Housing, Bills 167 & 168",
    "publishedISO": "2026-11-19T12:51:27Z",
    "durationSeconds": 2386,
    "kind": "vod"
@@ -290,6 +1198,13 @@
    "series": "maui-daily"
   },
   {
+   "id": "oaS5HRKmCO0",
+   "title": "2026 Akakū Maui Nui General Elections Broadcast",
+   "publishedISO": "2026-11-11T02:22:12Z",
+   "durationSeconds": 14503,
+   "kind": "vod"
+  },
+  {
    "id": "tN6J49Yjn0s",
    "title": "Maui County Ferry Feasibility Study: Community Input & Deferral | Aug 22, 2024",
    "publishedISO": "2026-11-10T01:13:15Z",
@@ -479,6 +1394,13 @@
    "title": "Da Local Show Segment on Vandalism in Maui Lani Neighbourhoods",
    "publishedISO": "2026-11-04T18:26:50Z",
    "durationSeconds": 1678,
+   "kind": "vod"
+  },
+  {
+   "id": "9DcUJLHzy-Q",
+   "title": "Akakū General Election Night Broadcast – Tuesday November 3, 2026",
+   "publishedISO": "2026-11-04T10:26:35Z",
+   "durationSeconds": 16670,
    "kind": "vod"
   },
   {
@@ -1787,7 +2709,7 @@
    "id": "H53ZMTLu47A",
    "title": "Maui Council: Fare-Free Bus Expansion & Budget Bills Pass | Aug 11, 2026",
    "publishedISO": "2026-10-26T06:34:24Z",
-   "durationSeconds": 4126,
+   "durationSeconds": 4127,
    "kind": "vod",
    "series": "council",
    "meetingId": "H53ZMTLu47A"
@@ -2113,6 +3035,24 @@
    "kind": "vod",
    "series": "council",
    "meetingId": "PPhr7CjkbZs"
+  },
+  {
+   "id": "3wNjlBuMUXo",
+   "title": "Maui County Council Reviews South Maui Community Plan | Oct 6, 2026",
+   "publishedISO": "2026-10-26T05:21:10Z",
+   "durationSeconds": 20023,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "3wNjlBuMUXo"
+  },
+  {
+   "id": "RIIzq18NAoc",
+   "title": "Housing Committee Weighs Sea Level Rise Criteria for Shoreline TVR Rezoning",
+   "publishedISO": "2026-10-26T05:20:55Z",
+   "durationSeconds": 6094,
+   "kind": "vod",
+   "series": "council",
+   "meetingId": "RIIzq18NAoc"
   }
  ]
 }
