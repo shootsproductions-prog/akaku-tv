@@ -1,14 +1,14 @@
 {
   "slug": "waikapu-country-town-development-approvals",
   "title": "Waikapū Country Town development approvals",
-  "summary": "The council backed a $17 million infrastructure loan request for the Waikapū Country Town project, voting eight to zero on November 7, 2025.",
+  "summary": "On November 18, 2026, a council committee deferred, without objection, Resolution 26-159, which would let up to 130 market-rate homes get final inspections once 212 low-income rentals have building permits. The housing director asked that a construction performance bond on those rentals be made enforceable. Waikapū Country Town is planned for about 1,433 homes, and the council backed a $17 million infrastructure loan request in November 2025.",
   "topics": [
     "housing",
     "land-use"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2025-11-07",
+  "firstSeenISO": "2025-10-20",
   "lastSeenISO": "2025-11-07",
   "signals": {
     "meetingsLast30d": 0,
@@ -22,9 +22,18 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Water Authority, Social Services, and Parks Committee",
+      "group": "council",
+      "short": [
+        "WASSP"
+      ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Resolution 26-159"
+  ],
   "timeline": [
     {
       "dateISO": "2025-11-07",
@@ -38,6 +47,136 @@
         "endTs": "2:29:12"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-10-20",
+      "text": "The committee voted to recommend adopting the resolution, six ayes with three members excused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_KhPJC8AZlM",
+        "ts": "0:22:46",
+        "retrievedISO": "2026-10-19T05:03:33.457Z",
+        "endTs": "0:23:16"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2025-10-20",
+      "text": "The committee voted to correct the acreage to 21.041 acres.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_KhPJC8AZlM",
+        "ts": "0:21:34",
+        "retrievedISO": "2026-10-19T05:03:33.457Z",
+        "endTs": "0:22:35"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2025-10-20",
+      "text": "A councilmember said the project will bring a park, a school, and affordable housing, and that nothing gets cheaper.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_KhPJC8AZlM",
+        "ts": "0:16:57",
+        "retrievedISO": "2026-10-19T05:03:33.457Z",
+        "endTs": "0:17:33"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2025-10-20",
+      "text": "The developer's representative said infrastructure construction plans were submitted and are waiting on comments.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_KhPJC8AZlM",
+        "ts": "0:14:46",
+        "retrievedISO": "2026-10-19T05:03:33.457Z",
+        "endTs": "0:15:16"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2025-10-20",
+      "text": "The Parks director said the department met with the developer many times.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_KhPJC8AZlM",
+        "ts": "0:10:50",
+        "retrievedISO": "2026-10-19T05:03:33.457Z",
+        "endTs": "0:11:20"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2025-10-20",
+      "text": "It also includes 213 single-family workforce housing units.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_KhPJC8AZlM",
+        "ts": "0:08:21",
+        "retrievedISO": "2026-10-19T05:03:33.457Z",
+        "endTs": "0:08:51"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2025-10-20",
+      "text": "That includes 212 multifamily units that are now in permitting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_KhPJC8AZlM",
+        "ts": "0:08:06",
+        "retrievedISO": "2026-10-19T05:03:33.457Z",
+        "endTs": "0:08:36"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2025-10-20",
+      "text": "He said about 500 workforce housing units are planned.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_KhPJC8AZlM",
+        "ts": "0:08:02",
+        "retrievedISO": "2026-10-19T05:03:33.457Z",
+        "endTs": "0:08:32"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2025-10-20",
+      "text": "A developer representative said the park will serve all of Waikapū Country Town, planned for about 1,433 homes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_KhPJC8AZlM",
+        "ts": "0:07:34",
+        "retrievedISO": "2026-10-19T05:03:33.457Z",
+        "endTs": "0:08:17"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2025-10-20",
+      "text": "The committee took up a park agreement and a vehicle noise bill.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_KhPJC8AZlM",
+        "ts": "0:04:17",
+        "retrievedISO": "2026-10-19T05:03:33.457Z",
+        "endTs": "0:05:01"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
     }
   ],
   "sourceTypes": [
