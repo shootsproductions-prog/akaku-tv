@@ -1,0 +1,67 @@
+{
+  "slug": "rent-stabilization-proposals",
+  "title": "Rent stabilization proposals",
+  "summary": "On June 23, 2025, a speaker asked the council to consider rent stabilization after it decided Bill 9. In September 2024 the housing committee heard a tenants group's call for mandatory limits on rent increases, but the chair said she was not entertaining any rent-regulating law then, though open to future incentives. The county planned to have current rent information by the end of 2024.",
+  "topics": [
+    "housing"
+  ],
+  "status": "quiet",
+  "pinned": false,
+  "firstSeenISO": "2024-04-12",
+  "lastSeenISO": "2024-10-09",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 0,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-01",
+  "timeline": [
+    {
+      "dateISO": "2024-10-09",
+      "text": "One testifier supported rent stabilization (limits on rent increases) and reducing short-term rentals.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3bSmU4_SmWE",
+        "ts": "0:59:21",
+        "endTs": "0:59:51",
+        "retrievedISO": "2026-10-21T20:05:03.969Z"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-04-12",
+      "text": "The legal department said it is researching rent stabilization laws from across the United States for the administration.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Uv9EBtzEKAE",
+        "ts": "4:39:27",
+        "endTs": "4:40:01",
+        "retrievedISO": "2026-10-22T08:03:05.569Z"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Housing and Land Use Committee",
+      "group": "council",
+      "short": [
+        "HLU"
+      ]
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    }
+  ],
+  "bills": [
+    "Bill 9 (2024)"
+  ],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
