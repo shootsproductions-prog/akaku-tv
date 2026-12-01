@@ -305,12 +305,14 @@
     "satellite-radar-leak-detection-for-county-water.json",
     "standby-emergency-contracts-for-generators-and-supplies.json",
     "ten-year-shoreline-survey-conditions-on-coastal-permits.json",
-    "west-maui-recycling-center-grants.json"
+    "west-maui-recycling-center-grants.json",
+    "resolution-seeking-west-maui-plan-updates-after-fires.json",
+    "wastewater-revenue-shortfall-after-the-lahaina-fire.json"
   ],
   "aliases": {},
   "defaultFollows": [],
-  "updatedAt": "2026-12-01T20:26:13.953Z",
-  "etag": "382d075ae7ca33b51bb6e6a425fc6d25a1449e886dcd3baa3804fc734dd9f369",
+  "updatedAt": "2026-12-01T20:48:41.634Z",
+  "etag": "18277ab9171e5b9bb81ece2282c4e1fbdedb701ffd04abcca1c03bdb3826967a",
   "files": {
     "2027-mass-nominations-for-county-boards.json": {
       "updatedAt": "2026-12-01T10:26:16.751Z",
@@ -1535,6 +1537,14 @@
     "west-maui-recycling-center-grants.json": {
       "updatedAt": "2026-12-01T10:26:16.751Z",
       "sha256": "1b76504197a4637b058ca05182e950f5e1c3bcfd002f23f27cf84c4ee660c25a"
+    },
+    "resolution-seeking-west-maui-plan-updates-after-fires.json": {
+      "updatedAt": "2026-12-01T20:48:41.634Z",
+      "sha256": "dd5a751813a845fc8ccecdcebb623198fe51af30ed2ebac9e589f5982c36de89"
+    },
+    "wastewater-revenue-shortfall-after-the-lahaina-fire.json": {
+      "updatedAt": "2026-12-01T20:48:41.634Z",
+      "sha256": "51a31751c261d788ad14c720a055c24d47870f09034aae1eeadc928a2af4ff64"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T20:26:13.953Z",
-  "count": 306,
+  "updatedAt": "2026-12-01T20:48:41.634Z",
+  "count": 308,
   "issues": [
     {
       "slug": "2027-mass-nominations-for-county-boards",
@@ -81303,6 +81303,273 @@
             "endTs": "1:05:24"
           },
           "body": "County Council Meeting"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "resolution-seeking-west-maui-plan-updates-after-fires",
+      "title": "Resolution seeking West Maui plan updates after fires",
+      "summary": "A draft resolution sought West Maui Community Plan updates that match infrastructure plans after the August 2023 wildfires; the chair said it was meant to start discussion, and Planning called plan amendments premature. The Water Supply director said permanent housing may wait three years for water, and the council later referred the resolution to the Disaster Resilience committee.",
+      "topics": [
+        "water",
+        "land-use",
+        "disaster-recovery"
+      ],
+      "status": "quiet",
+      "pinned": false,
+      "firstSeenISO": "2024-10-09",
+      "lastSeenISO": "2024-10-09",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-01",
+      "boards": [
+        {
+          "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
+          "group": "council",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2024-10-09",
+          "text": "Temporary projects that want to become permanent must apply again as new permanent requests.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "XFOvEpVuIu0",
+            "ts": "2:18:11",
+            "retrievedISO": "2026-10-21T13:44:06.198Z",
+            "endTs": "2:18:44"
+          },
+          "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2024-10-09",
+          "text": "Asked if that means saying no to a permanent housing project for three years, the answer was \"Yes, that's correct.\"",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "XFOvEpVuIu0",
+            "ts": "2:17:41",
+            "retrievedISO": "2026-10-21T13:44:06.198Z",
+            "endTs": "2:18:11"
+          },
+          "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2024-10-09",
+          "text": "The Water Supply director said supply was already short before the fire, which could be a problem once everyone asks for more water.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "XFOvEpVuIu0",
+            "ts": "1:44:18",
+            "retrievedISO": "2026-10-21T13:44:06.198Z",
+            "endTs": "1:44:55"
+          },
+          "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2024-10-09",
+          "text": "The Planning Department said it would bring any needed community plan revisions to the Maui Planning Commission and the County Council.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "XFOvEpVuIu0",
+            "ts": "0:14:15",
+            "retrievedISO": "2026-10-21T13:44:06.198Z",
+            "endTs": "0:14:45"
+          },
+          "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2024-10-09",
+          "text": "The chair said discussion of the resolution may continue into future meetings if needed.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "XFOvEpVuIu0",
+            "ts": "0:07:04",
+            "retrievedISO": "2026-10-21T13:44:06.198Z",
+            "endTs": "0:07:34"
+          },
+          "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2024-10-09",
+          "text": "The chair said the goal was to start a discussion, not pass the resolution.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "XFOvEpVuIu0",
+            "ts": "0:06:53",
+            "retrievedISO": "2026-10-21T13:44:06.198Z",
+            "endTs": "0:07:24"
+          },
+          "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2024-10-09",
+          "text": "The only item was a draft resolution seeking West Maui Community Plan updates that match infrastructure plans after the August 2023 wildfires.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "XFOvEpVuIu0",
+            "ts": "0:05:34",
+            "retrievedISO": "2026-10-21T13:44:06.198Z",
+            "endTs": "0:06:31"
+          },
+          "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "wastewater-revenue-shortfall-after-the-lahaina-fire",
+      "title": "Wastewater revenue shortfall after the Lahaina fire",
+      "summary": "On April 21, 2026, the committee approved cutting $500,000 from the wastewater operations B account and reducing bond funding for a wastewater pump station project by $500,000. The change follows a $4.2 million revenue shortfall in the County's wastewater fund, which the committee first reviewed in July 2024. The division chief blamed the fire, and a council member noted much of the burn zone no longer pays sewer fees.",
+      "topics": [
+        "water",
+        "disaster-recovery",
+        "government"
+      ],
+      "status": "quiet",
+      "pinned": false,
+      "firstSeenISO": "2024-07-26",
+      "lastSeenISO": "2026-04-21",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-01",
+      "boards": [
+        {
+          "name": "Budget, Finance, and Economic Development Committee",
+          "group": "council",
+          "short": [
+            "BFED"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-04-21",
+          "text": "Cut $500,000 from the wastewater operations B account and reduce bond funding for a wastewater pump station project by $500,000: The committee approved the change.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "iRjah0zHtLw",
+            "ts": "2:38:31",
+            "retrievedISO": "2026-10-17T01:44:37.372Z",
+            "endTs": "2:39:50"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2024-07-26",
+          "text": "The chair deferred, or postponed, the item to hear about any further shortfalls.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9BcgtTSazBM",
+            "ts": "0:32:34",
+            "retrievedISO": "2026-10-18T22:42:05.314Z",
+            "endTs": "0:33:08"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2024-07-26",
+          "text": "A department official said the system still serves West Maui, so costs like electricity and staff continue.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9BcgtTSazBM",
+            "ts": "0:26:38",
+            "retrievedISO": "2026-10-18T22:42:05.314Z",
+            "endTs": "0:27:08"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2024-07-26",
+          "text": "The division chief said no capital improvement projects would be affected by the shortfall.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9BcgtTSazBM",
+            "ts": "0:25:39",
+            "retrievedISO": "2026-10-18T22:42:05.314Z",
+            "endTs": "0:26:09"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2024-07-26",
+          "text": "A council member said much of the burn zone is no longer paying sewer fees.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9BcgtTSazBM",
+            "ts": "0:13:19",
+            "retrievedISO": "2026-10-18T22:42:05.314Z",
+            "endTs": "0:13:49"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2024-07-26",
+          "text": "The wastewater division chief said the shortfall was due to the fire.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9BcgtTSazBM",
+            "ts": "0:10:14",
+            "retrievedISO": "2026-10-18T22:42:05.314Z",
+            "endTs": "0:10:44"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2024-07-26",
+          "text": "The budget director said savings in salaries, benefits, overhead and operations covered the gap.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9BcgtTSazBM",
+            "ts": "0:06:59",
+            "retrievedISO": "2026-10-18T22:42:05.314Z",
+            "endTs": "0:07:29"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2024-07-26",
+          "text": "The committee first reviewed a $4.2 million revenue shortfall in the County's wastewater fund.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9BcgtTSazBM",
+            "ts": "0:06:53",
+            "retrievedISO": "2026-10-18T22:42:05.314Z",
+            "endTs": "0:07:23"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
         }
       ],
       "sourceTypes": [
