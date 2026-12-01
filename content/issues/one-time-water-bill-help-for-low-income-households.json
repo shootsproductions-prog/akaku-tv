@@ -17,6 +17,14 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-11-30",
+  "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2023-06-23",
@@ -26,19 +34,14 @@
         "type": "meeting",
         "videoId": "O9-k38Td5FE",
         "ts": "2:51:20",
-        "endTs": "2:52:14",
-        "retrievedISO": "2026-10-22T22:08:46.398Z"
+        "retrievedISO": "2026-10-22T22:08:46.398Z",
+        "endTs": "2:52:14"
       },
       "body": "County Council Meeting"
     }
   ],
-  "boards": [
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

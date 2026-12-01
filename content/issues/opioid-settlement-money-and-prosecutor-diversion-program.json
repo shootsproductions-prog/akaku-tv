@@ -17,21 +17,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-11-30",
-  "timeline": [
-    {
-      "dateISO": "2026-02-06",
-      "text": "Bill 24 adds an opioid settlement grant for the prosecuting attorney to use on opioid remediation in Maui County.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "HSRuDsy799k",
-        "ts": "2:02:49",
-        "endTs": "2:03:23",
-        "retrievedISO": "2026-10-17T09:43:58.708Z"
-      },
-      "body": "County Council Meeting"
-    }
-  ],
   "boards": [
     {
       "name": "Maui County Council",
@@ -41,6 +26,24 @@
   ],
   "bills": [
     "Bill 24 (2026)"
+  ],
+  "timeline": [
+    {
+      "dateISO": "2026-02-06",
+      "text": "Bill 24 adds an opioid settlement grant for the prosecuting attorney to use on opioid remediation in Maui County.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HSRuDsy799k",
+        "ts": "2:02:49",
+        "retrievedISO": "2026-10-17T09:43:58.708Z",
+        "endTs": "2:03:23"
+      },
+      "body": "County Council Meeting"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

@@ -17,6 +17,16 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-11-30",
+  "boards": [
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2026-10-20",
@@ -26,8 +36,8 @@
         "type": "meeting",
         "videoId": "HbaR9Nl6ScI",
         "ts": "0:44:32",
-        "endTs": "0:45:26",
-        "retrievedISO": "2026-10-20T23:08:41.878Z"
+        "retrievedISO": "2026-10-20T23:08:41.878Z",
+        "endTs": "0:45:26"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },
@@ -39,8 +49,8 @@
         "type": "meeting",
         "videoId": "HbaR9Nl6ScI",
         "ts": "0:43:18",
-        "endTs": "0:43:48",
-        "retrievedISO": "2026-10-20T23:08:41.878Z"
+        "retrievedISO": "2026-10-20T23:08:41.878Z",
+        "endTs": "0:43:48"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },
@@ -52,21 +62,14 @@
         "type": "meeting",
         "videoId": "HbaR9Nl6ScI",
         "ts": "0:42:12",
-        "endTs": "0:42:44",
-        "retrievedISO": "2026-10-20T23:08:41.878Z"
+        "retrievedISO": "2026-10-20T23:08:41.878Z",
+        "endTs": "0:42:44"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
-  "boards": [
-    {
-      "name": "Budget, Finance, and Economic Development Committee",
-      "group": "council",
-      "short": [
-        "BFED"
-      ]
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

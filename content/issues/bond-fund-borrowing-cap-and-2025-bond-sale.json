@@ -17,86 +17,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-11-30",
-  "timeline": [
-    {
-      "dateISO": "2025-02-18",
-      "text": "The chair asked the administration to come back early if it expects to go over the $150 million cap before August.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "5YSnnPQctbk",
-        "ts": "2:15:54",
-        "endTs": "2:16:24",
-        "retrievedISO": "2026-10-21T20:02:47.698Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    },
-    {
-      "dateISO": "2025-02-18",
-      "text": "About $97 million in loans now counts against the cap.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "5YSnnPQctbk",
-        "ts": "0:37:04",
-        "endTs": "0:37:34",
-        "retrievedISO": "2026-10-21T20:02:47.698Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    },
-    {
-      "dateISO": "2025-02-18",
-      "text": "The managing director said raising the cap would be the best option.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "5YSnnPQctbk",
-        "ts": "0:24:20",
-        "endTs": "0:24:56",
-        "retrievedISO": "2026-10-21T20:02:47.698Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    },
-    {
-      "dateISO": "2025-02-18",
-      "text": "Bill 17 would raise the cap from $100 million to $250 million.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "5YSnnPQctbk",
-        "ts": "0:11:25",
-        "endTs": "0:11:55",
-        "retrievedISO": "2026-10-21T20:02:47.698Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    },
-    {
-      "dateISO": "2025-02-18",
-      "text": "The administration said it is close to that cap.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "5YSnnPQctbk",
-        "ts": "0:10:12",
-        "endTs": "0:10:42",
-        "retrievedISO": "2026-10-21T20:02:47.698Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    },
-    {
-      "dateISO": "2025-02-18",
-      "text": "The budget caps temporary loans from county cash to the bond fund at $100 million.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "5YSnnPQctbk",
-        "ts": "0:09:53",
-        "endTs": "0:10:24",
-        "retrievedISO": "2026-10-21T20:02:47.698Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    }
-  ],
   "boards": [
     {
       "name": "Budget, Finance, and Economic Development Committee",
@@ -108,6 +28,89 @@
   ],
   "bills": [
     "Bill 17 (2025)"
+  ],
+  "timeline": [
+    {
+      "dateISO": "2025-02-18",
+      "text": "The chair asked the administration to come back early if it expects to go over the $150 million cap before August.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "5YSnnPQctbk",
+        "ts": "2:15:54",
+        "retrievedISO": "2026-10-21T20:02:47.698Z",
+        "endTs": "2:16:24"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-02-18",
+      "text": "About $97 million in loans now counts against the cap.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "5YSnnPQctbk",
+        "ts": "0:37:04",
+        "retrievedISO": "2026-10-21T20:02:47.698Z",
+        "endTs": "0:37:34"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-02-18",
+      "text": "The managing director said raising the cap would be the best option.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "5YSnnPQctbk",
+        "ts": "0:24:20",
+        "retrievedISO": "2026-10-21T20:02:47.698Z",
+        "endTs": "0:24:56"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-02-18",
+      "text": "Bill 17 would raise the cap from $100 million to $250 million.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "5YSnnPQctbk",
+        "ts": "0:11:25",
+        "retrievedISO": "2026-10-21T20:02:47.698Z",
+        "endTs": "0:11:55"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-02-18",
+      "text": "The administration said it is close to that cap.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "5YSnnPQctbk",
+        "ts": "0:10:12",
+        "retrievedISO": "2026-10-21T20:02:47.698Z",
+        "endTs": "0:10:42"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-02-18",
+      "text": "The budget caps temporary loans from county cash to the bond fund at $100 million.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "5YSnnPQctbk",
+        "ts": "0:09:53",
+        "retrievedISO": "2026-10-21T20:02:47.698Z",
+        "endTs": "0:10:24"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

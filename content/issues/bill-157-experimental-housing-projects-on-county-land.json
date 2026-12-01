@@ -16,6 +16,16 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-11-30",
+  "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    }
+  ],
+  "bills": [
+    "Bill 157 (2026)"
+  ],
   "timeline": [
     {
       "dateISO": "2026-11-25",
@@ -25,8 +35,8 @@
         "type": "meeting",
         "videoId": "jB2ySenu18U",
         "ts": "0:58:28",
-        "endTs": "0:59:09",
-        "retrievedISO": "2026-11-27T00:27:07.205Z"
+        "retrievedISO": "2026-11-27T00:27:07.205Z",
+        "endTs": "0:59:09"
       },
       "body": "County Council Meeting"
     },
@@ -38,8 +48,8 @@
         "type": "meeting",
         "videoId": "jB2ySenu18U",
         "ts": "0:57:44",
-        "endTs": "0:58:36",
-        "retrievedISO": "2026-11-27T00:27:07.205Z"
+        "retrievedISO": "2026-11-27T00:27:07.205Z",
+        "endTs": "0:58:36"
       },
       "body": "County Council Meeting"
     },
@@ -51,8 +61,8 @@
         "type": "meeting",
         "videoId": "jB2ySenu18U",
         "ts": "0:56:42",
-        "endTs": "0:57:16",
-        "retrievedISO": "2026-11-27T00:27:07.205Z"
+        "retrievedISO": "2026-11-27T00:27:07.205Z",
+        "endTs": "0:57:16"
       },
       "body": "County Council Meeting"
     },
@@ -64,8 +74,8 @@
         "type": "meeting",
         "videoId": "jB2ySenu18U",
         "ts": "0:54:41",
-        "endTs": "0:55:11",
-        "retrievedISO": "2026-11-27T00:27:07.205Z"
+        "retrievedISO": "2026-11-27T00:27:07.205Z",
+        "endTs": "0:55:11"
       },
       "body": "County Council Meeting"
     },
@@ -77,21 +87,14 @@
         "type": "meeting",
         "videoId": "jB2ySenu18U",
         "ts": "0:54:08",
-        "endTs": "0:54:38",
-        "retrievedISO": "2026-11-27T00:27:07.205Z"
+        "retrievedISO": "2026-11-27T00:27:07.205Z",
+        "endTs": "0:54:38"
       },
       "body": "County Council Meeting"
     }
   ],
-  "boards": [
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
-    }
-  ],
-  "bills": [
-    "Bill 157 (2026)"
+  "sourceTypes": [
+    "meeting"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

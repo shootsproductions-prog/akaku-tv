@@ -17,21 +17,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-11-30",
-  "timeline": [
-    {
-      "dateISO": "2025-02-18",
-      "text": "Motion to defer Bill 15: The committee deferred Bill 15.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "5YSnnPQctbk",
-        "ts": "2:16:53",
-        "endTs": "2:17:23",
-        "retrievedISO": "2026-10-21T20:02:47.698Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    }
-  ],
   "boards": [
     {
       "name": "Budget, Finance, and Economic Development Committee",
@@ -43,6 +28,24 @@
   ],
   "bills": [
     "Bill 15 (2025)"
+  ],
+  "timeline": [
+    {
+      "dateISO": "2025-02-18",
+      "text": "Motion to defer Bill 15: The committee deferred Bill 15.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "5YSnnPQctbk",
+        "ts": "2:16:53",
+        "retrievedISO": "2026-10-21T20:02:47.698Z",
+        "endTs": "2:17:23"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

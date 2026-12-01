@@ -16,21 +16,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-11-30",
-  "timeline": [
-    {
-      "dateISO": "2024-10-09",
-      "text": "One testifier supported rent stabilization (limits on rent increases) and reducing short-term rentals.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "3bSmU4_SmWE",
-        "ts": "0:59:21",
-        "endTs": "0:59:51",
-        "retrievedISO": "2026-10-21T20:05:03.969Z"
-      },
-      "body": "County Council Housing and Land Use Committee"
-    }
-  ],
   "boards": [
     {
       "name": "Housing and Land Use Committee",
@@ -41,5 +26,23 @@
     }
   ],
   "bills": [],
+  "timeline": [
+    {
+      "dateISO": "2024-10-09",
+      "text": "One testifier supported rent stabilization (limits on rent increases) and reducing short-term rentals.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3bSmU4_SmWE",
+        "ts": "0:59:21",
+        "retrievedISO": "2026-10-21T20:05:03.969Z",
+        "endTs": "0:59:51"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
+  ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }
