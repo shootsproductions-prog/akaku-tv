@@ -4,15 +4,13 @@
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes.",
   "generatedAt": "2026-11-10T19:02:07.666Z",
   "meetingDateISO": "2024-04-23",
-  "source": {
-    "youtubeUrl": "https://youtu.be/-DhMLpfi3h8"
-  },
   "headline": "Council hears testimony on proposed property tax rates",
   "topics": [
     "Water",
     "Housing",
     "Disaster Recovery"
   ],
+  "bodyType": "council",
   "meeting": {
     "id": "-DhMLpfi3h8",
     "mon": "Apr",
@@ -229,5 +227,7 @@
       ]
     }
   ],
-  "bodyType": "council"
+  "source": {
+    "youtubeUrl": "https://youtu.be/-DhMLpfi3h8"
+  }
 }

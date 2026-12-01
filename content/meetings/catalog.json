@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T21:26:14.771Z",
-  "etag": "37f292b3f19186ed011e9f7747a8de8ff78b1727211f23f0bb126b9dd6434ffb",
-  "count": 366,
+  "updatedAt": "2026-12-01T23:25:14.362Z",
+  "etag": "e4f1f891569702788629dcbbdaa8c97fc41eac00b160ead16373190cfdee9a2c",
+  "count": 367,
   "meetings": [
     {
       "videoId": "mWb79anG_Js",
@@ -6486,6 +6486,23 @@
       ],
       "updatedAt": "2026-11-28T01:16:17.505Z",
       "sha256": "8ca70026d3f827c13b5275404b4ab1fb5994891359d813d0d8ae8e864bff5468"
+    },
+    {
+      "videoId": "-DhMLpfi3h8",
+      "status": "reviewed",
+      "meetingDateISO": "2024-04-23",
+      "bodyType": "council",
+      "body": "Maui County Council Public Hearing",
+      "headline": "Council hears testimony on proposed property tax rates",
+      "summary": "The council heard testimony on proposed real property tax rates, effective July 1, 2024, and recessed the hearing until May 13.",
+      "dur": "46 m",
+      "voteCount": 1,
+      "momentCount": 4,
+      "issues": [
+        "setting-yearly-property-tax-rates"
+      ],
+      "updatedAt": "2026-12-01T23:25:14.362Z",
+      "sha256": "65a516a13c38fbdc2e41fbdc3cb49be92bc3c7cc0b2c7e7154b67d38e441ce93"
     },
     {
       "videoId": "b_vOxQNivqQ",
