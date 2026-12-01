@@ -38,6 +38,13 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
   "bills": [
@@ -1227,6 +1234,19 @@
         "endTs": "0:21:16"
       },
       "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2023-04-25",
+      "text": "Council appointments to the East Maui Regional Board are scheduled for May 8 in a member's committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_msag2794oo",
+        "ts": "0:33:50",
+        "retrievedISO": "2026-10-23T01:31:28.180Z",
+        "endTs": "0:34:20"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     },
     {
       "dateISO": "2023-03-06",

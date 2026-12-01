@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-08-19",
+  "firstSeenISO": "2024-03-15",
   "lastSeenISO": "2024-10-30",
   "signals": {
     "meetingsLast30d": 0,
@@ -35,6 +35,13 @@
       "group": "council",
       "short": [
         "WASSP"
+      ]
+    },
+    {
+      "name": "Water and Infrastructure Committee",
+      "group": "council",
+      "short": [
+        "WAI"
       ]
     }
   ],
@@ -273,6 +280,19 @@
         "endTs": "0:27:25"
       },
       "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2024-03-15",
+      "text": "The Office of Recovery has hired a consultant to help write a long-term recovery plan for Lahaina.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LpaRoRJ1gec",
+        "ts": "2:13:52",
+        "retrievedISO": "2026-10-22T08:52:20.924Z",
+        "endTs": "2:14:30"
+      },
+      "body": "County Council Water and Infrastructure Committee"
     }
   ],
   "sourceTypes": [

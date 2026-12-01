@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-07-19",
+  "firstSeenISO": "2023-11-20",
   "lastSeenISO": "2025-03-21",
   "signals": {
     "meetingsLast30d": 0,
@@ -50,6 +50,7 @@
   "bills": [
     "Bill 87 (2024)",
     "Bill 87 (2025)",
+    "Bill 105 (2023)",
     "Bill 105 (2024)",
     "Bill 105 (2025)",
     "Bill 110 (2024)",
@@ -742,6 +743,19 @@
         "ts": "1:16:06",
         "retrievedISO": "2026-10-19T19:45:48.233Z",
         "endTs": "1:16:36"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-11-20",
+      "text": "County Communication 23-36 (amendment to Bill 105): County Communication 23-36 was postponed until Bill 105 is taken up.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "qRi2-KGVsYs",
+        "ts": "0:12:15",
+        "retrievedISO": "2026-10-22T18:06:41.701Z",
+        "endTs": "0:12:46"
       },
       "body": "County Council Meeting"
     }

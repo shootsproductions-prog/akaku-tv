@@ -7,7 +7,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-11-26",
+  "firstSeenISO": "2024-03-21",
   "lastSeenISO": "2024-11-26",
   "signals": {
     "meetingsLast30d": 0,
@@ -21,6 +21,13 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Water and Infrastructure Committee",
+      "group": "council",
+      "short": [
+        "WAI"
+      ]
     }
   ],
   "bills": [],
@@ -50,6 +57,19 @@
         "endTs": "2:18:10"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-21",
+      "text": "He said the department received $1.5 million to replace a water tank in Haʻikū.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "izHo1EuUXeQ",
+        "ts": "0:22:02",
+        "retrievedISO": "2026-10-19T14:03:54.399Z",
+        "endTs": "0:22:32"
+      },
+      "body": "County Council Water and Infrastructure Committee"
     }
   ],
   "sourceTypes": [

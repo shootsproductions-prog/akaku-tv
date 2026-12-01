@@ -1,13 +1,13 @@
 {
   "slug": "rent-stabilization-proposals",
   "title": "Rent stabilization proposals",
-  "summary": "At the October 9, 2024 meeting, one testifier backed rent stabilization, which would limit rent increases, and also urged reducing short-term rentals.",
+  "summary": "On June 23, 2025, a speaker asked the council to consider rent stabilization after it decided Bill 9. In September 2024 the housing committee heard a tenants group's call for mandatory limits on rent increases, but the chair said she was not entertaining any rent-regulating law then, though open to future incentives. The county planned to have current rent information by the end of 2024.",
   "topics": [
     "housing"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-10-09",
+  "firstSeenISO": "2024-04-12",
   "lastSeenISO": "2024-10-09",
   "signals": {
     "meetingsLast30d": 0,
@@ -23,9 +23,18 @@
       "short": [
         "HLU"
       ]
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 9 (2024)"
+  ],
   "timeline": [
     {
       "dateISO": "2024-10-09",
@@ -39,6 +48,19 @@
         "endTs": "0:59:51"
       },
       "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-04-12",
+      "text": "The legal department said it is researching rent stabilization laws from across the United States for the administration.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Uv9EBtzEKAE",
+        "ts": "4:39:27",
+        "retrievedISO": "2026-10-22T08:03:05.569Z",
+        "endTs": "4:40:01"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

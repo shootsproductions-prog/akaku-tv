@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2023-11-27",
+  "firstSeenISO": "2023-11-20",
   "lastSeenISO": "2026-04-16",
   "signals": {
     "meetingsLast30d": 0,
@@ -36,6 +36,13 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
+      ]
     },
     {
       "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
@@ -598,6 +605,19 @@
       "body": "County Council Water and Infrastructure Committee"
     },
     {
+      "dateISO": "2024-03-19",
+      "text": "They said a resident survey to help pick a permanent debris site drew more than 2,700 responses.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "sVZ45h4An7w",
+        "ts": "2:15:36",
+        "retrievedISO": "2026-10-22T08:26:51.352Z",
+        "endTs": "2:17:00"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
       "dateISO": "2024-03-05",
       "text": "All wildfire debris, whether owners opted in or out of the government program, will end up at the permanent site in Central Maui.",
       "basis": "said-at-meeting",
@@ -1103,6 +1123,71 @@
         "endTs": "1:33:43"
       },
       "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2023-11-20",
+      "text": "Bill 120: Bill 120, on the Lahaina wildfire final disposition project, was referred to committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "qRi2-KGVsYs",
+        "ts": "2:46:50",
+        "retrievedISO": "2026-10-22T18:06:41.701Z",
+        "endTs": "2:47:29"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-11-20",
+      "text": "Debris site monitoring data is to be shared about quarterly on the MauiRecovers.org website.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "qRi2-KGVsYs",
+        "ts": "2:40:18",
+        "retrievedISO": "2026-10-22T18:06:41.701Z",
+        "endTs": "2:41:00"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-11-20",
+      "text": "The director said the intent is to have other professionals review the debris site design.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "qRi2-KGVsYs",
+        "ts": "2:36:08",
+        "retrievedISO": "2026-10-22T18:06:41.701Z",
+        "endTs": "2:37:00"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-11-20",
+      "text": "The environmental management director said the final site could take nine months to a year to build.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "qRi2-KGVsYs",
+        "ts": "2:34:36",
+        "retrievedISO": "2026-10-22T18:06:41.701Z",
+        "endTs": "2:35:06"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-11-20",
+      "text": "The director said debris left open to wind and rain is a health risk and ash could harm the wastewater system.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "qRi2-KGVsYs",
+        "ts": "2:29:45",
+        "retrievedISO": "2026-10-22T18:06:41.701Z",
+        "endTs": "2:30:41"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [
