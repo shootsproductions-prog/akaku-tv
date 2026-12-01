@@ -10,7 +10,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2024-10-25",
-  "lastSeenISO": "2024-12-10",
+  "lastSeenISO": "2025-11-05",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -20,8 +20,20 @@
   "asOfISO": "2026-12-01",
   "boards": [
     {
+      "name": "Disaster Recovery, International Affairs, and Planning Committee",
+      "group": "council",
+      "short": [
+        "DRIP"
+      ]
+    },
+    {
       "name": "Maui Planning Commission",
       "group": "board",
+      "short": []
+    },
+    {
+      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
+      "group": "council",
       "short": []
     },
     {
@@ -30,8 +42,231 @@
       "short": []
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 132 (2025)"
+  ],
   "timeline": [
+    {
+      "dateISO": "2025-11-05",
+      "text": "The committee voted 7–1 to recommend passing the bill on first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4f0ySVVTnD8",
+        "ts": "1:42:41",
+        "retrievedISO": "2026-10-19T18:22:26.707Z",
+        "endTs": "1:43:22"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-11-05",
+      "text": "One council member opposed the bill, saying County water should first serve residents rebuilding.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4f0ySVVTnD8",
+        "ts": "1:37:28",
+        "retrievedISO": "2026-10-19T18:22:26.707Z",
+        "endTs": "1:38:05"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-11-05",
+      "text": "The committee voted 7–1 to swap in a revised version of the bill, called CD1.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4f0ySVVTnD8",
+        "ts": "1:35:54",
+        "retrievedISO": "2026-10-19T18:22:26.707Z",
+        "endTs": "1:36:49"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-11-05",
+      "text": "The landowner said permits could be issued in about three to four months once the water issue is handled.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4f0ySVVTnD8",
+        "ts": "0:57:04",
+        "retrievedISO": "2026-10-19T18:22:26.707Z",
+        "endTs": "0:57:34"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-11-05",
+      "text": "The landowner said the County administration will consider his request for temporary water until well water is approved.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4f0ySVVTnD8",
+        "ts": "0:44:13",
+        "retrievedISO": "2026-10-19T18:22:26.707Z",
+        "endTs": "0:44:51"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-11-05",
+      "text": "The landowner said two wells on the property tested clean and need simple treatment.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4f0ySVVTnD8",
+        "ts": "0:43:32",
+        "retrievedISO": "2026-10-19T18:22:26.707Z",
+        "endTs": "0:44:08"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-11-05",
+      "text": "The landowner said the project's permit applications have been held up for three to four years because it cannot show a water source.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4f0ySVVTnD8",
+        "ts": "0:42:49",
+        "retrievedISO": "2026-10-19T18:22:26.707Z",
+        "endTs": "0:43:20"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-11-05",
+      "text": "The landowner said that if the project receives a grant, the affordable units will stay affordable in perpetuity (forever).",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4f0ySVVTnD8",
+        "ts": "0:42:17",
+        "retrievedISO": "2026-10-19T18:22:26.707Z",
+        "endTs": "0:42:47"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-11-05",
+      "text": "One testifier asked that the project's affordable homes stay affordable forever.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4f0ySVVTnD8",
+        "ts": "0:33:02",
+        "retrievedISO": "2026-10-19T18:22:26.707Z",
+        "endTs": "0:33:32"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-11-05",
+      "text": "The landowner said new in-stream flow standards ended his access to one million gallons per day of ditch water he bought with the property.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4f0ySVVTnD8",
+        "ts": "0:20:06",
+        "retrievedISO": "2026-10-19T18:22:26.707Z",
+        "endTs": "0:21:12"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-11-05",
+      "text": "The landowner said phase one would be 100% affordable, with 240 units.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4f0ySVVTnD8",
+        "ts": "0:19:02",
+        "retrievedISO": "2026-10-19T18:22:26.707Z",
+        "endTs": "0:19:32"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-11-05",
+      "text": "The landowner said County grants for the project expired and most of the money was never spent.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4f0ySVVTnD8",
+        "ts": "0:18:09",
+        "retrievedISO": "2026-10-19T18:22:26.707Z",
+        "endTs": "0:18:48"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-11-05",
+      "text": "The chair said money the County had set aside for the project expired without being used.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4f0ySVVTnD8",
+        "ts": "0:14:31",
+        "retrievedISO": "2026-10-19T18:22:26.707Z",
+        "endTs": "0:15:01"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-11-05",
+      "text": "The chair said the bill could allow 75,000 gallons of water per day.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4f0ySVVTnD8",
+        "ts": "0:09:32",
+        "retrievedISO": "2026-10-19T18:22:26.707Z",
+        "endTs": "0:10:02"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-11-05",
+      "text": "According to its meeting minutes, the Maui Planning Commission recommended amending condition 2 and keeping condition 15.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4f0ySVVTnD8",
+        "ts": "0:08:49",
+        "retrievedISO": "2026-10-19T18:22:26.707Z",
+        "endTs": "0:09:47"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-11-05",
+      "text": "As written, the bill would drop condition 2, requiring the developer to supply its own water, and condition 15, requiring a 50-acre park site offer to the County.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4f0ySVVTnD8",
+        "ts": "0:08:31",
+        "retrievedISO": "2026-10-19T18:22:26.707Z",
+        "endTs": "0:09:01"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-11-05",
+      "text": "The committee took up Bill 132 (2025), which changes zoning conditions for a West Maui project in Lahaina.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4f0ySVVTnD8",
+        "ts": "0:06:02",
+        "retrievedISO": "2026-10-19T18:22:26.707Z",
+        "endTs": "0:07:26"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
     {
       "dateISO": "2024-12-10",
       "text": "That motion passed by roll call.",
@@ -200,6 +435,422 @@
         "endTs": "0:05:05"
       },
       "body": "Maui Planning Commission"
+    },
+    {
+      "dateISO": "2024-11-20",
+      "text": "The committee deferred the item with no objections.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SLD1X_Rxv4Y",
+        "ts": "2:02:36",
+        "retrievedISO": "2026-10-18T10:22:24.154Z",
+        "endTs": "2:03:06"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-11-20",
+      "text": "A message read by the chair said the health department has had the project's engineering report for over a year.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SLD1X_Rxv4Y",
+        "ts": "2:02:12",
+        "retrievedISO": "2026-10-18T10:22:24.154Z",
+        "endTs": "2:02:42"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-11-20",
+      "text": "A committee member suggested having Public Works explain the subdivision process when the item returns.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SLD1X_Rxv4Y",
+        "ts": "1:59:19",
+        "retrievedISO": "2026-10-18T10:22:24.154Z",
+        "endTs": "1:59:49"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-11-20",
+      "text": "The official said Lahaina water demand was some days higher than what the system supplied.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SLD1X_Rxv4Y",
+        "ts": "1:53:56",
+        "retrievedISO": "2026-10-18T10:22:24.154Z",
+        "endTs": "1:54:26"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-11-20",
+      "text": "A water department official said county water cannot be called available for the project at this time.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SLD1X_Rxv4Y",
+        "ts": "1:53:42",
+        "retrievedISO": "2026-10-18T10:22:24.154Z",
+        "endTs": "1:54:12"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-11-20",
+      "text": "A water department engineer said a private water system needs health department approval first, with or without the condition.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SLD1X_Rxv4Y",
+        "ts": "1:36:15",
+        "retrievedISO": "2026-10-18T10:22:24.154Z",
+        "endTs": "1:37:02"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-11-20",
+      "text": "The housing provider has preliminary, but not final, subdivision approval.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SLD1X_Rxv4Y",
+        "ts": "1:33:34",
+        "retrievedISO": "2026-10-18T10:22:24.154Z",
+        "endTs": "1:34:04"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-11-20",
+      "text": "The housing provider wants removed a zoning condition requiring it to provide water source, storage and transmission improvements.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SLD1X_Rxv4Y",
+        "ts": "1:15:17",
+        "retrievedISO": "2026-10-18T10:22:24.154Z",
+        "endTs": "1:15:47"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-11-20",
+      "text": "The chair said removing Condition 2 would need five votes if the commission recommends it, or six if not.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SLD1X_Rxv4Y",
+        "ts": "1:10:45",
+        "retrievedISO": "2026-10-18T10:22:24.154Z",
+        "endTs": "1:11:15"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-11-20",
+      "text": "The Planning Commission is tentatively set to review the condition change December 10th.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SLD1X_Rxv4Y",
+        "ts": "1:10:12",
+        "retrievedISO": "2026-10-18T10:22:24.154Z",
+        "endTs": "1:10:42"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-11-20",
+      "text": "A project consultant said keeping Condition 2 would delay the project by two years.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SLD1X_Rxv4Y",
+        "ts": "0:28:02",
+        "retrievedISO": "2026-10-18T10:22:24.154Z",
+        "endTs": "0:28:32"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-11-20",
+      "text": "She said removing it would let water lines and other infrastructure start while state water permits are pending.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SLD1X_Rxv4Y",
+        "ts": "0:27:22",
+        "retrievedISO": "2026-10-18T10:22:24.154Z",
+        "endTs": "0:27:52"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-11-20",
+      "text": "A project consultant said Condition 2, a water rule in the project's zoning, repeats the county water code.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SLD1X_Rxv4Y",
+        "ts": "0:25:47",
+        "retrievedISO": "2026-10-18T10:22:24.154Z",
+        "endTs": "0:26:49"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-11-20",
+      "text": "Closing public testimony on the proposed zoning change discussion: The chair closed public testimony after asking for objections, and written testimony will be accepted into the record.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SLD1X_Rxv4Y",
+        "ts": "0:17:06",
+        "retrievedISO": "2026-10-18T10:22:24.154Z",
+        "endTs": "0:17:36"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-30",
+      "text": "Testimony on the zoning item stays open until the meeting reconvenes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "fxuPvlgPDjM",
+        "ts": "2:48:27",
+        "retrievedISO": "2026-11-10T18:49:14.908Z",
+        "endTs": "2:48:59"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-30",
+      "text": "The Planning Commission tentatively plans to hear the zoning item on December 10.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "fxuPvlgPDjM",
+        "ts": "2:47:01",
+        "retrievedISO": "2026-11-10T18:49:14.908Z",
+        "endTs": "2:47:35"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-30",
+      "text": "Planning staff said they will try to schedule the Planning Commission hearing for December 10.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "pHGxmOJ8oOo",
+        "ts": "2:46:46",
+        "retrievedISO": "2026-10-22T03:51:35.089Z",
+        "endTs": "2:47:27"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-30",
+      "text": "A carpenters union representative said construction financed by public funds must pay prevailing wages under state law.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "pHGxmOJ8oOo",
+        "ts": "2:29:46",
+        "retrievedISO": "2026-10-22T03:51:35.089Z",
+        "endTs": "2:30:22"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-30",
+      "text": "A carpenters union testifier said there is no water available for the project.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "fxuPvlgPDjM",
+        "ts": "2:29:19",
+        "retrievedISO": "2026-11-10T18:49:14.908Z",
+        "endTs": "2:29:49"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-30",
+      "text": "A carpenters union testifier opposed the project over water and prevailing wage (required pay rate) concerns.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "fxuPvlgPDjM",
+        "ts": "2:28:34",
+        "retrievedISO": "2026-11-10T18:49:14.908Z",
+        "endTs": "2:30:08"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-30",
+      "text": "The Environmental Management director said by text that the change does not affect the developer's agreement on wastewater and reuse water lines.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "fxuPvlgPDjM",
+        "ts": "2:26:42",
+        "retrievedISO": "2026-11-10T18:49:14.908Z",
+        "endTs": "2:27:28"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-30",
+      "text": "The developer's representative said many displaced fire survivors asked in testimony for affordable housing to be handled quickly.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "fxuPvlgPDjM",
+        "ts": "2:24:19",
+        "retrievedISO": "2026-11-10T18:49:14.908Z",
+        "endTs": "2:24:53"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-30",
+      "text": "She said she hopes to meet with the Housing Director and the state labor department to settle the prevailing wage question before the Planning Commission hearing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "fxuPvlgPDjM",
+        "ts": "2:22:19",
+        "retrievedISO": "2026-11-10T18:49:14.908Z",
+        "endTs": "2:22:59"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-30",
+      "text": "The developer's lawyer said none of the county grant funds paid for work subject to prevailing wages.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "pHGxmOJ8oOo",
+        "ts": "2:19:18",
+        "retrievedISO": "2026-10-22T03:51:35.089Z",
+        "endTs": "2:19:48"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-30",
+      "text": "The developer's representative said half of the project's homes, and all of phase one, will be affordable.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "fxuPvlgPDjM",
+        "ts": "2:16:49",
+        "retrievedISO": "2026-11-10T18:49:14.908Z",
+        "endTs": "2:17:25"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-30",
+      "text": "She said the condition mostly repeats the Show Me the Water law, which would still apply if the condition were removed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "fxuPvlgPDjM",
+        "ts": "2:15:00",
+        "retrievedISO": "2026-11-10T18:49:14.908Z",
+        "endTs": "2:16:07"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-30",
+      "text": "The developer's lawyer said phase one would have 240 affordable rental units.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "pHGxmOJ8oOo",
+        "ts": "2:14:03",
+        "retrievedISO": "2026-10-22T03:51:35.089Z",
+        "endTs": "2:14:35"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-30",
+      "text": "She said the Department of Water Supply declined to provide temporary water service.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "pHGxmOJ8oOo",
+        "ts": "2:13:37",
+        "retrievedISO": "2026-10-22T03:51:35.089Z",
+        "endTs": "2:14:07"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-30",
+      "text": "She said the Water Commission has not yet started processing water use applications it received just over a year ago.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "fxuPvlgPDjM",
+        "ts": "2:12:27",
+        "retrievedISO": "2026-11-10T18:49:14.908Z",
+        "endTs": "2:12:59"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-30",
+      "text": "The developer's representative said the condition has been a roadblock to developing the project.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "fxuPvlgPDjM",
+        "ts": "2:12:05",
+        "retrievedISO": "2026-11-10T18:49:14.908Z",
+        "endTs": "2:12:35"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-30",
+      "text": "The developer asked to remove a zoning condition requiring it to provide water source, storage and transmission for the project.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "fxuPvlgPDjM",
+        "ts": "2:11:31",
+        "retrievedISO": "2026-11-10T18:49:14.908Z",
+        "endTs": "2:12:20"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-30",
+      "text": "The committee discussed a proposed zoning change for a 304.255-acre project in West Maui Project District 5.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "pHGxmOJ8oOo",
+        "ts": "2:08:55",
+        "retrievedISO": "2026-10-22T03:51:35.089Z",
+        "endTs": "2:09:41"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
     },
     {
       "dateISO": "2024-10-25",

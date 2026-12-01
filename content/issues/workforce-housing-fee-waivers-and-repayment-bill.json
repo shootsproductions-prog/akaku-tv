@@ -1,13 +1,13 @@
 {
   "slug": "workforce-housing-fee-waivers-and-repayment-bill",
   "title": "Workforce housing fee waivers and repayment bill",
-  "summary": "Bill 130, 2026, which would make developers repay fee waivers when affordable homes later sell in higher price tiers, was moved on first reading on September 29, though no vote appears in the meeting video. Its sponsor said the original waivers were rushed through before the budget and that a developer that had flipped homes out of affordability came back asking for money. In April, members added the earlier waivers to Appendix B, rates and fees.",
+  "summary": "On November 13, the council postponed County Communication 2630, a proposed amendment to Bill 130-2026, until the bill itself is taken up, with no objection. Bill 130 would make developers repay fee waivers when affordable homes sell in higher price tiers, and a member moved to make it take effective July 1, 2027. The Department of Housing needs a system to track what the waivers cost.",
   "topics": [
     "housing"
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-04-07",
+  "firstSeenISO": "2026-04-02",
   "lastSeenISO": "2026-09-29",
   "signals": {
     "meetingsLast30d": 0,
@@ -31,6 +31,7 @@
     }
   ],
   "bills": [
+    "Bill 48 (2026)",
     "Bill 130 (2026)",
     "Bill 2026 (2026)"
   ],
@@ -138,6 +139,19 @@
         "endTs": "4:00:24"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-04-02",
+      "text": "The housing director said Bill 48 gives a full fee waiver for workforce housing units at 100% or less of AMI (area median income).",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-pWdb8Nkxow",
+        "ts": "1:36:13",
+        "retrievedISO": "2026-10-17T05:06:39.649Z",
+        "endTs": "1:36:44"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

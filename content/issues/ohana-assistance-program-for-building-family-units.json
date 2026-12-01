@@ -1,14 +1,14 @@
 {
   "slug": "ohana-assistance-program-for-building-family-units",
   "title": "ʻOhana assistance program for building family units",
-  "summary": "On April 21, 2026, a council member said they could ask the housing department whether one property can receive more than one grant under the program's rules. Grants may reach $100,000 for each qualified Maui County resident in the ʻohana assistance program. The department said 40% of the ADUs it has funded have two bedrooms.",
+  "summary": "As of April 21, 2026, council members were discussing the ʻohana assistance program, whose grants can reach $100,000 per qualified Maui County resident, and whether one property can get more than one grant. The department says 40% of ADUs funded so far have two bedrooms. In December 2024, the council advanced bills to move funds to direct homeowner grants, and in early 2025 a resident asked for fixes to long delays.",
   "topics": [
     "housing",
     "disaster-recovery"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2025-01-17",
+  "firstSeenISO": "2024-01-12",
   "lastSeenISO": "2026-04-21",
   "signals": {
     "meetingsLast30d": 0,
@@ -31,7 +31,10 @@
       "short": []
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 38 (2024)",
+    "Bill 184 (2024)"
+  ],
   "timeline": [
     {
       "dateISO": "2026-04-21",
@@ -82,6 +85,149 @@
         "ts": "0:14:16",
         "retrievedISO": "2026-10-22T03:48:56.054Z",
         "endTs": "0:15:39"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-12-17",
+      "text": "The department said 16 applicants with approved permits are in the first tier.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "08qyIvMohnQ",
+        "ts": "1:10:20",
+        "retrievedISO": "2026-11-10T18:27:09.806Z",
+        "endTs": "1:10:50"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-12-17",
+      "text": "The application period for this funding round is closed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "08qyIvMohnQ",
+        "ts": "1:10:00",
+        "retrievedISO": "2026-11-10T18:27:09.806Z",
+        "endTs": "1:10:30"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-12-17",
+      "text": "The department said it has many pending applications and wants to get the money out as fast as possible.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "08qyIvMohnQ",
+        "ts": "0:38:47",
+        "retrievedISO": "2026-11-10T18:27:09.806Z",
+        "endTs": "0:39:17"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-12-17",
+      "text": "The housing department plans to take the funding back and give it out to homeowners directly.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "08qyIvMohnQ",
+        "ts": "0:38:29",
+        "retrievedISO": "2026-11-10T18:27:09.806Z",
+        "endTs": "0:38:59"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-12-17",
+      "text": "The department said the funding was set up as a contract when it needed to be a grant.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "08qyIvMohnQ",
+        "ts": "0:37:53",
+        "retrievedISO": "2026-11-10T18:27:09.806Z",
+        "endTs": "0:38:23"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-12-17",
+      "text": "The housing department's deputy director said the bill would let the department give homeowner grants directly to individuals.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "08qyIvMohnQ",
+        "ts": "0:23:55",
+        "retrievedISO": "2026-11-10T18:27:09.806Z",
+        "endTs": "0:24:25"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-12-17",
+      "text": "The committee discussed Bill 184, which changes county rules on grants.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "08qyIvMohnQ",
+        "ts": "0:08:36",
+        "retrievedISO": "2026-11-10T18:27:09.806Z",
+        "endTs": "0:09:06"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-01-12",
+      "text": "Bill 38, criteria for the ʻohana assistance program: The bill was postponed to a later meeting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DZXCKDCVP78",
+        "ts": "5:23:05",
+        "retrievedISO": "2026-10-22T17:08:51.463Z",
+        "endTs": "5:23:49"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-01-12",
+      "text": "Bill 38 would set criteria for an ʻohana assistance program within the homeowner programs revolving fund.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DZXCKDCVP78",
+        "ts": "5:22:48",
+        "retrievedISO": "2026-10-22T17:08:51.463Z",
+        "endTs": "5:23:18"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-01-12",
+      "text": "A testifier said the bill could help West Maui residents add ʻohana units for long-term housing of fire victims.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DZXCKDCVP78",
+        "ts": "1:39:55",
+        "retrievedISO": "2026-10-22T17:08:51.463Z",
+        "endTs": "1:40:25"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-01-12",
+      "text": "A testifier asked that the bill's five-year home ownership rule be reconsidered.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DZXCKDCVP78",
+        "ts": "1:22:46",
+        "retrievedISO": "2026-10-22T17:08:51.463Z",
+        "endTs": "1:23:16"
       },
       "body": "County Council Meeting"
     }

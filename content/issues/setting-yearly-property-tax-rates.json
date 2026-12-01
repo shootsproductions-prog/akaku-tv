@@ -9,7 +9,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2025-06-03",
+  "firstSeenISO": "2024-04-23",
   "lastSeenISO": "2026-05-15",
   "signals": {
     "meetingsLast30d": 0,
@@ -23,6 +23,13 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
   "bills": [
@@ -132,6 +139,71 @@
         "endTs": "0:01:35"
       },
       "body": "County Council Public Meeting"
+    },
+    {
+      "dateISO": "2026-04-01",
+      "text": "Finance staff said final property numbers come in April, when members can look at rates again.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PuHM6ovOOps",
+        "ts": "2:01:05",
+        "retrievedISO": "2026-10-17T05:22:01.263Z",
+        "endTs": "2:01:35"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-04-01",
+      "text": "Finance staff said a home valued up to $1.8 million, with its $300,000 exemption, would fall into tier one.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PuHM6ovOOps",
+        "ts": "1:10:25",
+        "retrievedISO": "2026-10-17T05:22:01.263Z",
+        "endTs": "1:10:59"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-04-01",
+      "text": "Finance staff said these changes offset rising values and provide some relief.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PuHM6ovOOps",
+        "ts": "0:26:47",
+        "retrievedISO": "2026-10-17T05:22:01.263Z",
+        "endTs": "0:27:17"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-04-01",
+      "text": "The first-tier tax rate for long-term rentals was reduced slightly and its tier threshold raised.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PuHM6ovOOps",
+        "ts": "0:26:40",
+        "retrievedISO": "2026-10-17T05:22:01.263Z",
+        "endTs": "0:27:10"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-04-01",
+      "text": "The proposed budget raises property tax tier levels for owner-occupied homes and lowers the third-tier rate.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PuHM6ovOOps",
+        "ts": "0:26:32",
+        "retrievedISO": "2026-10-17T05:22:01.263Z",
+        "endTs": "0:27:02"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     },
     {
       "dateISO": "2025-06-03",
@@ -275,6 +347,851 @@
         "endTs": "0:03:47"
       },
       "body": "County Council Public Meeting"
+    },
+    {
+      "dateISO": "2025-05-27",
+      "text": "The meeting recessed until the council meeting on June 3, 2025, at 9 a.m.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "KSmEVahCa9I",
+        "ts": "0:25:31",
+        "retrievedISO": "2026-10-18T11:06:50.899Z",
+        "endTs": "0:26:01"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-27",
+      "text": "He said a possible recession could cut tourism, and higher property taxes affect the Maui economy.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "KSmEVahCa9I",
+        "ts": "0:24:30",
+        "retrievedISO": "2026-10-18T11:06:50.899Z",
+        "endTs": "0:25:04"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-27",
+      "text": "A speaker for the Grassroot Institute of Hawaiʻi supported changes that would slightly lower rates for hotels and timeshares.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "KSmEVahCa9I",
+        "ts": "0:23:58",
+        "retrievedISO": "2026-10-18T11:06:50.899Z",
+        "endTs": "0:24:35"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-27",
+      "text": "A lobbyist for the timeshare industry said his group fully supports the proposed amendments.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "KSmEVahCa9I",
+        "ts": "0:22:19",
+        "retrievedISO": "2026-10-18T11:06:50.899Z",
+        "endTs": "0:23:25"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-27",
+      "text": "He suggested the County use a three-year rolling average to reduce spikes in assessments.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "KSmEVahCa9I",
+        "ts": "0:19:49",
+        "retrievedISO": "2026-10-18T11:06:50.899Z",
+        "endTs": "0:20:19"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-27",
+      "text": "Tom Crowley thanked the Council for the rates set for the commercialized residential class.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "KSmEVahCa9I",
+        "ts": "0:17:10",
+        "retrievedISO": "2026-10-18T11:06:50.899Z",
+        "endTs": "0:17:54"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-27",
+      "text": "A speaker for the Royal House of Hawaiʻi said heirs of royal patent lands had not been consulted.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "KSmEVahCa9I",
+        "ts": "0:13:21",
+        "retrievedISO": "2026-10-18T11:06:50.899Z",
+        "endTs": "0:14:19"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-27",
+      "text": "The chair asked the condo owner to leave her contact information with staff so a council member can get in touch with her.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "KSmEVahCa9I",
+        "ts": "0:12:34",
+        "retrievedISO": "2026-10-18T11:06:50.899Z",
+        "endTs": "0:13:24"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-27",
+      "text": "The owner said her emails and voicemails to the tax office were not returned.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "KSmEVahCa9I",
+        "ts": "0:08:48",
+        "retrievedISO": "2026-10-18T11:06:50.899Z",
+        "endTs": "0:09:25"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-27",
+      "text": "The vice chair suggested she contact the tax office.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "KSmEVahCa9I",
+        "ts": "0:08:30",
+        "retrievedISO": "2026-10-18T11:06:50.899Z",
+        "endTs": "0:09:00"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-27",
+      "text": "She urged the Council to audit how 2025 assessments were done and correct them for all affected owners.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "KSmEVahCa9I",
+        "ts": "0:07:49",
+        "retrievedISO": "2026-10-18T11:06:50.899Z",
+        "endTs": "0:08:30"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-27",
+      "text": "A condo owner said ocean-view one-bedroom units in her complex were assessed at $1,766,500, about $800,000 above an actual sale price.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "KSmEVahCa9I",
+        "ts": "0:05:49",
+        "retrievedISO": "2026-10-18T11:06:50.899Z",
+        "endTs": "0:06:55"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-27",
+      "text": "People could testify on Resolution 25-88, FD2, which would adopt the tax rates.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "KSmEVahCa9I",
+        "ts": "0:05:13",
+        "retrievedISO": "2026-10-18T11:06:50.899Z",
+        "endTs": "0:05:43"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-27",
+      "text": "The Council held a public meeting on proposed property tax rates effective July 1, 2025.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "KSmEVahCa9I",
+        "ts": "0:00:29",
+        "retrievedISO": "2026-10-18T11:06:50.899Z",
+        "endTs": "0:00:59"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-13",
+      "text": "On a roll call, four members voted no and three voted yes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Twh3SGnR9Ac",
+        "ts": "1:09:49",
+        "retrievedISO": "2026-10-19T06:21:51.919Z",
+        "endTs": "1:10:45"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-13",
+      "text": "A council member moved to adopt Resolution 25-88, and Council Member Johnson seconded.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Twh3SGnR9Ac",
+        "ts": "1:02:51",
+        "retrievedISO": "2026-10-19T06:21:51.919Z",
+        "endTs": "1:03:21"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-13",
+      "text": "Council staff said that if the resolution is not adopted today, the two-step process must start over, because today is the three-week deadline.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Twh3SGnR9Ac",
+        "ts": "0:50:43",
+        "retrievedISO": "2026-10-19T06:21:51.919Z",
+        "endTs": "0:51:22"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-13",
+      "text": "The Council Services director said one option was a first meeting on May 27 and an adoption meeting on June 3.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Twh3SGnR9Ac",
+        "ts": "0:40:43",
+        "retrievedISO": "2026-10-19T06:21:51.919Z",
+        "endTs": "0:41:26"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-13",
+      "text": "The chair said tabling (setting aside) Resolution 25-88, which sets the tax rates, was the preferred option.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Twh3SGnR9Ac",
+        "ts": "0:35:06",
+        "retrievedISO": "2026-10-19T06:21:51.919Z",
+        "endTs": "0:36:00"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-13",
+      "text": "Closing public testimony and accepting written testimony: The council closed public testimony and accepted written testimony with no objections.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Twh3SGnR9Ac",
+        "ts": "0:34:46",
+        "retrievedISO": "2026-10-19T06:21:51.919Z",
+        "endTs": "0:35:16"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-13",
+      "text": "A timeshare industry lobbyist opposed a proposed $2 increase for timeshares, which already pay the county's highest rate, $14.60 per $1,000.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Twh3SGnR9Ac",
+        "ts": "0:25:53",
+        "retrievedISO": "2026-10-19T06:21:51.919Z",
+        "endTs": "0:26:34"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-13",
+      "text": "A Kīhei vacation rental owner said her tax went from $16,757 in 2023 to $28,147 under the proposed rates.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Twh3SGnR9Ac",
+        "ts": "0:16:43",
+        "retrievedISO": "2026-10-19T06:21:51.919Z",
+        "endTs": "0:18:11"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-13",
+      "text": "The executive director of a hotel and lodging group said the group supports the mayor's proposed 2026 tax rates.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Twh3SGnR9Ac",
+        "ts": "0:14:07",
+        "retrievedISO": "2026-10-19T06:21:51.919Z",
+        "endTs": "0:14:37"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-13",
+      "text": "One testifier said she paid 4,000 in property taxes nine years ago and will pay five times more this year.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Twh3SGnR9Ac",
+        "ts": "0:09:54",
+        "retrievedISO": "2026-10-19T06:21:51.919Z",
+        "endTs": "0:10:24"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-05-13",
+      "text": "The Maui County Council reopened its April 22 public hearing on real property tax rates for fiscal year 2026.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Twh3SGnR9Ac",
+        "ts": "0:05:10",
+        "retrievedISO": "2026-10-19T06:21:51.919Z",
+        "endTs": "0:05:48"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-22",
+      "text": "Recess of the public hearing: The chair recessed the hearing until May 13 at 11 a.m.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Hy50Js6ilfg",
+        "ts": "0:45:21",
+        "retrievedISO": "2026-10-18T13:41:53.190Z",
+        "endTs": "0:45:51"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-22",
+      "text": "Closing public testimony: The chair asked members for objections to closing public testimony, and the meeting video record no reply.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Hy50Js6ilfg",
+        "ts": "0:45:16",
+        "retrievedISO": "2026-10-18T13:41:53.190Z",
+        "endTs": "0:45:46"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-22",
+      "text": "He asked the council to consider lowering the owner-occupied tax rate.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Hy50Js6ilfg",
+        "ts": "0:42:40",
+        "retrievedISO": "2026-10-18T13:41:53.190Z",
+        "endTs": "0:43:10"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-22",
+      "text": "Another homeowner said his assessment rose 36 percent and his tax would go up nearly $500.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Hy50Js6ilfg",
+        "ts": "0:40:01",
+        "retrievedISO": "2026-10-18T13:41:53.190Z",
+        "endTs": "0:40:34"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-22",
+      "text": "A Maui Meadows homeowner supported raising the first owner-occupied tier to $1.5 million.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Hy50Js6ilfg",
+        "ts": "0:36:18",
+        "retrievedISO": "2026-10-18T13:41:53.190Z",
+        "endTs": "0:36:51"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-22",
+      "text": "A homeowner said that if rates go up he would have to raise the rent on his long-term rental, making rentals less affordable.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Hy50Js6ilfg",
+        "ts": "0:30:06",
+        "retrievedISO": "2026-10-18T13:41:53.190Z",
+        "endTs": "0:30:36"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-22",
+      "text": "A third-generation homeowner said his assessment doubled and a rate hike would not help.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Hy50Js6ilfg",
+        "ts": "0:28:42",
+        "retrievedISO": "2026-10-18T13:41:53.190Z",
+        "endTs": "0:29:17"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-22",
+      "text": "She said the higher non-owner-occupied rates would help reduce outside investment and help subsidize affordable housing and rentals.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Hy50Js6ilfg",
+        "ts": "0:24:33",
+        "retrievedISO": "2026-10-18T13:41:53.190Z",
+        "endTs": "0:25:03"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-22",
+      "text": "A testifier asked to raise non-owner-occupied rates (for property the owner does not live in) to $8, $12 and $18 across three tiers.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Hy50Js6ilfg",
+        "ts": "0:24:21",
+        "retrievedISO": "2026-10-18T13:41:53.190Z",
+        "endTs": "0:24:55"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-22",
+      "text": "A testifier said her tax ideas respond to the housing crisis and the need to protect local homeowners.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Hy50Js6ilfg",
+        "ts": "0:21:03",
+        "retrievedISO": "2026-10-18T13:41:53.190Z",
+        "endTs": "0:21:33"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-22",
+      "text": "The hotel association representative said he would get back to a councilmember about support for small businesses and caterers.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Hy50Js6ilfg",
+        "ts": "0:13:06",
+        "retrievedISO": "2026-10-18T13:41:53.190Z",
+        "endTs": "0:13:48"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-22",
+      "text": "The hotel representative said the industry is moving toward \"value over volume,\" meaning higher room rates.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Hy50Js6ilfg",
+        "ts": "0:11:26",
+        "retrievedISO": "2026-10-18T13:41:53.190Z",
+        "endTs": "0:11:56"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-22",
+      "text": "A councilmember said hotels gave shelter to many West Maui residents right after the fire.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Hy50Js6ilfg",
+        "ts": "0:07:29",
+        "retrievedISO": "2026-10-18T13:41:53.190Z",
+        "endTs": "0:07:59"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-22",
+      "text": "A representative of the Maui Hotel and Lodging Association testified on the rates.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Hy50Js6ilfg",
+        "ts": "0:05:27",
+        "retrievedISO": "2026-10-18T13:41:53.190Z",
+        "endTs": "0:05:59"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-22",
+      "text": "People could testify on Resolution 25-88, which would adopt tax rates effective July 1, 2025.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Hy50Js6ilfg",
+        "ts": "0:04:35",
+        "retrievedISO": "2026-10-18T13:41:53.190Z",
+        "endTs": "0:05:05"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-22",
+      "text": "The Maui County Council held a public hearing on proposed real property tax rates.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Hy50Js6ilfg",
+        "ts": "0:00:30",
+        "retrievedISO": "2026-10-18T13:41:53.190Z",
+        "endTs": "0:01:00"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "The public hearing will resume on May 13 at 11 a.m.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:45:59",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:46:29"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "Recess of the public hearing: The chair recessed the public hearing until May 13 at 11 a.m.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:45:15",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:46:29"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "Closing public testimony and accepting written testimony for the record: Members had no objections, so public testimony was closed and written testimony was accepted for the record.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:44:28",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:44:58"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "He said his property taxes are six times higher because the land is not being used as farmland.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:42:40",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:43:10"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "He said more than two years of drought limit any chance of farming.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:42:31",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:43:01"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "An upcountry landowner said drought and a lack of water keep him from farming.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:42:16",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:42:55"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "An upcountry landowner said a lack of water keeps him from farming his six acres.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:42:06",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:42:40"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "The resident said the tax increases would also help repair infrastructure and fund police and fire departments.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:35:38",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:36:08"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "A resident backed higher tax rates on some properties to help pay for rebuilding Lahaina.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:35:02",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:35:58"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "A bed and breakfast owner said his property taxes would rise 51% under the mayor's proposal.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:31:32",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:32:02"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "A speaker for short-term rental owners asked the council to raise taxes on hotels instead of on individuals.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:26:54",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:27:24"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "A short-term rental speaker said the Red Cross paid hotels over a million dollars a day.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:25:50",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:26:32"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "A lawyer for the timeshare industry group asked the council to support the mayor's proposal for timeshare rates.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:22:58",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:23:28"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "The timeshare group's lawyer said the industry gave over $2 million to support relief efforts.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:21:17",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:21:47"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "A councilmember said owners who missed the deadline can fill out a form so the County can count them.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:12:47",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:13:17"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "A councilmember said work is underway on a possible extension for about 60 owners who missed the long-term exemption deadline.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:12:14",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:12:44"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "A councilmember explained that only the value above the first tier is taxed at the higher tier rate.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:09:37",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:10:25"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "The realtor said owners have no choice when property taxes go up because their costs go up.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:08:53",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:09:23"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "The realtor said some two-bedroom units rent for $1,600 including utilities.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:08:19",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:08:49"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "The realtor said her office manages about 75 long-term rental units.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:08:07",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:08:37"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "A realtor said rising property taxes are pushing long-term rental owners to raise rents.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:06:47",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:07:17"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "A realtor said many local owners are being bumped into higher tax tiers.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:05:29",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:06:00"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "Six members were present at roll call, and three were excused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:01:55",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:02:25"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "The County Council held a public hearing on proposed real property tax rates, effective July 1, 2024.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-DhMLpfi3h8",
+        "ts": "0:00:30",
+        "retrievedISO": "2026-11-10T19:02:07.661Z",
+        "endTs": "0:01:00"
+      },
+      "body": "County Council Public Hearing"
     }
   ],
   "sourceTypes": [

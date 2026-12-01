@@ -1,14 +1,14 @@
 {
   "slug": "mokuula-restoration-master-plan",
   "title": "Mokuʻula restoration master plan",
-  "summary": "At the August 6 meeting, a commissioner said they were very supportive of the restoration project, and the commission took no action. The department's first step is removing the courts and parking lot, with archaeological and cultural monitors on all work and topsoil placed over cleared areas. It is working with the Salvation Army to acquire land the group still owns, and the master plan, being developed until June 2027, will build in the commission's 2019 recommendations.",
+  "summary": "On August 6, the commission took no action as the planning department presented its restoration plan, and a commissioner voiced strong support. The first step removes two tennis courts, a basketball court and a parking lot, with topsoil placed over cleared areas and archaeological and cultural monitors on all work. The master plan runs until June 2027, and the department is working with the Salvation Army to acquire land it still owns there.",
   "topics": [
     "culture",
     "disaster-recovery"
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-08-06",
+  "firstSeenISO": "2026-04-13",
   "lastSeenISO": "2026-08-30",
   "signals": {
     "meetingsLast30d": 0,
@@ -22,6 +22,13 @@
       "name": "Cultural Resource Commission Reviews Mokuʻula Restoration Plan",
       "group": "board",
       "short": []
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
   "bills": [],
@@ -218,6 +225,19 @@
         "endTs": "0:01:27"
       },
       "body": "Cultural Resource Commission Reviews Mokuʻula Restoration Plan"
+    },
+    {
+      "dateISO": "2026-04-13",
+      "text": "The department said master planning for the area is slated to be done next summer, 2027.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "uGb3e-PiF_s",
+        "ts": "0:41:24",
+        "retrievedISO": "2026-10-17T04:05:55.810Z",
+        "endTs": "0:41:54"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

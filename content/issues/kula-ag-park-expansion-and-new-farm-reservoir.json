@@ -1,15 +1,15 @@
 {
   "slug": "kula-ag-park-expansion-and-new-farm-reservoir",
   "title": "Kula Ag Park expansion and new farm reservoir",
-  "summary": "Bill 23 would add $10 million for the State Department of Agriculture to use on Upcountry Maui agricultural park work. Earlier, in February 2025, a council member asked staff to follow up on how funding for the Kula Ag Park was being distributed.",
+  "summary": "A contract for a new reservoir and 12-inch water line at Kula Ag Park was recently awarded, and the agriculture director says they will be built before a second park phase of about 24 lots. The reservoir will serve the 31 lots now leased and use almost all the money received, so the second phase will need more funding. In September 2025, the full project was estimated at about $44.3 million, with $20 million still needed.",
   "topics": [
     "water",
     "food-security"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2025-02-20",
-  "lastSeenISO": "2026-02-06",
+  "firstSeenISO": "2024-12-17",
+  "lastSeenISO": "2026-04-09",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -18,6 +18,13 @@
   },
   "asOfISO": "2026-12-01",
   "boards": [
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    },
     {
       "name": "Maui County Council",
       "group": "council",
@@ -35,6 +42,84 @@
     "Bill 23 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-04-09",
+      "text": "The director said building the reservoir would use almost all of the money the park has received.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aMPQDHqr_CA",
+        "ts": "2:28:49",
+        "retrievedISO": "2026-10-17T04:24:35.446Z",
+        "endTs": "2:29:28"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-04-09",
+      "text": "The director said the reservoir and water line will address water issues and give farmers more efficient water flow.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aMPQDHqr_CA",
+        "ts": "2:28:32",
+        "retrievedISO": "2026-10-17T04:24:35.446Z",
+        "endTs": "2:29:04"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-04-09",
+      "text": "The agriculture director said the Kula Ag Park reservoir and water line will be built before a second park phase.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aMPQDHqr_CA",
+        "ts": "2:28:25",
+        "retrievedISO": "2026-10-17T04:24:35.446Z",
+        "endTs": "2:28:56"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-04-09",
+      "text": "A planned second phase of the park would have about 24 lots.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aMPQDHqr_CA",
+        "ts": "2:25:54",
+        "retrievedISO": "2026-10-17T04:24:35.446Z",
+        "endTs": "2:26:24"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-04-09",
+      "text": "The new reservoir would serve the 31 Kula Ag Park lots now being leased.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aMPQDHqr_CA",
+        "ts": "2:25:37",
+        "retrievedISO": "2026-10-17T04:24:35.446Z",
+        "endTs": "2:26:09"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-04-09",
+      "text": "A contract for a new reservoir and 12-inch water line at Kula Ag Park was recently awarded.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aMPQDHqr_CA",
+        "ts": "0:15:54",
+        "retrievedISO": "2026-10-17T04:24:35.446Z",
+        "endTs": "0:16:24"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
     {
       "dateISO": "2026-02-06",
       "text": "Bill 23 adds $10 million for the State Department of Agriculture to use on Upcountry Maui agricultural park work.",
@@ -60,6 +145,45 @@
         "endTs": "1:53:43"
       },
       "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2024-12-17",
+      "text": "The agriculture director said the goal is to get more farmers on the land and increase food security.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "08qyIvMohnQ",
+        "ts": "4:00:25",
+        "retrievedISO": "2026-11-10T18:27:09.806Z",
+        "endTs": "4:00:55"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-12-17",
+      "text": "The agriculture department said it needs some land back from CTAHR to build the reservoir.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "08qyIvMohnQ",
+        "ts": "3:40:55",
+        "retrievedISO": "2026-11-10T18:27:09.806Z",
+        "endTs": "3:41:30"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-12-17",
+      "text": "Booster pump construction is expected to begin in January 2025.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "08qyIvMohnQ",
+        "ts": "3:22:32",
+        "retrievedISO": "2026-11-10T18:27:09.806Z",
+        "endTs": "3:23:02"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

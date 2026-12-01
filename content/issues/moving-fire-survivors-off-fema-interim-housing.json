@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-01-07",
+  "firstSeenISO": "2025-12-15",
   "lastSeenISO": "2026-10-01",
   "signals": {
     "meetingsLast30d": 0,
@@ -483,6 +483,19 @@
         "endTs": "2:15:02"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-12-15",
+      "text": "A council member said a February 2026 end to FEMA housing is under review, with no final decision.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1jelwOHCZv8",
+        "ts": "2:59:10",
+        "retrievedISO": "2026-10-21T20:22:31.549Z",
+        "endTs": "2:59:43"
+      },
+      "body": "County Council Special Meeting"
     }
   ],
   "sourceTypes": [

@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-11-26",
+  "firstSeenISO": "2024-10-21",
   "lastSeenISO": "2024-11-26",
   "signals": {
     "meetingsLast30d": 0,
@@ -22,6 +22,13 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Water and Infrastructure Committee",
+      "group": "council",
+      "short": [
+        "WAI"
+      ]
     }
   ],
   "bills": [
@@ -40,6 +47,214 @@
         "endTs": "2:28:00"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-11-15",
+      "text": "The council voted 9–0 to adopt the committee's recommendation.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ACnQDfYVKGM",
+        "ts": "2:59:01",
+        "retrievedISO": "2026-11-10T18:46:15.458Z",
+        "endTs": "2:59:31"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-11-15",
+      "text": "The committee voted 9–0 to recommend passage of Bill 130 CD1 on first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ACnQDfYVKGM",
+        "ts": "2:58:50",
+        "retrievedISO": "2026-11-10T18:46:15.458Z",
+        "endTs": "2:59:20"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-11-15",
+      "text": "The committee said it would help applicants facing offsite improvement and water infrastructure problems who need more time.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ACnQDfYVKGM",
+        "ts": "2:58:36",
+        "retrievedISO": "2026-11-10T18:46:15.458Z",
+        "endTs": "2:59:06"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-10-21",
+      "text": "The committee passed the main motion, as amended.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "NGE3ILtDNMY",
+        "ts": "2:04:03",
+        "retrievedISO": "2026-10-19T14:42:16.700Z",
+        "endTs": "2:04:35"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-10-21",
+      "text": "Amendment to credit an expired reservation's deposit to the same property for a future application: The amendment passed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "NGE3ILtDNMY",
+        "ts": "1:57:44",
+        "retrievedISO": "2026-10-19T14:42:16.700Z",
+        "endTs": "1:58:14"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-10-21",
+      "text": "Staff read amended wording that lets the director extend a reservation for two years if the applicant asks within 60 days.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "NGE3ILtDNMY",
+        "ts": "1:46:10",
+        "retrievedISO": "2026-10-19T14:42:16.700Z",
+        "endTs": "1:46:52"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-10-21",
+      "text": "Amendment to require extension requests within 60 days and remove the one-time extension limit: Members discussed this amendment, but the meeting video does not show a vote on it.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "NGE3ILtDNMY",
+        "ts": "1:45:00",
+        "retrievedISO": "2026-10-19T14:42:16.700Z",
+        "endTs": "1:46:05"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-10-21",
+      "text": "A motion was made to recommend passing Bill 130 on first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "NGE3ILtDNMY",
+        "ts": "1:42:28",
+        "retrievedISO": "2026-10-19T14:42:16.700Z",
+        "endTs": "1:42:58"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-10-21",
+      "text": "The department confirmed it does not currently have authority to grant extensions.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "NGE3ILtDNMY",
+        "ts": "1:37:56",
+        "retrievedISO": "2026-10-19T14:42:16.700Z",
+        "endTs": "1:38:26"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-10-21",
+      "text": "The updated version says a new reservation will not exceed three years, subject to the extension rules.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "NGE3ILtDNMY",
+        "ts": "1:12:36",
+        "retrievedISO": "2026-10-19T14:42:16.700Z",
+        "endTs": "1:13:06"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-10-21",
+      "text": "A testifier said his clients' reservation expired this past July, before their construction plans were approved.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "NGE3ILtDNMY",
+        "ts": "0:27:15",
+        "retrievedISO": "2026-10-19T14:42:16.700Z",
+        "endTs": "0:27:45"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-10-21",
+      "text": "A department engineer said the change is aimed at people who are not developers and just want water for their property.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "NGE3ILtDNMY",
+        "ts": "0:14:49",
+        "retrievedISO": "2026-10-19T14:42:16.700Z",
+        "endTs": "0:15:25"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-10-21",
+      "text": "The department said letting a reservation expire after an applicant has worked through the process is like a \"rug pull.\"",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "NGE3ILtDNMY",
+        "ts": "0:13:53",
+        "retrievedISO": "2026-10-19T14:42:16.700Z",
+        "endTs": "0:14:23"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-10-21",
+      "text": "Right now the director has no power to extend reservations, so requests are denied and can be appealed to the Board of Water Supply.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "NGE3ILtDNMY",
+        "ts": "0:10:03",
+        "retrievedISO": "2026-10-19T14:42:16.700Z",
+        "endTs": "0:10:44"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-10-21",
+      "text": "Bill 130 would let the Department of Water Supply extend the five-year water meter reservation limit based on specific criteria.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "NGE3ILtDNMY",
+        "ts": "0:06:53",
+        "retrievedISO": "2026-10-19T14:42:16.700Z",
+        "endTs": "0:07:23"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-10-21",
+      "text": "The only item was Bill 130 (2024), which would let the Director of Water Supply extend water meter reservations in limited cases.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "NGE3ILtDNMY",
+        "ts": "0:06:09",
+        "retrievedISO": "2026-10-19T14:42:16.700Z",
+        "endTs": "0:07:01"
+      },
+      "body": "County Council Water and Infrastructure Committee"
     }
   ],
   "sourceTypes": [

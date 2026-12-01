@@ -1,13 +1,13 @@
 {
   "slug": "voluntary-deed-restriction-program-for-homeowners",
   "title": "Voluntary deed restriction program for homeowners",
-  "summary": "On April 21, a motion carried to condition $2 million in the homeowner programs revolving fund for the voluntary deed restriction program. A member said the program should announce its launch soon, after a bill passed on Friday.",
+  "summary": "On April 21, a motion carried to condition $2 million in the homeowner programs revolving fund for the Molokaʻi voluntary deed restriction program, and a member said the program should announce its launch soon after a bill passed on Friday. Under Bill 65, existing homeowners could get grants to improve their homes. The pilot had $500,000 set aside as of March and cannot be used outside Molokaʻi.",
   "topics": [
     "housing"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2026-04-21",
+  "firstSeenISO": "2026-04-02",
   "lastSeenISO": "2026-04-21",
   "signals": {
     "meetingsLast30d": 0,
@@ -23,9 +23,16 @@
       "short": [
         "BFED"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 65 (2026)"
+  ],
   "timeline": [
     {
       "dateISO": "2026-04-21",
@@ -52,6 +59,19 @@
         "endTs": "1:09:02"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-04-02",
+      "text": "Under Bill 65, existing homeowners could get grants to improve their homes through the deed restriction program.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-pWdb8Nkxow",
+        "ts": "2:17:16",
+        "retrievedISO": "2026-10-17T05:06:39.649Z",
+        "endTs": "2:17:46"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

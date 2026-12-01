@@ -1,13 +1,13 @@
 {
   "slug": "new-countywide-water-conservation-ordinance",
   "title": "New countywide water conservation ordinance",
-  "summary": "The county's water conservation ordinance took effect March 1, committee staff said on September 2. It limits watering to three times a week, and a landscape architect said in August that irrigation plans will meet it. A separate measure, Bill 158, sets water conservation rules, including rules for declared water shortages.",
+  "summary": "The water conservation ordinance took effect March 1, committee staff said in September. A landscape architect said in August that irrigation plans will meet its limit of watering three times a week. The ordinance came from Bill 158, which the committee voted 7–0 in December 2025 to pass on first reading.",
   "topics": [
     "water"
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-01-07",
+  "firstSeenISO": "2025-12-17",
   "lastSeenISO": "2026-09-02",
   "signals": {
     "meetingsLast30d": 0,
@@ -33,9 +33,17 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Water and Infrastructure Committee",
+      "group": "council",
+      "short": [
+        "WAI"
+      ]
     }
   ],
   "bills": [
+    "Bill 158 (2025)",
     "Bill 158 (2026)"
   ],
   "timeline": [
@@ -90,6 +98,149 @@
         "endTs": "2:00:12"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "The committee voted 7–0 to pass the main motion as amended, with Council Chair Lee excused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FCWNEIWN-vc",
+        "ts": "2:53:59",
+        "retrievedISO": "2026-10-21T19:42:48.077Z",
+        "endTs": "2:54:29"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "Members voted 7–0 on an amendment about when the law takes effect, so the department has time to write administrative rules.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FCWNEIWN-vc",
+        "ts": "2:52:19",
+        "retrievedISO": "2026-10-21T19:42:48.077Z",
+        "endTs": "2:53:39"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "Members voted 7–0 to encourage new multifamily buildings to have metering for individual units.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FCWNEIWN-vc",
+        "ts": "2:04:56",
+        "retrievedISO": "2026-10-21T19:42:48.077Z",
+        "endTs": "2:05:40"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "The main motion was to recommend passing Bill 158 on first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FCWNEIWN-vc",
+        "ts": "1:53:50",
+        "retrievedISO": "2026-10-21T19:42:48.077Z",
+        "endTs": "1:54:29"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "The department plans to develop administrative rules after the ordinance passes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FCWNEIWN-vc",
+        "ts": "1:46:05",
+        "retrievedISO": "2026-10-21T19:42:48.077Z",
+        "endTs": "1:46:35"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "One testifier said water conservation enforcement could lead to thousands of housing units.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FCWNEIWN-vc",
+        "ts": "0:36:32",
+        "retrievedISO": "2026-10-21T19:42:48.077Z",
+        "endTs": "0:37:02"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "The director estimated conservation could save up to 10 million gallons a day over the next 20 to 30 years.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FCWNEIWN-vc",
+        "ts": "0:18:58",
+        "retrievedISO": "2026-10-21T19:42:48.077Z",
+        "endTs": "0:19:28"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "The director said pool covers would be required when a property is vacant or a pool goes unused for more than 30 days.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FCWNEIWN-vc",
+        "ts": "0:16:02",
+        "retrievedISO": "2026-10-21T19:42:48.077Z",
+        "endTs": "0:16:32"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "The director said outdoor irrigation is over half of household water use.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FCWNEIWN-vc",
+        "ts": "0:14:50",
+        "retrievedISO": "2026-10-21T19:42:48.077Z",
+        "endTs": "0:15:20"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "The bill requires property owners to repair leaks within 30 days.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FCWNEIWN-vc",
+        "ts": "0:10:41",
+        "retrievedISO": "2026-10-21T19:42:48.077Z",
+        "endTs": "0:11:11"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "Bill 158 would repeal Chapter 14.06A and create a new Chapter 14.06B on water conservation and water shortages.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FCWNEIWN-vc",
+        "ts": "0:04:28",
+        "retrievedISO": "2026-10-21T19:42:48.077Z",
+        "endTs": "0:05:03"
+      },
+      "body": "County Council Water and Infrastructure Committee"
     }
   ],
   "sourceTypes": [

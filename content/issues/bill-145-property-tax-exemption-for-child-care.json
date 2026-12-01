@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-11-18",
+  "firstSeenISO": "2024-10-29",
   "lastSeenISO": "2024-11-26",
   "signals": {
     "meetingsLast30d": 0,
@@ -27,6 +27,13 @@
       "name": "Commission on Children and Youth",
       "group": "board",
       "short": []
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
   "bills": [
@@ -94,6 +101,32 @@
         "endTs": "0:39:26"
       },
       "body": "Commission on Children and Youth"
+    },
+    {
+      "dateISO": "2024-10-29",
+      "text": "The committee voted to raise the proposed exemption to $200,000.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PLSFAQjyH4w",
+        "ts": "0:49:59",
+        "retrievedISO": "2026-10-18T11:22:10.202Z",
+        "endTs": "0:51:13"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-10-29",
+      "text": "The department said it plans public outreach so licensed child care providers know about the exemption.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PLSFAQjyH4w",
+        "ts": "0:49:22",
+        "retrievedISO": "2026-10-18T11:22:10.202Z",
+        "endTs": "0:49:56"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

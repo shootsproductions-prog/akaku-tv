@@ -1,7 +1,7 @@
 {
   "slug": "fire-hazard-removal-fund-and-enforcement",
   "title": "Fire hazard removal fund and enforcement",
-  "summary": "On October 21, 2024, the committee voted 7–0 to pass an amended Bill 142 (2024), which sets the procedure for notices of warning and violation. Fines collected under it will go to the fire hazard removal revolving fund, which holds $48,126 for fiscal year 2025, and the council expects to enlarge it at the next budget session. Fire officials recommended requiring a fire prevention plan only after a second notice of violation, and follow-up will stay complaint-driven until staffing allows more.",
+  "summary": "The council passed Bill 39 on second and final reading on June 30, 2025. It updates an out-of-date fire code reference for civil fines tied to fire hazard removal. In April 2025 the committee added an earmark moving $250,000 to the Fire Hazard Removal Revolving Fund, which held $48,126 for fiscal year 2025.",
   "topics": [
     "public-safety",
     "environment"
@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2024-06-17",
-  "lastSeenISO": "2024-10-21",
+  "lastSeenISO": "2025-05-14",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -19,6 +19,13 @@
   "asOfISO": "2026-12-01",
   "boards": [
     {
+      "name": "Disaster Recovery, International Affairs, and Planning Committee",
+      "group": "council",
+      "short": [
+        "DRIP"
+      ]
+    },
+    {
       "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
       "group": "council",
       "short": []
@@ -26,9 +33,36 @@
   ],
   "bills": [
     "Bill 7 (2024)",
+    "Bill 39 (2025)",
     "Bill 142 (2024)"
   ],
   "timeline": [
+    {
+      "dateISO": "2025-05-14",
+      "text": "The committee voted 6–0, with three members excused, to recommend passing Bill 39 on first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MdlKaP9wQPU",
+        "ts": "0:12:46",
+        "retrievedISO": "2026-10-18T14:44:30.201Z",
+        "endTs": "0:13:44"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-05-14",
+      "text": "Bill 39 (2025) updates an out-of-date fire code reference for civil fines tied to fire hazard removal.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MdlKaP9wQPU",
+        "ts": "0:05:39",
+        "retrievedISO": "2026-10-18T14:44:30.201Z",
+        "endTs": "0:06:13"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
     {
       "dateISO": "2024-10-21",
       "text": "The engineer said the department does not do cleanups itself but finds a responsible party, often the landowner.",

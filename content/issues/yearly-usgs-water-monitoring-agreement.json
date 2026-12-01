@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2025-08-12",
+  "firstSeenISO": "2024-09-12",
   "lastSeenISO": "2026-10-23",
   "signals": {
     "meetingsLast30d": 0,
@@ -33,6 +33,7 @@
   ],
   "bills": [
     "Bill 108 (2025)",
+    "Bill 133 (2024)",
     "Bill 134 (2026)"
   ],
   "timeline": [
@@ -308,6 +309,84 @@
         "endTs": "0:15:30"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-09-12",
+      "text": "A department official said two new stream gauges went into use in March.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "bkjdKRLj5aM",
+        "ts": "0:16:36",
+        "retrievedISO": "2026-10-19T07:44:44.420Z",
+        "endTs": "0:17:06"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-09-12",
+      "text": "A department official said the rainfall and stream data helps it understand water shortages and how its system works.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "bkjdKRLj5aM",
+        "ts": "0:12:00",
+        "retrievedISO": "2026-10-19T07:44:44.420Z",
+        "endTs": "0:12:30"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-09-12",
+      "text": "Bill 133 would renew the program for another year.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "bkjdKRLj5aM",
+        "ts": "0:08:07",
+        "retrievedISO": "2026-10-19T07:44:44.420Z",
+        "endTs": "0:08:37"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-09-12",
+      "text": "The current program period is expected to end on September 30, 2024.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "bkjdKRLj5aM",
+        "ts": "0:08:02",
+        "retrievedISO": "2026-10-19T07:44:44.420Z",
+        "endTs": "0:08:32"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-09-12",
+      "text": "Bill 133, which would approve the agreement, is on the next day's council meeting agenda.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "bkjdKRLj5aM",
+        "ts": "0:07:23",
+        "retrievedISO": "2026-10-19T07:44:44.420Z",
+        "endTs": "0:07:53"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-09-12",
+      "text": "The committee discussed a proposed agreement with the U.S. Geological Survey to continue a water monitoring program.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "bkjdKRLj5aM",
+        "ts": "0:06:54",
+        "retrievedISO": "2026-10-19T07:44:44.420Z",
+        "endTs": "0:07:32"
+      },
+      "body": "County Council Water and Infrastructure Committee"
     }
   ],
   "sourceTypes": [

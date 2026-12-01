@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-04-17",
+  "firstSeenISO": "2026-03-20",
   "lastSeenISO": "2026-10-20",
   "signals": {
     "meetingsLast30d": 0,
@@ -39,6 +39,7 @@
     }
   ],
   "bills": [
+    "Bill 53 (2026)",
     "Bill 74 (2026)"
   ],
   "timeline": [
@@ -236,6 +237,227 @@
         "endTs": "2:27:33"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-04-01",
+      "text": "The chair said the mayor's proposed budget did not include costs from a storm.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PuHM6ovOOps",
+        "ts": "0:23:16",
+        "retrievedISO": "2026-10-17T05:22:01.263Z",
+        "endTs": "0:23:46"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "The council approved the new draft with eight ayes and zero noes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GBu8f9LI-ig",
+        "ts": "0:44:21",
+        "retrievedISO": "2026-10-16T03:29:23.976Z",
+        "endTs": "0:44:54"
+      },
+      "body": "County Council Emergency Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "The managing director asked property owners to report storm damage at mauicounty.gov/mema.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GBu8f9LI-ig",
+        "ts": "0:41:01",
+        "retrievedISO": "2026-10-16T03:29:23.976Z",
+        "endTs": "0:41:31"
+      },
+      "body": "County Council Emergency Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "Around 500 to 600 private properties have reported damage through Crisis Track so far.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GBu8f9LI-ig",
+        "ts": "0:40:46",
+        "retrievedISO": "2026-10-16T03:29:23.976Z",
+        "endTs": "0:41:16"
+      },
+      "body": "County Council Emergency Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "The managing director said damage costs, now over $16 million, are expected to go significantly higher.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GBu8f9LI-ig",
+        "ts": "0:40:06",
+        "retrievedISO": "2026-10-16T03:29:23.976Z",
+        "endTs": "0:40:36"
+      },
+      "body": "County Council Emergency Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "The budget director said she will confirm whether reimbursements for emergency fund payments go back into that fund.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GBu8f9LI-ig",
+        "ts": "0:34:21",
+        "retrievedISO": "2026-10-16T03:29:23.976Z",
+        "endTs": "0:34:51"
+      },
+      "body": "County Council Emergency Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "The administration said the money comes from the emergency fund, not from leftover department savings.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GBu8f9LI-ig",
+        "ts": "0:31:48",
+        "retrievedISO": "2026-10-16T03:29:23.976Z",
+        "endTs": "0:32:18"
+      },
+      "body": "County Council Emergency Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "The budget director said she will confirm options with the relevant parties before bringing another funding bill.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GBu8f9LI-ig",
+        "ts": "0:27:09",
+        "retrievedISO": "2026-10-16T03:29:23.976Z",
+        "endTs": "0:27:39"
+      },
+      "body": "County Council Emergency Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "The managing director said the administration expects to come back to the council for more funding.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GBu8f9LI-ig",
+        "ts": "0:25:04",
+        "retrievedISO": "2026-10-16T03:29:23.976Z",
+        "endTs": "0:25:34"
+      },
+      "body": "County Council Emergency Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "The managing director said the lower amount avoids charter concerns and does not mean less money is needed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GBu8f9LI-ig",
+        "ts": "0:24:47",
+        "retrievedISO": "2026-10-16T03:29:23.976Z",
+        "endTs": "0:25:18"
+      },
+      "body": "County Council Emergency Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "The managing director said early department damage reports are over $16 million.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GBu8f9LI-ig",
+        "ts": "0:24:33",
+        "retrievedISO": "2026-10-16T03:29:23.976Z",
+        "endTs": "0:25:03"
+      },
+      "body": "County Council Emergency Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "The managing director said residents are still recovering from the last storm as another weather system moves into already soaked areas.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GBu8f9LI-ig",
+        "ts": "0:22:26",
+        "retrievedISO": "2026-10-16T03:29:23.976Z",
+        "endTs": "0:23:05"
+      },
+      "body": "County Council Emergency Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "Departments are paying storm costs from existing budgets but cannot cover them through the fiscal year's end.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GBu8f9LI-ig",
+        "ts": "0:20:06",
+        "retrievedISO": "2026-10-16T03:29:23.976Z",
+        "endTs": "0:20:36"
+      },
+      "body": "County Council Emergency Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "The vice chair moved to replace the bill with a draft lowering the amount to $12 million.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GBu8f9LI-ig",
+        "ts": "0:19:05",
+        "retrievedISO": "2026-10-16T03:29:23.976Z",
+        "endTs": "0:19:47"
+      },
+      "body": "County Council Emergency Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "Bill 53 would let the County spend $15 million from its emergency fund on March 2026 storm costs.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GBu8f9LI-ig",
+        "ts": "0:18:15",
+        "retrievedISO": "2026-10-16T03:29:23.976Z",
+        "endTs": "0:18:45"
+      },
+      "body": "County Council Emergency Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "Motion to adopt the emergency meeting findings as read by the clerk: The council adopted the findings needed to hold the emergency meeting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GBu8f9LI-ig",
+        "ts": "0:17:32",
+        "retrievedISO": "2026-10-16T03:29:23.976Z",
+        "endTs": "0:18:08"
+      },
+      "body": "County Council Emergency Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "The clerk read findings that a March 2026 storm caused extensive damage to private and public property.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GBu8f9LI-ig",
+        "ts": "0:15:05",
+        "retrievedISO": "2026-10-16T03:29:23.976Z",
+        "endTs": "0:15:55"
+      },
+      "body": "County Council Emergency Meeting"
     }
   ],
   "sourceTypes": [

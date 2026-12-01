@@ -1,14 +1,14 @@
 {
   "slug": "bill-87-extending-temporary-structure-permits-to-five-years",
   "title": "Bill 87 extending temporary structure permits to five years",
-  "summary": "A county engineering manager said on October 9 that temporary permits under the new ordinance last a maximum of five years. Bill 87 lets temporary structures allowed under an emergency proclamation stay up for up to five years. At the July 19 meeting, a testifier said Bills 87, 105 and 110 would help provide temporary housing.",
+  "summary": "On October 9, a county engineering manager said temporary permits under the new ordinance last a maximum of five years. Bill 87 lets temporary structures allowed under an emergency proclamation stay up to five years, up from the 180-day limit. Residents had complained that 180 days was too short to rebuild after the August 2023 Lahaina wildfires.",
   "topics": [
     "disaster-recovery",
     "housing"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-07-19",
+  "firstSeenISO": "2024-06-06",
   "lastSeenISO": "2024-10-09",
   "signals": {
     "meetingsLast30d": 0,
@@ -27,6 +27,13 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Water and Infrastructure Committee",
+      "group": "council",
+      "short": [
+        "WAI"
+      ]
     }
   ],
   "bills": [
@@ -86,6 +93,188 @@
         "endTs": "1:16:36"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-06-06",
+      "text": "The bill will move on to the full Council's consideration.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zLR327gTwC4",
+        "ts": "2:02:14",
+        "retrievedISO": "2026-10-21T18:09:21.779Z",
+        "endTs": "2:02:44"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-06-06",
+      "text": "The committee passed the amended bill with nine ayes and zero noes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zLR327gTwC4",
+        "ts": "2:01:39",
+        "retrievedISO": "2026-10-21T18:09:21.779Z",
+        "endTs": "2:02:09"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-06-06",
+      "text": "The amendment passed with eight ayes, zero noes and one member excused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zLR327gTwC4",
+        "ts": "2:01:14",
+        "retrievedISO": "2026-10-21T18:09:21.779Z",
+        "endTs": "2:01:44"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-06-06",
+      "text": "An amendment set an initial permit of 42 months, with an extension of up to 18 more months.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zLR327gTwC4",
+        "ts": "1:56:55",
+        "retrievedISO": "2026-10-21T18:09:21.779Z",
+        "endTs": "1:57:54"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-06-06",
+      "text": "A motion was made to recommend passing Bill 87 on first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zLR327gTwC4",
+        "ts": "1:56:24",
+        "retrievedISO": "2026-10-21T18:09:21.779Z",
+        "endTs": "1:56:54"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-06-06",
+      "text": "The chair proposed a check-in at three and a half years, with an extension up to five years.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zLR327gTwC4",
+        "ts": "1:30:09",
+        "retrievedISO": "2026-10-21T18:09:21.779Z",
+        "endTs": "1:30:47"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-06-06",
+      "text": "The director suggested letting structures approved under an emergency proclamation (an emergency order) stay for five years.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zLR327gTwC4",
+        "ts": "0:46:02",
+        "retrievedISO": "2026-10-21T18:09:21.779Z",
+        "endTs": "0:46:35"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-06-06",
+      "text": "Another caller said residents have faced red tape trying to build temporary homes since August.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zLR327gTwC4",
+        "ts": "0:24:55",
+        "retrievedISO": "2026-10-21T18:09:21.779Z",
+        "endTs": "0:25:25"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-06-06",
+      "text": "A caller asked that the rules not be limited to the burn zone.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zLR327gTwC4",
+        "ts": "0:21:05",
+        "retrievedISO": "2026-10-21T18:09:21.779Z",
+        "endTs": "0:21:35"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-06-06",
+      "text": "A caller whose family lost their homes asked that the bill not be limited to the burn zone.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zLR327gTwC4",
+        "ts": "0:20:33",
+        "retrievedISO": "2026-10-21T18:09:21.779Z",
+        "endTs": "0:21:33"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-06-06",
+      "text": "The sponsor said residents can wait six to eight months for a temporary permit that then lasts only 180 days.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zLR327gTwC4",
+        "ts": "0:08:37",
+        "retrievedISO": "2026-10-21T18:09:21.779Z",
+        "endTs": "0:09:25"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-06-06",
+      "text": "The sponsor said one resident was told a temporary dwelling permit could take six to eight months.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zLR327gTwC4",
+        "ts": "0:08:26",
+        "retrievedISO": "2026-10-21T18:09:21.779Z",
+        "endTs": "0:08:59"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-06-06",
+      "text": "The bill's sponsor said residents complained that the 180-day limit on temporary dwellings was too short.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zLR327gTwC4",
+        "ts": "0:05:59",
+        "retrievedISO": "2026-10-21T18:09:21.779Z",
+        "endTs": "0:06:31"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-06-06",
+      "text": "The committee met to take up one item: Bill 87, which changes county rules on temporary structures.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zLR327gTwC4",
+        "ts": "0:05:00",
+        "retrievedISO": "2026-10-21T18:09:21.779Z",
+        "endTs": "0:05:34"
+      },
+      "body": "County Council Water and Infrastructure Committee"
     }
   ],
   "sourceTypes": [

@@ -1,14 +1,14 @@
 {
   "slug": "limits-on-new-swimming-pools-in-west-maui",
   "title": "Limits on new swimming pools in West Maui",
-  "summary": "Most recently, a resident suggested that new West Maui pools could mainly use captured rainwater instead of drinking water. Earlier, the Board of Water Supply and Maui Planning Commission supported the pool bill, which exempts rebuilding pools destroyed in the August 2023 wildfires from its restrictions. A council member noted that Lahaina faces rebuilding, low rainfall and a Stage 2 water shortage, so water for housing is key.",
+  "summary": "At the latest meeting, a resident suggested new West Maui pools could mainly use captured rainwater instead of drinking water. Bill 161 (2025) would pause new private pools in the West Maui Community Plan Area until December 31, 2030, citing water shortages, and the committee sent it to first reading on a 7-0 vote. Pools destroyed in the August 2023 wildfires could be rebuilt.",
   "topics": [
     "water",
     "disaster-recovery"
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-01-07",
+  "firstSeenISO": "2025-12-17",
   "lastSeenISO": "2026-09-17",
   "signals": {
     "meetingsLast30d": 0,
@@ -29,9 +29,18 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Disaster Recovery, International Affairs, and Planning Committee",
+      "group": "council",
+      "short": [
+        "DRIP"
+      ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 161 (2025)"
+  ],
   "timeline": [
     {
       "dateISO": "2026-09-17",
@@ -84,6 +93,110 @@
         "endTs": "1:56:15"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "The main motion recommending passage of the bill passed, seven ayes to zero, with one member excused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3S90aI2m3-k",
+        "ts": "0:56:39",
+        "retrievedISO": "2026-10-19T11:21:58.937Z",
+        "endTs": "0:57:09"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "The committee voted to replace the bill with a revised version, as amended: seven ayes, zero noes, one member excused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3S90aI2m3-k",
+        "ts": "0:56:03",
+        "retrievedISO": "2026-10-19T11:21:58.937Z",
+        "endTs": "0:56:50"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "The chair recommended passing Bill 161 (2025) out of committee and on to first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3S90aI2m3-k",
+        "ts": "0:54:16",
+        "retrievedISO": "2026-10-19T11:21:58.937Z",
+        "endTs": "0:54:51"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "A Lahaina resident testified in support, calling the bill a minor inconvenience for only new pools.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3S90aI2m3-k",
+        "ts": "0:22:03",
+        "retrievedISO": "2026-10-19T11:21:58.937Z",
+        "endTs": "0:23:12"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "The chair said the bill addresses water shortages, with actual use before the fires near five million gallons a day against about four million in reliable use.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3S90aI2m3-k",
+        "ts": "0:09:28",
+        "retrievedISO": "2026-10-19T11:21:58.937Z",
+        "endTs": "0:09:58"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "Pools built before the law takes effect that were destroyed by the wildfires could be rebuilt.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3S90aI2m3-k",
+        "ts": "0:09:06",
+        "retrievedISO": "2026-10-19T11:21:58.937Z",
+        "endTs": "0:09:37"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "A bill would pause new private swimming pools in the West Maui Community Plan Area until December 31, 2030.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3S90aI2m3-k",
+        "ts": "0:08:56",
+        "retrievedISO": "2026-10-19T11:21:58.937Z",
+        "endTs": "0:09:26"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-12-17",
+      "text": "The first item was Bill 161 (2025), limiting new private swimming pools in the West Maui Community Plan Area.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3S90aI2m3-k",
+        "ts": "0:06:49",
+        "retrievedISO": "2026-10-19T11:21:58.937Z",
+        "endTs": "0:07:19"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
     }
   ],
   "sourceTypes": [

@@ -9,7 +9,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-03-09",
+  "firstSeenISO": "2024-01-12",
   "lastSeenISO": "2026-10-19",
   "signals": {
     "meetingsLast30d": 0,
@@ -39,6 +39,11 @@
       "short": [
         "BFED"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
   "bills": [],
@@ -122,6 +127,19 @@
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },
     {
+      "dateISO": "2026-04-01",
+      "text": "A testifier spoke about disinfecting wastewater that reaches the ocean through groundwater on Maui's north and south shores.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PuHM6ovOOps",
+        "ts": "0:16:23",
+        "retrievedISO": "2026-10-17T05:22:01.263Z",
+        "endTs": "0:16:53"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
       "dateISO": "2026-03-09",
       "text": "The department said water sent to injection wells is not required to be R1 quality.",
       "basis": "said-at-meeting",
@@ -159,6 +177,32 @@
         "endTs": "0:14:21"
       },
       "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-01-12",
+      "text": "A testifier said wastewater disinfection protects people who swim near injection well plumes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DZXCKDCVP78",
+        "ts": "5:11:23",
+        "retrievedISO": "2026-10-22T17:08:51.463Z",
+        "endTs": "5:11:53"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-01-12",
+      "text": "A testifier said the county recently restarted chlorine disinfection at one wastewater facility.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DZXCKDCVP78",
+        "ts": "5:10:51",
+        "retrievedISO": "2026-10-22T17:08:51.463Z",
+        "endTs": "5:11:25"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [
