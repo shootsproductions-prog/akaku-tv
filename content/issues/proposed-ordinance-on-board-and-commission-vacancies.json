@@ -8,7 +8,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2024-12-04",
-  "lastSeenISO": "2025-02-13",
+  "lastSeenISO": "2025-12-03",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -30,8 +30,36 @@
       "short": []
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 105 (2025)"
+  ],
   "timeline": [
+    {
+      "dateISO": "2025-12-03",
+      "text": "Motion to recommend passage on first reading of Bill 105, alternate members on boards and commissions: A motion was made to recommend passing the alternate members bill on first reading; the vote is not in the meeting video.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "uaMWnALf7Dk",
+        "ts": "0:53:54",
+        "retrievedISO": "2026-10-19T07:42:33.847Z",
+        "endTs": "0:54:24"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2025-12-03",
+      "text": "Members discussed a bill letting alternate members fill vacancies on boards and commissions.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "uaMWnALf7Dk",
+        "ts": "0:51:08",
+        "retrievedISO": "2026-10-19T07:42:33.847Z",
+        "endTs": "0:51:43"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
     {
       "dateISO": "2025-02-13",
       "text": "Members were told an ordinance is being drafted so empty seats would not have to wait to be filled.",

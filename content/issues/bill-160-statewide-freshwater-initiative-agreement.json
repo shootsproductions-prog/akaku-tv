@@ -1,14 +1,14 @@
 {
   "slug": "bill-160-statewide-freshwater-initiative-agreement",
   "title": "Bill 160 statewide freshwater initiative agreement",
-  "summary": "The council passed Bill 160, on a freshwater initiative, on first reading with seven ayes on December 5. The bill lets the mayor enter an agreement with government agencies on Oʻahu, Kauaʻi and Hawaiʻi Island. A council member said it strengthens Hawaiʻi's long-term water security by coordinating freshwater, stormwater, wastewater and recycled water.",
+  "summary": "The council passed Bill 160 on first reading on December 5, with seven ayes. The bill lets the mayor enter an agreement with government agencies on Oʻahu, Kauaʻi and Hawaiʻi Island for a freshwater initiative. The water committee had recommended passage on November 17, and a County lawyer said the agreement places no funding duties on the County.",
   "topics": [
     "water",
     "government"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2025-12-05",
+  "firstSeenISO": "2025-11-17",
   "lastSeenISO": "2025-12-05",
   "signals": {
     "meetingsLast30d": 0,
@@ -22,6 +22,13 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Water and Infrastructure Committee",
+      "group": "council",
+      "short": [
+        "WAI"
+      ]
     }
   ],
   "bills": [
@@ -66,6 +73,58 @@
         "endTs": "1:05:08"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-11-17",
+      "text": "The bill goes to the full Council for its consideration.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GsM7RZ-S2fU",
+        "ts": "0:36:55",
+        "retrievedISO": "2026-10-21T13:22:36.144Z",
+        "endTs": "0:37:25"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-11-17",
+      "text": "Motion to recommend passage of Bill 160-2025 on first reading: The committee voted to recommend passing Bill 160-2025 on first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GsM7RZ-S2fU",
+        "ts": "0:36:01",
+        "retrievedISO": "2026-10-21T13:22:36.144Z",
+        "endTs": "0:37:02"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-11-17",
+      "text": "A deputy corporation counsel (County lawyer) said the agreement states it places no funding duties on the County.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GsM7RZ-S2fU",
+        "ts": "0:08:35",
+        "retrievedISO": "2026-10-21T13:22:36.144Z",
+        "endTs": "0:09:05"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-11-17",
+      "text": "Bill 160-2025 would let the mayor sign a freshwater agreement with the state and other county water departments.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GsM7RZ-S2fU",
+        "ts": "0:04:48",
+        "retrievedISO": "2026-10-21T13:22:36.144Z",
+        "endTs": "0:05:18"
+      },
+      "body": "County Council Water and Infrastructure Committee"
     }
   ],
   "sourceTypes": [

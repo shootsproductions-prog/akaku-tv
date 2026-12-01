@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-10-09",
+  "firstSeenISO": "2024-08-19",
   "lastSeenISO": "2024-10-09",
   "signals": {
     "meetingsLast30d": 0,
@@ -22,6 +22,13 @@
       "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Water Authority, Social Services, and Parks Committee",
+      "group": "council",
+      "short": [
+        "WASSP"
+      ]
     }
   ],
   "bills": [],
@@ -51,6 +58,32 @@
         "endTs": "0:14:23"
       },
       "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-19",
+      "text": "Projects listed in the long-term recovery plan become eligible for federal disaster recovery funds.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "A90Yv7d62KQ",
+        "ts": "0:27:07",
+        "retrievedISO": "2026-10-19T07:04:31.010Z",
+        "endTs": "0:27:37"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2024-08-19",
+      "text": "The county aims to finish its long-term recovery plan by the end of the year.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "A90Yv7d62KQ",
+        "ts": "0:26:55",
+        "retrievedISO": "2026-10-19T07:04:31.010Z",
+        "endTs": "0:27:25"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
     }
   ],
   "sourceTypes": [

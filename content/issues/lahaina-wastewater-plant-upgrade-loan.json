@@ -1,14 +1,14 @@
 {
   "slug": "lahaina-wastewater-plant-upgrade-loan",
   "title": "Lahaina wastewater plant upgrade loan",
-  "summary": "On January 7, 2026, the council approved the recommendations in two budget committee reports, Committee Reports 26-1 and 26-2. One of the items covered the Lahaina wastewater loan.",
+  "summary": "On January 7, 2026, the council voted 9–0 to approve two budget committee reports, including the $22,409,000 loan item for Lahaina wastewater plant upgrades. The budget director said the state water pollution control loan is eligible for 100% principal forgiveness. In December, the director expected the notice to proceed in January, with work taking about 18 months to two years.",
   "topics": [
     "environment",
     "disaster-recovery"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2026-01-07",
+  "firstSeenISO": "2025-12-16",
   "lastSeenISO": "2026-01-07",
   "signals": {
     "meetingsLast30d": 0,
@@ -22,9 +22,19 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 177 (2025)",
+    "Bill 178 (2025)"
+  ],
   "timeline": [
     {
       "dateISO": "2026-01-07",
@@ -38,6 +48,110 @@
         "endTs": "1:55:08"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-12-16",
+      "text": "The committee voted seven ayes to recommend passing both bills on first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6DoGv1jEvek",
+        "ts": "0:30:38",
+        "retrievedISO": "2026-10-18T08:02:01.896Z",
+        "endTs": "0:31:26"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-12-16",
+      "text": "The director said the work should take about 18 months to two years.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6DoGv1jEvek",
+        "ts": "0:28:45",
+        "retrievedISO": "2026-10-18T08:02:01.896Z",
+        "endTs": "0:29:15"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-12-16",
+      "text": "The director expects to send the notice to proceed in January, once the contract is fully executed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6DoGv1jEvek",
+        "ts": "0:28:36",
+        "retrievedISO": "2026-10-18T08:02:01.896Z",
+        "endTs": "0:29:06"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-12-16",
+      "text": "The director said the project will use upgraded centrifuges for better efficiency.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6DoGv1jEvek",
+        "ts": "0:27:49",
+        "retrievedISO": "2026-10-18T08:02:01.896Z",
+        "endTs": "0:28:19"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-12-16",
+      "text": "The chair said the loan is eligible for 100% principal forgiveness (the amount borrowed may not need to be repaid).",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6DoGv1jEvek",
+        "ts": "0:24:32",
+        "retrievedISO": "2026-10-18T08:02:01.896Z",
+        "endTs": "0:25:02"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-12-16",
+      "text": "Bill 178 would put the loan money into the fiscal year 26 capital improvement budget for the project.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6DoGv1jEvek",
+        "ts": "0:24:12",
+        "retrievedISO": "2026-10-18T08:02:01.896Z",
+        "endTs": "0:24:42"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-12-16",
+      "text": "Bill 177 would let the mayor sign an agreement for a $22,409,000 state water pollution control loan.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6DoGv1jEvek",
+        "ts": "0:23:37",
+        "retrievedISO": "2026-10-18T08:02:01.896Z",
+        "endTs": "0:24:07"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-12-16",
+      "text": "A testifier said the Lahaina treatment plant is very important.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6DoGv1jEvek",
+        "ts": "0:05:16",
+        "retrievedISO": "2026-10-18T08:02:01.896Z",
+        "endTs": "0:05:46"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

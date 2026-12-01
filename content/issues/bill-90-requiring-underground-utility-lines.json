@@ -9,7 +9,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2025-02-25",
+  "firstSeenISO": "2024-07-02",
   "lastSeenISO": "2025-02-25",
   "signals": {
     "meetingsLast30d": 0,
@@ -28,6 +28,7 @@
     }
   ],
   "bills": [
+    "Bill 90 (2024)",
     "Bill 90 (2025)"
   ],
   "timeline": [
@@ -158,6 +159,84 @@
         "ts": "0:27:41",
         "retrievedISO": "2026-10-21T13:25:25.845Z",
         "endTs": "0:28:11"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-07-02",
+      "text": "The chair asked to defer, or postpone, the bill if there were no objections.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "mWK5pKC0WDc",
+        "ts": "1:18:39",
+        "retrievedISO": "2026-10-19T01:21:46.373Z",
+        "endTs": "1:19:09"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-07-02",
+      "text": "The chair said he will reach out to civil contractors for estimated costs of undergrounding.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "mWK5pKC0WDc",
+        "ts": "0:33:13",
+        "retrievedISO": "2026-10-19T01:21:46.373Z",
+        "endTs": "0:33:43"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-07-02",
+      "text": "A council member said added costs could make homes and apartments less affordable.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "mWK5pKC0WDc",
+        "ts": "0:32:38",
+        "retrievedISO": "2026-10-19T01:21:46.373Z",
+        "endTs": "0:33:17"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-07-02",
+      "text": "A Hawaiian Electric representative said a 2023 rough estimate put the cost to underground Maui's remaining power lines at $7 billion.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "mWK5pKC0WDc",
+        "ts": "0:25:45",
+        "retrievedISO": "2026-10-19T01:21:46.373Z",
+        "endTs": "0:26:18"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-07-02",
+      "text": "Council member Johnson, who introduced the bill, said it is meant to put new power lines underground.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "mWK5pKC0WDc",
+        "ts": "0:05:49",
+        "retrievedISO": "2026-10-19T01:21:46.373Z",
+        "endTs": "0:06:19"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-07-02",
+      "text": "Bill 90 would change the county subdivision rules to require utility lines to go underground.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "mWK5pKC0WDc",
+        "ts": "0:05:36",
+        "retrievedISO": "2026-10-19T01:21:46.373Z",
+        "endTs": "0:06:06"
       },
       "body": "County Council Water and Infrastructure Committee"
     }
