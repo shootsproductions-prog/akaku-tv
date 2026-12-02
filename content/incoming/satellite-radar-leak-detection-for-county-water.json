@@ -1,0 +1,56 @@
+{
+  "slug": "satellite-radar-leak-detection-for-county-water",
+  "title": "Satellite radar leak detection for county water",
+  "summary": "The water director spoke about a satellite radar leak detection project at the November Board of Water Supply meeting. He suggested engineering staff present on the project at the next board meeting, set for December 17.",
+  "topics": [
+    "water"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2026-11-19",
+  "lastSeenISO": "2026-11-19",
+  "signals": {
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 2,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-02",
+  "timeline": [
+    {
+      "dateISO": "2026-11-19",
+      "text": "The next board meeting is December 17th at 1:30.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "CbfC0FY-mww",
+        "ts": "0:54:22",
+        "endTs": "0:54:52",
+        "retrievedISO": "2026-11-24T07:30:05.102Z"
+      },
+      "body": "Maui Board of Water Supply"
+    },
+    {
+      "dateISO": "2026-11-19",
+      "text": "The director suggested engineering staff present on the satellite radar leak project at the next meeting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "CbfC0FY-mww",
+        "ts": "0:44:59",
+        "endTs": "0:45:35",
+        "retrievedISO": "2026-11-24T07:30:05.102Z"
+      },
+      "body": "Maui Board of Water Supply"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Maui Board of Water Supply",
+      "group": "board",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
