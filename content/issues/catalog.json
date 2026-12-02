@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:26:14.699Z",
+  "updatedAt": "2026-12-02T07:26:12.835Z",
   "count": 308,
   "issues": [
     {
@@ -45582,7 +45582,7 @@
       "lastSeenISO": "2026-10-23",
       "signals": {
         "meetingsLast30d": 0,
-        "meetingsLast90d": 5,
+        "meetingsLast90d": 4,
         "mentionsLast30d": 0,
         "upcomingEvent": null
       },
@@ -45715,19 +45715,6 @@
             "ts": "0:26:01",
             "retrievedISO": "2026-10-24T01:03:52.665Z",
             "endTs": "0:26:34"
-          },
-          "body": "County Council Meeting"
-        },
-        {
-          "dateISO": "2026-10-23",
-          "text": "A member said Bill 133 expands the county properties where people may temporarily live in vehicles.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "xMD8TVwkYz8",
-            "ts": "0:23:45",
-            "retrievedISO": "2026-10-24T01:03:52.665Z",
-            "endTs": "0:24:15"
           },
           "body": "County Council Meeting"
         },
@@ -52074,32 +52061,6 @@
             "ts": "1:20:33",
             "retrievedISO": "2026-10-24T01:03:52.665Z",
             "endTs": "1:21:03"
-          },
-          "body": "County Council Meeting"
-        },
-        {
-          "dateISO": "2026-10-23",
-          "text": "Bill 134, a water resources study agreement with the U.S. Geological Survey, passed 8–0.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "xMD8TVwkYz8",
-            "ts": "1:19:55",
-            "retrievedISO": "2026-10-24T01:03:52.665Z",
-            "endTs": "1:21:27"
-          },
-          "body": "County Council Meeting"
-        },
-        {
-          "dateISO": "2026-10-23",
-          "text": "Bill 134 lets the mayor sign a joint funding agreement to continue a water resources program with the U.S. Geological Survey.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "xMD8TVwkYz8",
-            "ts": "1:19:49",
-            "retrievedISO": "2026-10-24T01:03:52.665Z",
-            "endTs": "1:20:48"
           },
           "body": "County Council Meeting"
         },
