@@ -1,22 +1,22 @@
 {
   "slug": "bond-fund-borrowing-cap-and-2025-bond-sale",
   "title": "Bond fund borrowing cap and 2025 bond sale",
-  "summary": "The chair has asked the administration to come back early if it expects to go over the $150 million cap before August. The budget limits temporary loans from county cash to the bond fund to $100 million, and about $97 million now counts against it. Bill 17 would raise that cap to $250 million, which the managing director called the best option.",
+  "summary": "The County sold $300,160,000 in bonds and received $321,054,700 with the premium, after six close bids. A finance official said $124.3 million will repay the County for project spending already made. The bond item was deferred again, and members may send questions to the administration in writing.",
   "topics": [
     "economy",
     "government"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2025-02-18",
-  "lastSeenISO": "2025-02-18",
+  "firstSeenISO": "2024-05-15",
+  "lastSeenISO": "2025-04-16",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Budget, Finance, and Economic Development Committee",
@@ -24,12 +24,56 @@
       "short": [
         "BFED"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
   "bills": [
     "Bill 17 (2025)"
   ],
   "timeline": [
+    {
+      "dateISO": "2025-04-16",
+      "text": "The legislative attorney said the council passed Bill 17 after lowering it from $250 million to $150 million.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "UfDeT-mOv5E",
+        "ts": "0:10:19",
+        "retrievedISO": "2026-10-18T06:03:03.173Z",
+        "endTs": "0:10:49"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-04-16",
+      "text": "The chair said the administration had warned that the county was nearing its cap on transfers to the bond fund.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "UfDeT-mOv5E",
+        "ts": "0:03:13",
+        "retrievedISO": "2026-10-18T06:03:03.173Z",
+        "endTs": "0:03:43"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-03-07",
+      "text": "The council voted 9-0 to raise a county loan limit for the bond fund to $150 million.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "lcdSFRKzkeE",
+        "ts": "0:59:15",
+        "retrievedISO": "2026-10-21T22:31:33.591Z",
+        "endTs": "1:00:57"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2025-02-18",
       "text": "The chair asked the administration to come back early if it expects to go over the $150 million cap before August.",
@@ -105,6 +149,84 @@
         "ts": "0:09:53",
         "retrievedISO": "2026-10-21T20:02:47.698Z",
         "endTs": "0:10:24"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-02-07",
+      "text": "A finance official said the County plans to sell bonds in August.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "9rR4sl9NKGc",
+        "ts": "1:05:14",
+        "retrievedISO": "2026-10-19T05:42:45.138Z",
+        "endTs": "1:05:44"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-05-15",
+      "text": "The item was deferred with no objections.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3ckAG8QPcy8",
+        "ts": "0:43:29",
+        "retrievedISO": "2026-10-22T01:07:01.146Z",
+        "endTs": "0:43:59"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-05-15",
+      "text": "The chair plans to propose a change to the budget cap at first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3ckAG8QPcy8",
+        "ts": "0:43:01",
+        "retrievedISO": "2026-10-22T01:07:01.146Z",
+        "endTs": "0:43:40"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-05-15",
+      "text": "The chair said a dollar amount would be better than a percentage, because of wildfire recovery work.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3ckAG8QPcy8",
+        "ts": "0:40:32",
+        "retrievedISO": "2026-10-22T01:07:01.146Z",
+        "endTs": "0:41:06"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-05-15",
+      "text": "The finance director said about $40.2 million in capital project funds is outstanding, close to the $55 million cap.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3ckAG8QPcy8",
+        "ts": "0:10:08",
+        "retrievedISO": "2026-10-22T01:07:01.146Z",
+        "endTs": "0:10:43"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-05-15",
+      "text": "The acting budget director said the fiscal year 2025 budget rules change a $55 million cap to 10% of the operating budget.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3ckAG8QPcy8",
+        "ts": "0:05:39",
+        "retrievedISO": "2026-10-22T01:07:01.146Z",
+        "endTs": "0:06:25"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     }

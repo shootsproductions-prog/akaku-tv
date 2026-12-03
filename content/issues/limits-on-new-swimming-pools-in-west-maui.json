@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2025-12-17",
+  "firstSeenISO": "2025-04-14",
   "lastSeenISO": "2026-09-17",
   "signals": {
     "meetingsLast30d": 0,
@@ -16,7 +16,7 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Board of Water Supply",
@@ -35,6 +35,13 @@
       "group": "council",
       "short": [
         "DRIP"
+      ]
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
       ]
     }
   ],
@@ -197,6 +204,45 @@
         "endTs": "0:07:19"
       },
       "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-04-14",
+      "text": "The director said he would defer to the water department's service rules on the question.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3Ycp_rVYjpU",
+        "ts": "2:55:26",
+        "retrievedISO": "2026-10-22T02:25:00.022Z",
+        "endTs": "2:55:56"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-04-14",
+      "text": "The member said new water is not allowed for new housing but is allowed for new private swimming pools.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3Ycp_rVYjpU",
+        "ts": "2:55:17",
+        "retrievedISO": "2026-10-22T02:25:00.022Z",
+        "endTs": "2:55:47"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-04-14",
+      "text": "A council member asked whether the county could pause new swimming pool permits in the Lahaina aquifer area.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3Ycp_rVYjpU",
+        "ts": "2:54:43",
+        "retrievedISO": "2026-10-22T02:25:00.022Z",
+        "endTs": "2:55:15"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

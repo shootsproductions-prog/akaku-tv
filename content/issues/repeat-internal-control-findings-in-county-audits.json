@@ -1,14 +1,14 @@
 {
   "slug": "repeat-internal-control-findings-in-county-audits",
   "title": "Repeat internal control findings in county audits",
-  "summary": "The County's outside auditors reported three internal control findings, all of them repeat findings. The auditors also gave the County's financial statements an unmodified, or clean, opinion.",
+  "summary": "The County's outside auditors again gave its financial statements a clean, unmodified opinion in April 2026, but reported three internal control findings, all repeats. In July 2025 the auditors had said material weaknesses make the county a high-risk entity, even with the best possible opinion. In 2024 the firm also reported three financial findings, one on the transient accommodations tax (TAT).",
   "topics": [
     "government",
     "economy"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2026-04-01",
+  "firstSeenISO": "2024-07-02",
   "lastSeenISO": "2026-04-01",
   "signals": {
     "meetingsLast30d": 0,
@@ -16,7 +16,7 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Budget, Finance, and Economic Development Committee",
@@ -51,6 +51,45 @@
         "ts": "2:36:52",
         "retrievedISO": "2026-10-17T05:22:01.263Z",
         "endTs": "2:37:22"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-07-02",
+      "text": "A member said the Department of Water Supply addressed its significant deficiency from the audit.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HErLpbloCPY",
+        "ts": "2:03:18",
+        "retrievedISO": "2026-10-20T01:21:58.955Z",
+        "endTs": "2:03:48"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-07-02",
+      "text": "The firm reported three financial findings, one about the County's transient accommodations tax (TAT).",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HErLpbloCPY",
+        "ts": "1:30:49",
+        "retrievedISO": "2026-10-20T01:21:58.955Z",
+        "endTs": "1:31:19"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-07-02",
+      "text": "The County's outside audit firm gave an \"unmodified\" opinion, meaning a clean result, on the financial statements.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HErLpbloCPY",
+        "ts": "1:29:26",
+        "retrievedISO": "2026-10-20T01:21:58.955Z",
+        "endTs": "1:29:56"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     }

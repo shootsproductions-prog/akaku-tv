@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2025-12-17",
+  "firstSeenISO": "2025-03-31",
   "lastSeenISO": "2026-04-24",
   "signals": {
     "meetingsLast30d": 0,
@@ -16,7 +16,7 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Budget, Finance, and Economic Development Committee",
@@ -255,6 +255,32 @@
         "endTs": "0:23:08"
       },
       "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-03-31",
+      "text": "The proposed budget assumes a tiered water rate increase based on usage.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "oq6QGNJJYIs",
+        "ts": "0:29:37",
+        "retrievedISO": "2026-10-21T16:24:47.802Z",
+        "endTs": "0:30:07"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-03-31",
+      "text": "Finance staff said the rate increase is why water service fee revenue is higher than this year's budget.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "oq6QGNJJYIs",
+        "ts": "0:29:29",
+        "retrievedISO": "2026-10-21T16:24:47.802Z",
+        "endTs": "0:29:59"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

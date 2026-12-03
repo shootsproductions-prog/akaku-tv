@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-04-13",
+  "firstSeenISO": "2025-04-11",
   "lastSeenISO": "2026-09-17",
   "signals": {
     "meetingsLast30d": 0,
@@ -16,7 +16,7 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Maui Fire & Public Safety Commission",
@@ -121,6 +121,19 @@
         "ts": "0:13:24",
         "retrievedISO": "2026-10-17T04:02:12.824Z",
         "endTs": "0:13:59"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-04-11",
+      "text": "She said no group in the resiliency hub network received this fiscal year's hub money.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zSq143PS7Wk",
+        "ts": "1:29:01",
+        "retrievedISO": "2026-10-22T01:23:33.818Z",
+        "endTs": "1:29:31"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     }

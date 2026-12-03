@@ -8,20 +8,15 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2025-04-07",
-  "lastSeenISO": "2026-11-25",
+  "lastSeenISO": "2026-10-30",
   "signals": {
-    "meetingsLast30d": 1,
-    "meetingsLast90d": 2,
-    "mentionsLast30d": 2,
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
-    },
     {
       "name": "Fire Commission",
       "group": "board",
@@ -53,32 +48,6 @@
     "Bill 91 (2026)"
   ],
   "timeline": [
-    {
-      "dateISO": "2026-11-25",
-      "text": "The Maui Fire Department union chair supported the Haʻikū fire station, saying response time saves lives.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "jB2ySenu18U",
-        "ts": "1:41:05",
-        "retrievedISO": "2026-11-27T00:27:07.205Z",
-        "endTs": "1:42:12"
-      },
-      "body": "County Council Meeting"
-    },
-    {
-      "dateISO": "2026-11-25",
-      "text": "A testifier opposed the proposed Haʻikū fire station, citing noise in a quiet, rural area.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "jB2ySenu18U",
-        "ts": "1:15:29",
-        "retrievedISO": "2026-11-27T00:27:07.205Z",
-        "endTs": "1:16:30"
-      },
-      "body": "County Council Meeting"
-    },
     {
       "dateISO": "2026-10-30",
       "text": "Bill 151 (2026), introduced at the Mayor's request, amends Ordinance 5994 on County general obligation bonds. It includes a $4,250,000 appropriation for the Haʻikū Fire Station.",
@@ -639,8 +608,8 @@
     }
   ],
   "sourceTypes": [
-    "meeting",
-    "county-page"
+    "county-page",
+    "meeting"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

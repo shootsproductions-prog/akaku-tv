@@ -1,14 +1,14 @@
 {
   "slug": "buying-kihei-wetland-parcels-for-flood-control",
   "title": "Buying Kīhei wetland parcels for flood control",
-  "summary": "As of April 14, 2026, an official asked for $5 million more to buy back wetlands to help with flooding.",
+  "summary": "On April 14, 2026, a request was made for $5 million more to buy back wetlands to help with flooding. In March 2025 a committee deferred Resolution 25-54, which would have the Conservation Planning Committee recommend priorities for wetland parcels, after a Planning Department representative said the department lacks the expertise and capacity to act on specific parcels. Earlier, a 2023 resolution on conservation land failed 3-4, and $5 million had been budgeted to buy South Maui properties.",
   "topics": [
     "environment",
     "land-use"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2026-04-14",
+  "firstSeenISO": "2025-03-20",
   "lastSeenISO": "2026-04-14",
   "signals": {
     "meetingsLast30d": 0,
@@ -16,7 +16,7 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Budget, Finance, and Economic Development Committee",
@@ -24,9 +24,18 @@
       "short": [
         "BFED"
       ]
+    },
+    {
+      "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
+      "group": "council",
+      "short": [
+        "ADEPT"
+      ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Resolution 25-54"
+  ],
   "timeline": [
     {
       "dateISO": "2026-04-14",
@@ -40,6 +49,175 @@
         "endTs": "0:42:36"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-03-20",
+      "text": "The chair said he will try to bring the item up again for more discussion.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "i-GmDMOCIY8",
+        "ts": "1:58:06",
+        "retrievedISO": "2026-10-21T10:21:59.763Z",
+        "endTs": "1:58:36"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2025-03-20",
+      "text": "The committee deferred the resolution without objection.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "i-GmDMOCIY8",
+        "ts": "1:57:57",
+        "retrievedISO": "2026-10-21T10:21:59.763Z",
+        "endTs": "1:58:27"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2025-03-20",
+      "text": "The motion and the second were withdrawn.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "i-GmDMOCIY8",
+        "ts": "1:57:49",
+        "retrievedISO": "2026-10-21T10:21:59.763Z",
+        "endTs": "1:58:19"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2025-03-20",
+      "text": "A council member said the committee was not ready to act.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "i-GmDMOCIY8",
+        "ts": "1:55:38",
+        "retrievedISO": "2026-10-21T10:21:59.763Z",
+        "endTs": "1:56:08"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2025-03-20",
+      "text": "The vice chair moved to recommend adopting the resolution, and a council member seconded.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "i-GmDMOCIY8",
+        "ts": "1:37:04",
+        "retrievedISO": "2026-10-21T10:21:59.763Z",
+        "endTs": "1:37:34"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2025-03-20",
+      "text": "A Planning Department representative said the department lacks the expertise and capacity to act on specific parcels.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "i-GmDMOCIY8",
+        "ts": "0:31:59",
+        "retrievedISO": "2026-10-21T10:21:59.763Z",
+        "endTs": "0:32:29"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2025-03-20",
+      "text": "The presenter said all the areas studied have potential to be restored as wetlands.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "i-GmDMOCIY8",
+        "ts": "0:23:22",
+        "retrievedISO": "2026-10-21T10:21:59.763Z",
+        "endTs": "0:23:52"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2025-03-20",
+      "text": "The presenter said a December 31 storm filled a cleared wetland with sediment again.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "i-GmDMOCIY8",
+        "ts": "0:21:39",
+        "retrievedISO": "2026-10-21T10:21:59.763Z",
+        "endTs": "0:22:09"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2025-03-20",
+      "text": "A presenter said wetlands provide ecological services that are of great value to the community.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "i-GmDMOCIY8",
+        "ts": "0:07:52",
+        "retrievedISO": "2026-10-21T10:21:59.763Z",
+        "endTs": "0:08:22"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2025-03-20",
+      "text": "A presenter from the Save the Wetlands Hui shared a study of wetlands in Kula Kai.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "i-GmDMOCIY8",
+        "ts": "0:07:24",
+        "retrievedISO": "2026-10-21T10:21:59.763Z",
+        "endTs": "0:07:54"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2025-03-20",
+      "text": "Possible actions on parcels include appraisal, acquisition, management planning, conservation easements, or rezoning.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "i-GmDMOCIY8",
+        "ts": "0:03:53",
+        "retrievedISO": "2026-10-21T10:21:59.763Z",
+        "endTs": "0:04:23"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2025-03-20",
+      "text": "The committee considered asking the Conservation Planning Committee to recommend priorities for parcels on the County wetlands map.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "i-GmDMOCIY8",
+        "ts": "0:03:39",
+        "retrievedISO": "2026-10-21T10:21:59.763Z",
+        "endTs": "0:04:09"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2025-03-20",
+      "text": "The only item on the agenda was Resolution 25-54, about recommendations on wetland parcels.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "i-GmDMOCIY8",
+        "ts": "0:02:32",
+        "retrievedISO": "2026-10-21T10:21:59.763Z",
+        "endTs": "0:03:02"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
     }
   ],
   "sourceTypes": [

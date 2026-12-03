@@ -9,11 +9,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2025-06-09",
-  "lastSeenISO": "2026-11-10",
+  "lastSeenISO": "2026-12-01",
   "signals": {
-    "meetingsLast30d": 1,
-    "meetingsLast90d": 7,
-    "mentionsLast30d": 1,
+    "meetingsLast30d": 3,
+    "meetingsLast90d": 10,
+    "mentionsLast30d": 7,
     "upcomingEvent": {
       "dateISO": "2028-12-31",
       "what": "Bill 9 ends vacation rentals in West Maui apartment districts",
@@ -25,8 +25,15 @@
       }
     }
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
+    {
+      "name": "Housing and Land Use Committee",
+      "group": "council",
+      "short": [
+        "HLU"
+      ]
+    },
     {
       "name": "Maui Planning Commission",
       "group": "board",
@@ -36,13 +43,6 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
-    },
-    {
-      "name": "Housing and Land Use Committee",
-      "group": "council",
-      "short": [
-        "HLU"
-      ]
     },
     {
       "name": "Budget, Finance, and Economic Development Committee",
@@ -69,6 +69,240 @@
   ],
   "timeline": [
     {
+      "dateISO": "2026-12-01",
+      "text": "A testifier said a household must earn $250,000 a year to afford a $1 million home under county and state guidelines.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "txHKTCxf2Mo",
+        "ts": "1:13:09",
+        "retrievedISO": "2026-12-02T05:22:18.888Z",
+        "endTs": "1:13:39"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "The chair said the Planning Commission approved only one of several properties the committee sent over before.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Lk-H1uzcoM4",
+        "ts": "1:08:39",
+        "retrievedISO": "2026-12-02T03:22:31.581Z",
+        "endTs": "1:09:09"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "The Realtors Association of Maui asked the committee to add more properties that meet the criteria.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "txHKTCxf2Mo",
+        "ts": "1:05:25",
+        "retrievedISO": "2026-12-02T05:22:18.888Z",
+        "endTs": "1:05:55"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "The Realtors Association of Maui supported both agenda items.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "txHKTCxf2Mo",
+        "ts": "1:05:19",
+        "retrievedISO": "2026-12-02T05:22:18.888Z",
+        "endTs": "1:05:49"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "The family said they cannot secure financing or start rebuilding plans without clarity on transient use.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "txHKTCxf2Mo",
+        "ts": "0:51:17",
+        "retrievedISO": "2026-12-02T05:22:18.888Z",
+        "endTs": "0:51:47"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "A family member said the inn would not be suitable for workforce housing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "txHKTCxf2Mo",
+        "ts": "0:50:36",
+        "retrievedISO": "2026-12-02T05:22:18.888Z",
+        "endTs": "0:51:06"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "A family member said they met with planning, the mayor's office and the governor's office over the last two and a half years.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "txHKTCxf2Mo",
+        "ts": "0:50:09",
+        "retrievedISO": "2026-12-02T05:22:18.888Z",
+        "endTs": "0:50:39"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "The representative said shoreline rules allow rebuilding if properties were destroyed by non-ocean factors.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "txHKTCxf2Mo",
+        "ts": "0:47:43",
+        "retrievedISO": "2026-12-02T05:22:18.888Z",
+        "endTs": "0:48:13"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "A testifier said the resolution recognizes that mortgage payments at these values are out of reach for local families.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "txHKTCxf2Mo",
+        "ts": "0:37:51",
+        "retrievedISO": "2026-12-02T05:22:18.888Z",
+        "endTs": "0:38:21"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "A testifier said Resolution 26-194 uses a 2026 median assessed value of $1 million as its standard.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "txHKTCxf2Mo",
+        "ts": "0:37:30",
+        "retrievedISO": "2026-12-02T05:22:18.888Z",
+        "endTs": "0:38:00"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "Another testifier asked why $1 million was used as the cutoff for these properties.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Lk-H1uzcoM4",
+        "ts": "0:34:55",
+        "retrievedISO": "2026-12-02T03:22:31.581Z",
+        "endTs": "0:35:25"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "A testifier said the income needed to afford these units is nearly twice Maui's median household income.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Lk-H1uzcoM4",
+        "ts": "0:34:18",
+        "retrievedISO": "2026-12-02T03:22:31.581Z",
+        "endTs": "0:35:03"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "A Kapalua Golf Villas testifier said all 186 units there exceed $1 million in assessed value.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "txHKTCxf2Mo",
+        "ts": "0:31:48",
+        "retrievedISO": "2026-12-02T05:22:18.888Z",
+        "endTs": "0:32:20"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "A resident asked the committee to deny the resolution and wait until Bill 9 plays out.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Lk-H1uzcoM4",
+        "ts": "0:28:06",
+        "retrievedISO": "2026-12-02T03:22:31.581Z",
+        "endTs": "0:28:36"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "A Maui Vista testifier said the property does not meet the $1 million criteria.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "txHKTCxf2Mo",
+        "ts": "0:27:38",
+        "retrievedISO": "2026-12-02T05:22:18.888Z",
+        "endTs": "0:28:08"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "A Grand Champions owner testified in support of Resolution 26-194.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Lk-H1uzcoM4",
+        "ts": "0:20:27",
+        "retrievedISO": "2026-12-02T03:22:31.581Z",
+        "endTs": "0:20:57"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "A council member said both properties were allowed as transient vacation rentals (short-term rentals) in the A2 apartment district until Bill 9 removed that rule.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "txHKTCxf2Mo",
+        "ts": "0:15:18",
+        "retrievedISO": "2026-12-02T05:22:18.888Z",
+        "endTs": "0:16:36"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "Resolution 26-130 covers Makai Sunset Inn in Lahaina and a single-owner property in Kīhei.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "txHKTCxf2Mo",
+        "ts": "0:12:48",
+        "retrievedISO": "2026-12-02T05:22:18.888Z",
+        "endTs": "0:13:18"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
       "dateISO": "2026-11-10",
       "text": "Staff said the November 24th meeting will cover a hotel item for a new batch of properties.",
       "basis": "said-at-meeting",
@@ -80,6 +314,19 @@
         "endTs": "5:03:47"
       },
       "body": "Maui Planning Commission"
+    },
+    {
+      "dateISO": "2026-10-23",
+      "text": "A second hotel zoning referral also failed 4–5.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "JD5jmid4mR4",
+        "ts": "2:49:39",
+        "retrievedISO": "2026-12-02T07:04:09.150Z",
+        "endTs": "2:50:09"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2026-10-23",

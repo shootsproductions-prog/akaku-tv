@@ -15,7 +15,7 @@
     "mentionsLast30d": 1,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Maui County Council",
@@ -31,6 +31,13 @@
       "name": "Cultural Resources Commission",
       "group": "board",
       "short": []
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     },
     {
       "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
@@ -351,6 +358,19 @@
         "endTs": "0:26:12"
       },
       "body": "Cultural Resources Commission"
+    },
+    {
+      "dateISO": "2025-04-14",
+      "text": "Transportation said an environmental review must happen before the county can buy a ferry.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3Ycp_rVYjpU",
+        "ts": "1:07:56",
+        "retrievedISO": "2026-10-22T02:25:00.022Z",
+        "endTs": "1:08:27"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     },
     {
       "dateISO": "2025-02-20",

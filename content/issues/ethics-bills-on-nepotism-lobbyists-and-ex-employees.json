@@ -1,7 +1,7 @@
 {
   "slug": "ethics-bills-on-nepotism-lobbyists-and-ex-employees",
   "title": "Ethics bills on nepotism, lobbyists and ex-employees",
-  "summary": "On Oct. 23, the Board of Ethics director backed Bill 55, which sets a six-year limit to pursue ethics cases, and the chair said the full council will take it up very shortly. On Oct. 20, the committee voted 9–0 to widen a definition in Bill 100, the lobbyist registration and penalty bill, and a motion to restore a fine of up to $5,000 was made. Bill 99, on nepotism, remains deferred with no date set.",
+  "summary": "On November 17, a committee took up Bill 99-2026, the nepotism bill, and voted 8–0 to start it January 4, 2027. A motion to cover officers, including council members, was made, with no vote shown, and no final vote on adopting Bill 99 CD1 appears. The bill sets a $1,000 penalty per violation and delays enforcement for existing supervisor-relative cases six months.",
   "topics": [
     "government"
   ],
@@ -24,7 +24,7 @@
       }
     }
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Maui County Council",
@@ -50,6 +50,19 @@
     "Bill 100 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-10-23",
+      "text": "Bill 55 would let the Board of Ethics pursue cases up to six years after a County worker leaves.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "JD5jmid4mR4",
+        "ts": "2:04:16",
+        "retrievedISO": "2026-12-02T07:04:09.150Z",
+        "endTs": "2:04:53"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-10-23",
       "text": "The Board of Ethics director supported Bill 55, which sets a six-year time limit to pursue ethics cases.",

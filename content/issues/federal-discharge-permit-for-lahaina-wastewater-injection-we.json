@@ -1,23 +1,30 @@
 {
   "slug": "federal-discharge-permit-for-lahaina-wastewater-injection-we",
   "title": "Federal discharge permit for Lahaina wastewater injection wells",
-  "summary": "A wastewater official said on April 2, 2024, that testing required by a draft permit for the plant would cost roughly $2.6 million, calling that figure a rough estimate.",
+  "summary": "At the November 12, 2026 meeting, testifiers objected to the County spending tax dollars on lawyers in a contested case over the Lahaina wastewater permit. One said the County is arguing before the Department of Health to remove fecal bacteria limits and monitoring, which could weaken similar permits statewide. In June 2025, members voted 8–0 to hire outside counsel for up to $250,000, after the environmental management director said the draft permit was so strict the County would be in violation from day one.",
   "topics": [
     "water",
     "environment"
   ],
-  "status": "quiet",
+  "status": "active",
   "pinned": false,
   "firstSeenISO": "2024-04-02",
-  "lastSeenISO": "2024-04-02",
+  "lastSeenISO": "2026-11-12",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
+    {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
+      ]
+    },
     {
       "name": "Budget, Finance, and Economic Development Committee",
       "group": "council",
@@ -28,6 +35,45 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-11-12",
+      "text": "He asked to meet with the mayor to share ideas to solve the issue.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "89nsEAXqlNE",
+        "ts": "0:30:00",
+        "retrievedISO": "2026-11-23T22:47:28.746Z",
+        "endTs": "0:30:30"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-11-12",
+      "text": "He said this could set a precedent that weakens similar permits across the state.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "89nsEAXqlNE",
+        "ts": "0:28:37",
+        "retrievedISO": "2026-11-23T22:47:28.746Z",
+        "endTs": "0:29:07"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-11-12",
+      "text": "A testifier said the County is arguing in a DOH permit case to remove fecal bacteria limits and monitoring.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "89nsEAXqlNE",
+        "ts": "0:28:11",
+        "retrievedISO": "2026-11-23T22:47:28.746Z",
+        "endTs": "0:28:47"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
     {
       "dateISO": "2024-04-02",
       "text": "A wastewater official called $2.6 million a rough estimate for testing that a draft permit for the plant requires.",

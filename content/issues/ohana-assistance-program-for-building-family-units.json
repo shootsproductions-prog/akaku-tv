@@ -16,7 +16,7 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Budget, Finance, and Economic Development Committee",
@@ -29,6 +29,13 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
+      "group": "council",
+      "short": [
+        "ADEPT"
+      ]
     }
   ],
   "bills": [
@@ -256,6 +263,19 @@
         "endTs": "0:09:06"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-01-25",
+      "text": "The council chair said Bill 38, at the next day's council meeting, would help farmers with worker housing through the ʻohana assistance program.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ivIP5gkuM8c",
+        "ts": "1:28:52",
+        "retrievedISO": "2026-10-22T14:08:00.529Z",
+        "endTs": "1:29:38"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
     },
     {
       "dateISO": "2024-01-12",

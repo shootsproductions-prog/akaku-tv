@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-04-13",
+  "firstSeenISO": "2025-02-04",
   "lastSeenISO": "2026-08-30",
   "signals": {
     "meetingsLast30d": 0,
@@ -16,7 +16,7 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Cultural Resource Commission Reviews Mokuʻula Restoration Plan",
@@ -236,6 +236,19 @@
         "ts": "0:41:24",
         "retrievedISO": "2026-10-17T04:05:55.810Z",
         "endTs": "0:41:54"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-02-04",
+      "text": "The Salvation Army does not want to sell that parcel but is open to a land swap.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "h0o7xI_NgJc",
+        "ts": "1:02:25",
+        "retrievedISO": "2026-10-21T12:08:51.792Z",
+        "endTs": "1:02:55"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     }

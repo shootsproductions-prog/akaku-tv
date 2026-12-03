@@ -25,7 +25,7 @@
       }
     }
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Maui County Council",
@@ -171,6 +171,45 @@
         "ts": "1:05:12",
         "retrievedISO": "2026-10-19T18:10:53.980Z",
         "endTs": "1:05:50"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-03-07",
+      "text": "A county attorney said they do not believe the bill singles out one family.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "lcdSFRKzkeE",
+        "ts": "1:05:33",
+        "retrievedISO": "2026-10-21T22:31:33.591Z",
+        "endTs": "1:06:11"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-03-07",
+      "text": "A council member said people with applications at the planning department are waiting for the bill to pass second reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "lcdSFRKzkeE",
+        "ts": "1:03:22",
+        "retrievedISO": "2026-10-21T22:31:33.591Z",
+        "endTs": "1:03:52"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-03-07",
+      "text": "Lahaina's historic districts have many non-conforming structures, a council member said.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "lcdSFRKzkeE",
+        "ts": "1:01:40",
+        "retrievedISO": "2026-10-21T22:31:33.591Z",
+        "endTs": "1:02:10"
       },
       "body": "County Council Meeting"
     },

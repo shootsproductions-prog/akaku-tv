@@ -1,13 +1,13 @@
 {
   "slug": "police-department-helicopter",
   "title": "Police department helicopter",
-  "summary": "On January 17, 2025, the council passed Bill 4 (2025) on first reading, adding $450,000 for police helicopter operations. The bill concerns the police asset forfeiture program budget. Earlier, on October 25, 2024, the council voted 9 to 0 to move $350,000 in the police budget for a helicopter hoist.",
+  "summary": "The police chief said on August 5, 2025 that the police helicopter helped fight fires three times in the past week. In January 2025 the council passed Bill 4 on first reading, adding $450,000 for helicopter operations, after voting 9 to 0 in October 2024 to move $350,000 for a helicopter hoist. The police chief has said an RFP would be used and the helicopter could arrive a year to a year and a half after a contract is awarded.",
   "topics": [
     "public-safety"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-10-25",
+  "firstSeenISO": "2024-05-29",
   "lastSeenISO": "2025-01-17",
   "signals": {
     "meetingsLast30d": 0,
@@ -15,12 +15,19 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
   "bills": [
@@ -52,6 +59,110 @@
         "endTs": "2:58:55"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-06-05",
+      "text": "A testifier supported the police chief's request for a helicopter.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "bqdXc5PgRZc",
+        "ts": "0:22:48",
+        "retrievedISO": "2026-10-19T06:47:03.484Z",
+        "endTs": "0:23:18"
+      },
+      "body": "County Council Special Meeting Meeting"
+    },
+    {
+      "dateISO": "2024-05-29",
+      "text": "The chair deferred the helicopter item.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "uG2kUwf1bt8",
+        "ts": "1:39:15",
+        "retrievedISO": "2026-10-19T16:09:57.826Z",
+        "endTs": "1:39:45"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-05-29",
+      "text": "The police chief said the helicopter could arrive about a year to a year and a half after a contract is awarded.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "uG2kUwf1bt8",
+        "ts": "1:31:36",
+        "retrievedISO": "2026-10-19T16:09:57.826Z",
+        "endTs": "1:32:06"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-05-29",
+      "text": "The police chief said the department will seek bids through an RFP (request for proposals), modeled on the fire department's helicopter contract.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "uG2kUwf1bt8",
+        "ts": "1:10:53",
+        "retrievedISO": "2026-10-19T16:09:57.826Z",
+        "endTs": "1:11:23"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-05-29",
+      "text": "The deputy police chief said the fire department's helicopter cannot fly at night.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "uG2kUwf1bt8",
+        "ts": "1:05:44",
+        "retrievedISO": "2026-10-19T16:09:57.826Z",
+        "endTs": "1:06:14"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-05-29",
+      "text": "An assistant chief of the Maui Fire Department said fire department leaders support the police helicopter.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "uG2kUwf1bt8",
+        "ts": "0:13:06",
+        "retrievedISO": "2026-10-19T16:09:57.826Z",
+        "endTs": "0:13:36"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-05-29",
+      "text": "He said $27 million for 10 years of operation is at least 50% too low.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "uG2kUwf1bt8",
+        "ts": "0:06:08",
+        "retrievedISO": "2026-10-19T16:09:57.826Z",
+        "endTs": "0:06:38"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-05-29",
+      "text": "A testifier opposed the police helicopter plan.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "uG2kUwf1bt8",
+        "ts": "0:05:56",
+        "retrievedISO": "2026-10-19T16:09:57.826Z",
+        "endTs": "0:06:26"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

@@ -1,23 +1,30 @@
 {
   "slug": "opioid-settlement-money-and-prosecutor-diversion-program",
   "title": "Opioid settlement money and prosecutor diversion program",
-  "summary": "Bill 24 would add an opioid settlement grant for the prosecuting attorney to use on opioid remediation in Maui County.",
+  "summary": "On November 12, 2026, the prosecuting attorney said Maui County's opioid settlement balance is just under a million dollars, and that a study received September 30 is guiding a prosecutor-led diversion program. His office is working out the program's plan and funding needs to bring to the council. Counties get 15% of settlement money, with Maui County receiving 14% of that share.",
   "topics": [
     "health",
     "public-safety"
   ],
-  "status": "quiet",
+  "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-02-06",
-  "lastSeenISO": "2026-02-06",
+  "lastSeenISO": "2026-11-12",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
+    {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
+      ]
+    },
     {
       "name": "Maui County Council",
       "group": "council",
@@ -28,6 +35,32 @@
     "Bill 24 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-11-12",
+      "text": "The prosecuting attorney nominee said his office is working out a diversion program plan and funding needs to bring to the council.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "89nsEAXqlNE",
+        "ts": "2:30:24",
+        "retrievedISO": "2026-11-23T22:47:28.746Z",
+        "endTs": "2:30:54"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-11-12",
+      "text": "The prosecuting attorney nominee said the County's opioid settlement balance is just under one million dollars.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "89nsEAXqlNE",
+        "ts": "2:25:53",
+        "retrievedISO": "2026-11-23T22:47:28.746Z",
+        "endTs": "2:26:23"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
     {
       "dateISO": "2026-02-06",
       "text": "Bill 24 adds an opioid settlement grant for the prosecuting attorney to use on opioid remediation in Maui County.",

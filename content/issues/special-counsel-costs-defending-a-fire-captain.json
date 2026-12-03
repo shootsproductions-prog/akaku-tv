@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-08-18",
+  "firstSeenISO": "2025-03-07",
   "lastSeenISO": "2026-08-18",
   "signals": {
     "meetingsLast30d": 0,
@@ -16,7 +16,7 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Government Relations, Ethics, and Transparency Committee",
@@ -24,9 +24,15 @@
       "short": [
         "GREAT"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
   "bills": [
+    "Resolution 25-75",
     "Resolution 26-131"
   ],
   "timeline": [
@@ -68,6 +74,19 @@
         "endTs": "0:05:32"
       },
       "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2025-03-07",
+      "text": "Resolution 25-75: added pay for special counsel in a lawsuit: The resolution was sent to the Government Relations, Ethics and Transparency Committee with no objections.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "lcdSFRKzkeE",
+        "ts": "1:35:40",
+        "retrievedISO": "2026-10-21T22:31:33.591Z",
+        "endTs": "1:36:20"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

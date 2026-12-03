@@ -1,31 +1,116 @@
 {
   "slug": "grace-baptist-church-rebuild-zoning-in-lahaina",
   "title": "Grace Baptist Church rebuild zoning in Lahaina",
-  "summary": "The council will take up the Grace Baptist Church zoning bill again at its next meeting. It was postponed on August 27 because a required agreement had not yet been recorded. The church, in the Lahaina burn zone, wants to rebuild.",
+  "summary": "The council passed Bill 114 on second and final reading on September 16, 2024, with eight ayes and one member excused. It rezones about 0.75 acres in Lahaina from residential to public and quasi-public use for Grace Baptist Church, whose building was destroyed in the fire. The vote followed an August postponement over an unrecorded agreement, and a special meeting was needed because the bill was left off an agenda by mistake.",
   "topics": [
     "disaster-recovery",
     "land-use"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-08-13",
-  "lastSeenISO": "2024-08-27",
+  "firstSeenISO": "2024-08-07",
+  "lastSeenISO": "2024-09-16",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
+      "group": "council",
+      "short": []
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 114 (2024)"
+  ],
   "timeline": [
+    {
+      "dateISO": "2024-09-16",
+      "text": "The bill passed, with the chair counting eight ayes and one member excused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "p97wcjcGo4c",
+        "ts": "0:18:18",
+        "retrievedISO": "2026-10-18T03:41:11.017Z",
+        "endTs": "0:18:48"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-09-16",
+      "text": "The pro tem said Lahaina is starting to rebuild and this is one of the first rebuilds.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "p97wcjcGo4c",
+        "ts": "0:17:44",
+        "retrievedISO": "2026-10-18T03:41:11.017Z",
+        "endTs": "0:18:14"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-09-16",
+      "text": "Council Member Paltin moved to pass the bill on second and final reading, and the pro tem seconded.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "p97wcjcGo4c",
+        "ts": "0:15:52",
+        "retrievedISO": "2026-10-18T03:41:11.017Z",
+        "endTs": "0:16:22"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-09-16",
+      "text": "The chair said the special meeting was needed because the bill was left off the Friday council agenda by mistake.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "p97wcjcGo4c",
+        "ts": "0:15:27",
+        "retrievedISO": "2026-10-18T03:41:11.017Z",
+        "endTs": "0:16:04"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-09-16",
+      "text": "The item was Bill 114, which changes the zoning of about 0.75 acres in Lahaina from residential to public and quasi-public use, for a church.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "p97wcjcGo4c",
+        "ts": "0:15:03",
+        "retrievedISO": "2026-10-18T03:41:11.017Z",
+        "endTs": "0:15:42"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-09-16",
+      "text": "The testifier asked for conditions including recycling, no wasted food, and a bicycle rack.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "p97wcjcGo4c",
+        "ts": "0:13:27",
+        "retrievedISO": "2026-10-18T03:41:11.017Z",
+        "endTs": "0:14:10"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2024-08-27",
       "text": "The Grace Baptist Church zoning bill will come back at the council's next meeting.",
@@ -64,6 +149,136 @@
         "endTs": "3:12:52"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "The chair said the church item was deferred.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "1:19:46",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "1:20:16"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "The chair said the pastor also lost the home he lives in.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "1:17:15",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "1:17:45"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "The chair said that without the change, the church would have to stick to its original footprint.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "1:13:07",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "1:13:37"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "The chair said a revised agreement would allow church and related uses, such as Sunday school and preschool.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "1:08:39",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "1:09:11"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "The chair said the Planning Commission's 120-day review window had passed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "1:04:08",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "1:04:39"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "The chair said the pastor would like to see the church rebuilt in his lifetime.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "1:03:02",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "1:03:32"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "The chair said church members were handing out quilts, bibles and money to survivors when she met them.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "1:02:47",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "1:03:17"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "The pastor said the church wants one building for its chapel and Sunday school.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "1:01:24",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "1:01:54"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "The chair hopes the council can do a first reading at its meeting on Tuesday.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "0:57:39",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "0:58:09"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "The committee heard a presentation on a possible zoning change for Grace Baptist Church.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "0:57:25",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "0:57:55"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
     }
   ],
   "sourceTypes": [

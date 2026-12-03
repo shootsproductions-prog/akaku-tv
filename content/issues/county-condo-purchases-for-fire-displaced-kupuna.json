@@ -1,14 +1,14 @@
 {
   "slug": "county-condo-purchases-for-fire-displaced-kupuna",
   "title": "County condo purchases for fire-displaced kūpuna",
-  "summary": "A resolution authorizing the purchase of a Lahaina condo unit for up to $278,000 was amended on July 7 to add the unit's appraisal report. A county housing testifier said federal CDBG funds would pay for it. The unit would serve a county kūpuna housing program that now houses 10 people in 8 units, with over half of its 41 waitlisted households still in FEMA housing.",
+  "summary": "On November 13, 2026, the Council tabled Resolutions 26-187 and 26-188 until its November 25 meeting, 9–0. They would buy two Kīhei condo units, for up to $387,000 and $365,000, as affordable rentals for kūpuna displaced by the Maui wildfires, using CDBG grant money. One unit's price is $28,000 above its appraised value.",
   "topics": [
     "housing",
     "disaster-recovery"
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2024-11-14",
+  "firstSeenISO": "2024-05-15",
   "lastSeenISO": "2026-07-07",
   "signals": {
     "meetingsLast30d": 0,
@@ -16,7 +16,7 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Maui County Council",
@@ -27,9 +27,19 @@
       "name": "Committee on Persons with Disabilities",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Resolution 26-187",
+    "Resolution 26-188"
+  ],
   "timeline": [
     {
       "dateISO": "2026-07-07",
@@ -97,6 +107,110 @@
       "body": "County Council Meeting"
     },
     {
+      "dateISO": "2025-03-07",
+      "text": "The kūpuna unit purchase passed 9-0.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "lcdSFRKzkeE",
+        "ts": "1:35:26",
+        "retrievedISO": "2026-10-21T22:31:33.591Z",
+        "endTs": "1:35:56"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-03-07",
+      "text": "The program manager was asked to report rent collected, costs, and what is not covered for the kūpuna units.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "lcdSFRKzkeE",
+        "ts": "1:33:08",
+        "retrievedISO": "2026-10-21T22:31:33.591Z",
+        "endTs": "1:33:42"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-03-07",
+      "text": "The program manager said rent does not fully cover costs for the units.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "lcdSFRKzkeE",
+        "ts": "1:31:44",
+        "retrievedISO": "2026-10-21T22:31:33.591Z",
+        "endTs": "1:32:24"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-03-07",
+      "text": "The program manager said this is the eighth and final unit for the kūpuna program.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "lcdSFRKzkeE",
+        "ts": "1:23:54",
+        "retrievedISO": "2026-10-21T22:31:33.591Z",
+        "endTs": "1:24:24"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-03-07",
+      "text": "A resolution buys a studio condo for up to $280,000 for kūpuna displaced by the August 2023 wildfires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "lcdSFRKzkeE",
+        "ts": "1:20:00",
+        "retrievedISO": "2026-10-21T22:31:33.591Z",
+        "endTs": "1:21:28"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-02-07",
+      "text": "The council approved leasing a county-owned unit in a kūpuna housing project.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "9rR4sl9NKGc",
+        "ts": "0:36:45",
+        "retrievedISO": "2026-10-19T05:42:45.138Z",
+        "endTs": "0:37:20"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-02-07",
+      "text": "A county program office bought seven units for seniors displaced by the Maui wildfires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "9rR4sl9NKGc",
+        "ts": "0:19:23",
+        "retrievedISO": "2026-10-19T05:42:45.138Z",
+        "endTs": "0:19:58"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-02-07",
+      "text": "A property manager said the project brought hope and stability to kūpuna facing challenges since the August 2023 wildfires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "9rR4sl9NKGc",
+        "ts": "0:10:29",
+        "retrievedISO": "2026-10-19T05:42:45.138Z",
+        "endTs": "0:10:59"
+      },
+      "body": "County Council Meeting"
+    },
+    {
       "dateISO": "2024-11-14",
       "text": "The Cameron Center is offering affordable rentals for kūpuna (elders) affected by the wildfires.",
       "basis": "said-at-meeting",
@@ -108,6 +222,71 @@
         "endTs": "1:04:57"
       },
       "body": "Committee on Persons with Disabilities"
+    },
+    {
+      "dateISO": "2024-05-15",
+      "text": "The committee voted nine ayes to recommend adopting both resolutions.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3ckAG8QPcy8",
+        "ts": "2:23:17",
+        "retrievedISO": "2026-10-22T01:07:01.146Z",
+        "endTs": "2:23:47"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-05-15",
+      "text": "Two resolutions set purchase limits of $430,000 and $460,000 for condominium units in Lahaina.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3ckAG8QPcy8",
+        "ts": "2:22:23",
+        "retrievedISO": "2026-10-22T01:07:01.146Z",
+        "endTs": "2:23:15"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-05-15",
+      "text": "The goal is to have kūpuna in the units by July 1.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3ckAG8QPcy8",
+        "ts": "2:16:25",
+        "retrievedISO": "2026-10-22T01:07:01.146Z",
+        "endTs": "2:16:55"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-05-15",
+      "text": "The units are meant for income-eligible kūpuna (elders) who were displaced.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3ckAG8QPcy8",
+        "ts": "2:04:58",
+        "retrievedISO": "2026-10-22T01:07:01.146Z",
+        "endTs": "2:05:28"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-05-15",
+      "text": "Two resolutions would buy two condominium units at Maui Lani Terraces in Lahaina.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3ckAG8QPcy8",
+        "ts": "2:03:18",
+        "retrievedISO": "2026-10-22T01:07:01.146Z",
+        "endTs": "2:03:48"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

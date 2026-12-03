@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2024-06-18",
+  "firstSeenISO": "2024-05-29",
   "lastSeenISO": "2026-07-07",
   "signals": {
     "meetingsLast30d": 0,
@@ -16,7 +16,7 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Maui County Council",
@@ -524,6 +524,19 @@
         "ts": "0:20:58",
         "retrievedISO": "2026-10-21T18:07:30.412Z",
         "endTs": "0:21:29"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-05-29",
+      "text": "County payments on the debt start in fiscal year 25 and are meant to be covered by energy and water savings.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "uG2kUwf1bt8",
+        "ts": "0:45:12",
+        "retrievedISO": "2026-10-19T16:09:57.826Z",
+        "endTs": "0:45:42"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     }

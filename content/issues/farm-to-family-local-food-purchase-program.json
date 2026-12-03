@@ -1,14 +1,14 @@
 {
   "slug": "farm-to-family-local-food-purchase-program",
   "title": "Farm to Family local food purchase program",
-  "summary": "On April 20, the committee approved a council member's farm-to-family program proposal. The council member cited a Hawaiʻi Foodbank 2025 report saying 41% of Maui County households were food insecure. A Lānaʻi farmer said on April 15 that she hopes to apply for the Farm to Family Grant.",
+  "summary": "On April 20, 2026, the committee approved a council member's farm-to-family program proposal, as the member cited a Hawaiʻi Foodbank 2025 report finding 41% of Maui County households food insecure. A Lānaʻi farmer said she hopes to apply for the Farm to Family Grant. The program, first approved at $2 million in April 2025, funds local food purchases, and only food grown or harvested in Maui County qualifies.",
   "topics": [
     "food-security",
     "economy"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2026-04-15",
+  "firstSeenISO": "2025-04-21",
   "lastSeenISO": "2026-04-20",
   "signals": {
     "meetingsLast30d": 0,
@@ -16,7 +16,7 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Budget, Finance, and Economic Development Committee",
@@ -64,6 +64,45 @@
         "ts": "0:10:55",
         "retrievedISO": "2026-10-17T03:24:30.016Z",
         "endTs": "0:11:30"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-04-21",
+      "text": "$2 million local nutritional security initiative, Farm to Family program: The committee approved $2 million for a Farm to Family local food security program.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "n0dPVaPiJzs",
+        "ts": "4:20:53",
+        "retrievedISO": "2026-10-22T10:23:55.924Z",
+        "endTs": "4:21:52"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-04-21",
+      "text": "The sponsor said the Maui Food Hub keeps running out of locally grown produce.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "n0dPVaPiJzs",
+        "ts": "4:09:33",
+        "retrievedISO": "2026-10-22T10:23:55.924Z",
+        "endTs": "4:10:03"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-04-21",
+      "text": "A proposed Farm to Family program would fund local food purchases, and only food grown or harvested in Maui County qualifies.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "n0dPVaPiJzs",
+        "ts": "4:05:42",
+        "retrievedISO": "2026-10-22T10:23:55.924Z",
+        "endTs": "4:06:28"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     }

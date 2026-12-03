@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2025-04-23",
+  "firstSeenISO": "2025-04-16",
   "lastSeenISO": "2026-07-21",
   "signals": {
     "meetingsLast30d": 0,
@@ -16,7 +16,7 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Committee on the Status Of Women",
@@ -82,6 +82,19 @@
         "ts": "6:28:06",
         "retrievedISO": "2026-10-22T11:24:07.072Z",
         "endTs": "6:28:41"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-04-16",
+      "text": "A council member asked whether the tenant advocate would support the county giving $15 million to Maui United Way to help pay rent.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "XIhBn_JZrjE",
+        "ts": "1:35:13",
+        "retrievedISO": "2026-10-20T01:08:24.624Z",
+        "endTs": "1:35:43"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     }

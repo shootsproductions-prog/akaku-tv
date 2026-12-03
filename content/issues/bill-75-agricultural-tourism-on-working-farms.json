@@ -1,7 +1,7 @@
 {
   "slug": "bill-75-agricultural-tourism-on-working-farms",
   "title": "Bill 75 agricultural tourism on working farms",
-  "summary": "The council passed Bill 75 on second and final reading with seven ayes on July 25, 2025. The final version had only non-substantive changes and County legal approval. The bill allows agricultural tourism as an accessory use on working farms in the County agriculture district, and its sponsor said it gives farmers more options and will increase food security.",
+  "summary": "The council passed Bill 75 on second and final reading on July 25, 2025, with seven ayes. It allows agricultural tourism as an accessory use on working farms in the County agriculture district. Earlier, members voted 9 to 0 to suspend a farm's tourism registration for three years after three violations.",
   "topics": [
     "food-security",
     "land-use",
@@ -9,7 +9,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2025-07-25",
+  "firstSeenISO": "2024-11-21",
   "lastSeenISO": "2025-07-25",
   "signals": {
     "meetingsLast30d": 0,
@@ -17,12 +17,19 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
+      "group": "council",
+      "short": [
+        "ADEPT"
+      ]
     }
   ],
   "bills": [
@@ -93,6 +100,136 @@
         "endTs": "1:25:28"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-07-08",
+      "text": "One member said the bill does not protect culture enough and planned to vote no.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LYAlHfcSs6M",
+        "ts": "1:34:03",
+        "retrievedISO": "2026-10-21T23:24:43.413Z",
+        "endTs": "1:35:04"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-07-08",
+      "text": "Members voted 9 to 0 to suspend a farm's tourism registration for three years after three violations.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LYAlHfcSs6M",
+        "ts": "1:27:44",
+        "retrievedISO": "2026-10-21T23:24:43.413Z",
+        "endTs": "1:29:14"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-07-08",
+      "text": "Bill 75 would allow agricultural tourism as an extra use on farms in the county's agricultural district.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LYAlHfcSs6M",
+        "ts": "0:44:22",
+        "retrievedISO": "2026-10-21T23:24:43.413Z",
+        "endTs": "0:44:52"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-07-08",
+      "text": "County Communication 25-13 (proposed amendment to Bill 75): The council postponed County Communication 25-13 until Bill 75 came up.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LYAlHfcSs6M",
+        "ts": "0:42:38",
+        "retrievedISO": "2026-10-21T23:24:43.413Z",
+        "endTs": "0:43:08"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-11-21",
+      "text": "The committee recommended the amended agricultural tourism resolution with four ayes, zero noes and three members excused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "gXpLYnidkFQ",
+        "ts": "1:35:22",
+        "retrievedISO": "2026-10-19T19:42:06.452Z",
+        "endTs": "1:35:52"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2024-11-21",
+      "text": "Members added language against misappropriating Indigenous cultural knowledge and traditions.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "gXpLYnidkFQ",
+        "ts": "1:21:24",
+        "retrievedISO": "2026-10-19T19:42:06.452Z",
+        "endTs": "1:23:08"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2024-11-21",
+      "text": "The chair said the agricultural tourism bill goes to the Planning Commissions and will come back to the committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "gXpLYnidkFQ",
+        "ts": "1:15:20",
+        "retrievedISO": "2026-10-19T19:42:06.452Z",
+        "endTs": "1:15:50"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2024-11-21",
+      "text": "A County department director worried the bill could let farms commodify, or cash in on, cultural practices.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "gXpLYnidkFQ",
+        "ts": "0:45:00",
+        "retrievedISO": "2026-10-19T19:42:06.452Z",
+        "endTs": "0:45:30"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2024-11-21",
+      "text": "A presenter said that in 2023, zoning enforcement began requiring a special use permit (a special land-use approval) for farm tour activities like stringing a lei.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "gXpLYnidkFQ",
+        "ts": "0:12:00",
+        "retrievedISO": "2026-10-19T19:42:06.452Z",
+        "endTs": "0:12:34"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2024-11-21",
+      "text": "The committee took up two resolutions: one on agricultural tourism and one on food trucks or trailers on farm land.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "gXpLYnidkFQ",
+        "ts": "0:02:21",
+        "retrievedISO": "2026-10-19T19:42:06.452Z",
+        "endTs": "0:02:51"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
     }
   ],
   "sourceTypes": [

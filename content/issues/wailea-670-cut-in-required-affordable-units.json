@@ -1,22 +1,22 @@
 {
   "slug": "wailea-670-cut-in-required-affordable-units",
   "title": "Wailea 670 cut in required affordable units",
-  "summary": "A council committee is set to take up the pending amendments and main motion on December 3, 2024. The developer wants the council to remove a requirement for 450 affordable units; its team says it has committed to at least 288 workforce units and 862 market units, with no market homes sold until all affordable units are finished. The project would supply its own treated brackish well water, but the Department of Health has not yet found a long-term reliable water source.",
+  "summary": "On August 13, 2025, the Maui County Council held a public hearing on Bills 171 and 172, and a motion to pass both on second and final reading was made, but the meeting adjourned with no vote count announced. A motion to restore 450 affordable units in the district was made, while another member accepts 288 units by 2030, or 338 with a state highway deal. The developer says that deal is down to one clause.",
   "topics": [
     "housing",
     "land-use"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-12-02",
-  "lastSeenISO": "2024-12-02",
+  "firstSeenISO": "2024-11-25",
+  "lastSeenISO": "2024-12-03",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Housing and Land Use Committee",
@@ -26,8 +26,50 @@
       ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 171 (2024)",
+    "Bill 172 (2024)"
+  ],
   "timeline": [
+    {
+      "dateISO": "2024-12-03",
+      "text": "A council member said the 288 workforce units would house about 900 individuals.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cNKbqJlXfL8",
+        "ts": "2:42:17",
+        "retrievedISO": "2026-10-23T11:05:06.606Z",
+        "endTs": "2:42:50"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-12-03",
+      "text": "The developer's representative said the project will build 288 workforce units, and 50 more if a state transportation deal works.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cNKbqJlXfL8",
+        "ts": "2:14:37",
+        "retrievedISO": "2026-10-23T11:05:06.606Z",
+        "endTs": "2:15:39"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-12-03",
+      "text": "The developer's representative put the value of housing credits at about $20,000 to $30,000 today.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cNKbqJlXfL8",
+        "ts": "2:09:35",
+        "retrievedISO": "2026-10-23T11:05:06.606Z",
+        "endTs": "2:10:05"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
     {
       "dateISO": "2024-12-02",
       "text": "A council member's amendment, an amendment to substitute, and the main motion are still pending.",
@@ -233,6 +275,253 @@
         "ts": "0:11:07",
         "retrievedISO": "2026-10-19T11:03:53.915Z",
         "endTs": "0:11:37"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-12-02",
+      "text": "One person testified against Bills 171 and 172.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "qacyqqmZIdE",
+        "ts": "0:06:29",
+        "retrievedISO": "2026-10-18T04:03:44.210Z",
+        "endTs": "0:06:59"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-11-25",
+      "text": "Members' questions will be sent in writing so the attorneys and agencies can respond.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GPDK2uJ_Ag4",
+        "ts": "5:07:56",
+        "retrievedISO": "2026-10-22T06:44:39.773Z",
+        "endTs": "5:08:26"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-11-25",
+      "text": "A member asked both sides' attorneys to list how the 2008 conditions have changed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GPDK2uJ_Ag4",
+        "ts": "5:02:45",
+        "retrievedISO": "2026-10-22T06:44:39.773Z",
+        "endTs": "5:03:22"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-11-25",
+      "text": "Close public testimony: Public testimony was closed without objection.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GPDK2uJ_Ag4",
+        "ts": "5:00:00",
+        "retrievedISO": "2026-10-22T06:44:39.773Z",
+        "endTs": "5:00:35"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-11-25",
+      "text": "The challengers' attorney said their appeal argues 450 affordable units are required, not 288.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GPDK2uJ_Ag4",
+        "ts": "3:26:00",
+        "retrievedISO": "2026-10-22T06:44:39.773Z",
+        "endTs": "3:26:34"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-11-25",
+      "text": "Add the challengers' attorney as a resource: Members agreed without objection to add the attorney for the groups that challenged the project as a resource.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GPDK2uJ_Ag4",
+        "ts": "3:24:05",
+        "retrievedISO": "2026-10-22T06:44:39.773Z",
+        "endTs": "3:25:04"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-11-25",
+      "text": "A union representative testified in support of both bills.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GPDK2uJ_Ag4",
+        "ts": "2:21:23",
+        "retrievedISO": "2026-10-22T06:44:39.773Z",
+        "endTs": "2:21:53"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-11-25",
+      "text": "Opposing testifiers asked members to keep the 450 affordable units.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GPDK2uJ_Ag4",
+        "ts": "1:18:49",
+        "retrievedISO": "2026-10-22T06:44:39.773Z",
+        "endTs": "1:19:19"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-11-25",
+      "text": "Motion to limit testimony to two minutes with a 30-second wrap-up: Members approved limiting spoken testimony to two minutes with a 30-second wrap-up.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GPDK2uJ_Ag4",
+        "ts": "1:08:38",
+        "retrievedISO": "2026-10-22T06:44:39.773Z",
+        "endTs": "1:09:47"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-11-25",
+      "text": "Amendment: two minutes of testimony with a one-minute wrap-up: Members rejected an amendment to allow two minutes of testimony plus a one-minute wrap-up.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GPDK2uJ_Ag4",
+        "ts": "1:07:10",
+        "retrievedISO": "2026-10-22T06:44:39.773Z",
+        "endTs": "1:08:32"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-11-25",
+      "text": "The Planning Commission recommended the changes on a 5-to-1 vote.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GPDK2uJ_Ag4",
+        "ts": "0:49:36",
+        "retrievedISO": "2026-10-22T06:44:39.773Z",
+        "endTs": "0:50:10"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-11-25",
+      "text": "The state transportation department hopes to sign its agreement with the developer in the next few months.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GPDK2uJ_Ag4",
+        "ts": "0:38:33",
+        "retrievedISO": "2026-10-22T06:44:39.773Z",
+        "endTs": "0:39:03"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-11-25",
+      "text": "A state transportation official said the deal is with the attorney general's office for review.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GPDK2uJ_Ag4",
+        "ts": "0:38:20",
+        "retrievedISO": "2026-10-22T06:44:39.773Z",
+        "endTs": "0:38:50"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-11-25",
+      "text": "The developer proposed giving land and money worth $5 million for a cultural center and native plant nursery instead of paying Parks.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GPDK2uJ_Ag4",
+        "ts": "0:29:22",
+        "retrievedISO": "2026-10-22T06:44:39.773Z",
+        "endTs": "0:30:15"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-11-25",
+      "text": "Of the 338 affordable units, 125 would be rentals and the rest would be for sale.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GPDK2uJ_Ag4",
+        "ts": "0:29:04",
+        "retrievedISO": "2026-10-22T06:44:39.773Z",
+        "endTs": "0:29:34"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-11-25",
+      "text": "The developer asked to build the affordable units before the highway is widened.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GPDK2uJ_Ag4",
+        "ts": "0:27:32",
+        "retrievedISO": "2026-10-22T06:44:39.773Z",
+        "endTs": "0:28:02"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-11-25",
+      "text": "In a proposed deal, the state would take on the developer's highway-widening share for 50 more affordable units, 338 in all.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GPDK2uJ_Ag4",
+        "ts": "0:26:37",
+        "retrievedISO": "2026-10-22T06:44:39.773Z",
+        "endTs": "0:27:10"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-11-25",
+      "text": "The developer's attorney said current county law requires 230 affordable units out of 1,150 total.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GPDK2uJ_Ag4",
+        "ts": "0:23:46",
+        "retrievedISO": "2026-10-22T06:44:39.773Z",
+        "endTs": "0:24:16"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-11-25",
+      "text": "The developer's attorney asked the Council to remove a golf course as an allowed use.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GPDK2uJ_Ag4",
+        "ts": "0:17:55",
+        "retrievedISO": "2026-10-22T06:44:39.773Z",
+        "endTs": "0:18:53"
       },
       "body": "County Council Housing and Land Use Committee"
     }

@@ -1,13 +1,13 @@
 {
   "slug": "board-of-ethics-full-time-staff",
   "title": "Board of Ethics full-time staff",
-  "summary": "The ethics office gave 180 formal advisory opinions in its first year, its director said on September 10. A full-time investigator was due to start August 17, though the budget director had said the half-time post needed to become full-time. The executive director is also weighing a paralegal or legal secretary hire.",
+  "summary": "The ethics office gave 180 formal advisory opinions in its first year, its director said on September 10. A full-time investigator was due to start August 17, though the budget director had said the half-time post needed to be full-time. Voters amended the charter so the Board of Ethics could hire staff from July 1, 2025.",
   "topics": [
     "government"
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2024-11-25",
+  "firstSeenISO": "2024-10-08",
   "lastSeenISO": "2026-10-02",
   "signals": {
     "meetingsLast30d": 0,
@@ -15,7 +15,7 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Commission on Persons with Disabilities",
@@ -43,9 +43,18 @@
       "name": "Board of Ethics",
       "group": "board",
       "short": []
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 18 (2025)"
+  ],
   "timeline": [
     {
       "dateISO": "2026-10-02",
@@ -112,6 +121,19 @@
       "body": "Maui Board of Ethics"
     },
     {
+      "dateISO": "2025-04-17",
+      "text": "Committee Report 25-25 on Bill 18, pay scales for Board of Ethics positions: The report was sent back to the Budget, Finance, and Economic Development Committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "v151kGDJ0XA",
+        "ts": "3:02:36",
+        "retrievedISO": "2026-10-22T04:07:53.387Z",
+        "endTs": "3:03:16"
+      },
+      "body": "County Council Meeting"
+    },
+    {
       "dateISO": "2024-11-25",
       "text": "A member reported the board voted six to zero to put off two complaints until the staffing issue is resolved.",
       "basis": "said-at-meeting",
@@ -162,6 +184,19 @@
         "endTs": "0:12:11"
       },
       "body": "Board of Ethics"
+    },
+    {
+      "dateISO": "2024-10-08",
+      "text": "He estimated that letting the Board of Ethics hire its own staff would cost $1.1 million.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V4apOPWenXk",
+        "ts": "0:33:05",
+        "retrievedISO": "2026-10-19T09:22:01.011Z",
+        "endTs": "0:33:37"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

@@ -16,7 +16,7 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Maui County Council",
@@ -33,6 +33,7 @@
   ],
   "bills": [
     "Resolution 25-46",
+    "Resolution 25-128",
     "Resolution 26-128"
   ],
   "timeline": [
@@ -165,6 +166,19 @@
         "endTs": "0:04:13"
       },
       "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2025-07-08",
+      "text": "Resolution 25-128 (lawsuit settlement): The council approved settling a claim that streetlights operated for the county threaten three native seabirds.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LYAlHfcSs6M",
+        "ts": "2:00:25",
+        "retrievedISO": "2026-10-21T23:24:43.413Z",
+        "endTs": "2:01:36"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2025-02-18",

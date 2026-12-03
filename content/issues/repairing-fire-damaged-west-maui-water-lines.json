@@ -1,14 +1,14 @@
 {
   "slug": "repairing-fire-damaged-west-maui-water-lines",
   "title": "Repairing fire-damaged West Maui water lines",
-  "summary": "On October 25, 2024, the council voted 9 to 0 to use $1.7 million in Water Fund savings for West Maui water line repairs. Meters will be returned at no cost as damaged laterals are fixed, and single-family homes that had meters before will get free ones back. A council member said misinformation about water meters is causing a big problem in the community.",
+  "summary": "On October 25, the council voted 9 to 0 to use $1.7 million in Water Fund savings for fittings and valves to repair West Maui water lines damaged in the August 2023 wildfires. A council member said single-family homes that had water meters before will get them back free as damaged laterals are fixed, covering over 2,000 properties. The water director had said earlier that the repair contract was ready to sign once the Council acted.",
   "topics": [
     "water",
     "disaster-recovery"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-10-25",
+  "firstSeenISO": "2024-10-08",
   "lastSeenISO": "2024-10-25",
   "signals": {
     "meetingsLast30d": 0,
@@ -16,15 +16,24 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 137 (2024)"
+  ],
   "timeline": [
     {
       "dateISO": "2024-10-25",
@@ -90,6 +99,71 @@
         "endTs": "1:18:54"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-10-08",
+      "text": "A council member said the bill helps the department get the funding it needs to finish the infrastructure work.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V4apOPWenXk",
+        "ts": "0:27:43",
+        "retrievedISO": "2026-10-19T09:22:01.011Z",
+        "endTs": "0:28:13"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-10-08",
+      "text": "Members voted by voice to recommend the bill pass first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V4apOPWenXk",
+        "ts": "0:26:58",
+        "retrievedISO": "2026-10-19T09:22:01.011Z",
+        "endTs": "0:28:32"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-10-08",
+      "text": "The water director said material costs have gone up a lot since COVID.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V4apOPWenXk",
+        "ts": "0:24:05",
+        "retrievedISO": "2026-10-19T09:22:01.011Z",
+        "endTs": "0:24:35"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-10-08",
+      "text": "The water director said the repair contract is ready to sign as soon as the Council acts.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V4apOPWenXk",
+        "ts": "0:22:08",
+        "retrievedISO": "2026-10-19T09:22:01.011Z",
+        "endTs": "0:22:38"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-10-08",
+      "text": "Bill 137 would move $1.7 million in Water Fund savings to repair water lines damaged in the August 2023 wildfires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V4apOPWenXk",
+        "ts": "0:18:03",
+        "retrievedISO": "2026-10-19T09:22:01.011Z",
+        "endTs": "0:18:40"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

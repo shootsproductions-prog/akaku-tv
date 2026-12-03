@@ -25,7 +25,7 @@
       }
     }
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Maui County Council",
@@ -46,6 +46,7 @@
     }
   ],
   "bills": [
+    "Bill 76 (2024)",
     "Bill 103 (2026)",
     "Bill 115 (2024)",
     "Bill 144 (2026)",
@@ -508,6 +509,19 @@
         "endTs": "1:28:35"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-06-05",
+      "text": "Bill 76 relates to a long-term rental property tax exemption tied to the August 2023 Maui wildfires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "bqdXc5PgRZc",
+        "ts": "0:57:43",
+        "retrievedISO": "2026-10-19T06:47:03.484Z",
+        "endTs": "0:58:13"
+      },
+      "body": "County Council Special Meeting Meeting"
     },
     {
       "dateISO": "2023-10-31",

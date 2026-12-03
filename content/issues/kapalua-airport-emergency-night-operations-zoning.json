@@ -1,7 +1,7 @@
 {
   "slug": "kapalua-airport-emergency-night-operations-zoning",
   "title": "Kapalua Airport emergency night operations zoning",
-  "summary": "The committee deferred the Kapalua Airport zoning change for emergency airstrip operations on March 11. The chair said both sides will keep talking and hope to reach first reading again, and the item can move forward if the state signs the county's first unilateral agreement. The state says the county would pay for the lights and it will discuss amendments, while the county calls the state's changes beyond its scope.",
+  "summary": "On March 11, 2026, the committee deferred the Kapalua Airport emergency airstrip zoning item while the county and state keep talking, hoping to reach first reading again. Permanent runway lighting now costs over $8 million, up from earlier estimates of $165,000 to $220,000, so battery-powered lights were offered as a cheaper option. The chair said the item can move forward if the state signs the first unilateral agreement sent.",
   "topics": [
     "transportation",
     "public-safety",
@@ -9,7 +9,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2026-03-11",
+  "firstSeenISO": "2024-08-07",
   "lastSeenISO": "2026-03-11",
   "signals": {
     "meetingsLast30d": 0,
@@ -17,7 +17,7 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Disaster Recovery, International Affairs, and Planning Committee",
@@ -25,9 +25,16 @@
       "short": [
         "DRIP"
       ]
+    },
+    {
+      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
+      "group": "council",
+      "short": []
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 21 (2024)"
+  ],
   "timeline": [
     {
       "dateISO": "2026-03-11",
@@ -145,6 +152,123 @@
         "endTs": "0:06:33"
       },
       "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "The committee recommended passage of the amended bill, with six ayes and one member excused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "0:56:03",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "0:56:47"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "Members approved adding the state's funding wording, with six ayes and one member excused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "0:55:37",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "0:56:07"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "An airports official suggested a separate meeting to discuss funding for the lights.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "0:51:50",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "0:52:20"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "The chair said the bill cannot move forward unless the state signs the unilateral agreement (a signed zoning agreement).",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "0:44:37",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "0:45:08"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "A county attorney said a funding requirement is not a condition the county can impose in zoning.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "0:43:58",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "0:44:28"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "An airports official estimated solar runway lights at about $165,000.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "0:26:52",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "0:27:25"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "One testifier said the airport was the only way to bring goods in when roads were closed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "0:14:41",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "0:15:23"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "The chair said the change would allow lights for emergency night operations.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "0:09:24",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "0:09:54"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-08-07",
+      "text": "The committee took up Bill 21, on emergency airstrip operations at Kapalua Airport.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ovxj7WpsZ_4",
+        "ts": "0:07:06",
+        "retrievedISO": "2026-10-19T00:03:35.448Z",
+        "endTs": "0:07:36"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
     }
   ],
   "sourceTypes": [

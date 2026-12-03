@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2026-04-13",
+  "firstSeenISO": "2024-08-05",
   "lastSeenISO": "2026-04-13",
   "signals": {
     "meetingsLast30d": 0,
@@ -16,7 +16,7 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Budget, Finance, and Economic Development Committee",
@@ -24,6 +24,11 @@
       "short": [
         "BFED"
       ]
+    },
+    {
+      "name": "County Council Efficiency Solutions and Circular Systems Committee",
+      "group": "council",
+      "short": []
     }
   ],
   "bills": [
@@ -159,6 +164,45 @@
         "endTs": "0:14:23"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-08-05",
+      "text": "The vice chair said the fund has over a million dollars, limited to certain sites.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "fZFeOPtbAjY",
+        "ts": "0:51:58",
+        "retrievedISO": "2026-10-19T05:24:13.150Z",
+        "endTs": "0:52:28"
+      },
+      "body": "County Council Efficiency Solutions and Circular Systems Committee"
+    },
+    {
+      "dateISO": "2024-08-05",
+      "text": "The director said he will follow up on the vice chair's question about the cultural fund.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "fZFeOPtbAjY",
+        "ts": "0:51:46",
+        "retrievedISO": "2026-10-19T05:24:13.150Z",
+        "endTs": "0:52:16"
+      },
+      "body": "County Council Efficiency Solutions and Circular Systems Committee"
+    },
+    {
+      "dateISO": "2024-08-05",
+      "text": "The vice chair said a Hawaiian cultural fund was placed under the new department.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "fZFeOPtbAjY",
+        "ts": "0:47:39",
+        "retrievedISO": "2026-10-19T05:24:13.150Z",
+        "endTs": "0:48:09"
+      },
+      "body": "County Council Efficiency Solutions and Circular Systems Committee"
     }
   ],
   "sourceTypes": [

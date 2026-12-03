@@ -1,13 +1,13 @@
 {
   "slug": "christopher-salem-whistleblower-lawsuit-and-legal-fees",
   "title": "Christopher Salem whistleblower lawsuit and legal fees",
-  "summary": "On September 4, a testifier urged the Council not to approve another $75,000 for outside lawyers without first ordering an audit. On August 18, the committee voted 7 to 0 to recommend adopting Resolution 26-132, after a deputy corporation counsel said July billings exceeded available funds and that the court dismissed all of Mr. Salem's claims against the county. One testifier opposed more legal fees, blaming a developer.",
+  "summary": "On Sept. 4, 2026, a testifier urged the Council not to approve $75,000 more for outside lawyers in the Christopher Salem lawsuit without first ordering an audit. In August, a committee voted 7 to 0 to recommend Resolution 26-132 after counsel said July billings exceeded available funds and that the court had dismissed all of Mr. Salem's claims against the county. The cap on outside lawyer pay was raised to $450,000 in 2024.",
   "topics": [
     "government"
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-08-18",
+  "firstSeenISO": "2024-09-10",
   "lastSeenISO": "2026-09-04",
   "signals": {
     "meetingsLast30d": 0,
@@ -15,7 +15,7 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Maui County Council",
@@ -32,6 +32,8 @@
   ],
   "bills": [
     "Bill 98 (2026)",
+    "Resolution 24-71",
+    "Resolution 24-81",
     "Resolution 26-132"
   ],
   "timeline": [
@@ -110,6 +112,84 @@
         "ts": "1:03:26",
         "retrievedISO": "2026-10-16T06:45:12.146Z",
         "endTs": "1:03:56"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2024-09-10",
+      "text": "Resolution 24-81, settlement of the whistleblower lawsuit: The committee voted 5–0 to recommend adoption of Resolution 24-81.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "kzyw53-NxM8",
+        "ts": "1:53:11",
+        "retrievedISO": "2026-10-19T13:21:59.631Z",
+        "endTs": "1:53:49"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2024-09-10",
+      "text": "Members voted 5–0 to discuss it in executive session.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "kzyw53-NxM8",
+        "ts": "1:51:17",
+        "retrievedISO": "2026-10-19T13:21:59.631Z",
+        "endTs": "1:51:48"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2024-09-10",
+      "text": "Resolution 24-81 would approve a settlement of that same lawsuit.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "kzyw53-NxM8",
+        "ts": "1:46:48",
+        "retrievedISO": "2026-10-19T13:21:59.631Z",
+        "endTs": "1:47:40"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2024-09-10",
+      "text": "Resolution 24-71, additional pay for special counsel: The committee voted 5–0 to recommend adoption of Resolution 24-71.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "kzyw53-NxM8",
+        "ts": "1:46:19",
+        "retrievedISO": "2026-10-19T13:21:59.631Z",
+        "endTs": "1:46:57"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2024-09-10",
+      "text": "Resolution 24-71 would add pay for the special counsel (a private law firm) defending the County in the whistleblower's lawsuit.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "kzyw53-NxM8",
+        "ts": "1:36:00",
+        "retrievedISO": "2026-10-19T13:21:59.631Z",
+        "endTs": "1:36:44"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2024-09-10",
+      "text": "A testifier objected to the County paying a private law firm to fight a lawsuit brought by a whistleblower who worked for the County.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "kzyw53-NxM8",
+        "ts": "0:11:39",
+        "retrievedISO": "2026-10-19T13:21:59.631Z",
+        "endTs": "0:12:27"
       },
       "body": "County Council Government Relations, Ethics, and Transparency Committee"
     }

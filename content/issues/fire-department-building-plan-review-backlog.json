@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-08-20",
+  "firstSeenISO": "2024-07-25",
   "lastSeenISO": "2026-10-15",
   "signals": {
     "meetingsLast30d": 0,
@@ -16,7 +16,7 @@
     "mentionsLast30d": 0,
     "upcomingEvent": null
   },
-  "asOfISO": "2026-12-02",
+  "asOfISO": "2026-12-03",
   "boards": [
     {
       "name": "Fire Commission",
@@ -27,6 +27,13 @@
       "name": "Fire and Public Safety Commission",
       "group": "board",
       "short": []
+    },
+    {
+      "name": "Water and Infrastructure Committee",
+      "group": "council",
+      "short": [
+        "WAI"
+      ]
     }
   ],
   "bills": [],
@@ -108,6 +115,19 @@
         "endTs": "0:43:24"
       },
       "body": "Fire and Public Safety Commission"
+    },
+    {
+      "dateISO": "2024-07-25",
+      "text": "The Fire Department said it just hired two new plan reviewers.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zCMNCcRGh5M",
+        "ts": "0:08:24",
+        "retrievedISO": "2026-10-22T00:27:17.617Z",
+        "endTs": "0:09:05"
+      },
+      "body": "County Council Water and Infrastructure Committee"
     }
   ],
   "sourceTypes": [
