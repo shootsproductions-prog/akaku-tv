@@ -17,86 +17,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-02",
-  "timeline": [
-    {
-      "dateISO": "2026-10-15",
-      "text": "The chief described the need as maybe a three-year wave tied to the rebuild on Maui.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "6fIOWfH2zPA",
-        "ts": "1:47:28",
-        "endTs": "1:47:58",
-        "retrievedISO": "2026-11-04T07:35:07.900Z"
-      },
-      "body": "Fire Commission"
-    },
-    {
-      "dateISO": "2026-10-15",
-      "text": "The chief said other County departments already work with such consultants.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "6fIOWfH2zPA",
-        "ts": "1:47:18",
-        "endTs": "1:47:48",
-        "retrievedISO": "2026-11-04T07:35:07.900Z"
-      },
-      "body": "Fire Commission"
-    },
-    {
-      "dateISO": "2026-10-15",
-      "text": "The department is looking at onboarding a consultant to take on some plan reviews.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "6fIOWfH2zPA",
-        "ts": "1:47:13",
-        "endTs": "1:47:43",
-        "retrievedISO": "2026-11-04T07:35:07.900Z"
-      },
-      "body": "Fire Commission"
-    },
-    {
-      "dateISO": "2026-10-15",
-      "text": "The fire department is looking to bring on a consultant to handle some building plan reviews.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "6fIOWfH2zPA",
-        "ts": "1:47:02",
-        "endTs": "1:47:33",
-        "retrievedISO": "2026-11-04T07:35:07.900Z"
-      },
-      "body": "Fire Commission"
-    },
-    {
-      "dateISO": "2026-10-15",
-      "text": "The department put out a request for proposals (a call for bids) about a month and a half ago for a plan review vendor.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "6fIOWfH2zPA",
-        "ts": "1:46:53",
-        "endTs": "1:47:23",
-        "retrievedISO": "2026-11-04T07:35:07.900Z"
-      },
-      "body": "Fire Commission"
-    },
-    {
-      "dateISO": "2026-08-20",
-      "text": "Plan reviewers finished 67 reviews in July, below the expected 120, because staff were on leave or in training.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "XTkHNUi1mfA",
-        "ts": "0:42:34",
-        "endTs": "0:43:24",
-        "retrievedISO": "2026-10-09T06:35:14.511Z"
-      },
-      "body": "Fire and Public Safety Commission"
-    }
-  ],
   "boards": [
     {
       "name": "Fire Commission",
@@ -110,5 +30,88 @@
     }
   ],
   "bills": [],
+  "timeline": [
+    {
+      "dateISO": "2026-10-15",
+      "text": "The chief described the need as maybe a three-year wave tied to the rebuild on Maui.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6fIOWfH2zPA",
+        "ts": "1:47:28",
+        "retrievedISO": "2026-11-04T07:35:07.900Z",
+        "endTs": "1:47:58"
+      },
+      "body": "Fire Commission"
+    },
+    {
+      "dateISO": "2026-10-15",
+      "text": "The chief said other County departments already work with such consultants.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6fIOWfH2zPA",
+        "ts": "1:47:18",
+        "retrievedISO": "2026-11-04T07:35:07.900Z",
+        "endTs": "1:47:48"
+      },
+      "body": "Fire Commission"
+    },
+    {
+      "dateISO": "2026-10-15",
+      "text": "The department is looking at onboarding a consultant to take on some plan reviews.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6fIOWfH2zPA",
+        "ts": "1:47:13",
+        "retrievedISO": "2026-11-04T07:35:07.900Z",
+        "endTs": "1:47:43"
+      },
+      "body": "Fire Commission"
+    },
+    {
+      "dateISO": "2026-10-15",
+      "text": "The fire department is looking to bring on a consultant to handle some building plan reviews.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6fIOWfH2zPA",
+        "ts": "1:47:02",
+        "retrievedISO": "2026-11-04T07:35:07.900Z",
+        "endTs": "1:47:33"
+      },
+      "body": "Fire Commission"
+    },
+    {
+      "dateISO": "2026-10-15",
+      "text": "The department put out a request for proposals (a call for bids) about a month and a half ago for a plan review vendor.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6fIOWfH2zPA",
+        "ts": "1:46:53",
+        "retrievedISO": "2026-11-04T07:35:07.900Z",
+        "endTs": "1:47:23"
+      },
+      "body": "Fire Commission"
+    },
+    {
+      "dateISO": "2026-08-20",
+      "text": "Plan reviewers finished 67 reviews in July, below the expected 120, because staff were on leave or in training.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "XTkHNUi1mfA",
+        "ts": "0:42:34",
+        "retrievedISO": "2026-10-09T06:35:14.511Z",
+        "endTs": "0:43:24"
+      },
+      "body": "Fire and Public Safety Commission"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
+  ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

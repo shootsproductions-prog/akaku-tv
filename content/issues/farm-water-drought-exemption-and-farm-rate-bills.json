@@ -17,6 +17,16 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-02",
+  "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    }
+  ],
+  "bills": [
+    "Bill 20 (2023)"
+  ],
   "timeline": [
     {
       "dateISO": "2023-06-23",
@@ -26,8 +36,8 @@
         "type": "meeting",
         "videoId": "O9-k38Td5FE",
         "ts": "3:24:13",
-        "endTs": "3:24:59",
-        "retrievedISO": "2026-10-22T22:08:46.398Z"
+        "retrievedISO": "2026-10-22T22:08:46.398Z",
+        "endTs": "3:24:59"
       },
       "body": "County Council Meeting"
     },
@@ -39,8 +49,8 @@
         "type": "meeting",
         "videoId": "O9-k38Td5FE",
         "ts": "3:23:29",
-        "endTs": "3:23:59",
-        "retrievedISO": "2026-10-22T22:08:46.398Z"
+        "retrievedISO": "2026-10-22T22:08:46.398Z",
+        "endTs": "3:23:59"
       },
       "body": "County Council Meeting"
     },
@@ -52,8 +62,8 @@
         "type": "meeting",
         "videoId": "O9-k38Td5FE",
         "ts": "3:19:41",
-        "endTs": "3:20:11",
-        "retrievedISO": "2026-10-22T22:08:46.398Z"
+        "retrievedISO": "2026-10-22T22:08:46.398Z",
+        "endTs": "3:20:11"
       },
       "body": "County Council Meeting"
     },
@@ -65,8 +75,8 @@
         "type": "meeting",
         "videoId": "O9-k38Td5FE",
         "ts": "3:19:10",
-        "endTs": "3:19:40",
-        "retrievedISO": "2026-10-22T22:08:46.398Z"
+        "retrievedISO": "2026-10-22T22:08:46.398Z",
+        "endTs": "3:19:40"
       },
       "body": "County Council Meeting"
     },
@@ -78,8 +88,8 @@
         "type": "meeting",
         "videoId": "O9-k38Td5FE",
         "ts": "3:19:03",
-        "endTs": "3:19:33",
-        "retrievedISO": "2026-10-22T22:08:46.398Z"
+        "retrievedISO": "2026-10-22T22:08:46.398Z",
+        "endTs": "3:19:33"
       },
       "body": "County Council Meeting"
     },
@@ -91,8 +101,8 @@
         "type": "meeting",
         "videoId": "O9-k38Td5FE",
         "ts": "3:18:28",
-        "endTs": "3:19:51",
-        "retrievedISO": "2026-10-22T22:08:46.398Z"
+        "retrievedISO": "2026-10-22T22:08:46.398Z",
+        "endTs": "3:19:51"
       },
       "body": "County Council Meeting"
     },
@@ -104,21 +114,14 @@
         "type": "meeting",
         "videoId": "O9-k38Td5FE",
         "ts": "0:41:49",
-        "endTs": "0:42:19",
-        "retrievedISO": "2026-10-22T22:08:46.398Z"
+        "retrievedISO": "2026-10-22T22:08:46.398Z",
+        "endTs": "0:42:19"
       },
       "body": "County Council Meeting"
     }
   ],
-  "boards": [
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
-    }
-  ],
-  "bills": [
-    "Bill 20 (2023)"
+  "sourceTypes": [
+    "meeting"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }
