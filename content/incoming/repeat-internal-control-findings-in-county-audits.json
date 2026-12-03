@@ -1,0 +1,59 @@
+{
+  "slug": "repeat-internal-control-findings-in-county-audits",
+  "title": "Repeat internal control findings in county audits",
+  "summary": "The County's outside auditors reported three internal control findings, all of them repeat findings. The auditors also gave the County's financial statements an unmodified, or clean, opinion.",
+  "topics": [
+    "government",
+    "economy"
+  ],
+  "status": "quiet",
+  "pinned": false,
+  "firstSeenISO": "2026-04-01",
+  "lastSeenISO": "2026-04-01",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 0,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-02",
+  "timeline": [
+    {
+      "dateISO": "2026-04-01",
+      "text": "The auditors reported three internal control findings, all repeat findings.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PuHM6ovOOps",
+        "ts": "2:38:39",
+        "endTs": "2:39:09",
+        "retrievedISO": "2026-10-17T05:22:01.263Z"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-04-01",
+      "text": "The County's outside auditors gave the financial statements an unmodified, or clean, opinion.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PuHM6ovOOps",
+        "ts": "2:36:52",
+        "endTs": "2:37:22",
+        "retrievedISO": "2026-10-17T05:22:01.263Z"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
