@@ -17,21 +17,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-02",
-  "timeline": [
-    {
-      "dateISO": "2024-04-02",
-      "text": "The EPA completed a damage assessment of about 90,000 linear feet of sewer.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "pyczKj1CNFA",
-        "ts": "0:13:03",
-        "endTs": "0:13:33",
-        "retrievedISO": "2026-10-22T04:26:08.219Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    }
-  ],
   "boards": [
     {
       "name": "Budget, Finance, and Economic Development Committee",
@@ -42,5 +27,23 @@
     }
   ],
   "bills": [],
+  "timeline": [
+    {
+      "dateISO": "2024-04-02",
+      "text": "The EPA completed a damage assessment of about 90,000 linear feet of sewer.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "pyczKj1CNFA",
+        "ts": "0:13:03",
+        "retrievedISO": "2026-10-22T04:26:08.219Z",
+        "endTs": "0:13:33"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
+  ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

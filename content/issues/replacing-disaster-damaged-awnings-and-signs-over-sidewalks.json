@@ -17,21 +17,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-02",
-  "timeline": [
-    {
-      "dateISO": "2025-11-07",
-      "text": "Bill 156 lets owners replace awnings, canopies and signs over the public right of way that a declared disaster damaged.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "MJiHCk91Gwo",
-        "ts": "1:52:03",
-        "endTs": "1:52:43",
-        "retrievedISO": "2026-10-21T18:26:44.447Z"
-      },
-      "body": "County Council Meeting"
-    }
-  ],
   "boards": [
     {
       "name": "Maui County Council",
@@ -41,6 +26,24 @@
   ],
   "bills": [
     "Bill 156 (2025)"
+  ],
+  "timeline": [
+    {
+      "dateISO": "2025-11-07",
+      "text": "Bill 156 lets owners replace awnings, canopies and signs over the public right of way that a declared disaster damaged.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MJiHCk91Gwo",
+        "ts": "1:52:03",
+        "retrievedISO": "2026-10-21T18:26:44.447Z",
+        "endTs": "1:52:43"
+      },
+      "body": "County Council Meeting"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

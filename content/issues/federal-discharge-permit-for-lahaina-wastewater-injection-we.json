@@ -17,21 +17,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-02",
-  "timeline": [
-    {
-      "dateISO": "2024-04-02",
-      "text": "A wastewater official called $2.6 million a rough estimate for testing that a draft permit for the plant requires.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "pyczKj1CNFA",
-        "ts": "0:31:39",
-        "endTs": "0:32:25",
-        "retrievedISO": "2026-10-22T04:26:08.219Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    }
-  ],
   "boards": [
     {
       "name": "Budget, Finance, and Economic Development Committee",
@@ -42,5 +27,23 @@
     }
   ],
   "bills": [],
+  "timeline": [
+    {
+      "dateISO": "2024-04-02",
+      "text": "A wastewater official called $2.6 million a rough estimate for testing that a draft permit for the plant requires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "pyczKj1CNFA",
+        "ts": "0:31:39",
+        "retrievedISO": "2026-10-22T04:26:08.219Z",
+        "endTs": "0:32:25"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
+  ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

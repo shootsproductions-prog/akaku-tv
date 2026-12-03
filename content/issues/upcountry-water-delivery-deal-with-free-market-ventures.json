@@ -16,6 +16,16 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-02",
+  "boards": [
+    {
+      "name": "Water and Infrastructure Committee",
+      "group": "council",
+      "short": [
+        "WAI"
+      ]
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2024-03-15",
@@ -25,8 +35,8 @@
         "type": "meeting",
         "videoId": "LpaRoRJ1gec",
         "ts": "1:56:59",
-        "endTs": "1:57:36",
-        "retrievedISO": "2026-10-22T08:52:20.924Z"
+        "retrievedISO": "2026-10-22T08:52:20.924Z",
+        "endTs": "1:57:36"
       },
       "body": "County Council Water and Infrastructure Committee"
     },
@@ -38,8 +48,8 @@
         "type": "meeting",
         "videoId": "LpaRoRJ1gec",
         "ts": "1:54:35",
-        "endTs": "1:55:33",
-        "retrievedISO": "2026-10-22T08:52:20.924Z"
+        "retrievedISO": "2026-10-22T08:52:20.924Z",
+        "endTs": "1:55:33"
       },
       "body": "County Council Water and Infrastructure Committee"
     },
@@ -51,8 +61,8 @@
         "type": "meeting",
         "videoId": "LpaRoRJ1gec",
         "ts": "1:48:55",
-        "endTs": "1:49:25",
-        "retrievedISO": "2026-10-22T08:52:20.924Z"
+        "retrievedISO": "2026-10-22T08:52:20.924Z",
+        "endTs": "1:49:25"
       },
       "body": "County Council Water and Infrastructure Committee"
     },
@@ -64,8 +74,8 @@
         "type": "meeting",
         "videoId": "LpaRoRJ1gec",
         "ts": "1:03:31",
-        "endTs": "1:04:01",
-        "retrievedISO": "2026-10-22T08:52:20.924Z"
+        "retrievedISO": "2026-10-22T08:52:20.924Z",
+        "endTs": "1:04:01"
       },
       "body": "County Council Water and Infrastructure Committee"
     },
@@ -77,8 +87,8 @@
         "type": "meeting",
         "videoId": "LpaRoRJ1gec",
         "ts": "1:02:16",
-        "endTs": "1:02:47",
-        "retrievedISO": "2026-10-22T08:52:20.924Z"
+        "retrievedISO": "2026-10-22T08:52:20.924Z",
+        "endTs": "1:02:47"
       },
       "body": "County Council Water and Infrastructure Committee"
     },
@@ -90,8 +100,8 @@
         "type": "meeting",
         "videoId": "LpaRoRJ1gec",
         "ts": "0:52:30",
-        "endTs": "0:53:00",
-        "retrievedISO": "2026-10-22T08:52:20.924Z"
+        "retrievedISO": "2026-10-22T08:52:20.924Z",
+        "endTs": "0:53:00"
       },
       "body": "County Council Water and Infrastructure Committee"
     },
@@ -103,8 +113,8 @@
         "type": "meeting",
         "videoId": "LpaRoRJ1gec",
         "ts": "0:34:51",
-        "endTs": "0:35:26",
-        "retrievedISO": "2026-10-22T08:52:20.924Z"
+        "retrievedISO": "2026-10-22T08:52:20.924Z",
+        "endTs": "0:35:26"
       },
       "body": "County Council Water and Infrastructure Committee"
     },
@@ -116,8 +126,8 @@
         "type": "meeting",
         "videoId": "LpaRoRJ1gec",
         "ts": "0:31:09",
-        "endTs": "0:31:40",
-        "retrievedISO": "2026-10-22T08:52:20.924Z"
+        "retrievedISO": "2026-10-22T08:52:20.924Z",
+        "endTs": "0:31:40"
       },
       "body": "County Council Water and Infrastructure Committee"
     },
@@ -129,8 +139,8 @@
         "type": "meeting",
         "videoId": "LpaRoRJ1gec",
         "ts": "0:30:21",
-        "endTs": "0:31:13",
-        "retrievedISO": "2026-10-22T08:52:20.924Z"
+        "retrievedISO": "2026-10-22T08:52:20.924Z",
+        "endTs": "0:31:13"
       },
       "body": "County Council Water and Infrastructure Committee"
     },
@@ -142,8 +152,8 @@
         "type": "meeting",
         "videoId": "LpaRoRJ1gec",
         "ts": "0:21:54",
-        "endTs": "0:22:24",
-        "retrievedISO": "2026-10-22T08:52:20.924Z"
+        "retrievedISO": "2026-10-22T08:52:20.924Z",
+        "endTs": "0:22:24"
       },
       "body": "County Council Water and Infrastructure Committee"
     },
@@ -155,8 +165,8 @@
         "type": "meeting",
         "videoId": "LpaRoRJ1gec",
         "ts": "0:20:00",
-        "endTs": "0:20:30",
-        "retrievedISO": "2026-10-22T08:52:20.924Z"
+        "retrievedISO": "2026-10-22T08:52:20.924Z",
+        "endTs": "0:20:30"
       },
       "body": "County Council Water and Infrastructure Committee"
     },
@@ -168,21 +178,14 @@
         "type": "meeting",
         "videoId": "LpaRoRJ1gec",
         "ts": "0:16:19",
-        "endTs": "0:16:57",
-        "retrievedISO": "2026-10-22T08:52:20.924Z"
+        "retrievedISO": "2026-10-22T08:52:20.924Z",
+        "endTs": "0:16:57"
       },
       "body": "County Council Water and Infrastructure Committee"
     }
   ],
-  "boards": [
-    {
-      "name": "Water and Infrastructure Committee",
-      "group": "council",
-      "short": [
-        "WAI"
-      ]
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

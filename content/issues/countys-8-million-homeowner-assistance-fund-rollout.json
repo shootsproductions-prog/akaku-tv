@@ -17,6 +17,14 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-02",
+  "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2023-11-20",
@@ -26,8 +34,8 @@
         "type": "meeting",
         "videoId": "qRi2-KGVsYs",
         "ts": "0:35:11",
-        "endTs": "0:35:41",
-        "retrievedISO": "2026-10-22T18:06:41.701Z"
+        "retrievedISO": "2026-10-22T18:06:41.701Z",
+        "endTs": "0:35:41"
       },
       "body": "County Council Meeting"
     },
@@ -39,8 +47,8 @@
         "type": "meeting",
         "videoId": "qRi2-KGVsYs",
         "ts": "0:34:50",
-        "endTs": "0:35:26",
-        "retrievedISO": "2026-10-22T18:06:41.701Z"
+        "retrievedISO": "2026-10-22T18:06:41.701Z",
+        "endTs": "0:35:26"
       },
       "body": "County Council Meeting"
     },
@@ -52,8 +60,8 @@
         "type": "meeting",
         "videoId": "qRi2-KGVsYs",
         "ts": "0:34:43",
-        "endTs": "0:35:13",
-        "retrievedISO": "2026-10-22T18:06:41.701Z"
+        "retrievedISO": "2026-10-22T18:06:41.701Z",
+        "endTs": "0:35:13"
       },
       "body": "County Council Meeting"
     },
@@ -65,19 +73,14 @@
         "type": "meeting",
         "videoId": "qRi2-KGVsYs",
         "ts": "0:23:56",
-        "endTs": "0:24:26",
-        "retrievedISO": "2026-10-22T18:06:41.701Z"
+        "retrievedISO": "2026-10-22T18:06:41.701Z",
+        "endTs": "0:24:26"
       },
       "body": "County Council Meeting"
     }
   ],
-  "boards": [
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

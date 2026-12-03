@@ -18,21 +18,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-02",
-  "timeline": [
-    {
-      "dateISO": "2023-11-20",
-      "text": "Committee Report 23-100 (Resolution 23-195): The Council adopted Resolution 23-195, sending a bill on composting in the agricultural district to the Planning Commission, 9–0.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "qRi2-KGVsYs",
-        "ts": "0:39:28",
-        "endTs": "0:41:11",
-        "retrievedISO": "2026-10-22T18:06:41.701Z"
-      },
-      "body": "County Council Meeting"
-    }
-  ],
   "boards": [
     {
       "name": "Maui County Council",
@@ -42,6 +27,24 @@
   ],
   "bills": [
     "Resolution 23-195"
+  ],
+  "timeline": [
+    {
+      "dateISO": "2023-11-20",
+      "text": "Committee Report 23-100 (Resolution 23-195): The Council adopted Resolution 23-195, sending a bill on composting in the agricultural district to the Planning Commission, 9–0.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "qRi2-KGVsYs",
+        "ts": "0:39:28",
+        "retrievedISO": "2026-10-22T18:06:41.701Z",
+        "endTs": "0:41:11"
+      },
+      "body": "County Council Meeting"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

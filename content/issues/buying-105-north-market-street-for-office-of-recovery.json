@@ -17,21 +17,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-02",
-  "timeline": [
-    {
-      "dateISO": "2026-04-08",
-      "text": "The recovery grant program has filled 27 of its 56 positions.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "4QEyWDNRkiY",
-        "ts": "2:19:01",
-        "endTs": "2:20:07",
-        "retrievedISO": "2026-10-17T04:27:03.392Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    }
-  ],
   "boards": [
     {
       "name": "Budget, Finance, and Economic Development Committee",
@@ -42,5 +27,23 @@
     }
   ],
   "bills": [],
+  "timeline": [
+    {
+      "dateISO": "2026-04-08",
+      "text": "The recovery grant program has filled 27 of its 56 positions.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4QEyWDNRkiY",
+        "ts": "2:19:01",
+        "retrievedISO": "2026-10-17T04:27:03.392Z",
+        "endTs": "2:20:07"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
+  ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

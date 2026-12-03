@@ -16,21 +16,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-02",
-  "timeline": [
-    {
-      "dateISO": "2026-02-11",
-      "text": "Asked about developers who cannot find a buyer in time, the director said staff and developers talk back and forth a lot during the sales period.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "g4e6yt03J_U",
-        "ts": "0:09:26",
-        "endTs": "0:10:00",
-        "retrievedISO": "2026-10-17T08:47:57.486Z"
-      },
-      "body": "County Council Housing and Land Use Committee"
-    }
-  ],
   "boards": [
     {
       "name": "Housing and Land Use Committee",
@@ -41,5 +26,23 @@
     }
   ],
   "bills": [],
+  "timeline": [
+    {
+      "dateISO": "2026-02-11",
+      "text": "Asked about developers who cannot find a buyer in time, the director said staff and developers talk back and forth a lot during the sales period.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "g4e6yt03J_U",
+        "ts": "0:09:26",
+        "retrievedISO": "2026-10-17T08:47:57.486Z",
+        "endTs": "0:10:00"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
+  ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

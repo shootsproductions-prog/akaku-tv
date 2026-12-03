@@ -17,21 +17,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-02",
-  "timeline": [
-    {
-      "dateISO": "2024-11-15",
-      "text": "A council member said Bill 154 would make a temporary permit waiver permanent.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "ACnQDfYVKGM",
-        "ts": "3:40:39",
-        "endTs": "3:41:22",
-        "retrievedISO": "2026-11-10T18:46:15.458Z"
-      },
-      "body": "County Council Meeting"
-    }
-  ],
   "boards": [
     {
       "name": "Maui County Council",
@@ -41,6 +26,24 @@
   ],
   "bills": [
     "Bill 154 (2024)"
+  ],
+  "timeline": [
+    {
+      "dateISO": "2024-11-15",
+      "text": "A council member said Bill 154 would make a temporary permit waiver permanent.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ACnQDfYVKGM",
+        "ts": "3:40:39",
+        "retrievedISO": "2026-11-10T18:46:15.458Z",
+        "endTs": "3:41:22"
+      },
+      "body": "County Council Meeting"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

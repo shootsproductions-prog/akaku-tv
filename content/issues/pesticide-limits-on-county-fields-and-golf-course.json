@@ -17,21 +17,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-02",
-  "timeline": [
-    {
-      "dateISO": "2026-10-20",
-      "text": "A new draft of Bill 131 makes a quarterly reporting requirement mandatory and fixes a code reference.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "HbaR9Nl6ScI",
-        "ts": "0:18:42",
-        "endTs": "0:19:18",
-        "retrievedISO": "2026-10-20T23:08:41.878Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    }
-  ],
   "boards": [
     {
       "name": "Budget, Finance, and Economic Development Committee",
@@ -43,6 +28,24 @@
   ],
   "bills": [
     "Bill 131 (2026)"
+  ],
+  "timeline": [
+    {
+      "dateISO": "2026-10-20",
+      "text": "A new draft of Bill 131 makes a quarterly reporting requirement mandatory and fixes a code reference.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HbaR9Nl6ScI",
+        "ts": "0:18:42",
+        "retrievedISO": "2026-10-20T23:08:41.878Z",
+        "endTs": "0:19:18"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

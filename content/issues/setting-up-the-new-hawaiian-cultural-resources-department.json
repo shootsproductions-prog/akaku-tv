@@ -17,6 +17,14 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-02",
+  "boards": [
+    {
+      "name": "Maui Planning Commission",
+      "group": "board",
+      "short": []
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2024-12-10",
@@ -26,19 +34,14 @@
         "type": "meeting",
         "videoId": "usMfKSJ6LlI",
         "ts": "4:29:00",
-        "endTs": "4:29:43",
-        "retrievedISO": "2026-10-15T06:35:12.934Z"
+        "retrievedISO": "2026-10-15T06:35:12.934Z",
+        "endTs": "4:29:43"
       },
       "body": "Maui Planning Commission"
     }
   ],
-  "boards": [
-    {
-      "name": "Maui Planning Commission",
-      "group": "board",
-      "short": []
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

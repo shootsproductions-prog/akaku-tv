@@ -17,21 +17,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-02",
-  "timeline": [
-    {
-      "dateISO": "2024-03-21",
-      "text": "The director said high water charges for homes in the burn zone are handled case by case.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "izHo1EuUXeQ",
-        "ts": "0:30:27",
-        "endTs": "0:30:59",
-        "retrievedISO": "2026-10-19T14:03:54.399Z"
-      },
-      "body": "County Council Water and Infrastructure Committee"
-    }
-  ],
   "boards": [
     {
       "name": "Water and Infrastructure Committee",
@@ -42,5 +27,23 @@
     }
   ],
   "bills": [],
+  "timeline": [
+    {
+      "dateISO": "2024-03-21",
+      "text": "The director said high water charges for homes in the burn zone are handled case by case.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "izHo1EuUXeQ",
+        "ts": "0:30:27",
+        "retrievedISO": "2026-10-19T14:03:54.399Z",
+        "endTs": "0:30:59"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
+  ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

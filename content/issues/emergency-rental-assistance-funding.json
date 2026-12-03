@@ -16,6 +16,14 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-02",
+  "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2023-11-20",
@@ -25,8 +33,8 @@
         "type": "meeting",
         "videoId": "qRi2-KGVsYs",
         "ts": "0:36:27",
-        "endTs": "0:37:11",
-        "retrievedISO": "2026-10-22T18:06:41.701Z"
+        "retrievedISO": "2026-10-22T18:06:41.701Z",
+        "endTs": "0:37:11"
       },
       "body": "County Council Meeting"
     },
@@ -38,19 +46,14 @@
         "type": "meeting",
         "videoId": "qRi2-KGVsYs",
         "ts": "0:21:00",
-        "endTs": "0:21:43",
-        "retrievedISO": "2026-10-22T18:06:41.701Z"
+        "retrievedISO": "2026-10-22T18:06:41.701Z",
+        "endTs": "0:21:43"
       },
       "body": "County Council Meeting"
     }
   ],
-  "boards": [
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }
