@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:38:15.193Z",
+  "updatedAt": "2026-12-03T23:26:13.163Z",
   "count": 336,
   "issues": [
     {
@@ -1096,20 +1096,15 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2024-08-22",
-      "lastSeenISO": "2026-11-25",
+      "lastSeenISO": "2026-10-09",
       "signals": {
-        "meetingsLast30d": 1,
-        "meetingsLast90d": 2,
-        "mentionsLast30d": 1,
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-03",
       "boards": [
-        {
-          "name": "Maui County Council",
-          "group": "council",
-          "short": []
-        },
         {
           "name": "Department of Transportation",
           "group": "county",
@@ -1139,19 +1134,6 @@
         "Bill 152 (2026)"
       ],
       "timeline": [
-        {
-          "dateISO": "2026-11-25",
-          "text": "Bill 152 would create a county ferry system.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "xltpleEW67I",
-            "ts": "0:49:08",
-            "retrievedISO": "2026-11-26T20:29:09.881Z",
-            "endTs": "0:49:38"
-          },
-          "body": "County Council Meeting"
-        },
         {
           "dateISO": "2026-10-09",
           "text": "The Maui County Council's ADEPT Committee listed the Maui County Ferry Feasibility Study on its master agenda.",
@@ -1709,10 +1691,10 @@
         }
       ],
       "sourceTypes": [
-        "meeting",
         "county-page",
         "county-release",
-        "other"
+        "other",
+        "meeting"
       ],
       "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
     },
@@ -25594,7 +25576,7 @@
     {
       "slug": "paia-sugar-mill-light-industrial-rezoning",
       "title": "Pāʻia Sugar Mill light industrial rezoning",
-      "summary": "On November 25, the council passed Bills 109 and 115 for the Pāʻia Sugar Mill redevelopment project, 9-0. Bill 109 changes the community plan use for a 2.5-acre parcel from Heavy Industrial to Light Industrial, and Bill 115 rezones the land from Urban Reserve to M1 Light Industrial. On September 2, the committee added conditions on water-saving practices, an evacuation route and chain businesses, and a 20% open space requirement, and it removed uses such as bed-and-breakfasts.",
+      "summary": "Bills 109 and 115 for the Pāʻia Sugar Mill redevelopment passed 9-0 on November 25, after passing first reading 9-0 on November 13. Bill 115 would rezone the land from Urban Reserve to M1 Light Industrial, and Bill 109 would change one 2.5-acre parcel's community plan use from Heavy Industrial to Light Industrial. In September, the committee added conditions on water-saving practices, an evacuation route and chain businesses, and barred bed-and-breakfasts except for disaster housing.",
       "topics": [
         "land-use",
         "economy"
@@ -25602,26 +25584,26 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-08-25",
-      "lastSeenISO": "2026-11-25",
+      "lastSeenISO": "2026-09-02",
       "signals": {
-        "meetingsLast30d": 1,
-        "meetingsLast90d": 1,
-        "mentionsLast30d": 1,
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-03",
       "boards": [
-        {
-          "name": "Maui County Council",
-          "group": "council",
-          "short": []
-        },
         {
           "name": "Housing and Land Use Committee",
           "group": "council",
           "short": [
             "HLU"
           ]
+        },
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
         }
       ],
       "bills": [
@@ -25629,19 +25611,6 @@
         "Bill 115 (2026)"
       ],
       "timeline": [
-        {
-          "dateISO": "2026-11-25",
-          "text": "Bills 109 and 115 for the Pāʻia Sugar Mill redevelopment project passed 9-0.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "xltpleEW67I",
-            "ts": "0:27:44",
-            "retrievedISO": "2026-11-26T20:29:09.881Z",
-            "endTs": "0:28:46"
-          },
-          "body": "County Council Meeting"
-        },
         {
           "dateISO": "2026-09-02",
           "text": "Members took a roll call vote on counting the evacuation route as open space.",
@@ -30598,7 +30567,7 @@
     {
       "slug": "central-maui-wastewater-reclamation-facility-funding",
       "title": "Central Maui wastewater reclamation facility funding",
-      "summary": "Bill 180 would add a $10.5 million state grant for the Central Maui Regional Wastewater Reclamation Facility in Waikapū. On November 10 a commission voted six to support land use changes for the 14.9-acre site, and its recommendation and comments go to the Maui County Council, then construction permits. The plant would treat up to 4 million gallons a day and is projected to start in late 2029 or later.",
+      "summary": "On Dec. 2, a Council committee took up Bill 180, which would add a $10.5 million state grant for the Central Maui wastewater plant in Waikapū, paying for construction management and engineering. The environmental management director said costs have risen and a gap remains, with the plant now estimated at roughly $400 million. The Planning Commission backed the 14.9-acre site in November, and the plant is projected to start in late 2029 or later.",
       "topics": [
         "land-use",
         "housing"
@@ -30606,20 +30575,15 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2025-03-21",
-      "lastSeenISO": "2026-11-25",
+      "lastSeenISO": "2026-11-10",
       "signals": {
-        "meetingsLast30d": 2,
-        "meetingsLast90d": 3,
-        "mentionsLast30d": 4,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 3,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-03",
       "boards": [
-        {
-          "name": "Maui County Council",
-          "group": "council",
-          "short": []
-        },
         {
           "name": "Maui Planning Commission",
           "group": "board",
@@ -30638,6 +30602,11 @@
           "short": [
             "BFED"
           ]
+        },
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
         }
       ],
       "bills": [
@@ -30646,19 +30615,6 @@
         "Bill 180 (2026)"
       ],
       "timeline": [
-        {
-          "dateISO": "2026-11-25",
-          "text": "Bill 180 would add a $10.5 million state grant for the Central Maui Regional Wastewater Reclamation Facility in Waikapū.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "xltpleEW67I",
-            "ts": "0:14:14",
-            "retrievedISO": "2026-11-26T20:29:09.881Z",
-            "endTs": "0:14:46"
-          },
-          "body": "County Council Meeting"
-        },
         {
           "dateISO": "2026-11-10",
           "text": "The motion passed with six yes votes.",
@@ -80499,7 +80455,7 @@
     {
       "slug": "fire-station-bills-tied-to-methodist-church-rezoning",
       "title": "Fire station bills tied to Methodist church rezoning",
-      "summary": "The Council passed Bill 94 on November 25, rezoning about 3.26 acres in Lahaina for Lahaina United Methodist Church. The church, its school and other buildings burned in the August 2023 wildfires, and the change from R2 Residential to P1 Public/Quasi-Public will help it rebuild. A committee earlier voted nine to zero to recommend the bill, with the acreage corrected to match the deed and the zoning conditions removed.",
+      "summary": "A committee voted nine to zero to recommend Bill 94-2026 as amended, which would rezone Lahaina United Methodist Church land from residential to public/quasi-public use. A land use zoning map and a committee report are still needed before first reading. The church burned down in August 2023 and wants to rebuild.",
       "topics": [
         "disaster-recovery",
         "land-use"
@@ -80507,20 +80463,15 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-07-01",
-      "lastSeenISO": "2026-11-25",
+      "lastSeenISO": "2026-07-01",
       "signals": {
-        "meetingsLast30d": 1,
-        "meetingsLast90d": 1,
-        "mentionsLast30d": 1,
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-03",
       "boards": [
-        {
-          "name": "Maui County Council",
-          "group": "council",
-          "short": []
-        },
         {
           "name": "Disaster Recovery, International Affairs, and Planning Committee",
           "group": "council",
@@ -80533,19 +80484,6 @@
         "Bill 94 (2026)"
       ],
       "timeline": [
-        {
-          "dateISO": "2026-11-25",
-          "text": "The Council passed Bill 94, rezoning land in Lahaina for Lahaina United Methodist Church.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "xltpleEW67I",
-            "ts": "0:20:14",
-            "retrievedISO": "2026-11-26T20:29:09.881Z",
-            "endTs": "0:21:46"
-          },
-          "body": "County Council Meeting"
-        },
         {
           "dateISO": "2026-07-01",
           "text": "A land use zoning map and a committee report are needed before the bill moves to first reading.",
@@ -82111,7 +82049,7 @@
     {
       "slug": "temporary-wastewater-service-for-new-waikapu-school",
       "title": "Temporary wastewater service for new Waikapū school",
-      "summary": "Bill 116 passed 9-0 on November 25. It sets up temporary wastewater service for a new Central Maui school, expected to open in 2031. If the county's new wastewater plant, projected for late 2029 or later, is not running, the existing Wailuku-Kahului plant would take up to 14,500 gallons a day.",
+      "summary": "Bill 116 passed 9-0 on November 25, 2026, approving an agreement with the State School Facilities Authority for temporary wastewater service to a new Central Maui school in Waikapū. If the county's new wastewater plant isn't running when the school opens in 2031, the Wailuku-Kahului plant would take up to 14,500 gallons a day. The director called it a Plan B; a testifier urged against adding flow until the existing plant has effective disinfection.",
       "topics": [
         "education",
         "environment"
@@ -82119,20 +82057,15 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-10-19",
-      "lastSeenISO": "2026-11-25",
+      "lastSeenISO": "2026-10-19",
       "signals": {
-        "meetingsLast30d": 1,
-        "meetingsLast90d": 2,
-        "mentionsLast30d": 1,
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-03",
       "boards": [
-        {
-          "name": "Maui County Council",
-          "group": "council",
-          "short": []
-        },
         {
           "name": "Water and Infrastructure Committee",
           "group": "council",
@@ -82145,19 +82078,6 @@
         "Bill 116 (2026)"
       ],
       "timeline": [
-        {
-          "dateISO": "2026-11-25",
-          "text": "Bill 116, for temporary wastewater service to a new Central Maui school, passed 9-0.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "xltpleEW67I",
-            "ts": "0:29:23",
-            "retrievedISO": "2026-11-26T20:29:09.881Z",
-            "endTs": "0:30:25"
-          },
-          "body": "County Council Meeting"
-        },
         {
           "dateISO": "2026-10-19",
           "text": "The bill moves to the full Council.",

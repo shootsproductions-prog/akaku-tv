@@ -1,7 +1,7 @@
 {
   "slug": "paia-sugar-mill-light-industrial-rezoning",
   "title": "Pāʻia Sugar Mill light industrial rezoning",
-  "summary": "On November 25, the council passed Bills 109 and 115 for the Pāʻia Sugar Mill redevelopment project, 9-0. Bill 109 changes the community plan use for a 2.5-acre parcel from Heavy Industrial to Light Industrial, and Bill 115 rezones the land from Urban Reserve to M1 Light Industrial. On September 2, the committee added conditions on water-saving practices, an evacuation route and chain businesses, and a 20% open space requirement, and it removed uses such as bed-and-breakfasts.",
+  "summary": "Bills 109 and 115 for the Pāʻia Sugar Mill redevelopment passed 9-0 on November 25, after passing first reading 9-0 on November 13. Bill 115 would rezone the land from Urban Reserve to M1 Light Industrial, and Bill 109 would change one 2.5-acre parcel's community plan use from Heavy Industrial to Light Industrial. In September, the committee added conditions on water-saving practices, an evacuation route and chain businesses, and barred bed-and-breakfasts except for disaster housing.",
   "topics": [
     "land-use",
     "economy"
@@ -9,26 +9,26 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-08-25",
-  "lastSeenISO": "2026-11-25",
+  "lastSeenISO": "2026-09-02",
   "signals": {
-    "meetingsLast30d": 1,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 1,
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 0,
+    "mentionsLast30d": 0,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-03",
   "boards": [
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
-    },
     {
       "name": "Housing and Land Use Committee",
       "group": "council",
       "short": [
         "HLU"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
   "bills": [
@@ -36,19 +36,6 @@
     "Bill 115 (2026)"
   ],
   "timeline": [
-    {
-      "dateISO": "2026-11-25",
-      "text": "Bills 109 and 115 for the Pāʻia Sugar Mill redevelopment project passed 9-0.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "xltpleEW67I",
-        "ts": "0:27:44",
-        "retrievedISO": "2026-11-26T20:29:09.881Z",
-        "endTs": "0:28:46"
-      },
-      "body": "County Council Meeting"
-    },
     {
       "dateISO": "2026-09-02",
       "text": "Members took a roll call vote on counting the evacuation route as open space.",
