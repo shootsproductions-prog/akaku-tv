@@ -1,0 +1,56 @@
+{
+  "slug": "emergency-rental-assistance-funding",
+  "title": "Emergency rental assistance funding",
+  "summary": "The rental assistance bill passed first reading 9–0 on November 20, 2023. Members also took up $322,248 in federal emergency rental assistance at that meeting.",
+  "topics": [
+    "housing"
+  ],
+  "status": "quiet",
+  "pinned": false,
+  "firstSeenISO": "2023-11-20",
+  "lastSeenISO": "2023-11-20",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 0,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-03",
+  "timeline": [
+    {
+      "dateISO": "2023-11-20",
+      "text": "The rental assistance bill passed first reading 9–0.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "qRi2-KGVsYs",
+        "ts": "0:36:27",
+        "endTs": "0:37:11",
+        "retrievedISO": "2026-10-22T18:06:41.701Z"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-11-20",
+      "text": "Members took up $322,248 in federal emergency rental assistance.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "qRi2-KGVsYs",
+        "ts": "0:21:00",
+        "endTs": "0:21:43",
+        "retrievedISO": "2026-10-22T18:06:41.701Z"
+      },
+      "body": "County Council Meeting"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
