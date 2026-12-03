@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T00:29:17.454Z",
-  "count": 333,
+  "updatedAt": "2026-12-03T00:29:52.935Z",
+  "count": 334,
   "issues": [
     {
       "slug": "2027-mass-nominations-for-county-boards",
@@ -87194,6 +87194,56 @@
             "endTs": "1:58:16"
           },
           "body": "County Council Water and Infrastructure Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "state-housing-emergency-proclamation-after-the-fires",
+      "title": "State housing emergency proclamation after the fires",
+      "summary": "As of October 22, 2024, the planning director said a change to the governor's emergency proclamation lets some affordable housing projects move more quickly.",
+      "topics": [
+        "housing",
+        "land-use",
+        "government"
+      ],
+      "status": "quiet",
+      "pinned": false,
+      "firstSeenISO": "2024-10-22",
+      "lastSeenISO": "2024-10-22",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-02",
+      "boards": [
+        {
+          "name": "Government Relations, Ethics, and Transparency Committee",
+          "group": "council",
+          "short": [
+            "GREAT"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2024-10-22",
+          "text": "The planning director said a change to the governor's emergency proclamation lets some affordable housing projects move more quickly.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "e01YjpROuNQ",
+            "ts": "2:38:31",
+            "retrievedISO": "2026-10-21T13:07:41.856Z",
+            "endTs": "2:39:01"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
         }
       ],
       "sourceTypes": [

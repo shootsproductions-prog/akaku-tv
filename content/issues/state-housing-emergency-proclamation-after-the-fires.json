@@ -18,21 +18,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-02",
-  "timeline": [
-    {
-      "dateISO": "2024-10-22",
-      "text": "The planning director said a change to the governor's emergency proclamation lets some affordable housing projects move more quickly.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "e01YjpROuNQ",
-        "ts": "2:38:31",
-        "endTs": "2:39:01",
-        "retrievedISO": "2026-10-21T13:07:41.856Z"
-      },
-      "body": "County Council Government Relations, Ethics, and Transparency Committee"
-    }
-  ],
   "boards": [
     {
       "name": "Government Relations, Ethics, and Transparency Committee",
@@ -43,5 +28,23 @@
     }
   ],
   "bills": [],
+  "timeline": [
+    {
+      "dateISO": "2024-10-22",
+      "text": "The planning director said a change to the governor's emergency proclamation lets some affordable housing projects move more quickly.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "e01YjpROuNQ",
+        "ts": "2:38:31",
+        "retrievedISO": "2026-10-21T13:07:41.856Z",
+        "endTs": "2:39:01"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
+  ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }
