@@ -9,15 +9,20 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-03-09",
-  "lastSeenISO": "2026-10-15",
+  "lastSeenISO": "2026-11-06",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-03",
   "boards": [
+    {
+      "name": "East Maui Water Authority",
+      "group": "board",
+      "short": []
+    },
     {
       "name": "ʻAha Moku o Maui Hikina",
       "group": "board",
@@ -43,6 +48,32 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-11-06",
+      "text": "About $150,000 in grant money is available to award.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ddYnwU1uHAk",
+        "ts": "0:42:18",
+        "retrievedISO": "2026-12-04T07:30:06.708Z",
+        "endTs": "0:42:48"
+      },
+      "body": "East Maui Water Authority"
+    },
+    {
+      "dateISO": "2026-11-06",
+      "text": "The grant program received 15 complete applications, 13 of them new.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ddYnwU1uHAk",
+        "ts": "0:42:03",
+        "retrievedISO": "2026-12-04T07:30:06.708Z",
+        "endTs": "0:42:33"
+      },
+      "body": "East Maui Water Authority"
+    },
     {
       "dateISO": "2026-10-15",
       "text": "Extended FY27 EMWA grant application deadline closed at 5 p.m.",
@@ -171,10 +202,10 @@
     }
   ],
   "sourceTypes": [
+    "meeting",
     "county-page",
     "other",
-    "county-release",
-    "meeting"
+    "county-release"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

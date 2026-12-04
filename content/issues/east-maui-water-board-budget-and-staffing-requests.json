@@ -9,15 +9,20 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2023-04-25",
-  "lastSeenISO": "2026-09-18",
+  "lastSeenISO": "2026-11-06",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-03",
   "boards": [
+    {
+      "name": "East Maui Water Authority",
+      "group": "board",
+      "short": []
+    },
     {
       "name": "ʻAha Moku o Maui Hikina",
       "group": "board",
@@ -45,6 +50,84 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-11-06",
+      "text": "The board took a roll-call vote on a motion to approve the budget.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ddYnwU1uHAk",
+        "ts": "0:35:23",
+        "retrievedISO": "2026-12-04T07:30:06.708Z",
+        "endTs": "0:35:53"
+      },
+      "body": "East Maui Water Authority"
+    },
+    {
+      "dateISO": "2026-11-06",
+      "text": "The director said the plan comes with no money, so its costs come out of the department's budget.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ddYnwU1uHAk",
+        "ts": "0:24:18",
+        "retrievedISO": "2026-12-04T07:30:06.708Z",
+        "endTs": "0:24:48"
+      },
+      "body": "East Maui Water Authority"
+    },
+    {
+      "dateISO": "2026-11-06",
+      "text": "The director added money to help carry out a food security and nutrition plan.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ddYnwU1uHAk",
+        "ts": "0:23:40",
+        "retrievedISO": "2026-12-04T07:30:06.708Z",
+        "endTs": "0:24:10"
+      },
+      "body": "East Maui Water Authority"
+    },
+    {
+      "dateISO": "2026-11-06",
+      "text": "It also adds a new GIS planner position for mapping work.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ddYnwU1uHAk",
+        "ts": "0:16:07",
+        "retrievedISO": "2026-12-04T07:30:06.708Z",
+        "endTs": "0:16:37"
+      },
+      "body": "East Maui Water Authority"
+    },
+    {
+      "dateISO": "2026-11-06",
+      "text": "The budget requests a new deputy director position.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ddYnwU1uHAk",
+        "ts": "0:15:43",
+        "retrievedISO": "2026-12-04T07:30:06.708Z",
+        "endTs": "0:16:13"
+      },
+      "body": "East Maui Water Authority"
+    },
+    {
+      "dateISO": "2026-11-06",
+      "text": "The director presented the fiscal year 2028 budget, which has three accounts.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ddYnwU1uHAk",
+        "ts": "0:15:13",
+        "retrievedISO": "2026-12-04T07:30:06.708Z",
+        "endTs": "0:15:43"
+      },
+      "body": "East Maui Water Authority"
+    },
     {
       "dateISO": "2026-09-18",
       "text": "The director will bring the next year's budget to the board at its October meeting.",

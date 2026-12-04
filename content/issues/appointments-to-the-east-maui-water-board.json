@@ -1,19 +1,19 @@
 {
   "slug": "appointments-to-the-east-maui-water-board",
   "title": "Appointments to the East Maui water board",
-  "summary": "On August 4, 2025, the committee heard from a farmer applying for the council-appointed East Maui board seat. A resolution approving him is to be posted on the August 12 council agenda. In February 2025 the committee voted six to two to recommend the Hawaiian Homes Commission's representative on the East Maui Regional Community Board.",
+  "summary": "On November 6, 2026, staff said several East Maui Regional Community Board members' terms are ending, two applications are in so far, and members will get a link to the online application. In August 2025 the council approved a nominee to a seat with a term expiring March 31, 2028, who meets the charter's water resource management requirement. The board was created by voters in November 2022 and first filled in June 2023.",
   "topics": [
     "water",
     "government"
   ],
-  "status": "quiet",
+  "status": "active",
   "pinned": false,
   "firstSeenISO": "2023-03-06",
-  "lastSeenISO": "2025-08-04",
+  "lastSeenISO": "2026-11-06",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 3,
     "upcomingEvent": {
       "dateISO": "2028-03-31",
       "what": "Board seat's term expires",
@@ -27,6 +27,11 @@
   },
   "asOfISO": "2026-12-03",
   "boards": [
+    {
+      "name": "East Maui Water Authority",
+      "group": "board",
+      "short": []
+    },
     {
       "name": "Water Authority, Social Services, and Parks Committee",
       "group": "council",
@@ -52,6 +57,45 @@
     "Resolution 25-50"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-11-06",
+      "text": "Staff will send members a link to the online application for board seats.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ddYnwU1uHAk",
+        "ts": "1:26:24",
+        "retrievedISO": "2026-12-04T07:30:06.708Z",
+        "endTs": "1:26:58"
+      },
+      "body": "East Maui Water Authority"
+    },
+    {
+      "dateISO": "2026-11-06",
+      "text": "Staff said there are two applicants so far.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ddYnwU1uHAk",
+        "ts": "1:25:39",
+        "retrievedISO": "2026-12-04T07:30:06.708Z",
+        "endTs": "1:26:09"
+      },
+      "body": "East Maui Water Authority"
+    },
+    {
+      "dateISO": "2026-11-06",
+      "text": "Staff said several board members' terms are ending.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ddYnwU1uHAk",
+        "ts": "1:24:38",
+        "retrievedISO": "2026-12-04T07:30:06.708Z",
+        "endTs": "1:25:08"
+      },
+      "body": "East Maui Water Authority"
+    },
     {
       "dateISO": "2025-08-04",
       "text": "He said he sees no conflicts of interest.",

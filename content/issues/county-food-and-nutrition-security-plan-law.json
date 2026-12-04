@@ -8,15 +8,20 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2025-02-20",
-  "lastSeenISO": "2026-09-04",
+  "lastSeenISO": "2026-11-06",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-03",
   "boards": [
+    {
+      "name": "East Maui Water Authority",
+      "group": "board",
+      "short": []
+    },
     {
       "name": "Maui County Council",
       "group": "council",
@@ -48,6 +53,32 @@
     "Bill 98 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-11-06",
+      "text": "One plan goal is better water infrastructure and management to support food production.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ddYnwU1uHAk",
+        "ts": "0:24:56",
+        "retrievedISO": "2026-12-04T07:30:06.708Z",
+        "endTs": "0:25:26"
+      },
+      "body": "East Maui Water Authority"
+    },
+    {
+      "dateISO": "2026-11-06",
+      "text": "The director said the plan has been adopted by the County Council.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ddYnwU1uHAk",
+        "ts": "0:23:51",
+        "retrievedISO": "2026-12-04T07:30:06.708Z",
+        "endTs": "0:24:21"
+      },
+      "body": "East Maui Water Authority"
+    },
     {
       "dateISO": "2026-09-04",
       "text": "The sponsor said the bill is timely because September is Hunger Action Month and storms may keep some barges from arriving.",

@@ -9,11 +9,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-07-17",
-  "lastSeenISO": "2026-10-16",
+  "lastSeenISO": "2026-11-06",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 2,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 3,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-03",
@@ -41,6 +41,32 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-11-06",
+      "text": "Staff said a set of hearings was pushed back to January.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ddYnwU1uHAk",
+        "ts": "0:39:25",
+        "retrievedISO": "2026-12-04T07:30:06.708Z",
+        "endTs": "0:39:55"
+      },
+      "body": "East Maui Water Authority"
+    },
+    {
+      "dateISO": "2026-11-06",
+      "text": "Staff said the person handling the hearings can give a more detailed update at the board's December meeting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ddYnwU1uHAk",
+        "ts": "0:39:12",
+        "retrievedISO": "2026-12-04T07:30:06.708Z",
+        "endTs": "0:39:42"
+      },
+      "body": "East Maui Water Authority"
+    },
     {
       "dateISO": "2026-10-16",
       "text": "The water department is seeking a Maui room, such as the planning conference room, for some hearings.",
