@@ -14,7 +14,16 @@
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
     "mentionsLast30d": 0,
-    "upcomingEvent": null
+    "upcomingEvent": {
+      "dateISO": "2027-01-02",
+      "what": "Council Chair term starting January 2, 2027",
+      "source": {
+        "type": "meeting",
+        "videoId": "Xzp0QHwQgug",
+        "ts": "0:24:54",
+        "retrievedISO": "2026-12-03T00:42:06.212Z"
+      }
+    }
   },
   "asOfISO": "2026-12-03",
   "boards": [
