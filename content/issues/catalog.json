@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T12:36:12.798Z",
+  "updatedAt": "2026-12-04T16:27:21.191Z",
   "count": 336,
   "issues": [
     {
@@ -1089,22 +1089,29 @@
     {
       "slug": "proposed-maui-county-passenger-ferry-to-molokai-and-lanai",
       "title": "Proposed Maui County passenger ferry to Molokaʻi and Lānaʻi",
-      "summary": "On November 13, the council tabled Bill 152, which would create a county ferry system, with no objections; the chair said whoever handles it will take it up in a 7B discussion. The ferry would carry passengers only, run by a private operator under county contract, with Molokaʻi service hoped for by early 2029.",
+      "summary": "Bill 152 (2026), which would create a county ferry system, was discussed on December 3 with no vote, and the full council will take it up December 9. The County aims to seek bids to run the ferry in early January, starting with a Maui–Lānaʻi route only. Running and maintaining it would cost about $5 million a year, with fares meant to cover about 60 percent, or $3 million, and fares would be set in the annual budget.",
       "topics": [
         "transportation"
       ],
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2024-08-22",
-      "lastSeenISO": "2026-10-09",
+      "lastSeenISO": "2026-12-03",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 1,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 3,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-04",
       "boards": [
+        {
+          "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
+          "group": "council",
+          "short": [
+            "ADEPT"
+          ]
+        },
         {
           "name": "Department of Transportation",
           "group": "county",
@@ -1121,19 +1128,168 @@
           "short": [
             "BFED"
           ]
-        },
-        {
-          "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
-          "group": "council",
-          "short": [
-            "ADEPT"
-          ]
         }
       ],
       "bills": [
         "Bill 152 (2026)"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-03",
+          "text": "A council member said no existing operator came forward to serve a Molokaʻi route when the County asked.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "98f4owTRc5k",
+            "ts": "1:12:43",
+            "retrievedISO": "2026-12-04T16:26:49.504Z",
+            "endTs": "1:13:13"
+          },
+          "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+        },
+        {
+          "dateISO": "2026-12-03",
+          "text": "The director said the plan for now is a Maui–Lānaʻi route only.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "98f4owTRc5k",
+            "ts": "0:58:05",
+            "retrievedISO": "2026-12-04T16:26:49.504Z",
+            "endTs": "0:58:35"
+          },
+          "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+        },
+        {
+          "dateISO": "2026-12-03",
+          "text": "Staff said fares would aim to cover about 60 percent of costs, or about $3 million.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "98f4owTRc5k",
+            "ts": "0:37:53",
+            "retrievedISO": "2026-12-04T16:26:49.504Z",
+            "endTs": "0:38:23"
+          },
+          "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+        },
+        {
+          "dateISO": "2026-12-03",
+          "text": "Staff said ferry fares will be set in the annual budget process.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "98f4owTRc5k",
+            "ts": "0:37:51",
+            "retrievedISO": "2026-12-04T16:26:49.504Z",
+            "endTs": "0:38:21"
+          },
+          "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+        },
+        {
+          "dateISO": "2026-12-03",
+          "text": "The transportation director estimated running and maintaining the ferry would cost around $5 million.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "98f4owTRc5k",
+            "ts": "0:37:02",
+            "retrievedISO": "2026-12-04T16:26:49.504Z",
+            "endTs": "0:37:32"
+          },
+          "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+        },
+        {
+          "dateISO": "2026-12-03",
+          "text": "The director said the existing Lānaʻi ferry is welcome to answer the County's request for proposals.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "98f4owTRc5k",
+            "ts": "0:35:34",
+            "retrievedISO": "2026-12-04T16:26:49.504Z",
+            "endTs": "0:36:04"
+          },
+          "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+        },
+        {
+          "dateISO": "2026-12-03",
+          "text": "A council member said a new venture should have reliable, recurring income.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "98f4owTRc5k",
+            "ts": "0:29:40",
+            "retrievedISO": "2026-12-04T16:26:49.504Z",
+            "endTs": "0:30:19"
+          },
+          "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+        },
+        {
+          "dateISO": "2026-12-03",
+          "text": "Transportation staff said the County aims to seek bids (a request for proposals) to run the ferry in early January.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "98f4owTRc5k",
+            "ts": "0:22:58",
+            "retrievedISO": "2026-12-04T16:26:49.504Z",
+            "endTs": "0:23:28"
+          },
+          "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+        },
+        {
+          "dateISO": "2026-12-03",
+          "text": "Household pets would be allowed on board, but not livestock or poultry.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "98f4owTRc5k",
+            "ts": "0:20:29",
+            "retrievedISO": "2026-12-04T16:26:49.504Z",
+            "endTs": "0:20:59"
+          },
+          "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+        },
+        {
+          "dateISO": "2026-12-03",
+          "text": "Proposed changes would let county employees and uniformed first responders handling an emergency ride free.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "98f4owTRc5k",
+            "ts": "0:20:24",
+            "retrievedISO": "2026-12-04T16:26:49.504Z",
+            "endTs": "0:20:54"
+          },
+          "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+        },
+        {
+          "dateISO": "2026-12-03",
+          "text": "The full council will consider Bill 152 (2026) at its December 9th meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "98f4owTRc5k",
+            "ts": "0:18:57",
+            "retrievedISO": "2026-12-04T16:26:49.504Z",
+            "endTs": "0:19:27"
+          },
+          "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+        },
+        {
+          "dateISO": "2026-12-03",
+          "text": "Bill 152 (2026), which would set up a county ferry system, was taken up for discussion only, with no vote.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "98f4owTRc5k",
+            "ts": "0:18:39",
+            "retrievedISO": "2026-12-04T16:26:49.504Z",
+            "endTs": "0:19:12"
+          },
+          "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+        },
         {
           "dateISO": "2026-10-09",
           "text": "The Maui County Council's ADEPT Committee listed the Maui County Ferry Feasibility Study on its master agenda.",
@@ -1691,10 +1847,10 @@
         }
       ],
       "sourceTypes": [
+        "meeting",
         "county-page",
         "county-release",
-        "other",
-        "meeting"
+        "other"
       ],
       "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
     },
