@@ -46,6 +46,7 @@
     }
   ],
   "bills": [
+    "Bill 9 (2026)",
     "Bill 106 (2024)"
   ],
   "timeline": [
@@ -1257,6 +1258,32 @@
         "endTs": "0:13:02"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-03-06",
+      "text": "The water department will bring a resolution to the council when it is ready to make an acquisition.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tqRzzgjsxMs",
+        "ts": "5:24:41",
+        "retrievedISO": "2026-10-17T08:03:58.888Z",
+        "endTs": "5:25:11"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-03-06",
+      "text": "Bill 9 puts $10 million toward acquiring private water systems and wells.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tqRzzgjsxMs",
+        "ts": "5:21:34",
+        "retrievedISO": "2026-10-17T08:03:58.888Z",
+        "endTs": "5:22:29"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2025-04-23",

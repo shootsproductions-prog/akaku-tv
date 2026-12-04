@@ -8,15 +8,22 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-07-13",
-  "lastSeenISO": "2026-07-13",
+  "lastSeenISO": "2026-11-12",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 1,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-03",
   "boards": [
+    {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
+      ]
+    },
     {
       "name": "Independent Nomination Board",
       "group": "board",
@@ -25,6 +32,19 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-11-12",
+      "text": "He said the nomination board did not send its recommendation to the mayor before its deadline.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "x-e-aUWvOUo",
+        "ts": "0:22:15",
+        "retrievedISO": "2026-11-13T02:42:34.635Z",
+        "endTs": "0:22:57"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
     {
       "dateISO": "2026-07-13",
       "text": "The corporation counsel group is ready; the prosecuting attorney group is not.",

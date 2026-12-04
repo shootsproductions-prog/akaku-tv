@@ -8,7 +8,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2024-03-21",
-  "lastSeenISO": "2024-11-26",
+  "lastSeenISO": "2025-10-24",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -30,8 +30,24 @@
       ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 149 (2025)",
+    "Bill 153 (2025)"
+  ],
   "timeline": [
+    {
+      "dateISO": "2025-10-24",
+      "text": "Bills 149 and 153 (2025): Two budget amendment bills passed second and final reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "S5hSs9jB2uk",
+        "ts": "1:31:30",
+        "retrievedISO": "2026-10-19T17:04:28.486Z",
+        "endTs": "1:32:15"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2024-11-26",
       "text": "One grant would replace a deteriorated 250,000-gallon water tank in Haʻikū.",

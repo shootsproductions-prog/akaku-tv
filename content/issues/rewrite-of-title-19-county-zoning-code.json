@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-06-17",
+  "firstSeenISO": "2026-03-10",
   "lastSeenISO": "2026-07-15",
   "signals": {
     "meetingsLast30d": 0,
@@ -38,6 +38,13 @@
       "group": "council",
       "short": [
         "HLU"
+      ]
+    },
+    {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
       ]
     }
   ],
@@ -419,6 +426,32 @@
         "endTs": "0:03:00"
       },
       "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-03-18",
+      "text": "The director said staff plan to meet with the council this summer on the Title 19 zoning code rewrite.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3-OUq9K0NvQ",
+        "ts": "0:51:30",
+        "retrievedISO": "2026-10-17T06:04:33.946Z",
+        "endTs": "0:52:01"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-03-10",
+      "text": "The nominee said the department plans to present a general overview of the Title 19 update to the HLU in the summer.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-U1uwoXqvcU",
+        "ts": "0:35:36",
+        "retrievedISO": "2026-10-17T07:21:33.347Z",
+        "endTs": "0:36:06"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
     }
   ],
   "sourceTypes": [

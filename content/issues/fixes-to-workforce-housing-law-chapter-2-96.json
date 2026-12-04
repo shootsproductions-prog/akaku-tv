@@ -29,6 +29,11 @@
       "short": [
         "HLU"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
   "bills": [
@@ -258,6 +263,19 @@
         "endTs": "0:03:24"
       },
       "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2025-10-24",
+      "text": "Bill 40, on residential workforce housing units, passed final reading with six ayes and two noes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "S5hSs9jB2uk",
+        "ts": "1:23:15",
+        "retrievedISO": "2026-10-19T17:04:28.486Z",
+        "endTs": "1:24:59"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2025-09-24",

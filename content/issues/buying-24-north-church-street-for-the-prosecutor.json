@@ -24,6 +24,11 @@
       "short": [
         "BFED"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
   "bills": [],
@@ -40,6 +45,19 @@
         "endTs": "0:58:36"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-10-24",
+      "text": "A $10 million plan funds buying 24 North Church Street, where the administration plans to move the prosecutor's office.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "S5hSs9jB2uk",
+        "ts": "0:47:25",
+        "retrievedISO": "2026-10-19T17:04:28.486Z",
+        "endTs": "0:48:11"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2025-09-30",

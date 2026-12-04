@@ -1,14 +1,14 @@
 {
   "slug": "release-of-an-updated-west-maui-water-plan",
   "title": "Release of an updated West Maui water plan",
-  "summary": "The director said a releasable West Maui water plan should be out by the end of the year.",
+  "summary": "The director said on October 15, 2026 that a releasable West Maui water plan should be out by the end of the year. A member said in October 2025 that the water management plan covering Lahaina is not working. Another member had asked in November 2023 for an update to the West Maui Water Use Development Plan.",
   "topics": [
     "water",
     "disaster-recovery"
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-10-15",
+  "firstSeenISO": "2025-10-20",
   "lastSeenISO": "2026-10-15",
   "signals": {
     "meetingsLast30d": 0,
@@ -24,6 +24,11 @@
       "short": [
         "BWS"
       ]
+    },
+    {
+      "name": "Kōmike Aloha ʻĀina",
+      "group": "council",
+      "short": []
     }
   ],
   "bills": [],
@@ -40,6 +45,19 @@
         "endTs": "0:41:03"
       },
       "body": "Board of Water Supply"
+    },
+    {
+      "dateISO": "2025-10-20",
+      "text": "The member said the water management plan covering Lahaina is not working, in that member's view.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tU523NCN2rk",
+        "ts": "1:15:26",
+        "retrievedISO": "2026-10-19T04:22:32.626Z",
+        "endTs": "1:15:56"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
     }
   ],
   "sourceTypes": [

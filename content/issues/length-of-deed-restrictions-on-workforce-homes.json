@@ -1,14 +1,14 @@
 {
   "slug": "length-of-deed-restrictions-on-workforce-homes",
   "title": "Length of deed restrictions on workforce homes",
-  "summary": "On September 24, 2025, a council committee voted to recommend that Bill 40 CD1 (2025), on residential workforce housing units, pass first reading as amended, sending it to the full Council. An amendment to restart deed restrictions each time a home is resold failed four to five. In March the committee set single-family deed restrictions at 15, 12 and 10 years by income group, up from the current 10, 8 and 5.",
+  "summary": "Bill 40, on residential workforce housing units, passed final reading on October 24 by six ayes to two noes. It lengthens deed restrictions on ownership units so they keep their benefit to the community. The committee backed it 8-0 on first reading after rejecting a motion to restart restrictions on each resale, four to five.",
   "topics": [
     "housing"
   ],
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2025-02-05",
-  "lastSeenISO": "2025-09-24",
+  "lastSeenISO": "2025-10-24",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -17,6 +17,11 @@
   },
   "asOfISO": "2026-12-03",
   "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Housing and Land Use Committee",
       "group": "council",
@@ -32,6 +37,19 @@
     "Bill 74 (2025)"
   ],
   "timeline": [
+    {
+      "dateISO": "2025-10-24",
+      "text": "Bill 40, on residential workforce housing units, passed final reading with six ayes and two noes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "S5hSs9jB2uk",
+        "ts": "1:23:15",
+        "retrievedISO": "2026-10-19T17:04:28.486Z",
+        "endTs": "1:24:59"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2025-09-24",
       "text": "The bill goes to the full Council for first reading.",

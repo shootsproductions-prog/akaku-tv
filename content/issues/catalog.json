@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T00:26:45.587Z",
+  "updatedAt": "2026-12-04T01:26:13.777Z",
   "count": 336,
   "issues": [
     {
@@ -2531,6 +2531,13 @@
           "name": "Maui County Council",
           "group": "council",
           "short": []
+        },
+        {
+          "name": "Government Relations, Ethics, and Transparency Committee",
+          "group": "council",
+          "short": [
+            "GREAT"
+          ]
         },
         {
           "name": "Maui Planning Commission",
@@ -6094,6 +6101,19 @@
           "body": "County Council Meeting"
         },
         {
+          "dateISO": "2026-03-10",
+          "text": "The mayor said the South Maui Community Plan is expected to be sent to the Council within the next three months.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "-U1uwoXqvcU",
+            "ts": "0:07:42",
+            "retrievedISO": "2026-10-17T07:21:33.347Z",
+            "endTs": "0:08:12"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
           "dateISO": "2025-12-17",
           "text": "The council chair said staff will notify the Planning Department and return the plan submittals.",
           "basis": "said-at-meeting",
@@ -7442,6 +7462,19 @@
             "ts": "0:41:24",
             "retrievedISO": "2026-10-17T04:05:55.810Z",
             "endTs": "0:41:54"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-10-08",
+          "text": "The director said planned fire recovery uses include relocating the Salvation Army and expanding parks.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "1yn6Z7o52NM",
+            "ts": "0:16:28",
+            "retrievedISO": "2026-10-19T04:41:39.561Z",
+            "endTs": "0:17:03"
           },
           "body": "County Council Budget, Finance, and Economic Development Committee"
         },
@@ -16590,15 +16623,22 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-07-13",
-      "lastSeenISO": "2026-07-13",
+      "lastSeenISO": "2026-11-12",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 0,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 1,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-03",
       "boards": [
+        {
+          "name": "Government Relations, Ethics, and Transparency Committee",
+          "group": "council",
+          "short": [
+            "GREAT"
+          ]
+        },
         {
           "name": "Independent Nomination Board",
           "group": "board",
@@ -16607,6 +16647,19 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-11-12",
+          "text": "He said the nomination board did not send its recommendation to the mayor before its deadline.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "x-e-aUWvOUo",
+            "ts": "0:22:15",
+            "retrievedISO": "2026-11-13T02:42:34.635Z",
+            "endTs": "0:22:57"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
         {
           "dateISO": "2026-07-13",
           "text": "The corporation counsel group is ready; the prosecuting attorney group is not.",
@@ -18945,6 +18998,13 @@
           "short": []
         },
         {
+          "name": "Housing and Land Use Committee",
+          "group": "council",
+          "short": [
+            "HLU"
+          ]
+        },
+        {
           "name": "Government Relations, Ethics, and Transparency Committee",
           "group": "council",
           "short": [
@@ -19081,6 +19141,32 @@
             "endTs": "2:54:32"
           },
           "body": "Cultural Resources Commission"
+        },
+        {
+          "dateISO": "2026-03-18",
+          "text": "The acting director said sending historic district rebuilds to SHPD is an important way culture is being protected.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "3-OUq9K0NvQ",
+            "ts": "1:20:28",
+            "retrievedISO": "2026-10-17T06:04:33.946Z",
+            "endTs": "1:20:58"
+          },
+          "body": "County Council Housing and Land Use Committee"
+        },
+        {
+          "dateISO": "2026-03-18",
+          "text": "A council member said there is concern from the CRC about not following Recovery Coordination Directive number six.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "3-OUq9K0NvQ",
+            "ts": "1:17:15",
+            "retrievedISO": "2026-10-17T06:04:33.946Z",
+            "endTs": "1:17:45"
+          },
+          "body": "County Council Housing and Land Use Committee"
         },
         {
           "dateISO": "2026-03-10",
@@ -22662,6 +22748,13 @@
           ]
         },
         {
+          "name": "Government Relations, Ethics, and Transparency Committee",
+          "group": "council",
+          "short": [
+            "GREAT"
+          ]
+        },
+        {
           "name": "Disaster Recovery, International Affairs, and Planning Committee",
           "group": "council",
           "short": [
@@ -22842,6 +22935,19 @@
             "endTs": "2:43:30"
           },
           "body": "County Council Housing and Land Use Committee"
+        },
+        {
+          "dateISO": "2026-03-10",
+          "text": "The mayor said proposals to allow two accessory dwelling units in residential and rural districts are moving forward.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "-U1uwoXqvcU",
+            "ts": "0:07:17",
+            "retrievedISO": "2026-10-17T07:21:33.347Z",
+            "endTs": "0:07:47"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
         },
         {
           "dateISO": "2026-02-11",
@@ -23362,6 +23468,19 @@
             "ts": "2:09:20",
             "retrievedISO": "2026-10-17T05:24:43.732Z",
             "endTs": "2:09:50"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-03-10",
+          "text": "Administration and management of grants: Public testimony on the grants item was closed and the item was held for the next meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "noywd-EKqXc",
+            "ts": "2:32:45",
+            "retrievedISO": "2026-10-17T06:46:11.551Z",
+            "endTs": "2:33:24"
           },
           "body": "County Council Budget, Finance, and Economic Development Committee"
         },
@@ -30533,14 +30652,14 @@
     {
       "slug": "cap-on-bed-and-breakfast-homes-on-molokai",
       "title": "Cap on bed and breakfast homes on Molokaʻi",
-      "summary": "Bill 84, which caps bed and breakfast homes on Molokaʻi at five, passed 9–0 on July 7. The bill was first described in early June as also keeping such homes 1,000 feet apart.",
+      "summary": "Bill 84, which caps bed and breakfast homes on Molokaʻi at five, passed 9–0 on July 7, 2026. An earlier version of the proposal would also have kept such homes 1,000 feet apart. The limit was first sent to the Molokaʻi Planning Commission for review in October 2025.",
       "topics": [
         "land-use",
         "housing"
       ],
       "status": "active",
       "pinned": false,
-      "firstSeenISO": "2026-06-03",
+      "firstSeenISO": "2025-10-24",
       "lastSeenISO": "2026-07-07",
       "signals": {
         "meetingsLast30d": 0,
@@ -30605,6 +30724,32 @@
             "endTs": "1:12:00"
           },
           "body": "County Council Housing and Land Use Committee"
+        },
+        {
+          "dateISO": "2025-10-24",
+          "text": "The Molokaʻi Planning Commission will review the bed and breakfast bill.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "S5hSs9jB2uk",
+            "ts": "1:05:24",
+            "retrievedISO": "2026-10-19T17:04:28.486Z",
+            "endTs": "1:05:54"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-10-24",
+          "text": "A proposed limit of five bed and breakfast homes on Molokaʻi was sent to the Molokaʻi Planning Commission.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "S5hSs9jB2uk",
+            "ts": "1:04:46",
+            "retrievedISO": "2026-10-19T17:04:28.486Z",
+            "endTs": "1:06:15"
+          },
+          "body": "County Council Meeting"
         }
       ],
       "sourceTypes": [
@@ -31171,6 +31316,45 @@
           "body": "County Council Water and Infrastructure Committee"
         },
         {
+          "dateISO": "2026-03-03",
+          "text": "The budget amendment before the committee is meant to fill that gap.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "bB4m5GuJi9E",
+            "ts": "0:36:04",
+            "retrievedISO": "2026-10-17T08:08:41.637Z",
+            "endTs": "0:36:34"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-03-03",
+          "text": "The state told the County the lapsed money is not available to be reappropriated (given again).",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "bB4m5GuJi9E",
+            "ts": "0:35:48",
+            "retrievedISO": "2026-10-17T08:08:41.637Z",
+            "endTs": "0:36:18"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-03-03",
+          "text": "The budget director said the money lapsed because of miscommunication and staff turnover.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "bB4m5GuJi9E",
+            "ts": "0:25:26",
+            "retrievedISO": "2026-10-17T08:08:41.637Z",
+            "endTs": "0:25:56"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
           "dateISO": "2025-03-21",
           "text": "Bill 30 passed seven to two on a separate roll call vote.",
           "basis": "said-at-meeting",
@@ -31667,6 +31851,7 @@
         }
       ],
       "bills": [
+        "Bill 9 (2026)",
         "Bill 106 (2024)"
       ],
       "timeline": [
@@ -32878,6 +33063,32 @@
             "endTs": "0:13:02"
           },
           "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-03-06",
+          "text": "The water department will bring a resolution to the council when it is ready to make an acquisition.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tqRzzgjsxMs",
+            "ts": "5:24:41",
+            "retrievedISO": "2026-10-17T08:03:58.888Z",
+            "endTs": "5:25:11"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-03-06",
+          "text": "Bill 9 puts $10 million toward acquiring private water systems and wells.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tqRzzgjsxMs",
+            "ts": "5:21:34",
+            "retrievedISO": "2026-10-17T08:03:58.888Z",
+            "endTs": "5:22:29"
+          },
+          "body": "County Council Meeting"
         },
         {
           "dateISO": "2025-04-23",
@@ -46172,7 +46383,7 @@
       "status": "quiet",
       "pinned": false,
       "firstSeenISO": "2024-03-21",
-      "lastSeenISO": "2024-11-26",
+      "lastSeenISO": "2025-10-24",
       "signals": {
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
@@ -46194,8 +46405,24 @@
           ]
         }
       ],
-      "bills": [],
+      "bills": [
+        "Bill 149 (2025)",
+        "Bill 153 (2025)"
+      ],
       "timeline": [
+        {
+          "dateISO": "2025-10-24",
+          "text": "Bills 149 and 153 (2025): Two budget amendment bills passed second and final reading.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "S5hSs9jB2uk",
+            "ts": "1:31:30",
+            "retrievedISO": "2026-10-19T17:04:28.486Z",
+            "endTs": "1:32:15"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2024-11-26",
           "text": "One grant would replace a deteriorated 250,000-gallon water tank in Haʻikū.",
@@ -46251,7 +46478,7 @@
       ],
       "status": "active",
       "pinned": false,
-      "firstSeenISO": "2026-06-17",
+      "firstSeenISO": "2026-03-10",
       "lastSeenISO": "2026-07-15",
       "signals": {
         "meetingsLast30d": 0,
@@ -46281,6 +46508,13 @@
           "group": "council",
           "short": [
             "HLU"
+          ]
+        },
+        {
+          "name": "Government Relations, Ethics, and Transparency Committee",
+          "group": "council",
+          "short": [
+            "GREAT"
           ]
         }
       ],
@@ -46662,6 +46896,32 @@
             "endTs": "0:03:00"
           },
           "body": "County Council Housing and Land Use Committee"
+        },
+        {
+          "dateISO": "2026-03-18",
+          "text": "The director said staff plan to meet with the council this summer on the Title 19 zoning code rewrite.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "3-OUq9K0NvQ",
+            "ts": "0:51:30",
+            "retrievedISO": "2026-10-17T06:04:33.946Z",
+            "endTs": "0:52:01"
+          },
+          "body": "County Council Housing and Land Use Committee"
+        },
+        {
+          "dateISO": "2026-03-10",
+          "text": "The nominee said the department plans to present a general overview of the Title 19 update to the HLU in the summer.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "-U1uwoXqvcU",
+            "ts": "0:35:36",
+            "retrievedISO": "2026-10-17T07:21:33.347Z",
+            "endTs": "0:36:06"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
         }
       ],
       "sourceTypes": [
@@ -55592,6 +55852,32 @@
         },
         {
           "dateISO": "2026-03-10",
+          "text": "One testifier said they would file a complaint with the Office of Information Practices over a title report not made public.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "noywd-EKqXc",
+            "ts": "1:56:12",
+            "retrievedISO": "2026-10-17T06:46:11.551Z",
+            "endTs": "1:56:42"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-03-10",
+          "text": "A family member testified that there was no written document giving the land to the church.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "noywd-EKqXc",
+            "ts": "1:32:54",
+            "retrievedISO": "2026-10-17T06:46:11.551Z",
+            "endTs": "1:33:31"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-03-10",
           "text": "The chair deferred (postponed) the item, saying it would likely return in May or June.",
           "basis": "said-at-meeting",
           "source": {
@@ -64296,7 +64582,7 @@
     {
       "slug": "kihei-former-institute-property-housing-redevelopment",
       "title": "Kīhei former institute property housing redevelopment",
-      "summary": "The county is choosing a developer for a sublease to redevelop the Kīhei interim housing property, after the housing department issued an RFP in March. County money would keep the program, which first housed wildfire survivors, running through February of next year. The county's 75-year ground lease began in May 2025, and the building was bought with $45 million in state money.",
+      "summary": "On April 6, 2026, the county said it will pick a developer to get a sublease and redevelop the Kīhei interim housing property, after the housing department issued an RFP in March. Proposals are due May 4, 2026. County money would keep the program, which first housed wildfire survivors, running through February of next year.",
       "topics": [
         "housing"
       ],
@@ -64380,6 +64666,19 @@
             "endTs": "2:56:56"
           },
           "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-03-18",
+          "text": "Proposals for a housing project in Kīhei are due May 4, 2026.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "-N_5l-6OrT8",
+            "ts": "0:36:15",
+            "retrievedISO": "2026-10-17T06:07:04.276Z",
+            "endTs": "0:36:45"
+          },
+          "body": "County Council Housing and Land Use Committee"
         },
         {
           "dateISO": "2025-04-11",
@@ -66649,6 +66948,45 @@
           "body": "County Council Budget, Finance, and Economic Development Committee"
         },
         {
+          "dateISO": "2025-09-25",
+          "text": "The chair said the committee can follow up later on how the requests for proposals are going.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "LMGCENWciNY",
+            "ts": "2:45:30",
+            "retrievedISO": "2026-10-21T18:29:42.711Z",
+            "endTs": "2:46:00"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
+        },
+        {
+          "dateISO": "2025-09-25",
+          "text": "The personnel deputy director said the Housing Department has seven vacancies.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "LMGCENWciNY",
+            "ts": "1:24:17",
+            "retrievedISO": "2026-10-21T18:29:42.711Z",
+            "endTs": "1:24:53"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
+        },
+        {
+          "dateISO": "2025-09-25",
+          "text": "The deputy director said the county is working on two requests for proposals (calls for outside help) to review its hiring systems and rules.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "LMGCENWciNY",
+            "ts": "0:59:22",
+            "retrievedISO": "2026-10-21T18:29:42.711Z",
+            "endTs": "1:00:02"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
+        },
+        {
           "dateISO": "2025-04-01",
           "text": "The Personnel Services director said the County has 667 vacancies.",
           "basis": "said-at-meeting",
@@ -68189,6 +68527,11 @@
           "short": [
             "HLU"
           ]
+        },
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
         }
       ],
       "bills": [
@@ -68418,6 +68761,19 @@
             "endTs": "0:03:24"
           },
           "body": "County Council Housing and Land Use Committee"
+        },
+        {
+          "dateISO": "2025-10-24",
+          "text": "Bill 40, on residential workforce housing units, passed final reading with six ayes and two noes.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "S5hSs9jB2uk",
+            "ts": "1:23:15",
+            "retrievedISO": "2026-10-19T17:04:28.486Z",
+            "endTs": "1:24:59"
+          },
+          "body": "County Council Meeting"
         },
         {
           "dateISO": "2025-09-24",
@@ -72019,14 +72375,14 @@
     {
       "slug": "release-of-an-updated-west-maui-water-plan",
       "title": "Release of an updated West Maui water plan",
-      "summary": "The director said a releasable West Maui water plan should be out by the end of the year.",
+      "summary": "The director said on October 15, 2026 that a releasable West Maui water plan should be out by the end of the year. A member said in October 2025 that the water management plan covering Lahaina is not working. Another member had asked in November 2023 for an update to the West Maui Water Use Development Plan.",
       "topics": [
         "water",
         "disaster-recovery"
       ],
       "status": "active",
       "pinned": false,
-      "firstSeenISO": "2026-10-15",
+      "firstSeenISO": "2025-10-20",
       "lastSeenISO": "2026-10-15",
       "signals": {
         "meetingsLast30d": 0,
@@ -72042,6 +72398,11 @@
           "short": [
             "BWS"
           ]
+        },
+        {
+          "name": "Kōmike Aloha ʻĀina",
+          "group": "council",
+          "short": []
         }
       ],
       "bills": [],
@@ -72058,6 +72419,19 @@
             "endTs": "0:41:03"
           },
           "body": "Board of Water Supply"
+        },
+        {
+          "dateISO": "2025-10-20",
+          "text": "The member said the water management plan covering Lahaina is not working, in that member's view.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tU523NCN2rk",
+            "ts": "1:15:26",
+            "retrievedISO": "2026-10-19T04:22:32.626Z",
+            "endTs": "1:15:56"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
         }
       ],
       "sourceTypes": [
@@ -73807,7 +74181,7 @@
     {
       "slug": "half-percent-general-excise-tax-surcharge",
       "title": "Half-percent general excise tax surcharge",
-      "summary": "On July 6, asked whether he would back the surcharge if it paid for infrastructure for six years and then ended, a speaker said no. The Maui County Council amended the bill on June 27 to allow uses such as housing infrastructure, sidewalks near public schools and water reuse. Testifiers on June 26 warned of burdens on families and businesses, and first reading is planned for July 7.",
+      "summary": "In March 2026, officials said a reimbursement will be paid from the general excise tax (GET) surcharge account. Bill 38, discussed in March 2025, lets surcharge money for water projects go to the water department, be tracked separately and be returned when the project ends. The Council created the surcharge in 2023 after heated testimony, with an end date of December 31, 2030, and a 20% set-aside for Hawaiian homestead development.",
       "topics": [
         "economy",
         "housing",
@@ -73816,7 +74190,7 @@
       "status": "quiet",
       "pinned": false,
       "firstSeenISO": "2023-02-21",
-      "lastSeenISO": "2023-07-06",
+      "lastSeenISO": "2026-03-03",
       "signals": {
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
@@ -73826,16 +74200,16 @@
       "asOfISO": "2026-12-03",
       "boards": [
         {
-          "name": "Maui County Council",
-          "group": "council",
-          "short": []
-        },
-        {
           "name": "Budget, Finance, and Economic Development Committee",
           "group": "council",
           "short": [
             "BFED"
           ]
+        },
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
         },
         {
           "name": "Water and Infrastructure Committee",
@@ -73852,8 +74226,23 @@
           ]
         }
       ],
-      "bills": [],
+      "bills": [
+        "Bill 38 (2026)"
+      ],
       "timeline": [
+        {
+          "dateISO": "2026-03-03",
+          "text": "The reimbursement will come out of the general excise tax (GET) surcharge account.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "bB4m5GuJi9E",
+            "ts": "0:42:00",
+            "retrievedISO": "2026-10-17T08:08:41.637Z",
+            "endTs": "0:42:30"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
         {
           "dateISO": "2023-07-06",
           "text": "Asked if he would support the tax if it paid for infrastructure for six years and then ended, he said no.",
@@ -76366,13 +76755,13 @@
     {
       "slug": "enterprise-zones-including-proposed-napili-zone",
       "title": "Enterprise zones including proposed Nāpili zone",
-      "summary": "The council adopted Resolution 25-193, the enterprise zone resolution, on December 5 with seven ayes. The item had stalled in November, when a first vote on both resolutions tied four to four. The vice chair then said she would work with a council member to answer her questions and bring the enterprise zone item back.",
+      "summary": "On December 5, the council adopted Resolution 25-193, the enterprise zone resolution, with seven ayes, sending the request toward the governor, whose approval is due by April 30. Current zone designations expire April 30, 2026, and new zones take effect May 1. An earlier vote on November 7 tied four to four, and the mayor's economic development office has said it will do its own community outreach.",
       "topics": [
         "economy"
       ],
       "status": "quiet",
       "pinned": false,
-      "firstSeenISO": "2025-11-07",
+      "firstSeenISO": "2025-10-21",
       "lastSeenISO": "2025-12-05",
       "signals": {
         "meetingsLast30d": 0,
@@ -76386,6 +76775,13 @@
           "name": "Maui County Council",
           "group": "council",
           "short": []
+        },
+        {
+          "name": "Budget, Finance, and Economic Development Committee",
+          "group": "council",
+          "short": [
+            "BFED"
+          ]
         }
       ],
       "bills": [
@@ -76430,6 +76826,58 @@
             "endTs": "1:34:35"
           },
           "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-10-21",
+          "text": "The enterprise zone vote was six ayes with three members excused, and the motion carried.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "w6ggKkxfRqk",
+            "ts": "0:54:28",
+            "retrievedISO": "2026-10-21T11:22:25.687Z",
+            "endTs": "0:54:58"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-10-21",
+          "text": "A council member said the Nāpili community had not been asked for feedback.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "w6ggKkxfRqk",
+            "ts": "0:27:01",
+            "retrievedISO": "2026-10-21T11:22:25.687Z",
+            "endTs": "0:28:02"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-10-21",
+          "text": "The economic development director said she hopes to bring back a County benefits package for enterprise zones before the end of the year.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "w6ggKkxfRqk",
+            "ts": "0:23:18",
+            "retrievedISO": "2026-10-21T11:22:25.687Z",
+            "endTs": "0:23:48"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-10-21",
+          "text": "A state official said the current Greater Maui and West Maui zones expire in April 2026.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "w6ggKkxfRqk",
+            "ts": "0:18:17",
+            "retrievedISO": "2026-10-21T11:22:25.687Z",
+            "endTs": "0:19:00"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
         }
       ],
       "sourceTypes": [
@@ -77943,14 +78391,14 @@
     {
       "slug": "64-million-state-loan-for-lahaina-water-projects",
       "title": "$64 million state loan for Lahaina water projects",
-      "summary": "Bill 151 would authorize an agreement for a loan from the state Drinking Water State Revolving Fund. The money would pay for countywide wildfire disaster relief projects.",
+      "summary": "Bill 151, which authorizes a loan from the state Drinking Water State Revolving Fund for wildfire disaster relief water projects, was taken up on December 5. A companion budget bill recognizes $64,469,830 for the projects, which are in the Lahaina part of the West Maui water system. The loan may qualify for up to 90% principal forgiveness if Bills 150 and 151 pass by December 31, and the interest rate is not yet set.",
       "topics": [
         "water",
         "disaster-recovery"
       ],
       "status": "quiet",
       "pinned": false,
-      "firstSeenISO": "2025-12-05",
+      "firstSeenISO": "2025-11-04",
       "lastSeenISO": "2025-12-05",
       "signals": {
         "meetingsLast30d": 0,
@@ -77964,9 +78412,17 @@
           "name": "Maui County Council",
           "group": "council",
           "short": []
+        },
+        {
+          "name": "Budget, Finance, and Economic Development Committee",
+          "group": "council",
+          "short": [
+            "BFED"
+          ]
         }
       ],
       "bills": [
+        "Bill 150 (2025)",
         "Bill 151 (2025)"
       ],
       "timeline": [
@@ -77982,6 +78438,136 @@
             "endTs": "1:25:59"
           },
           "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-11-04",
+          "text": "The chair read that the forgivable loan is \"a great situation for the county to help with the recovery of Lahaina after the fire.\"",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "OKhbTDTVI90",
+            "ts": "1:03:42",
+            "retrievedISO": "2026-10-19T01:42:00.426Z",
+            "endTs": "1:04:14"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-11-04",
+          "text": "Later next year, the state and EPA could ask for leftover disaster funds to cover more of the County's water needs.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "OKhbTDTVI90",
+            "ts": "0:57:41",
+            "retrievedISO": "2026-10-19T01:42:00.426Z",
+            "endTs": "0:58:11"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-11-04",
+          "text": "The loan documents are expected to be signed in the first quarter of 2026.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "OKhbTDTVI90",
+            "ts": "0:52:18",
+            "retrievedISO": "2026-10-19T01:42:00.426Z",
+            "endTs": "0:52:48"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-11-04",
+          "text": "The waterline project covers about 15,000 linear feet.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "OKhbTDTVI90",
+            "ts": "0:51:53",
+            "retrievedISO": "2026-10-19T01:42:00.426Z",
+            "endTs": "0:52:23"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-11-04",
+          "text": "The consultant said a slide showing zero percent interest was a mistake, and the rate is not set yet.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "OKhbTDTVI90",
+            "ts": "0:27:39",
+            "retrievedISO": "2026-10-19T01:42:00.426Z",
+            "endTs": "0:28:12"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-11-04",
+          "text": "One testifier said descendants of royal patent landholders were never contacted about the projects.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "OKhbTDTVI90",
+            "ts": "0:19:46",
+            "retrievedISO": "2026-10-19T01:42:00.426Z",
+            "endTs": "0:20:20"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-11-04",
+          "text": "The projects are expected to commit the money by the end of 2026.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "OKhbTDTVI90",
+            "ts": "0:15:14",
+            "retrievedISO": "2026-10-19T01:42:00.426Z",
+            "endTs": "0:15:44"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-11-04",
+          "text": "The consultant said the loan could be signed in 2026.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "OKhbTDTVI90",
+            "ts": "0:15:04",
+            "retrievedISO": "2026-10-19T01:42:00.426Z",
+            "endTs": "0:15:34"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-11-04",
+          "text": "One project makes some Lahaina water lines bigger to carry enough water for fighting fires.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "OKhbTDTVI90",
+            "ts": "0:13:51",
+            "retrievedISO": "2026-10-19T01:42:00.426Z",
+            "endTs": "0:14:21"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-11-04",
+          "text": "The projects are in the Lahaina part of the West Maui water system.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "OKhbTDTVI90",
+            "ts": "0:13:31",
+            "retrievedISO": "2026-10-19T01:42:00.426Z",
+            "endTs": "0:14:01"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
         }
       ],
       "sourceTypes": [
@@ -78159,7 +78745,7 @@
       ],
       "status": "quiet",
       "pinned": false,
-      "firstSeenISO": "2025-11-17",
+      "firstSeenISO": "2025-10-24",
       "lastSeenISO": "2025-12-05",
       "signals": {
         "meetingsLast30d": 0,
@@ -78276,6 +78862,19 @@
             "endTs": "0:05:18"
           },
           "body": "County Council Water and Infrastructure Committee"
+        },
+        {
+          "dateISO": "2025-10-24",
+          "text": "Bill 160 (2025) referral: A bill for an intergovernmental agreement on a freshwater initiative was sent to the Water and Infrastructure Committee.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "S5hSs9jB2uk",
+            "ts": "1:20:08",
+            "retrievedISO": "2026-10-19T17:04:28.486Z",
+            "endTs": "1:20:52"
+          },
+          "body": "County Council Meeting"
         }
       ],
       "sourceTypes": [
@@ -78600,6 +79199,11 @@
           "short": [
             "BFED"
           ]
+        },
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
         }
       ],
       "bills": [],
@@ -78616,6 +79220,19 @@
             "endTs": "0:58:36"
           },
           "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-10-24",
+          "text": "A $10 million plan funds buying 24 North Church Street, where the administration plans to move the prosecutor's office.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "S5hSs9jB2uk",
+            "ts": "0:47:25",
+            "retrievedISO": "2026-10-19T17:04:28.486Z",
+            "endTs": "0:48:11"
+          },
+          "body": "County Council Meeting"
         },
         {
           "dateISO": "2025-09-30",
@@ -79471,18 +80088,18 @@
     {
       "slug": "council-oversight-of-special-counsel-bills-and-settlements",
       "title": "Council oversight of special counsel bills and settlements",
-      "summary": "A council committee voted on June 22 to recommend that the full council adopt a resolution on lawsuit settlements, and the measure now moves to the full council. It would send all settlement offers to the council and have Council Services attorneys review special counsel's bills. A staff attorney confirmed it is approved as to form and legality, and one public testifier said the council must approve settlements.",
+      "summary": "On Nov. 12, a speaker floated requiring outside lawyers, called special counsel, to submit their bills within 30 days. In June, the committee voted 6–0 to recommend that the full council adopt a resolution sending all settlement offers to the council and having Council Services attorneys review special counsel's bills. It earlier tied 4–4 in March and was deferred.",
       "topics": [
         "government"
       ],
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-06-22",
-      "lastSeenISO": "2026-06-22",
+      "lastSeenISO": "2026-11-12",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 0,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 1,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-03",
@@ -79497,6 +80114,19 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-11-12",
+          "text": "She said one idea is to require outside lawyers, called special counsel, to send in their bills within 30 days.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Pg0LkqAzGgM",
+            "ts": "0:54:23",
+            "retrievedISO": "2026-11-13T02:49:12.038Z",
+            "endTs": "0:55:01"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
         {
           "dateISO": "2026-06-22",
           "text": "The resolution will move on to the full council for consideration.",
@@ -79607,16 +80237,16 @@
           "short": []
         },
         {
-          "name": "Committee on Persons with Disabilities",
-          "group": "council",
-          "short": []
-        },
-        {
           "name": "Budget, Finance, and Economic Development Committee",
           "group": "council",
           "short": [
             "BFED"
           ]
+        },
+        {
+          "name": "Committee on Persons with Disabilities",
+          "group": "council",
+          "short": []
         }
       ],
       "bills": [
@@ -79688,6 +80318,71 @@
             "endTs": "0:43:31"
           },
           "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-10-21",
+          "text": "Staff said $100,000 is set aside each year from the grant program for Nahale Kūpuna operations.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "w6ggKkxfRqk",
+            "ts": "1:43:49",
+            "retrievedISO": "2026-10-21T11:22:25.687Z",
+            "endTs": "1:44:22"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-10-21",
+          "text": "Staff said the program serves kūpuna displaced by the wildfire who have low to moderate income.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "w6ggKkxfRqk",
+            "ts": "1:39:02",
+            "retrievedISO": "2026-10-21T11:22:25.687Z",
+            "endTs": "1:39:32"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-10-21",
+          "text": "Staff said they are rechecking the waitlist and will give a firmer number when done.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "w6ggKkxfRqk",
+            "ts": "1:38:43",
+            "retrievedISO": "2026-10-21T11:22:25.687Z",
+            "endTs": "1:39:13"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-10-21",
+          "text": "Staff said about 90 people were on the waitlist for this housing for wildfire survivors.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "w6ggKkxfRqk",
+            "ts": "1:38:05",
+            "retrievedISO": "2026-10-21T11:22:25.687Z",
+            "endTs": "1:39:31"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-10-21",
+          "text": "The money pays homeowners association fees and utility bills from before tenants moved in.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "w6ggKkxfRqk",
+            "ts": "1:33:38",
+            "retrievedISO": "2026-10-21T11:22:25.687Z",
+            "endTs": "1:34:08"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
         },
         {
           "dateISO": "2025-03-07",
@@ -79971,7 +80666,7 @@
     {
       "slug": "county-pension-costs-and-the-state-retirement-shortfall",
       "title": "County pension costs and the state retirement shortfall",
-      "summary": "At the latest meeting, the chair proposed moving other items, including an inquiry into the pension fund deficit, to the next meeting. In March 2025, the committee heard the state retirement system (ERS) and health benefits trust fund (EUTF) together, taking no action. The retirement system director cited a $14 billion unfunded liability, and Maui County's retiree health account is 87.8% funded.",
+      "summary": "On October 8, the chair proposed moving other items, including a pension fund deficit inquiry, to the next meeting. In March 2026 the Employees' Retirement System head said the fund owes just under $40 billion, with about $14 billion unfunded. Maui County pays roughly $65 million to $68 million a year, and 60 retirees' pension spiking cost it $6.5 million in fiscal year 25.",
       "topics": [
         "government",
         "economy"
@@ -80009,6 +80704,149 @@
             "retrievedISO": "2026-10-13T06:35:03.145Z",
             "endTs": "1:25:42"
           }
+        },
+        {
+          "dateISO": "2026-03-10",
+          "text": "The chair deferred, or put off, the item.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Y8qQ9usueZw",
+            "ts": "1:30:42",
+            "retrievedISO": "2026-10-17T07:01:47.038Z",
+            "endTs": "1:31:12"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-03-10",
+          "text": "He said that should lower county budget costs.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Y8qQ9usueZw",
+            "ts": "1:29:40",
+            "retrievedISO": "2026-10-17T07:01:47.038Z",
+            "endTs": "1:30:10"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-03-10",
+          "text": "The ERS head said he will look at how extra county payments could go only toward the county's share of the liability.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Y8qQ9usueZw",
+            "ts": "1:28:17",
+            "retrievedISO": "2026-10-17T07:01:47.038Z",
+            "endTs": "1:28:58"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-03-10",
+          "text": "He said the fund earned $1.8 billion on about $26 billion invested.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Y8qQ9usueZw",
+            "ts": "1:13:49",
+            "retrievedISO": "2026-10-17T07:01:47.038Z",
+            "endTs": "1:14:19"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-03-10",
+          "text": "He said the county pays 24 percent of salary for general workers and 41 percent for police, fire and corrections officers.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Y8qQ9usueZw",
+            "ts": "0:33:00",
+            "retrievedISO": "2026-10-17T07:01:47.038Z",
+            "endTs": "0:33:32"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-03-10",
+          "text": "He said 60 Maui retirees spiked (unusually raised) their pensions in fiscal year 25, costing the county $6.5 million.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "noywd-EKqXc",
+            "ts": "0:25:11",
+            "retrievedISO": "2026-10-17T06:46:11.551Z",
+            "endTs": "0:25:49"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-03-10",
+          "text": "He said Maui County pays about $65 million to $68 million a year into the system.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "noywd-EKqXc",
+            "ts": "0:23:16",
+            "retrievedISO": "2026-10-17T06:46:11.551Z",
+            "endTs": "0:24:04"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-03-10",
+          "text": "He said the system's total pension liability, what it owes, is just under $40 billion.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Y8qQ9usueZw",
+            "ts": "0:21:56",
+            "retrievedISO": "2026-10-17T07:01:47.038Z",
+            "endTs": "0:22:26"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-03-10",
+          "text": "The head of the state Employees Retirement System (ERS), the public worker pension fund, gave an update.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Y8qQ9usueZw",
+            "ts": "0:14:39",
+            "retrievedISO": "2026-10-17T07:01:47.038Z",
+            "endTs": "0:15:12"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-03-10",
+          "text": "The committee heard its yearly update from the executive director of the Employees' Retirement System (ERS), the state pension fund.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "noywd-EKqXc",
+            "ts": "0:05:39",
+            "retrievedISO": "2026-10-17T06:46:11.551Z",
+            "endTs": "0:06:23"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-03-10",
+          "text": "Designate Mr. Young as a resource person under Rule 18A: Members agreed with no objections to name Mr. Young of the ERS a resource person for the meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "noywd-EKqXc",
+            "ts": "0:03:44",
+            "retrievedISO": "2026-10-17T06:46:11.551Z",
+            "endTs": "0:04:14"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
         },
         {
           "dateISO": "2025-03-18",
@@ -80173,6 +81011,19 @@
             "endTs": "4:21:20"
           },
           "body": "Maui Cultural Resources Commission"
+        },
+        {
+          "dateISO": "2026-02-10",
+          "text": "A Cultural Resources Commission nominee was asked about the commission's part in the Lahaina historic district rebuild.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "SYdEX8TytvU",
+            "ts": "0:55:32",
+            "retrievedISO": "2026-10-17T09:25:11.951Z",
+            "endTs": "0:56:08"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
         },
         {
           "dateISO": "2025-05-13",
@@ -80933,6 +81784,13 @@
           "short": []
         },
         {
+          "name": "Housing and Land Use Committee",
+          "group": "council",
+          "short": [
+            "HLU"
+          ]
+        },
+        {
           "name": "Disaster Recovery, International Affairs, and Planning Committee",
           "group": "council",
           "short": [
@@ -80968,6 +81826,19 @@
             "endTs": "1:42:49"
           },
           "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-03-18",
+          "text": "A council member asked whether lessons from working with 4Leaf on burn-zone permits could help speed up other permits.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "3-OUq9K0NvQ",
+            "ts": "0:52:51",
+            "retrievedISO": "2026-10-17T06:04:33.946Z",
+            "endTs": "0:53:21"
+          },
+          "body": "County Council Housing and Land Use Committee"
         },
         {
           "dateISO": "2026-03-18",
@@ -81863,6 +82734,11 @@
           "short": [
             "BFED"
           ]
+        },
+        {
+          "name": "Kōmike Aloha ʻĀina",
+          "group": "council",
+          "short": []
         }
       ],
       "bills": [],
@@ -81918,6 +82794,19 @@
             "endTs": "0:14:40"
           },
           "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-09-25",
+          "text": "A committee member said a 25-home Hāna Habitat project lost funding because there was no housing staff.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "LMGCENWciNY",
+            "ts": "1:37:37",
+            "retrievedISO": "2026-10-21T18:29:42.711Z",
+            "endTs": "1:38:16"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
         },
         {
           "dateISO": "2025-04-02",
@@ -84303,14 +85192,14 @@
     {
       "slug": "climate-action-and-resiliency-plan-adoption-and-update",
       "title": "Climate Action and Resiliency Plan adoption and update",
-      "summary": "On December 5, a council member said a climate action plan the Council takes up the next day overlaps with this work. On November 18, the committee voted to recommend the full council pass the bill on first reading, set for December 6, and to make it take effect upon approval rather than July 1, 2025. It also approved an amendment requiring an online progress dashboard by December 31, 2025.",
+      "summary": "On March 19, 2026, the committee deferred the Climate Action and Resiliency Plan item. A county specialist said a request for proposals to update the plan will go out within a couple of months, with a contract planned for fiscal year 27. The plan's public dashboard, required by an amendment and by county code to be updated quarterly, is at MauiCounty.gov/CARP.",
       "topics": [
         "environment"
       ],
       "status": "quiet",
       "pinned": false,
       "firstSeenISO": "2024-11-18",
-      "lastSeenISO": "2024-12-05",
+      "lastSeenISO": "2025-10-09",
       "signals": {
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
@@ -84334,6 +85223,45 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2025-10-09",
+          "text": "The chair asked the department to send its list of plan categories to the committee to share with members.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "6alQMvFeDrA",
+            "ts": "1:40:09",
+            "retrievedISO": "2026-10-21T11:25:40.235Z",
+            "endTs": "1:40:39"
+          },
+          "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+        },
+        {
+          "dateISO": "2025-10-09",
+          "text": "The department said it is working with IT on a dashboard showing the plan's strategies and action items.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "6alQMvFeDrA",
+            "ts": "1:38:37",
+            "retrievedISO": "2026-10-21T11:25:40.235Z",
+            "endTs": "1:39:07"
+          },
+          "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+        },
+        {
+          "dateISO": "2025-10-09",
+          "text": "The department said it plans to update the climate action plan with a consultant.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "6alQMvFeDrA",
+            "ts": "1:38:29",
+            "retrievedISO": "2026-10-21T11:25:40.235Z",
+            "endTs": "1:38:59"
+          },
+          "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+        },
         {
           "dateISO": "2024-12-05",
           "text": "A council member said a climate action plan the Council takes up the next day overlaps with this work.",
@@ -88535,7 +89463,7 @@
     {
       "slug": "county-hazard-mitigation-plan-update-and-federal-grants",
       "title": "County hazard mitigation plan update and federal grants",
-      "summary": "On November 7, 2025, the council adopted an updated Hazard Mitigation Plan, eight ayes to zero, and the emergency management administrator committed to producing a final corrected version. The county has applied for around $800 to $900 million in hazard mitigation grants and has formal notice of $32 million for an emergency generator project. FEMA approval will likely take until about August to September 2025 before money becomes available.",
+      "summary": "On November 7, 2025, the council adopted the updated County of Maui Hazard Mitigation Plan, eight ayes to zero, and the emergency management administrator committed to producing a final corrected version. Adoption before November 19 was needed to keep federal mitigation grant eligibility, and the plan unlocks that funding for five years. The update removed some hazards, including extreme heat and cold.",
       "topics": [
         "disaster-recovery",
         "public-safety"
@@ -88558,6 +89486,13 @@
           "short": []
         },
         {
+          "name": "Disaster Recovery, International Affairs, and Planning Committee",
+          "group": "council",
+          "short": [
+            "DRIP"
+          ]
+        },
+        {
           "name": "Budget, Finance, and Economic Development Committee",
           "group": "council",
           "short": [
@@ -88565,7 +89500,9 @@
           ]
         }
       ],
-      "bills": [],
+      "bills": [
+        "Resolution 25-174"
+      ],
       "timeline": [
         {
           "dateISO": "2025-11-07",
@@ -88592,6 +89529,253 @@
             "endTs": "1:39:50"
           },
           "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "The committee voted 8–0, with one member excused, to recommend adopting the resolution.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "1:15:44",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "1:16:14"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "Corrections that do not change the plan's substance can be made after it goes to FEMA for review.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "1:03:11",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "1:03:41"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "Committee staff found a number of errors in the plan, such as one on a tsunami map.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "1:02:08",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "1:02:39"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "The update must pass by November 19th, 2025, to keep the county's disaster funding eligibility.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "0:57:53",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "0:58:23"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "Agency staff said federal rules now keep climate change out of all hazard mitigation plans and grants.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "0:45:30",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "0:46:00"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "Agency staff said the planning working group decided extreme heat and cold did not apply to the county at this time.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "0:39:35",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "0:40:05"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "Agency staff will look into where the plan's new-development numbers came from and report back.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "0:33:32",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "0:34:02"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "The agency confirmed that all public meetings were held on the island of Maui.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "0:21:59",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "0:22:29"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "The plan covers all four islands of the county.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "0:21:33",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "0:22:03"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "The chair hopes to pass the plan and hand it to FEMA before November 19.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "0:19:55",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "0:20:25"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "The resolution is potentially scheduled for the November 7th council meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "0:19:49",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "0:20:19"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "The agency administrator said adopting the plan by November 19 is needed to get federal hazard mitigation grant money.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "0:15:50",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "0:16:20"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "No one signed up to give public testimony.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "0:13:29",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "0:14:02"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "Once approved, the plan unlocks access to federal mitigation funding for the next five years.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "0:13:12",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "0:13:42"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "The update removed some hazards, including extreme heat and cold.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "0:12:00",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "0:12:30"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "The update includes lessons from the 2023 Maui wildfires.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "0:11:47",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "0:12:17"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "The agency received 22 public comments, all reviewed.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "0:11:23",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "0:11:53"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "Public participation in the plan earns points that lower flood insurance premiums for residents.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "0:09:57",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "0:10:27"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-10-22",
+          "text": "The committee's one agenda item was Resolution 25-174, the 2025 update to the County of Maui Hazard Mitigation Plan.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "58pWoMnNrN4",
+            "ts": "0:06:32",
+            "retrievedISO": "2026-10-19T10:42:12.185Z",
+            "endTs": "0:07:02"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
         },
         {
           "dateISO": "2025-02-18",
@@ -89887,7 +91071,7 @@
       "status": "quiet",
       "pinned": false,
       "firstSeenISO": "2024-08-05",
-      "lastSeenISO": "2025-06-19",
+      "lastSeenISO": "2025-10-24",
       "signals": {
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
@@ -89897,17 +91081,17 @@
       "asOfISO": "2026-12-03",
       "boards": [
         {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
+        {
           "name": "Kōmike Aloha ʻĀina",
           "group": "council",
           "short": []
         },
         {
           "name": "County Council Efficiency Solutions and Circular Systems Committee",
-          "group": "council",
-          "short": []
-        },
-        {
-          "name": "Maui County Council",
           "group": "council",
           "short": []
         }
@@ -89919,6 +91103,19 @@
         "Bill 2024 (2024)"
       ],
       "timeline": [
+        {
+          "dateISO": "2025-10-24",
+          "text": "Bill 141 (2025): The bilingual government bill passed second and final reading.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "S5hSs9jB2uk",
+            "ts": "1:24:48",
+            "retrievedISO": "2026-10-19T17:04:28.486Z",
+            "endTs": "1:25:52"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2025-06-19",
           "text": "Maui County's transition to a bilingual government (no legislative action): The chair deferred the bilingual government item after asking for objections.",
@@ -90092,7 +91289,7 @@
     {
       "slug": "opioid-settlement-money-and-prosecutor-diversion-program",
       "title": "Opioid settlement money and prosecutor diversion program",
-      "summary": "The prosecuting attorney nominee said on November 12 that his office is working out a diversion program plan and the funding needs to bring to the council. He also said the County's opioid settlement balance is just under one million dollars. Bill 24, from February, adds an opioid settlement grant for the prosecuting attorney to use on opioid remediation in Maui County.",
+      "summary": "On November 12, 2026, the prosecuting attorney said Maui County's opioid settlement balance is just under a million dollars, and that a study received September 30 is guiding a prosecutor-led diversion program. His office is working out the program's plan and funding needs to bring to the council. Counties get 15% of settlement money, with Maui County receiving 14% of that share.",
       "topics": [
         "health",
         "public-safety"
@@ -90104,7 +91301,7 @@
       "signals": {
         "meetingsLast30d": 1,
         "meetingsLast90d": 1,
-        "mentionsLast30d": 2,
+        "mentionsLast30d": 3,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-03",
@@ -90153,6 +91350,58 @@
           "body": "County Council Government Relations, Ethics, and Transparency Committee"
         },
         {
+          "dateISO": "2026-11-12",
+          "text": "The prosecuting attorney said he will share an implementation plan for Maui Nui Partners in Healing once he receives it.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "FnpzLmWJUkI",
+            "ts": "1:12:05",
+            "retrievedISO": "2026-11-13T03:22:37.918Z",
+            "endTs": "1:12:35"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "He said a study received September 30 is guiding plans for a prosecutor-led diversion program, an alternative to regular prosecution.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "FnpzLmWJUkI",
+            "ts": "0:49:45",
+            "retrievedISO": "2026-11-13T03:22:37.918Z",
+            "endTs": "0:50:21"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "He said the county's balance of those funds is just under a million dollars.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "FnpzLmWJUkI",
+            "ts": "0:46:24",
+            "retrievedISO": "2026-11-13T03:22:37.918Z",
+            "endTs": "0:46:54"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "The prosecuting attorney said 15% of opioid settlement money goes to counties, and Maui County gets 14% of that share.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "FnpzLmWJUkI",
+            "ts": "0:46:10",
+            "retrievedISO": "2026-11-13T03:22:37.918Z",
+            "endTs": "0:46:40"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
           "dateISO": "2026-02-06",
           "text": "Bill 24 adds an opioid settlement grant for the prosecuting attorney to use on opioid remediation in Maui County.",
           "basis": "said-at-meeting",
@@ -90174,7 +91423,7 @@
     {
       "slug": "rebuilding-burned-89-unit-lahaina-affordable-apartments",
       "title": "Rebuilding burned 89-unit Lahaina affordable apartments",
-      "summary": "On Aug. 27, a member speaking on Bill 123 said 89 residents are ready to move back home. On Aug. 13, the council passed resolutions 8–0 letting the county buy the land under a burned affordable apartment project, lease it back, and lend $36 million to rebuild. The developer says funders will not advance more money until the county acts, and staff plan to have documents ready once the budget amendment passes.",
+      "summary": "On Oct. 24, 2025, an amendment set the first rebuilding project at 89 rental units plus one resident manager unit. In August 2024 the county moved to buy the land under the burned Lahaina affordable apartments, lease it back to the owner and lend $36 million to rebuild; the land purchase passed 8–0. The building housed 89 households, and the developer had said funders would not advance more money until the county approved its part.",
       "topics": [
         "housing",
         "disaster-recovery"
@@ -90182,7 +91431,7 @@
       "status": "quiet",
       "pinned": false,
       "firstSeenISO": "2024-08-13",
-      "lastSeenISO": "2024-08-27",
+      "lastSeenISO": "2025-10-24",
       "signals": {
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
@@ -90201,6 +91450,19 @@
         "Bill 123 (2024)"
       ],
       "timeline": [
+        {
+          "dateISO": "2025-10-24",
+          "text": "An amendment set the first project at 89 rental units plus one resident manager unit.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "S5hSs9jB2uk",
+            "ts": "1:12:34",
+            "retrievedISO": "2026-10-19T17:04:28.486Z",
+            "endTs": "1:13:04"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2024-08-27",
           "text": "Speaking on Bill 123, a member said 89 residents are ready to move back home.",
@@ -90672,6 +91934,13 @@
           ]
         },
         {
+          "name": "Budget, Finance, and Economic Development Committee",
+          "group": "council",
+          "short": [
+            "BFED"
+          ]
+        },
+        {
           "name": "Water Authority, Social Services, and Parks Committee",
           "group": "council",
           "short": [
@@ -90720,6 +91989,19 @@
             "endTs": "0:12:51"
           },
           "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+        },
+        {
+          "dateISO": "2025-11-04",
+          "text": "One testifier said descendants of royal patent landholders were never contacted about the projects.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "OKhbTDTVI90",
+            "ts": "0:19:46",
+            "retrievedISO": "2026-10-19T01:42:00.426Z",
+            "endTs": "0:20:20"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
         },
         {
           "dateISO": "2025-09-22",
@@ -91499,14 +92781,14 @@
     {
       "slug": "bill-14-priority-order-for-workforce-home-buyers",
       "title": "Bill 14 priority order for workforce home buyers",
-      "summary": "At a February 11, 2026 meeting, the director was asked about developers who cannot find a buyer in time. The director said staff and developers talk back and forth a lot during the sales period.",
+      "summary": "Bill 14, which sets who gets priority to buy the county's workforce housing units, passed second and final reading on March 20. The council had voted 9-0 on March 6 to advance it, after a committee moved it forward in February. The bill clarifies the county's selection priority for these units.",
       "topics": [
         "housing"
       ],
       "status": "quiet",
       "pinned": false,
       "firstSeenISO": "2026-02-11",
-      "lastSeenISO": "2026-02-11",
+      "lastSeenISO": "2026-03-06",
       "signals": {
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
@@ -91516,6 +92798,11 @@
       "asOfISO": "2026-12-03",
       "boards": [
         {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
+        {
           "name": "Housing and Land Use Committee",
           "group": "council",
           "short": [
@@ -91523,8 +92810,23 @@
           ]
         }
       ],
-      "bills": [],
+      "bills": [
+        "Bill 14 (2026)"
+      ],
       "timeline": [
+        {
+          "dateISO": "2026-03-06",
+          "text": "The council voted 9-0 to advance Bill 14, which clarifies the county's selection priority for workforce housing units.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tqRzzgjsxMs",
+            "ts": "3:57:18",
+            "retrievedISO": "2026-10-17T08:03:58.888Z",
+            "endTs": "3:58:33"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-02-11",
           "text": "Asked about developers who cannot find a buyer in time, the director said staff and developers talk back and forth a lot during the sales period.",
@@ -92429,6 +93731,19 @@
           "body": "County Council Government Relations, Ethics, and Transparency Committee"
         },
         {
+          "dateISO": "2026-11-12",
+          "text": "A second testifier objected to spending tax dollars on lawyers in a contested case over NPDES permits.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Pg0LkqAzGgM",
+            "ts": "0:11:51",
+            "retrievedISO": "2026-11-13T02:49:12.038Z",
+            "endTs": "0:12:31"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
           "dateISO": "2025-06-02",
           "text": "Motion to recommend adoption of Resolution 25-121: The committee voted to recommend adoption of Resolution 25-121 to hire special counsel for the wastewater permit.",
           "basis": "said-at-meeting",
@@ -92629,14 +93944,14 @@
     {
       "slug": "length-of-deed-restrictions-on-workforce-homes",
       "title": "Length of deed restrictions on workforce homes",
-      "summary": "On September 24, 2025, a council committee voted to recommend that Bill 40 CD1 (2025), on residential workforce housing units, pass first reading as amended, sending it to the full Council. An amendment to restart deed restrictions each time a home is resold failed four to five. In March the committee set single-family deed restrictions at 15, 12 and 10 years by income group, up from the current 10, 8 and 5.",
+      "summary": "Bill 40, on residential workforce housing units, passed final reading on October 24 by six ayes to two noes. It lengthens deed restrictions on ownership units so they keep their benefit to the community. The committee backed it 8-0 on first reading after rejecting a motion to restart restrictions on each resale, four to five.",
       "topics": [
         "housing"
       ],
       "status": "quiet",
       "pinned": false,
       "firstSeenISO": "2025-02-05",
-      "lastSeenISO": "2025-09-24",
+      "lastSeenISO": "2025-10-24",
       "signals": {
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
@@ -92645,6 +93960,11 @@
       },
       "asOfISO": "2026-12-03",
       "boards": [
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
         {
           "name": "Housing and Land Use Committee",
           "group": "council",
@@ -92660,6 +93980,19 @@
         "Bill 74 (2025)"
       ],
       "timeline": [
+        {
+          "dateISO": "2025-10-24",
+          "text": "Bill 40, on residential workforce housing units, passed final reading with six ayes and two noes.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "S5hSs9jB2uk",
+            "ts": "1:23:15",
+            "retrievedISO": "2026-10-19T17:04:28.486Z",
+            "endTs": "1:24:59"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2025-09-24",
           "text": "The bill goes to the full Council for first reading.",
@@ -96069,7 +97402,7 @@
     {
       "slug": "state-housing-emergency-proclamation-after-the-fires",
       "title": "State housing emergency proclamation after the fires",
-      "summary": "As of October 22, 2024, the planning director said a change to the governor's emergency proclamation lets some affordable housing projects move more quickly.",
+      "summary": "On September 25, 2025, a county committee reviewed the governor's affordable housing emergency proclamation, which suspends civil service hiring rules and which the Hawaiʻi Supreme Court upheld on September 11. The Housing Department was told it was not authorized to use it to fill vacancies, because the county relied on a state law exemption instead. Personnel officials said they can check whether other county vacancies could use it, and that workers hired under it could face a pay cut when it ends.",
       "topics": [
         "housing",
         "land-use",
@@ -96078,7 +97411,7 @@
       "status": "quiet",
       "pinned": false,
       "firstSeenISO": "2024-10-22",
-      "lastSeenISO": "2024-10-22",
+      "lastSeenISO": "2025-09-25",
       "signals": {
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
@@ -96087,6 +97420,11 @@
       },
       "asOfISO": "2026-12-03",
       "boards": [
+        {
+          "name": "Kōmike Aloha ʻĀina",
+          "group": "council",
+          "short": []
+        },
         {
           "name": "Government Relations, Ethics, and Transparency Committee",
           "group": "council",
@@ -96097,6 +97435,84 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2025-09-25",
+          "text": "Mitchell said a memo told his department it was not authorized to use the proclamation.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "LMGCENWciNY",
+            "ts": "1:58:38",
+            "retrievedISO": "2026-10-21T18:29:42.711Z",
+            "endTs": "1:59:08"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
+        },
+        {
+          "dateISO": "2025-09-25",
+          "text": "The Housing Department asked to fill vacancies under the governor's emergency proclamation but was told it was not authorized.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "LMGCENWciNY",
+            "ts": "1:57:42",
+            "retrievedISO": "2026-10-21T18:29:42.711Z",
+            "endTs": "1:59:00"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
+        },
+        {
+          "dateISO": "2025-09-25",
+          "text": "The personnel deputy director said the department can look into whether other county vacancies could be filled under the proclamation.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "LMGCENWciNY",
+            "ts": "1:52:25",
+            "retrievedISO": "2026-10-21T18:29:42.711Z",
+            "endTs": "1:53:28"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
+        },
+        {
+          "dateISO": "2025-09-25",
+          "text": "The deputy director said workers hired under the proclamation could get a pay cut when it ends.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "LMGCENWciNY",
+            "ts": "1:21:41",
+            "retrievedISO": "2026-10-21T18:29:42.711Z",
+            "endTs": "1:22:11"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
+        },
+        {
+          "dateISO": "2025-09-25",
+          "text": "The personnel deputy director said the county chose a state law exemption, not the proclamation, for Housing Department jobs.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "LMGCENWciNY",
+            "ts": "0:57:05",
+            "retrievedISO": "2026-10-21T18:29:42.711Z",
+            "endTs": "0:58:15"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
+        },
+        {
+          "dateISO": "2025-09-25",
+          "text": "The committee reviewed the governor's affordable housing emergency proclamation, which suspends civil service laws (the usual government hiring rules).",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "LMGCENWciNY",
+            "ts": "0:54:34",
+            "retrievedISO": "2026-10-21T18:29:42.711Z",
+            "endTs": "0:55:22"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
+        },
         {
           "dateISO": "2024-10-22",
           "text": "The planning director said a change to the governor's emergency proclamation lets some affordable housing projects move more quickly.",

@@ -1,7 +1,7 @@
 {
   "slug": "half-percent-general-excise-tax-surcharge",
   "title": "Half-percent general excise tax surcharge",
-  "summary": "On July 6, asked whether he would back the surcharge if it paid for infrastructure for six years and then ended, a speaker said no. The Maui County Council amended the bill on June 27 to allow uses such as housing infrastructure, sidewalks near public schools and water reuse. Testifiers on June 26 warned of burdens on families and businesses, and first reading is planned for July 7.",
+  "summary": "In March 2026, officials said a reimbursement will be paid from the general excise tax (GET) surcharge account. Bill 38, discussed in March 2025, lets surcharge money for water projects go to the water department, be tracked separately and be returned when the project ends. The Council created the surcharge in 2023 after heated testimony, with an end date of December 31, 2030, and a 20% set-aside for Hawaiian homestead development.",
   "topics": [
     "economy",
     "housing",
@@ -10,7 +10,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2023-02-21",
-  "lastSeenISO": "2023-07-06",
+  "lastSeenISO": "2026-03-03",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -20,16 +20,16 @@
   "asOfISO": "2026-12-03",
   "boards": [
     {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
-    },
-    {
       "name": "Budget, Finance, and Economic Development Committee",
       "group": "council",
       "short": [
         "BFED"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     },
     {
       "name": "Water and Infrastructure Committee",
@@ -46,8 +46,23 @@
       ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 38 (2026)"
+  ],
   "timeline": [
+    {
+      "dateISO": "2026-03-03",
+      "text": "The reimbursement will come out of the general excise tax (GET) surcharge account.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "bB4m5GuJi9E",
+        "ts": "0:42:00",
+        "retrievedISO": "2026-10-17T08:08:41.637Z",
+        "endTs": "0:42:30"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
     {
       "dateISO": "2023-07-06",
       "text": "Asked if he would support the tax if it paid for infrastructure for six years and then ended, he said no.",

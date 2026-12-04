@@ -1,7 +1,7 @@
 {
   "slug": "state-housing-emergency-proclamation-after-the-fires",
   "title": "State housing emergency proclamation after the fires",
-  "summary": "As of October 22, 2024, the planning director said a change to the governor's emergency proclamation lets some affordable housing projects move more quickly.",
+  "summary": "On September 25, 2025, a county committee reviewed the governor's affordable housing emergency proclamation, which suspends civil service hiring rules and which the Hawaiʻi Supreme Court upheld on September 11. The Housing Department was told it was not authorized to use it to fill vacancies, because the county relied on a state law exemption instead. Personnel officials said they can check whether other county vacancies could use it, and that workers hired under it could face a pay cut when it ends.",
   "topics": [
     "housing",
     "land-use",
@@ -10,7 +10,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2024-10-22",
-  "lastSeenISO": "2024-10-22",
+  "lastSeenISO": "2025-09-25",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -19,6 +19,11 @@
   },
   "asOfISO": "2026-12-03",
   "boards": [
+    {
+      "name": "Kōmike Aloha ʻĀina",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Government Relations, Ethics, and Transparency Committee",
       "group": "council",
@@ -29,6 +34,84 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2025-09-25",
+      "text": "Mitchell said a memo told his department it was not authorized to use the proclamation.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LMGCENWciNY",
+        "ts": "1:58:38",
+        "retrievedISO": "2026-10-21T18:29:42.711Z",
+        "endTs": "1:59:08"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2025-09-25",
+      "text": "The Housing Department asked to fill vacancies under the governor's emergency proclamation but was told it was not authorized.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LMGCENWciNY",
+        "ts": "1:57:42",
+        "retrievedISO": "2026-10-21T18:29:42.711Z",
+        "endTs": "1:59:00"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2025-09-25",
+      "text": "The personnel deputy director said the department can look into whether other county vacancies could be filled under the proclamation.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LMGCENWciNY",
+        "ts": "1:52:25",
+        "retrievedISO": "2026-10-21T18:29:42.711Z",
+        "endTs": "1:53:28"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2025-09-25",
+      "text": "The deputy director said workers hired under the proclamation could get a pay cut when it ends.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LMGCENWciNY",
+        "ts": "1:21:41",
+        "retrievedISO": "2026-10-21T18:29:42.711Z",
+        "endTs": "1:22:11"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2025-09-25",
+      "text": "The personnel deputy director said the county chose a state law exemption, not the proclamation, for Housing Department jobs.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LMGCENWciNY",
+        "ts": "0:57:05",
+        "retrievedISO": "2026-10-21T18:29:42.711Z",
+        "endTs": "0:58:15"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2025-09-25",
+      "text": "The committee reviewed the governor's affordable housing emergency proclamation, which suspends civil service laws (the usual government hiring rules).",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LMGCENWciNY",
+        "ts": "0:54:34",
+        "retrievedISO": "2026-10-21T18:29:42.711Z",
+        "endTs": "0:55:22"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
     {
       "dateISO": "2024-10-22",
       "text": "The planning director said a change to the governor's emergency proclamation lets some affordable housing projects move more quickly.",
