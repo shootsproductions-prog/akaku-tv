@@ -39,7 +39,9 @@
     }
   ],
   "bills": [
-    "Bill 23 (2026)"
+    "Bill 23 (2026)",
+    "Bill 127 (2025)",
+    "Bill 128 (2025)"
   ],
   "timeline": [
     {
@@ -353,6 +355,19 @@
         "endTs": "1:10:05"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-09-08",
+      "text": "Bills 127 and 128, including money for the Kula Agriculture Park, were sent to the budget committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "7ybzRmIkTPQ",
+        "ts": "3:05:46",
+        "retrievedISO": "2026-10-22T06:04:31.605Z",
+        "endTs": "3:06:48"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2025-02-20",

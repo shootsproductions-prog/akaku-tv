@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2024-03-15",
-  "lastSeenISO": "2024-10-30",
+  "lastSeenISO": "2025-05-13",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -19,16 +19,16 @@
   "asOfISO": "2026-12-03",
   "boards": [
     {
-      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
-      "group": "council",
-      "short": []
-    },
-    {
       "name": "Government Relations, Ethics, and Transparency Committee",
       "group": "council",
       "short": [
         "GREAT"
       ]
+    },
+    {
+      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
+      "group": "council",
+      "short": []
     },
     {
       "name": "Water Authority, Social Services, and Parks Committee",
@@ -47,6 +47,19 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2025-05-13",
+      "text": "She said the long-term recovery plan for Lahaina has been a main concern at meetings she attends.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wB7EMdZPQiU",
+        "ts": "0:49:18",
+        "retrievedISO": "2026-10-22T02:44:02.747Z",
+        "endTs": "0:49:48"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
     {
       "dateISO": "2024-10-30",
       "text": "The acting mayor said public feedback on the draft long-term recovery plan is being received and will be published later.",

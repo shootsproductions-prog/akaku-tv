@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2026-02-06",
+  "firstSeenISO": "2025-09-22",
   "lastSeenISO": "2026-02-06",
   "signals": {
     "meetingsLast30d": 0,
@@ -22,10 +22,18 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Water and Infrastructure Committee",
+      "group": "council",
+      "short": [
+        "WAI"
+      ]
     }
   ],
   "bills": [
-    "Bill 15 (2026)"
+    "Bill 15 (2026)",
+    "Bill 122 (2025)"
   ],
   "timeline": [
     {
@@ -105,6 +113,201 @@
         "endTs": "1:08:34"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-09-22",
+      "text": "The chair said he hopes to bring the bill back in November.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "URB7MQQKH0k",
+        "ts": "2:35:47",
+        "retrievedISO": "2026-10-21T17:21:57.067Z",
+        "endTs": "2:36:17"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-09-22",
+      "text": "The final vote to pass the bill was four ayes, three noes and two excused; the result announced is cut off.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "URB7MQQKH0k",
+        "ts": "2:34:23",
+        "retrievedISO": "2026-10-21T17:21:57.067Z",
+        "endTs": "2:35:26"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-09-22",
+      "text": "Staff said that unless the committee votes to file the bill, the default is deferral.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "URB7MQQKH0k",
+        "ts": "2:33:53",
+        "retrievedISO": "2026-10-21T17:21:57.067Z",
+        "endTs": "2:34:29"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-09-22",
+      "text": "Amend main motion to include non-substantive amendments for form and legality: The main motion was changed without objection to include non-substantive revisions.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "URB7MQQKH0k",
+        "ts": "2:26:05",
+        "retrievedISO": "2026-10-21T17:21:57.067Z",
+        "endTs": "2:26:44"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-09-22",
+      "text": "A motion to replace the bill with a revised draft got four ayes and three noes and failed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "URB7MQQKH0k",
+        "ts": "2:25:06",
+        "retrievedISO": "2026-10-21T17:21:57.067Z",
+        "endTs": "2:26:14"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-09-22",
+      "text": "A council member said a three-bedroom, two-bath unit built for high winds would cost $554,000 before shipping.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "URB7MQQKH0k",
+        "ts": "2:08:56",
+        "retrievedISO": "2026-10-21T17:21:57.067Z",
+        "endTs": "2:09:28"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-09-22",
+      "text": "A council member moved to pass the bill, and another member seconded.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "URB7MQQKH0k",
+        "ts": "2:04:02",
+        "retrievedISO": "2026-10-21T17:21:57.067Z",
+        "endTs": "2:04:32"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-09-22",
+      "text": "The chair said he planned to defer the bill, which means delay a vote.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "URB7MQQKH0k",
+        "ts": "1:34:18",
+        "retrievedISO": "2026-10-21T17:21:57.067Z",
+        "endTs": "1:34:48"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-09-22",
+      "text": "The director said the factory pays for those inspectors.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "URB7MQQKH0k",
+        "ts": "1:27:15",
+        "retrievedISO": "2026-10-21T17:21:57.067Z",
+        "endTs": "1:27:45"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-09-22",
+      "text": "The director said third-party inspectors would do inspections at the factory for the county.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "URB7MQQKH0k",
+        "ts": "0:37:27",
+        "retrievedISO": "2026-10-21T17:21:57.067Z",
+        "endTs": "0:37:57"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-09-22",
+      "text": "The director said homes would still need county permits to confirm the design meets building code.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "URB7MQQKH0k",
+        "ts": "0:24:32",
+        "retrievedISO": "2026-10-21T17:21:57.067Z",
+        "endTs": "0:25:02"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-09-22",
+      "text": "The director said it responds to the need of survivors rebuilding in Lahaina and gives others another option.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "URB7MQQKH0k",
+        "ts": "0:07:17",
+        "retrievedISO": "2026-10-21T17:21:57.067Z",
+        "endTs": "0:07:47"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-09-22",
+      "text": "Bill 122 would create a way to allow factory-built homes in Maui County under set rules.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "URB7MQQKH0k",
+        "ts": "0:04:41",
+        "retrievedISO": "2026-10-21T17:21:57.067Z",
+        "endTs": "0:05:11"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-09-22",
+      "text": "The bill sets rules for building, inspecting and shipping factory-built one- and two-family homes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "URB7MQQKH0k",
+        "ts": "0:04:17",
+        "retrievedISO": "2026-10-21T17:21:57.067Z",
+        "endTs": "0:04:48"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-09-22",
+      "text": "The committee took up one item: Bill 122, on factory-built housing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "URB7MQQKH0k",
+        "ts": "0:03:51",
+        "retrievedISO": "2026-10-21T17:21:57.067Z",
+        "endTs": "0:04:21"
+      },
+      "body": "County Council Water and Infrastructure Committee"
     }
   ],
   "sourceTypes": [

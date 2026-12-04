@@ -9,11 +9,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2025-12-03",
-  "lastSeenISO": "2026-10-20",
+  "lastSeenISO": "2026-12-01",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 1,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-03",
@@ -26,8 +26,23 @@
       ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 118 (2026)"
+  ],
   "timeline": [
+    {
+      "dateISO": "2026-12-01",
+      "text": "One item up for possible referral was Bill 118, which would repeal the County code chapter on the Commission on Children and Youth.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "5rwdIf-CYfc",
+        "ts": "0:14:48",
+        "retrievedISO": "2026-12-02T02:21:16.800Z",
+        "endTs": "0:15:18"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
     {
       "dateISO": "2026-10-20",
       "text": "A student testified in support of making the Commission on Children and Youth led by youth.",

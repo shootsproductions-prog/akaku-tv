@@ -1,7 +1,7 @@
 {
   "slug": "splitting-housing-and-human-concerns-into-two-departments",
   "title": "Splitting housing and human concerns into two departments",
-  "summary": "As of July 2024, Mitchell said the department has over eight vacancies, three of them in one new division. A charter change set the department to split into a Department of Housing and a Department of Human Concerns on July 1st, 2024, as the county's lawyer explained in February 2023.",
+  "summary": "As of July 9, 2024, the department has over eight vacancies, three of them in one new division. The split of the Department of Housing and Human Concerns into two departments took effect July 1, 2024, under a charter amendment. In June, a committee voted seven to two to recommend a Director of Human Concerns, per Resolution 24-97.",
   "topics": [
     "housing",
     "government"
@@ -24,9 +24,25 @@
       "short": [
         "GREAT"
       ]
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    },
+    {
+      "name": "Housing and Land Use Committee",
+      "group": "council",
+      "short": [
+        "HLU"
+      ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Resolution 24-97"
+  ],
   "timeline": [
     {
       "dateISO": "2024-07-09",
@@ -40,6 +56,71 @@
         "endTs": "0:35:36"
       },
       "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2024-04-03",
+      "text": "A speaker urged the County to have a department focused only on housing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HaF3T4yPo84",
+        "ts": "0:36:54",
+        "retrievedISO": "2026-10-18T16:04:22.458Z",
+        "endTs": "0:37:24"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-03-20",
+      "text": "The managing director said the Salary Commission has not set salaries yet, which makes hiring hard.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2WIf8wm9RjQ",
+        "ts": "1:19:48",
+        "retrievedISO": "2026-10-22T08:05:19.552Z",
+        "endTs": "1:20:24"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-03-20",
+      "text": "The managing director said June 21st is the last council meeting to approve new directors.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2WIf8wm9RjQ",
+        "ts": "1:18:19",
+        "retrievedISO": "2026-10-22T08:05:19.552Z",
+        "endTs": "1:18:50"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-03-20",
+      "text": "The director said an anonymous staff survey found no major concerns.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2WIf8wm9RjQ",
+        "ts": "0:57:20",
+        "retrievedISO": "2026-10-22T08:05:19.552Z",
+        "endTs": "0:57:58"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-03-20",
+      "text": "The committee heard an update on splitting the Department of Housing and Human Concerns in two on July 1, 2024.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2WIf8wm9RjQ",
+        "ts": "0:54:07",
+        "retrievedISO": "2026-10-22T08:05:19.552Z",
+        "endTs": "0:54:37"
+      },
+      "body": "County Council Housing and Land Use Committee"
     },
     {
       "dateISO": "2023-02-21",

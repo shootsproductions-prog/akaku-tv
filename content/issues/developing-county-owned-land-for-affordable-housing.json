@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2024-10-09",
+  "firstSeenISO": "2024-04-08",
   "lastSeenISO": "2026-06-15",
   "signals": {
     "meetingsLast30d": 0,
@@ -197,6 +197,45 @@
         "endTs": "0:13:39"
       },
       "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-04-08",
+      "text": "Planning said it has not started that work yet.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "pYA87jeDIGk",
+        "ts": "1:49:56",
+        "retrievedISO": "2026-10-22T03:28:58.167Z",
+        "endTs": "1:50:27"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-04-08",
+      "text": "The director said the department has not yet picked which County lands to use.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "pYA87jeDIGk",
+        "ts": "1:30:46",
+        "retrievedISO": "2026-10-22T03:28:58.167Z",
+        "endTs": "1:31:16"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-04-08",
+      "text": "Planning has $200,000 in its budget to get County land approved for housing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "pYA87jeDIGk",
+        "ts": "1:30:22",
+        "retrievedISO": "2026-10-22T03:28:58.167Z",
+        "endTs": "1:30:52"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

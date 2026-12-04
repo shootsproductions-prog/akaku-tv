@@ -1,14 +1,14 @@
 {
   "slug": "requests-for-dedicated-pickleball-courts",
   "title": "Requests for dedicated pickleball courts",
-  "summary": "As of April 8, 2024, a pickleball advocate asked officials to convert one tennis court to pickleball use. The advocate offered to raise the money for the conversion privately.",
+  "summary": "At the April 15 meeting, testifiers said the cracked courts used for pickleball on Molokaʻi are unsafe, and one said they belong to Molokaʻi Ranch, not the County. A pickleball player and others said they were hurt in falls, including a wrist injury. Earlier, many speakers asked for dedicated courts, and an advocate offered to raise private money to convert one tennis court.",
   "topics": [
     "health"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-04-08",
-  "lastSeenISO": "2024-04-08",
+  "firstSeenISO": "2024-04-03",
+  "lastSeenISO": "2024-04-15",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -28,6 +28,32 @@
   "bills": [],
   "timeline": [
     {
+      "dateISO": "2024-04-15",
+      "text": "One testifier said she hurt her wrist in a fall on the cracked courts.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "8N8-yFdePyg",
+        "ts": "0:48:34",
+        "retrievedISO": "2026-10-19T20:41:54.615Z",
+        "endTs": "0:49:04"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-04-15",
+      "text": "A testifier said the tennis courts used for pickleball belong to Molokaʻi Ranch, not the County.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "8N8-yFdePyg",
+        "ts": "0:25:47",
+        "retrievedISO": "2026-10-19T20:41:54.615Z",
+        "endTs": "0:26:17"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
       "dateISO": "2024-04-08",
       "text": "A pickleball advocate asked to convert one tennis court and offered to raise the money privately.",
       "basis": "said-at-meeting",
@@ -37,6 +63,19 @@
         "ts": "0:17:55",
         "retrievedISO": "2026-10-19T04:43:53.641Z",
         "endTs": "0:18:25"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-04-03",
+      "text": "Many speakers asked for dedicated pickleball courts.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HaF3T4yPo84",
+        "ts": "0:39:37",
+        "retrievedISO": "2026-10-18T16:04:22.458Z",
+        "endTs": "0:40:07"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     }

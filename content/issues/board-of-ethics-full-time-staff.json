@@ -53,7 +53,9 @@
     }
   ],
   "bills": [
-    "Bill 18 (2025)"
+    "Bill 18 (2025)",
+    "Resolution 25-169",
+    "Resolution 25-170"
   ],
   "timeline": [
     {
@@ -119,6 +121,32 @@
         "endTs": "0:06:16"
       },
       "body": "Maui Board of Ethics"
+    },
+    {
+      "dateISO": "2025-09-08",
+      "text": "Motion to substitute Resolution 25-170: The council swapped in a revised version setting the Board of Ethics investigator's salary.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "7ybzRmIkTPQ",
+        "ts": "2:02:14",
+        "retrievedISO": "2026-10-22T06:04:31.605Z",
+        "endTs": "2:03:21"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-09-08",
+      "text": "Resolution 25-169: The council set the Board of Ethics administrative assistant's salary at $71,016 a year.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "7ybzRmIkTPQ",
+        "ts": "2:00:30",
+        "retrievedISO": "2026-10-22T06:04:31.605Z",
+        "endTs": "2:01:19"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2025-04-17",

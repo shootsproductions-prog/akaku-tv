@@ -1,14 +1,14 @@
 {
   "slug": "hazardous-fuel-removal-on-10-high-risk-parcels",
   "title": "Hazardous fuel removal on 10 high-risk parcels",
-  "summary": "The emergency management agency's administrator said a presentation to the mayor is coming soon to bring the wildfire risk pieces together. The agency has asked for $1 million to remove hazardous fuels, meaning plants that can feed wildfires. It says 10 high-priority parcels covering 1,100 acres need work, and clearing the grass on them would cost about $3.3 million.",
+  "summary": "On April 20, $2.3 million was set for the top wildfire risks. Earlier, the emergency management administrator said 10 high-priority parcels covering 1,100 acres need work, at a cost of about $3.3 million, and the agency asked for $1 million for hazardous fuels removal. A $2.7 million post-fire grant, a one-time cost share with property owners, is also meant to reduce fuels.",
   "topics": [
     "public-safety",
     "disaster-recovery"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2026-04-13",
+  "firstSeenISO": "2025-06-04",
   "lastSeenISO": "2026-04-13",
   "signals": {
     "meetingsLast30d": 0,
@@ -23,6 +23,13 @@
       "group": "council",
       "short": [
         "BFED"
+      ]
+    },
+    {
+      "name": "Disaster Recovery, International Affairs, and Planning Committee",
+      "group": "council",
+      "short": [
+        "DRIP"
       ]
     }
   ],
@@ -79,6 +86,45 @@
         "endTs": "0:07:29"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-06-04",
+      "text": "The administrator said the grant is a one-time deal and a cost share with property owners.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "nFeQzCnCqw8",
+        "ts": "2:03:16",
+        "retrievedISO": "2026-10-21T11:44:56.336Z",
+        "endTs": "2:03:46"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-06-04",
+      "text": "He said the Fire Department identified 100 properties for a first sweep under that grant.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "nFeQzCnCqw8",
+        "ts": "1:38:06",
+        "retrievedISO": "2026-10-21T11:44:56.336Z",
+        "endTs": "1:38:36"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-06-04",
+      "text": "He said a $2.7 million post-fire grant will be used to reduce wildfire hazardous fuels.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "nFeQzCnCqw8",
+        "ts": "1:11:57",
+        "retrievedISO": "2026-10-21T11:44:56.336Z",
+        "endTs": "1:12:27"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
     }
   ],
   "sourceTypes": [

@@ -1,7 +1,7 @@
 {
   "slug": "olelo-hawaii-bilingual-agendas-and-government",
   "title": "ʻŌlelo Hawaiʻi bilingual agendas and government",
-  "summary": "On December 4, 2024, a motion was made to move Bill 127's start date from July to September, and a testifier said they fully support the bill. Bill 127 would require the county to operate as a bilingual government and publish official meeting agendas in English and ʻōlelo Hawaiʻi. It was referred to the Efficiency Solutions and Circular Systems Committee on August 27.",
+  "summary": "On March 19, 2026, the committee deferred the item on Maui County's transition to a bilingual government and took an informal poll, not a vote, to guide staff. Members favored a side-by-side English and ʻōlelo Hawaiʻi agenda format, and staff will work with Granicus on it. Bill 127 took effect September 1, 2025, and Bill 141 passed in October 2025, giving agencies until December 31, 2025 to post bilingual agendas.",
   "topics": [
     "culture",
     "government"
@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2024-08-05",
-  "lastSeenISO": "2024-12-04",
+  "lastSeenISO": "2025-06-19",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -18,6 +18,11 @@
   },
   "asOfISO": "2026-12-03",
   "boards": [
+    {
+      "name": "Kōmike Aloha ʻĀina",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "County Council Efficiency Solutions and Circular Systems Committee",
       "group": "council",
@@ -31,9 +36,76 @@
   ],
   "bills": [
     "Bill 127 (2024)",
+    "Bill 127 (2025)",
+    "Bill 141 (2025)",
     "Bill 2024 (2024)"
   ],
   "timeline": [
+    {
+      "dateISO": "2025-06-19",
+      "text": "Maui County's transition to a bilingual government (no legislative action): The chair deferred the bilingual government item after asking for objections.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FZXkUH5DYd4",
+        "ts": "2:39:18",
+        "retrievedISO": "2026-10-21T21:21:50.123Z",
+        "endTs": "2:39:48"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2025-06-19",
+      "text": "The managing director said posting deadlines may need to move earlier to allow translation time.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FZXkUH5DYd4",
+        "ts": "2:16:24",
+        "retrievedISO": "2026-10-21T21:21:50.123Z",
+        "endTs": "2:16:57"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2025-06-19",
+      "text": "The office tried to hire a second Hawaiian language translator but was unsuccessful.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FZXkUH5DYd4",
+        "ts": "2:08:29",
+        "retrievedISO": "2026-10-21T21:21:50.123Z",
+        "endTs": "2:08:59"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2025-06-19",
+      "text": "Agendas must still be posted six days ahead under the Sunshine Law (the state open-meetings law).",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FZXkUH5DYd4",
+        "ts": "1:31:48",
+        "retrievedISO": "2026-10-21T21:21:50.123Z",
+        "endTs": "1:32:18"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2025-06-19",
+      "text": "The department said Bill 127 takes effect in September.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FZXkUH5DYd4",
+        "ts": "1:28:46",
+        "retrievedISO": "2026-10-21T21:21:50.123Z",
+        "endTs": "1:29:33"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
     {
       "dateISO": "2024-12-04",
       "text": "A motion was made to change Bill 127's start date from July to September.",

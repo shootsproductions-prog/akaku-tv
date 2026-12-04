@@ -1,14 +1,14 @@
 {
   "slug": "buying-105-north-market-street-for-office-of-recovery",
   "title": "Buying 105 North Market Street for Office of Recovery",
-  "summary": "The recovery grant program has filled 27 of its 56 positions, as of April 8, 2026.",
+  "summary": "As of April 2026, the recovery grant program has filled 27 of its 56 positions. In June 2025 the Council moved forward on buying 105 North Market Street in Wailuku for the Office of Recovery, at up to $3.2 million. Bill 63 had proposed $3.25 million in bond money for the purchase, and the program had 11 staff in the Trask building when it was first discussed.",
   "topics": [
     "government",
     "disaster-recovery"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2026-04-08",
+  "firstSeenISO": "2025-05-15",
   "lastSeenISO": "2026-04-08",
   "signals": {
     "meetingsLast30d": 0,
@@ -26,7 +26,10 @@
       ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 63 (2025)",
+    "Bill 63 (2026)"
+  ],
   "timeline": [
     {
       "dateISO": "2026-04-08",
@@ -38,6 +41,71 @@
         "ts": "2:19:01",
         "retrievedISO": "2026-10-17T04:27:03.392Z",
         "endTs": "2:20:07"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-05-15",
+      "text": "Finance said needed upgrades would cost several hundred thousand dollars.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zSkrWBlD788",
+        "ts": "1:03:12",
+        "retrievedISO": "2026-10-19T08:43:58.133Z",
+        "endTs": "1:03:42"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-05-15",
+      "text": "Rent paid by the program would go to the General Fund to help pay the bond debt.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zSkrWBlD788",
+        "ts": "1:01:35",
+        "retrievedISO": "2026-10-19T08:43:58.133Z",
+        "endTs": "1:02:05"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-05-15",
+      "text": "The disaster recovery director said the building could hold the entire program.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zSkrWBlD788",
+        "ts": "1:00:00",
+        "retrievedISO": "2026-10-19T08:43:58.133Z",
+        "endTs": "1:00:30"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-05-15",
+      "text": "The program has 11 staff in the Trask building now and could grow to 56.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zSkrWBlD788",
+        "ts": "0:52:44",
+        "retrievedISO": "2026-10-19T08:43:58.133Z",
+        "endTs": "0:53:28"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-05-15",
+      "text": "Bill 63 would spend $3.25 million in bond money to buy 105 North Market Street in Wailuku.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zSkrWBlD788",
+        "ts": "0:43:53",
+        "retrievedISO": "2026-10-19T08:43:58.133Z",
+        "endTs": "0:44:45"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     }

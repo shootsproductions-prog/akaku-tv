@@ -1,19 +1,19 @@
 {
   "slug": "gulch-and-stream-sediment-removal-for-flood-control",
   "title": "Gulch and stream sediment removal for flood control",
-  "summary": "Soil washed down from Kīhei will be reused as cover material at the landfill. About 300,000 cubic yards of sediment in the Kīhei gulches still needs to be removed, and a request for more than $20 million to clear three gulches is with the USDA. In April, a committee cut $1 million in expected revenue from a revolving fund to offset $1 million for Kīhei Drainage Master Plan work.",
+  "summary": "As of December 2, a Public Works engineer said contracts must wait until the federal grant is signed, after which the county will hire design services to set a sediment removal baseline. Deer fencing was not approved, so the work is mostly sediment removal and grass seeding, and the county's earlier Lahaina channel cleaning cannot be reimbursed. A request of over $20 million to clear three Kīhei gulches, holding about 300,000 cubic yards of sediment, is with the USDA.",
   "topics": [
     "environment",
     "disaster-recovery"
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2025-02-07",
-  "lastSeenISO": "2026-10-20",
+  "firstSeenISO": "2024-03-07",
+  "lastSeenISO": "2026-12-02",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-03",
@@ -36,12 +36,72 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Water and Infrastructure Committee",
+      "group": "council",
+      "short": [
+        "WAI"
+      ]
     }
   ],
   "bills": [
-    "Bill 11 (2025)"
+    "Bill 11 (2025)",
+    "Bill 41 (2024)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-02",
+      "text": "Deer fencing was not approved, so the work is mostly sediment removal and grass seeding.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "8K41cAl3HGk",
+        "ts": "0:16:44",
+        "retrievedISO": "2026-12-02T20:22:06.898Z",
+        "endTs": "0:17:28"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "The county's highways division already cleaned the Lahaina flood control channel, so that cost cannot be reimbursed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "8K41cAl3HGk",
+        "ts": "0:12:36",
+        "retrievedISO": "2026-12-02T20:22:06.898Z",
+        "endTs": "0:13:32"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "Once the grant is signed, the county will hire design services to set a baseline for sediment removal.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "8K41cAl3HGk",
+        "ts": "0:10:37",
+        "retrievedISO": "2026-12-02T20:22:06.898Z",
+        "endTs": "0:11:08"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "A Public Works engineer said contracts must wait until the federal grant is signed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "8K41cAl3HGk",
+        "ts": "0:09:38",
+        "retrievedISO": "2026-12-02T20:22:06.898Z",
+        "endTs": "0:10:23"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
     {
       "dateISO": "2026-10-20",
       "text": "Soil washed down from Kīhei will be reused as cover material at the landfill.",
@@ -106,6 +166,123 @@
         "endTs": "1:00:57"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "A member said the Council has been hearing and reading about mudslides every time there was a storm.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wr11RuG8Kbs",
+        "ts": "0:54:47",
+        "retrievedISO": "2026-10-18T17:23:32.469Z",
+        "endTs": "0:55:17"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "The Director of Public Works said the department intends to clear all of the sediment in the channel.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wr11RuG8Kbs",
+        "ts": "0:54:24",
+        "retrievedISO": "2026-10-18T17:23:32.469Z",
+        "endTs": "0:54:54"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "Construction should begin in late April or early May.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wr11RuG8Kbs",
+        "ts": "0:54:17",
+        "retrievedISO": "2026-10-18T17:23:32.469Z",
+        "endTs": "0:54:47"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "The federal program will remove up to 30,000 cubic yards of sediment or $3,219,000 in construction costs, whichever comes first.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wr11RuG8Kbs",
+        "ts": "0:54:00",
+        "retrievedISO": "2026-10-18T17:23:32.469Z",
+        "endTs": "0:54:30"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "About 10 feet of sediment, 110,000 cubic yards in total, has built up in the stream over the last 20 years.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wr11RuG8Kbs",
+        "ts": "0:53:42",
+        "retrievedISO": "2026-10-18T17:23:32.469Z",
+        "endTs": "0:54:13"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "Bill 41 sets up an agreement with a U.S. Department of Agriculture agency for a stream sediment removal project.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wr11RuG8Kbs",
+        "ts": "0:52:56",
+        "retrievedISO": "2026-10-18T17:23:32.469Z",
+        "endTs": "0:53:31"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-07",
+      "text": "The committee voted 9–0 to recommend the bill pass on first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MS2xctp-h98",
+        "ts": "1:07:38",
+        "retrievedISO": "2026-10-22T10:27:09.201Z",
+        "endTs": "1:09:18"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-03-07",
+      "text": "The sediment will go on nearby ranch land, away from drainage ways.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MS2xctp-h98",
+        "ts": "0:50:44",
+        "retrievedISO": "2026-10-22T10:27:09.201Z",
+        "endTs": "0:51:19"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-03-07",
+      "text": "The agency's share covers up to 30,000 cubic yards of removal, or a $3.2 million budget.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MS2xctp-h98",
+        "ts": "0:36:59",
+        "retrievedISO": "2026-10-22T10:27:09.201Z",
+        "endTs": "0:37:29"
+      },
+      "body": "County Council Water and Infrastructure Committee"
     }
   ],
   "sourceTypes": [

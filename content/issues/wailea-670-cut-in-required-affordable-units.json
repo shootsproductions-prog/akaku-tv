@@ -1,7 +1,7 @@
 {
   "slug": "wailea-670-cut-in-required-affordable-units",
   "title": "Wailea 670 cut in required affordable units",
-  "summary": "On December 3, 2024, the committee was set to take up pending amendments and the main motion on Bills 171 and 172, which would remove the 450 affordable unit requirement. The developer says it will build 288 workforce units, and 50 more if a state transportation deal works; a council member said the 288 would house about 900 people. The Department of Health has not yet found a long-term reliable water source, and approval of the well report is still in process.",
+  "summary": "On August 13, 2025, the Maui County Council held a public hearing on Bills 171 and 172, and a motion to pass both on second and final reading was made, but the meeting adjourned with no vote count announced. A motion to restore 450 affordable units in the district was made, while another member accepts 288 units by 2030, or 338 with a state highway deal. The developer says that deal is down to one clause.",
   "topics": [
     "housing",
     "land-use"
@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2024-11-25",
-  "lastSeenISO": "2024-12-03",
+  "lastSeenISO": "2025-08-13",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -18,6 +18,11 @@
   },
   "asOfISO": "2026-12-03",
   "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Housing and Land Use Committee",
       "group": "council",
@@ -28,9 +33,180 @@
   ],
   "bills": [
     "Bill 171 (2024)",
-    "Bill 172 (2024)"
+    "Bill 171 (2025)",
+    "Bill 172 (2024)",
+    "Bill 172 (2025)"
   ],
   "timeline": [
+    {
+      "dateISO": "2025-08-13",
+      "text": "The meeting was adjourned without a final vote count being announced.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ze_RN8FHfhg",
+        "ts": "5:18:20",
+        "retrievedISO": "2026-10-22T06:42:17.116Z",
+        "endTs": "5:18:50"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2025-08-13",
+      "text": "A council member asked for another public hearing under the County Charter.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ze_RN8FHfhg",
+        "ts": "5:12:09",
+        "retrievedISO": "2026-10-22T06:42:17.116Z",
+        "endTs": "5:12:39"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2025-08-13",
+      "text": "The developer's representative said the workforce rental and ownership units will be built by an affordable housing developer.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ze_RN8FHfhg",
+        "ts": "4:45:53",
+        "retrievedISO": "2026-10-22T06:42:17.116Z",
+        "endTs": "4:46:37"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2025-08-13",
+      "text": "The developer's representative said they will do in-person applications for the project's housing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ze_RN8FHfhg",
+        "ts": "4:21:41",
+        "retrievedISO": "2026-10-22T06:42:17.116Z",
+        "endTs": "4:22:11"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2025-08-13",
+      "text": "The developer's representative said a deal with the state transportation department on the highway is down to one clause.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ze_RN8FHfhg",
+        "ts": "3:49:12",
+        "retrievedISO": "2026-10-22T06:42:17.116Z",
+        "endTs": "3:49:42"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2025-08-13",
+      "text": "A council member said he accepts 288 affordable units guaranteed by 2030, or 338 if the developer works it out with the state transportation department.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ze_RN8FHfhg",
+        "ts": "3:45:00",
+        "retrievedISO": "2026-10-22T06:42:17.116Z",
+        "endTs": "3:45:30"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2025-08-13",
+      "text": "A council member moved to restore a rule requiring 450 affordable units inside the project district.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ze_RN8FHfhg",
+        "ts": "3:34:11",
+        "retrievedISO": "2026-10-22T06:42:17.116Z",
+        "endTs": "3:34:44"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2025-08-13",
+      "text": "A motion was made and seconded to pass both bills on second and final reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ze_RN8FHfhg",
+        "ts": "3:33:26",
+        "retrievedISO": "2026-10-22T06:42:17.116Z",
+        "endTs": "3:34:08"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2025-08-13",
+      "text": "A testifier said the 450 units were a firm promise made to help with Maui's housing crisis when the project was approved.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ze_RN8FHfhg",
+        "ts": "2:51:43",
+        "retrievedISO": "2026-10-22T06:42:17.116Z",
+        "endTs": "2:52:13"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2025-08-13",
+      "text": "A Maui Tomorrow Foundation testifier opposed the bills, especially the cut in required affordable housing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ze_RN8FHfhg",
+        "ts": "2:35:57",
+        "retrievedISO": "2026-10-22T06:42:17.116Z",
+        "endTs": "2:36:28"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2025-08-13",
+      "text": "A testifier said South Maui traffic was in deadlock during a recent tsunami warning.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ze_RN8FHfhg",
+        "ts": "1:03:02",
+        "retrievedISO": "2026-10-22T06:42:17.116Z",
+        "endTs": "1:03:34"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2025-08-13",
+      "text": "A council member said the bills would change the project's conditions, not its zoning.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ze_RN8FHfhg",
+        "ts": "0:42:18",
+        "retrievedISO": "2026-10-22T06:42:17.116Z",
+        "endTs": "0:42:48"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2025-08-13",
+      "text": "The Maui County Council held a public hearing and special meeting on August 13, 2025.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ze_RN8FHfhg",
+        "ts": "0:00:30",
+        "retrievedISO": "2026-10-22T06:42:17.116Z",
+        "endTs": "0:01:00"
+      },
+      "body": "County Council Special Meeting"
+    },
     {
       "dateISO": "2024-12-03",
       "text": "A council member said the 288 workforce units would house about 900 individuals.",
