@@ -1,17 +1,17 @@
 {
   "slug": "ethics-bills-on-nepotism-lobbyists-and-ex-employees",
   "title": "Ethics bills on nepotism, lobbyists and ex-employees",
-  "summary": "On October 20, a committee voted 9–0 to widen a definition in Bill 100, the lobbyist registration and penalty bill, so it covers matters sent to the Planning Commission. The chair said the full council will take it up very shortly. Bill 55 would let the Board of Ethics pursue cases up to six years after a County worker leaves, and the Board's director supports it.",
+  "summary": "On November 17, a council committee took up Bill 99-2026, the nepotism bill, and voted 8–0 to move its start date to January 4, 2027. A motion to cover officers, including council members, was made, but no vote on it or on adopting Bill 99 CD1 appears. Bill 55 (six-year limit on ethics cases) passed final reading 9–0 on November 13, and Bill 100 (lobbyist rules) passed first reading 9–0.",
   "topics": [
     "government"
   ],
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-06-22",
-  "lastSeenISO": "2026-10-23",
+  "lastSeenISO": "2026-11-04",
   "signals": {
     "meetingsLast30d": 0,
-    "meetingsLast90d": 2,
+    "meetingsLast90d": 3,
     "mentionsLast30d": 0,
     "upcomingEvent": {
       "dateISO": "2027-01-04",
@@ -27,6 +27,11 @@
   "asOfISO": "2026-12-04",
   "boards": [
     {
+      "name": "Maui Board of Ethics",
+      "group": "board",
+      "short": []
+    },
+    {
       "name": "Maui County Council",
       "group": "council",
       "short": []
@@ -37,11 +42,6 @@
       "short": [
         "GREAT"
       ]
-    },
-    {
-      "name": "Maui Board of Ethics",
-      "group": "board",
-      "short": []
     }
   ],
   "bills": [
@@ -50,6 +50,45 @@
     "Bill 100 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-11-04",
+      "text": "Bill 99, a nepotism ordinance (rules on hiring relatives), is set for a committee hearing on November 17th.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "COZSeMAHJy0",
+        "ts": "0:05:50",
+        "retrievedISO": "2026-12-05T07:30:08.903Z",
+        "endTs": "0:06:20"
+      },
+      "body": "Maui Board of Ethics"
+    },
+    {
+      "dateISO": "2026-11-04",
+      "text": "Bill 100, a lobbyist ordinance, passed out of a Council committee on October 20th.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "COZSeMAHJy0",
+        "ts": "0:05:18",
+        "retrievedISO": "2026-12-05T07:30:08.903Z",
+        "endTs": "0:05:52"
+      },
+      "body": "Maui Board of Ethics"
+    },
+    {
+      "dateISO": "2026-11-04",
+      "text": "Bill 55, which covers former employees and raises the time limit for cases from one to six years, passed first reading at the Council on October 23rd.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "COZSeMAHJy0",
+        "ts": "0:04:47",
+        "retrievedISO": "2026-12-05T07:30:08.903Z",
+        "endTs": "0:05:22"
+      },
+      "body": "Maui Board of Ethics"
+    },
     {
       "dateISO": "2026-10-23",
       "text": "Bill 55 would let the Board of Ethics pursue cases up to six years after a County worker leaves.",

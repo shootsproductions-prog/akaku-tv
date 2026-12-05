@@ -6,14 +6,14 @@
     "land-use",
     "housing"
   ],
-  "status": "quiet",
+  "status": "active",
   "pinned": false,
   "firstSeenISO": "2024-10-22",
-  "lastSeenISO": "2024-11-12",
+  "lastSeenISO": "2026-11-24",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 1,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-04",
@@ -26,6 +26,19 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-11-24",
+      "text": "The next meeting will include a scheduling conference for the Kahana Sunset appeal.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "t7x8fpEal5U",
+        "ts": "5:17:25",
+        "retrievedISO": "2026-12-05T07:30:06.741Z",
+        "endTs": "5:17:55"
+      },
+      "body": "Maui Planning Commission"
+    },
     {
       "dateISO": "2024-11-12",
       "text": "That motion passed with five votes.",

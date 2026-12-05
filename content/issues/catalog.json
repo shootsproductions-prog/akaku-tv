@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:38:12.323Z",
+  "updatedAt": "2026-12-05T08:26:11.033Z",
   "count": 336,
   "issues": [
     {
@@ -13697,14 +13697,14 @@
         "land-use",
         "housing"
       ],
-      "status": "quiet",
+      "status": "active",
       "pinned": false,
       "firstSeenISO": "2024-10-22",
-      "lastSeenISO": "2024-11-12",
+      "lastSeenISO": "2026-11-24",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 0,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 1,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-04",
@@ -13717,6 +13717,19 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-11-24",
+          "text": "The next meeting will include a scheduling conference for the Kahana Sunset appeal.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "t7x8fpEal5U",
+            "ts": "5:17:25",
+            "retrievedISO": "2026-12-05T07:30:06.741Z",
+            "endTs": "5:17:55"
+          },
+          "body": "Maui Planning Commission"
+        },
         {
           "dateISO": "2024-11-12",
           "text": "That motion passed with five votes.",
@@ -34084,9 +34097,9 @@
       "firstSeenISO": "2025-06-09",
       "lastSeenISO": "2026-12-01",
       "signals": {
-        "meetingsLast30d": 3,
-        "meetingsLast90d": 10,
-        "mentionsLast30d": 7,
+        "meetingsLast30d": 4,
+        "meetingsLast90d": 11,
+        "mentionsLast30d": 10,
         "upcomingEvent": {
           "dateISO": "2028-12-31",
           "what": "Bill 9 ends vacation rentals in West Maui apartment districts",
@@ -34372,6 +34385,188 @@
             "endTs": "0:13:18"
           },
           "body": "County Council Housing and Land Use Committee"
+        },
+        {
+          "dateISO": "2026-11-24",
+          "text": "The commission recommended that the County Council deny a bill moving coastal apartment-zoned properties into hotel zoning.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "t7x8fpEal5U",
+            "ts": "5:14:16",
+            "retrievedISO": "2026-12-05T07:30:06.741Z",
+            "endTs": "5:15:10"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-24",
+          "text": "Comment: basing decisions on health and safety: The commission adopted a comment that decisions should be based on life and safety, not income or length of occupancy.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "t7x8fpEal5U",
+            "ts": "5:11:51",
+            "retrievedISO": "2026-12-05T07:30:06.741Z",
+            "endTs": "5:13:22"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-24",
+          "text": "Amendment to the shoreline assessment comment: Without objection, the commission set the shoreline assessment timing at within a year of zoning approval.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "t7x8fpEal5U",
+            "ts": "4:43:17",
+            "retrievedISO": "2026-12-05T07:30:06.741Z",
+            "endTs": "4:44:04"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-24",
+          "text": "Comment: suggested conditions of zoning: The commission adopted a comment suggesting public shoreline access and an updated state certified shoreline assessment as zoning conditions.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "t7x8fpEal5U",
+            "ts": "4:38:51",
+            "retrievedISO": "2026-12-05T07:30:06.741Z",
+            "endTs": "4:40:14"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-24",
+          "text": "Commissioners voted five to one to send most of the department's recommendations to the council as comments.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "t7x8fpEal5U",
+            "ts": "4:09:24",
+            "retrievedISO": "2026-12-05T07:30:06.741Z",
+            "endTs": "4:10:01"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-24",
+          "text": "Planning staff will send a report and the meeting minutes to the County Council, which would need two readings to act.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "t7x8fpEal5U",
+            "ts": "4:04:52",
+            "retrievedISO": "2026-12-05T07:30:06.741Z",
+            "endTs": "4:05:35"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-24",
+          "text": "A motion to defer (delay) the commission's recommendation did not carry.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "t7x8fpEal5U",
+            "ts": "3:35:39",
+            "retrievedISO": "2026-12-05T07:30:06.741Z",
+            "endTs": "3:36:16"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-24",
+          "text": "The Maui Vacation Rental Association urged approval of the rezoning.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "t7x8fpEal5U",
+            "ts": "0:49:59",
+            "retrievedISO": "2026-12-05T07:30:06.741Z",
+            "endTs": "0:50:29"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-24",
+          "text": "The Office of Hawaiian Affairs asked the commission to recommend denial.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "t7x8fpEal5U",
+            "ts": "0:20:28",
+            "retrievedISO": "2026-12-05T07:30:06.741Z",
+            "endTs": "0:21:02"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-24",
+          "text": "The planning department recommended approval for 12 properties that would likely need a shoreline setback variance (special permission to build near the shore) to rebuild.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "t7x8fpEal5U",
+            "ts": "0:16:56",
+            "retrievedISO": "2026-12-05T07:30:06.741Z",
+            "endTs": "0:17:41"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-24",
+          "text": "The council's housing committee said these shoreline properties may not be suitable for long-term residential use because of flood and sea level rise risks.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "t7x8fpEal5U",
+            "ts": "0:07:13",
+            "retrievedISO": "2026-12-05T07:30:06.741Z",
+            "endTs": "0:07:57"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-24",
+          "text": "The bill covers 32 properties with about 1,342 units.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "t7x8fpEal5U",
+            "ts": "0:06:11",
+            "retrievedISO": "2026-12-05T07:30:06.741Z",
+            "endTs": "0:06:41"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-24",
+          "text": "Planning staff said its purpose is to let these properties keep transient vacation rental use despite Bill 9.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "t7x8fpEal5U",
+            "ts": "0:06:01",
+            "retrievedISO": "2026-12-05T07:30:06.741Z",
+            "endTs": "0:06:31"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-24",
+          "text": "The commission reviewed Council Resolution 26-129 CD1, a bill to move some apartment-zoned properties into new H3 or H4 hotel zoning.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "t7x8fpEal5U",
+            "ts": "0:01:31",
+            "retrievedISO": "2026-12-05T07:30:06.741Z",
+            "endTs": "0:02:31"
+          },
+          "body": "Maui Planning Commission"
         },
         {
           "dateISO": "2026-11-10",
@@ -39699,17 +39894,17 @@
     {
       "slug": "ethics-bills-on-nepotism-lobbyists-and-ex-employees",
       "title": "Ethics bills on nepotism, lobbyists and ex-employees",
-      "summary": "On October 20, a committee voted 9–0 to widen a definition in Bill 100, the lobbyist registration and penalty bill, so it covers matters sent to the Planning Commission. The chair said the full council will take it up very shortly. Bill 55 would let the Board of Ethics pursue cases up to six years after a County worker leaves, and the Board's director supports it.",
+      "summary": "On November 17, a council committee took up Bill 99-2026, the nepotism bill, and voted 8–0 to move its start date to January 4, 2027. A motion to cover officers, including council members, was made, but no vote on it or on adopting Bill 99 CD1 appears. Bill 55 (six-year limit on ethics cases) passed final reading 9–0 on November 13, and Bill 100 (lobbyist rules) passed first reading 9–0.",
       "topics": [
         "government"
       ],
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-06-22",
-      "lastSeenISO": "2026-10-23",
+      "lastSeenISO": "2026-11-04",
       "signals": {
         "meetingsLast30d": 0,
-        "meetingsLast90d": 2,
+        "meetingsLast90d": 3,
         "mentionsLast30d": 0,
         "upcomingEvent": {
           "dateISO": "2027-01-04",
@@ -39725,6 +39920,11 @@
       "asOfISO": "2026-12-04",
       "boards": [
         {
+          "name": "Maui Board of Ethics",
+          "group": "board",
+          "short": []
+        },
+        {
           "name": "Maui County Council",
           "group": "council",
           "short": []
@@ -39735,11 +39935,6 @@
           "short": [
             "GREAT"
           ]
-        },
-        {
-          "name": "Maui Board of Ethics",
-          "group": "board",
-          "short": []
         }
       ],
       "bills": [
@@ -39748,6 +39943,45 @@
         "Bill 100 (2026)"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-11-04",
+          "text": "Bill 99, a nepotism ordinance (rules on hiring relatives), is set for a committee hearing on November 17th.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "COZSeMAHJy0",
+            "ts": "0:05:50",
+            "retrievedISO": "2026-12-05T07:30:08.903Z",
+            "endTs": "0:06:20"
+          },
+          "body": "Maui Board of Ethics"
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "Bill 100, a lobbyist ordinance, passed out of a Council committee on October 20th.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "COZSeMAHJy0",
+            "ts": "0:05:18",
+            "retrievedISO": "2026-12-05T07:30:08.903Z",
+            "endTs": "0:05:52"
+          },
+          "body": "Maui Board of Ethics"
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "Bill 55, which covers former employees and raises the time limit for cases from one to six years, passed first reading at the Council on October 23rd.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "COZSeMAHJy0",
+            "ts": "0:04:47",
+            "retrievedISO": "2026-12-05T07:30:08.903Z",
+            "endTs": "0:05:22"
+          },
+          "body": "Maui Board of Ethics"
+        },
         {
           "dateISO": "2026-10-23",
           "text": "Bill 55 would let the Board of Ethics pursue cases up to six years after a County worker leaves.",
