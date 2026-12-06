@@ -1,7 +1,7 @@
 {
   "slug": "county-pension-costs-and-the-state-retirement-shortfall",
   "title": "County pension costs and the state retirement shortfall",
-  "summary": "In October 2026 the chair proposed moving other items, including a pension fund deficit inquiry, to the next meeting. In March 2026 the state ERS head said the system owes just under $40 billion, and Maui County pays about $65 million to $68 million a year. He also said 60 Maui retirees spiked their pensions in fiscal year 25, costing the county $6.5 million.",
+  "summary": "On November 12, the auditor said the state retirement system does not track each county separately, so Maui County cannot safely pay ahead, and a commissioner put the system's funded ratio at 63.6 percent. In March, the system's director said the unfunded liability is about $14 billion and Maui County pays $65 million to $68 million a year. He also said he will look at directing extra county payments to the county's own share.",
   "topics": [
     "government",
     "economy"
@@ -9,15 +9,20 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2024-03-05",
-  "lastSeenISO": "2026-10-08",
+  "lastSeenISO": "2026-11-12",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-05",
   "boards": [
+    {
+      "name": "Cost of Government Commission",
+      "group": "board",
+      "short": []
+    },
     {
       "name": "Budget, Finance, and Economic Development Committee",
       "group": "council",
@@ -28,6 +33,32 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-11-12",
+      "text": "The auditor said the state retirement system does not track each county separately, so Maui County cannot safely pay ahead.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "f37kPJOWuRY",
+        "ts": "1:49:14",
+        "retrievedISO": "2026-12-06T07:30:07.795Z",
+        "endTs": "1:49:52"
+      },
+      "body": "Cost of Government Commission"
+    },
+    {
+      "dateISO": "2026-11-12",
+      "text": "On the pension deficit, a commissioner said the pension system's funded ratio is 63.6 percent.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "f37kPJOWuRY",
+        "ts": "1:40:17",
+        "retrievedISO": "2026-12-06T07:30:07.795Z",
+        "endTs": "1:41:11"
+      },
+      "body": "Cost of Government Commission"
+    },
     {
       "dateISO": "2026-10-08",
       "text": "The chair proposed moving other items, including a pension fund deficit inquiry, to the next meeting.",

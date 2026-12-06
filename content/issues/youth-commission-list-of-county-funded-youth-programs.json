@@ -12,12 +12,17 @@
   "lastSeenISO": "2026-11-16",
   "signals": {
     "meetingsLast30d": 1,
-    "meetingsLast90d": 2,
+    "meetingsLast90d": 3,
     "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-05",
   "boards": [
+    {
+      "name": "Maui Council on Children & Youth",
+      "group": "board",
+      "short": []
+    },
     {
       "name": "Maui Children & Youth Commission",
       "group": "board",
@@ -49,6 +54,32 @@
         "retrievedISO": "2026-11-25T21:12:34.946Z",
         "endTs": "0:10:28"
       }
+    },
+    {
+      "dateISO": "2026-10-19",
+      "text": "The chair will work with other department heads to pull lists of youth-serving programs.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "eE6ByjrRAdE",
+        "ts": "0:25:35",
+        "retrievedISO": "2026-12-06T07:30:05.695Z",
+        "endTs": "0:26:11"
+      },
+      "body": "Maui Council on Children & Youth"
+    },
+    {
+      "dateISO": "2026-10-19",
+      "text": "The vice chair will add purpose and intended outcomes for the 17 grantees and share it ahead of the next meeting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "eE6ByjrRAdE",
+        "ts": "0:24:51",
+        "retrievedISO": "2026-12-06T07:30:05.695Z",
+        "endTs": "0:25:29"
+      },
+      "body": "Maui Council on Children & Youth"
     },
     {
       "dateISO": "2026-09-21",

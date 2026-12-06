@@ -1,7 +1,7 @@
 {
   "slug": "bed-and-breakfast-permit-closure-appeal",
   "title": "Bed and breakfast permit closure appeal",
-  "summary": "The board has set November 12th to hear an appeal over the closure of a bed and breakfast permit. It made the decision by unanimous consent at its September 10 meeting. The appeal was the second item taken up that day.",
+  "summary": "The board has postponed the appeal of the Planning Director's decision closing a bed and breakfast permit to December 10th, 2026. Both sides agreed to the delay, and the board approved it by unanimous consent on November 12. The board had earlier set the appeal for November 12.",
   "topics": [
     "land-use",
     "housing"
@@ -9,15 +9,20 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-09-10",
-  "lastSeenISO": "2026-09-10",
+  "lastSeenISO": "2026-11-12",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-05",
   "boards": [
+    {
+      "name": "Maui Board of Administrative Appeals",
+      "group": "board",
+      "short": []
+    },
     {
       "name": "Board of Variances and Appeals",
       "group": "board",
@@ -28,6 +33,45 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-11-12",
+      "text": "The board approved the continuance by unanimous consent.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "x7cm4sN9c9k",
+        "ts": "0:17:40",
+        "retrievedISO": "2026-12-06T07:30:08.910Z",
+        "endTs": "0:18:10"
+      },
+      "body": "Maui Board of Administrative Appeals"
+    },
+    {
+      "dateISO": "2026-11-12",
+      "text": "Both sides agreed to continue (postpone) that hearing to December 10th, 2026.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "x7cm4sN9c9k",
+        "ts": "0:16:05",
+        "retrievedISO": "2026-12-06T07:30:08.910Z",
+        "endTs": "0:16:57"
+      },
+      "body": "Maui Board of Administrative Appeals"
+    },
+    {
+      "dateISO": "2026-11-12",
+      "text": "The board took up an appeal of a Planning Director's decision closing a bed and breakfast permit.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "x7cm4sN9c9k",
+        "ts": "0:15:00",
+        "retrievedISO": "2026-12-06T07:30:08.910Z",
+        "endTs": "0:15:36"
+      },
+      "body": "Maui Board of Administrative Appeals"
+    },
     {
       "dateISO": "2026-09-10",
       "text": "Date for the bed and breakfast permit closure appeal: The board set November 12th for the bed and breakfast permit appeal by unanimous consent.",

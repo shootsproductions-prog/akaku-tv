@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:40:11.547Z",
+  "updatedAt": "2026-12-06T08:26:10.616Z",
   "count": 336,
   "issues": [
     {
@@ -8354,7 +8354,7 @@
     {
       "slug": "bed-and-breakfast-permit-closure-appeal",
       "title": "Bed and breakfast permit closure appeal",
-      "summary": "The board has set November 12th to hear an appeal over the closure of a bed and breakfast permit. It made the decision by unanimous consent at its September 10 meeting. The appeal was the second item taken up that day.",
+      "summary": "The board has postponed the appeal of the Planning Director's decision closing a bed and breakfast permit to December 10th, 2026. Both sides agreed to the delay, and the board approved it by unanimous consent on November 12. The board had earlier set the appeal for November 12.",
       "topics": [
         "land-use",
         "housing"
@@ -8362,15 +8362,20 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-09-10",
-      "lastSeenISO": "2026-09-10",
+      "lastSeenISO": "2026-11-12",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 1,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 3,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-05",
       "boards": [
+        {
+          "name": "Maui Board of Administrative Appeals",
+          "group": "board",
+          "short": []
+        },
         {
           "name": "Board of Variances and Appeals",
           "group": "board",
@@ -8381,6 +8386,45 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-11-12",
+          "text": "The board approved the continuance by unanimous consent.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "x7cm4sN9c9k",
+            "ts": "0:17:40",
+            "retrievedISO": "2026-12-06T07:30:08.910Z",
+            "endTs": "0:18:10"
+          },
+          "body": "Maui Board of Administrative Appeals"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "Both sides agreed to continue (postpone) that hearing to December 10th, 2026.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "x7cm4sN9c9k",
+            "ts": "0:16:05",
+            "retrievedISO": "2026-12-06T07:30:08.910Z",
+            "endTs": "0:16:57"
+          },
+          "body": "Maui Board of Administrative Appeals"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "The board took up an appeal of a Planning Director's decision closing a bed and breakfast permit.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "x7cm4sN9c9k",
+            "ts": "0:15:00",
+            "retrievedISO": "2026-12-06T07:30:08.910Z",
+            "endTs": "0:15:36"
+          },
+          "body": "Maui Board of Administrative Appeals"
+        },
         {
           "dateISO": "2026-09-10",
           "text": "Date for the bed and breakfast permit closure appeal: The board set November 12th for the bed and breakfast permit appeal by unanimous consent.",
@@ -9713,7 +9757,7 @@
     {
       "slug": "children-and-youth-commission-family-survey-findings",
       "title": "Children and Youth Commission family survey findings",
-      "summary": "At the latest meeting, the family needs survey stood at 36 responses, with respondents rating safe and stable housing close to an urgent need. A commissioner will update the survey slideshow and send it to the commission, and another will look into how youth can access mental health services on their own. Earlier, housing ranked as the top priority, followed by mental health support and safe youth spaces, and members agreed to focus on building awareness of available resources.",
+      "summary": "The family needs survey has 36 responses as of November 16, up from about 30 in October. Respondents rated safe and stable housing and access to healthy food close to an urgent need. A commissioner will update the survey slideshow for the commission and look into how youth can reach mental health services on their own.",
       "topics": [
         "health",
         "housing",
@@ -9725,12 +9769,17 @@
       "lastSeenISO": "2026-11-16",
       "signals": {
         "meetingsLast30d": 1,
-        "meetingsLast90d": 2,
+        "meetingsLast90d": 3,
         "mentionsLast30d": 3,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-05",
       "boards": [
+        {
+          "name": "Maui Council on Children & Youth",
+          "group": "board",
+          "short": []
+        },
         {
           "name": "Maui Children & Youth Commission",
           "group": "board",
@@ -9791,6 +9840,32 @@
             "retrievedISO": "2026-11-25T21:12:34.946Z",
             "endTs": "0:34:51"
           }
+        },
+        {
+          "dateISO": "2026-10-19",
+          "text": "The chair asked each commissioner to share next meeting where they handed out the family survey.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "eE6ByjrRAdE",
+            "ts": "0:54:16",
+            "retrievedISO": "2026-12-06T07:30:05.695Z",
+            "endTs": "0:54:46"
+          },
+          "body": "Maui Council on Children & Youth"
+        },
+        {
+          "dateISO": "2026-10-19",
+          "text": "About 30 family survey responses were counted at the last review, a commissioner said.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "eE6ByjrRAdE",
+            "ts": "0:47:34",
+            "retrievedISO": "2026-12-06T07:30:05.695Z",
+            "endTs": "0:48:04"
+          },
+          "body": "Maui Council on Children & Youth"
         },
         {
           "dateISO": "2026-09-21",
@@ -21560,12 +21635,17 @@
       "lastSeenISO": "2026-11-16",
       "signals": {
         "meetingsLast30d": 1,
-        "meetingsLast90d": 2,
+        "meetingsLast90d": 3,
         "mentionsLast30d": 2,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-05",
       "boards": [
+        {
+          "name": "Maui Council on Children & Youth",
+          "group": "board",
+          "short": []
+        },
         {
           "name": "Maui Children & Youth Commission",
           "group": "board",
@@ -21597,6 +21677,32 @@
             "retrievedISO": "2026-11-25T21:12:34.946Z",
             "endTs": "0:10:28"
           }
+        },
+        {
+          "dateISO": "2026-10-19",
+          "text": "The chair will work with other department heads to pull lists of youth-serving programs.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "eE6ByjrRAdE",
+            "ts": "0:25:35",
+            "retrievedISO": "2026-12-06T07:30:05.695Z",
+            "endTs": "0:26:11"
+          },
+          "body": "Maui Council on Children & Youth"
+        },
+        {
+          "dateISO": "2026-10-19",
+          "text": "The vice chair will add purpose and intended outcomes for the 17 grantees and share it ahead of the next meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "eE6ByjrRAdE",
+            "ts": "0:24:51",
+            "retrievedISO": "2026-12-06T07:30:05.695Z",
+            "endTs": "0:25:29"
+          },
+          "body": "Maui Council on Children & Youth"
         },
         {
           "dateISO": "2026-09-21",
@@ -28498,7 +28604,7 @@
       "lastSeenISO": "2026-12-01",
       "signals": {
         "meetingsLast30d": 1,
-        "meetingsLast90d": 2,
+        "meetingsLast90d": 3,
         "mentionsLast30d": 1,
         "upcomingEvent": null
       },
@@ -28510,6 +28616,11 @@
           "short": [
             "GREAT"
           ]
+        },
+        {
+          "name": "Maui Council on Children & Youth",
+          "group": "board",
+          "short": []
         },
         {
           "name": "Maui Children & Youth Commission",
@@ -28541,6 +28652,32 @@
             "endTs": "0:12:32"
           },
           "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-10-19",
+          "text": "Youth have signed up from Molokaʻi, Hāna, Baldwin High and Wailuku.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "eE6ByjrRAdE",
+            "ts": "0:40:24",
+            "retrievedISO": "2026-12-06T07:30:05.695Z",
+            "endTs": "0:40:54"
+          },
+          "body": "Maui Council on Children & Youth"
+        },
+        {
+          "dateISO": "2026-10-19",
+          "text": "The commissioner leading the group plans a social media account to reach more youth.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "eE6ByjrRAdE",
+            "ts": "0:39:18",
+            "retrievedISO": "2026-12-06T07:30:05.695Z",
+            "endTs": "0:39:48"
+          },
+          "body": "Maui Council on Children & Youth"
         },
         {
           "dateISO": "2026-09-21",
@@ -31681,22 +31818,27 @@
     {
       "slug": "cost-of-government-review-of-county-boards",
       "title": "Cost of Government review of county boards",
-      "summary": "On October 20, 2026, the Cost of Government Commission updated members on its study of county boards and commissions, then deferred the item with no objections. Written testimony will still be accepted. The commission has reviewed 15 of the 37 boards listed on the county website and recommended end dates or regular reviews for new boards, plus a minimum level of staff support for every board.",
+      "summary": "On November 12, 2026, the Cost of Government Commission voted to keep studying board membership rules and how residency requirements make quorum hard to reach. A Planning Department supervisor recommended five-member boards for Molokaʻi and Lānaʻi, which struggle to fill their boards. The study began after a 2024 County Council resolution; by October 2026 the commission had reviewed 15 of 37 boards.",
       "topics": [
         "government"
       ],
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2024-10-10",
-      "lastSeenISO": "2026-10-20",
+      "lastSeenISO": "2026-11-12",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 1,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 3,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-05",
       "boards": [
+        {
+          "name": "Cost of Government Commission",
+          "group": "board",
+          "short": []
+        },
         {
           "name": "Government Relations, Ethics, and Transparency Committee",
           "group": "council",
@@ -31710,11 +31852,6 @@
           "short": []
         },
         {
-          "name": "Cost of Government Commission",
-          "group": "board",
-          "short": []
-        },
-        {
           "name": "Cost of Government Commission Meeting of October 10, 2024",
           "group": "board",
           "short": []
@@ -31722,6 +31859,58 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-11-12",
+          "text": "Motion to continue the boards and commissions study on membership requirements and quorum pressure from residency requirements: The commission approved continuing its boards and commissions study on membership and residency rules that affect quorum.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "f37kPJOWuRY",
+            "ts": "0:24:57",
+            "retrievedISO": "2026-12-06T07:30:07.795Z",
+            "endTs": "0:25:33"
+          },
+          "body": "Cost of Government Commission"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "The supervisor recommended five-member boards for Molokaʻi and Lānaʻi.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "f37kPJOWuRY",
+            "ts": "0:13:54",
+            "retrievedISO": "2026-12-06T07:30:07.795Z",
+            "endTs": "0:14:24"
+          },
+          "body": "Cost of Government Commission"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "The supervisor said Molokaʻi and Lānaʻi struggle to fill their boards.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "f37kPJOWuRY",
+            "ts": "0:07:52",
+            "retrievedISO": "2026-12-06T07:30:07.795Z",
+            "endTs": "0:08:25"
+          },
+          "body": "Cost of Government Commission"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "A Planning Department supervisor said rules sometimes require boards and commissions to have nine members.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "f37kPJOWuRY",
+            "ts": "0:07:40",
+            "retrievedISO": "2026-12-06T07:30:07.795Z",
+            "endTs": "0:08:10"
+          },
+          "body": "Cost of Government Commission"
+        },
         {
           "dateISO": "2026-10-20",
           "text": "A county commission gave an update on its study of County boards and commissions.",
@@ -81272,7 +81461,7 @@
     {
       "slug": "county-pension-costs-and-the-state-retirement-shortfall",
       "title": "County pension costs and the state retirement shortfall",
-      "summary": "In October 2026 the chair proposed moving other items, including a pension fund deficit inquiry, to the next meeting. In March 2026 the state ERS head said the system owes just under $40 billion, and Maui County pays about $65 million to $68 million a year. He also said 60 Maui retirees spiked their pensions in fiscal year 25, costing the county $6.5 million.",
+      "summary": "On November 12, the auditor said the state retirement system does not track each county separately, so Maui County cannot safely pay ahead, and a commissioner put the system's funded ratio at 63.6 percent. In March, the system's director said the unfunded liability is about $14 billion and Maui County pays $65 million to $68 million a year. He also said he will look at directing extra county payments to the county's own share.",
       "topics": [
         "government",
         "economy"
@@ -81280,15 +81469,20 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2024-03-05",
-      "lastSeenISO": "2026-10-08",
+      "lastSeenISO": "2026-11-12",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 1,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 2,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-05",
       "boards": [
+        {
+          "name": "Cost of Government Commission",
+          "group": "board",
+          "short": []
+        },
         {
           "name": "Budget, Finance, and Economic Development Committee",
           "group": "council",
@@ -81299,6 +81493,32 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-11-12",
+          "text": "The auditor said the state retirement system does not track each county separately, so Maui County cannot safely pay ahead.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "f37kPJOWuRY",
+            "ts": "1:49:14",
+            "retrievedISO": "2026-12-06T07:30:07.795Z",
+            "endTs": "1:49:52"
+          },
+          "body": "Cost of Government Commission"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "On the pension deficit, a commissioner said the pension system's funded ratio is 63.6 percent.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "f37kPJOWuRY",
+            "ts": "1:40:17",
+            "retrievedISO": "2026-12-06T07:30:07.795Z",
+            "endTs": "1:41:11"
+          },
+          "body": "Cost of Government Commission"
+        },
         {
           "dateISO": "2026-10-08",
           "text": "The chair proposed moving other items, including a pension fund deficit inquiry, to the next meeting.",

@@ -1,22 +1,27 @@
 {
   "slug": "cost-of-government-review-of-county-boards",
   "title": "Cost of Government review of county boards",
-  "summary": "On October 20, 2026, the Cost of Government Commission updated members on its study of county boards and commissions, then deferred the item with no objections. Written testimony will still be accepted. The commission has reviewed 15 of the 37 boards listed on the county website and recommended end dates or regular reviews for new boards, plus a minimum level of staff support for every board.",
+  "summary": "On November 12, 2026, the Cost of Government Commission voted to keep studying board membership rules and how residency requirements make quorum hard to reach. A Planning Department supervisor recommended five-member boards for Molokaʻi and Lānaʻi, which struggle to fill their boards. The study began after a 2024 County Council resolution; by October 2026 the commission had reviewed 15 of 37 boards.",
   "topics": [
     "government"
   ],
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2024-10-10",
-  "lastSeenISO": "2026-10-20",
+  "lastSeenISO": "2026-11-12",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-05",
   "boards": [
+    {
+      "name": "Cost of Government Commission",
+      "group": "board",
+      "short": []
+    },
     {
       "name": "Government Relations, Ethics, and Transparency Committee",
       "group": "council",
@@ -30,11 +35,6 @@
       "short": []
     },
     {
-      "name": "Cost of Government Commission",
-      "group": "board",
-      "short": []
-    },
-    {
       "name": "Cost of Government Commission Meeting of October 10, 2024",
       "group": "board",
       "short": []
@@ -42,6 +42,58 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-11-12",
+      "text": "Motion to continue the boards and commissions study on membership requirements and quorum pressure from residency requirements: The commission approved continuing its boards and commissions study on membership and residency rules that affect quorum.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "f37kPJOWuRY",
+        "ts": "0:24:57",
+        "retrievedISO": "2026-12-06T07:30:07.795Z",
+        "endTs": "0:25:33"
+      },
+      "body": "Cost of Government Commission"
+    },
+    {
+      "dateISO": "2026-11-12",
+      "text": "The supervisor recommended five-member boards for Molokaʻi and Lānaʻi.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "f37kPJOWuRY",
+        "ts": "0:13:54",
+        "retrievedISO": "2026-12-06T07:30:07.795Z",
+        "endTs": "0:14:24"
+      },
+      "body": "Cost of Government Commission"
+    },
+    {
+      "dateISO": "2026-11-12",
+      "text": "The supervisor said Molokaʻi and Lānaʻi struggle to fill their boards.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "f37kPJOWuRY",
+        "ts": "0:07:52",
+        "retrievedISO": "2026-12-06T07:30:07.795Z",
+        "endTs": "0:08:25"
+      },
+      "body": "Cost of Government Commission"
+    },
+    {
+      "dateISO": "2026-11-12",
+      "text": "A Planning Department supervisor said rules sometimes require boards and commissions to have nine members.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "f37kPJOWuRY",
+        "ts": "0:07:40",
+        "retrievedISO": "2026-12-06T07:30:07.795Z",
+        "endTs": "0:08:10"
+      },
+      "body": "Cost of Government Commission"
+    },
     {
       "dateISO": "2026-10-20",
       "text": "A county commission gave an update on its study of County boards and commissions.",
