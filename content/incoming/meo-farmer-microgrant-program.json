@@ -1,0 +1,96 @@
+{
+  "slug": "meo-farmer-microgrant-program",
+  "title": "MEO farmer microgrant program",
+  "summary": "On May 15, 2026, the council changed agricultural microgrant rules to favor farmers carrying out the Maui County Food and Nutrition Security Plan 2025–2030. No more than 10% of each microgrant may be used for fencing. A nonprofit business center runs the county's small-farm grant program and said it helped 118 small food-producing farms in Maui County last year.",
+  "topics": [
+    "food-security",
+    "economy"
+  ],
+  "status": "quiet",
+  "pinned": false,
+  "firstSeenISO": "2025-04-17",
+  "lastSeenISO": "2026-05-15",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 0,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-06",
+  "timeline": [
+    {
+      "dateISO": "2026-05-15",
+      "text": "No more than 10% of each microgrant may be used for fencing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "WmlNgIDoTf0",
+        "ts": "2:24:49",
+        "endTs": "2:25:19",
+        "retrievedISO": "2026-10-19T23:24:26.848Z"
+      },
+      "body": "County Council Notice of Public Hearing"
+    },
+    {
+      "dateISO": "2026-05-15",
+      "text": "The council changed agricultural microgrant rules to favor farmers carrying out the Maui County Food and Nutrition Security Plan 2025–2030.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "WmlNgIDoTf0",
+        "ts": "2:23:49",
+        "endTs": "2:24:56",
+        "retrievedISO": "2026-10-19T23:24:26.848Z"
+      },
+      "body": "County Council Notice of Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-17",
+      "text": "The speaker said this support speaks directly to the county's goal of addressing food insecurity.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LpoC6wmsHKU",
+        "ts": "1:12:55",
+        "endTs": "1:13:25",
+        "retrievedISO": "2026-10-21T21:42:08.285Z"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-17",
+      "text": "The center said it helped 118 small food-producing farms in Maui County last year.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LpoC6wmsHKU",
+        "ts": "1:12:43",
+        "endTs": "1:13:13",
+        "retrievedISO": "2026-10-21T21:42:08.285Z"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2025-04-17",
+      "text": "A nonprofit business center runs a county grant program for small farms.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LpoC6wmsHKU",
+        "ts": "1:12:35",
+        "endTs": "1:13:05",
+        "retrievedISO": "2026-10-21T21:42:08.285Z"
+      },
+      "body": "County Council Public Hearing"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
