@@ -9,7 +9,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-10-25",
+  "firstSeenISO": "2024-04-11",
   "lastSeenISO": "2025-11-05",
   "signals": {
     "meetingsLast30d": 0,
@@ -40,6 +40,13 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
   "bills": [
@@ -968,6 +975,58 @@
         "endTs": "0:23:37"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-04-11",
+      "text": "A housing official said the new water use permit is needed whether the project uses its own wells or county water.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xS5OuR_tQ4M",
+        "ts": "4:30:25",
+        "retrievedISO": "2026-10-22T09:09:18.831Z",
+        "endTs": "4:31:05"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-04-11",
+      "text": "The project has applied to the state health department for an injection well to dispose of brine from its wells.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xS5OuR_tQ4M",
+        "ts": "4:29:37",
+        "retrievedISO": "2026-10-22T09:09:18.831Z",
+        "endTs": "4:30:09"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-04-11",
+      "text": "The Land Use Commission required the project to build a water source, which it is doing now.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xS5OuR_tQ4M",
+        "ts": "4:27:57",
+        "retrievedISO": "2026-10-22T09:09:18.831Z",
+        "endTs": "4:28:27"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-04-11",
+      "text": "The Office of Recovery is putting together a timeline for the state permits the project needs.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xS5OuR_tQ4M",
+        "ts": "4:27:37",
+        "retrievedISO": "2026-10-22T09:09:18.831Z",
+        "endTs": "4:28:07"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

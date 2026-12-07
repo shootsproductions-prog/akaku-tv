@@ -7,16 +7,21 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2025-04-07",
-  "lastSeenISO": "2026-10-30",
+  "firstSeenISO": "2024-03-20",
+  "lastSeenISO": "2026-11-13",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 1,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-07",
   "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Fire Commission",
       "group": "board",
@@ -40,6 +45,11 @@
       "short": [
         "BFED"
       ]
+    },
+    {
+      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
+      "group": "council",
+      "short": []
     }
   ],
   "bills": [
@@ -48,6 +58,19 @@
     "Bill 91 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-11-13",
+      "text": "A testifier said Haʻikū needs emergency services but opposed the proposed fire station site at Kuiaha.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HnDSv9rUuiU",
+        "ts": "0:56:30",
+        "retrievedISO": "2026-11-14T02:45:14.862Z",
+        "endTs": "0:57:00"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-10-30",
       "text": "Bill 151 (2026), introduced at the Mayor's request, amends Ordinance 5994 on County general obligation bonds. It includes a $4,250,000 appropriation for the Haʻikū Fire Station.",
@@ -605,11 +628,24 @@
         "endTs": "0:17:18"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-03-20",
+      "text": "He said a new Haʻikū fire station is estimated to cost about $27 million.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ichPifwGQ9I",
+        "ts": "1:52:07",
+        "retrievedISO": "2026-10-22T07:06:47.059Z",
+        "endTs": "1:52:45"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
     }
   ],
   "sourceTypes": [
-    "county-page",
-    "meeting"
+    "meeting",
+    "county-page"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

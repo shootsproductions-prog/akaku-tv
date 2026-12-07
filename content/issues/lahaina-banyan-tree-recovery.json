@@ -9,7 +9,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-07-08",
+  "firstSeenISO": "2024-01-11",
   "lastSeenISO": "2026-09-09",
   "signals": {
     "meetingsLast30d": 0,
@@ -28,6 +28,13 @@
       "name": "Maui Arborist Committee",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
+      "group": "council",
+      "short": [
+        "ADEPT"
+      ]
     }
   ],
   "bills": [],
@@ -83,6 +90,19 @@
         "endTs": "0:17:55"
       },
       "body": "Maui Arborist Committee"
+    },
+    {
+      "dateISO": "2024-01-11",
+      "text": "A council member asked staff to write the state asking who is funding bioremediation at the Banyan Tree.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aw7M70dWsh8",
+        "ts": "2:16:24",
+        "retrievedISO": "2026-10-22T15:02:42.163Z",
+        "endTs": "2:16:54"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
     }
   ],
   "sourceTypes": [

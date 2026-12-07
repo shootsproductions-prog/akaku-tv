@@ -1,23 +1,30 @@
 {
   "slug": "housing-and-services-for-domestic-violence-survivors",
   "title": "Housing and services for domestic violence survivors",
-  "summary": "On May 1, 2026, a motion was made to approve Resolution 26-80, a new county land lease to Women Helping Women at $1 rent, but no vote is heard in the meeting video. On April 21, the council passed a motion with nine ayes to put $4.5 million in bonds toward buying homes to lease to domestic violence victims. A council member said hotline calls doubled after the fires while rents rose.",
+  "summary": "This year's budget includes $50,000 for a spring domestic violence symposium, Martin said in November. In April the council passed, with nine ayes, a motion for $4.5 million in bonds to buy homes to lease to domestic violence victims, and a $1-rent county land lease for Women Helping Women was moved in May, though no vote is heard. Hotline calls roughly doubled after the fires, and its shelter was nearly full.",
   "topics": [
     "housing",
     "public-safety"
   ],
-  "status": "quiet",
+  "status": "active",
   "pinned": false,
   "firstSeenISO": "2024-04-25",
-  "lastSeenISO": "2026-05-01",
+  "lastSeenISO": "2026-11-12",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 1,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-07",
   "boards": [
+    {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
+      ]
+    },
     {
       "name": "Maui County Council",
       "group": "council",
@@ -42,6 +49,19 @@
     "Resolution 26-80"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-11-12",
+      "text": "Martin said this year's budget has $50,000 for a domestic violence symposium in the spring.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "J9Dx5_Exi2o",
+        "ts": "0:13:51",
+        "retrievedISO": "2026-11-12T23:41:43.371Z",
+        "endTs": "0:14:21"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
     {
       "dateISO": "2026-05-01",
       "text": "Resolution 26-80, lease of county property to Women Helping Women: A motion was made to approve a new county land lease for Women Helping Women at $1 rent, but no vote is heard in the meeting video.",

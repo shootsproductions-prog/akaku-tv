@@ -7,7 +7,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2025-02-05",
+  "firstSeenISO": "2023-08-04",
   "lastSeenISO": "2025-10-24",
   "signals": {
     "meetingsLast30d": 0,
@@ -31,9 +31,12 @@
     }
   ],
   "bills": [
+    "Bill 12 (2024)",
     "Bill 12 (2025)",
     "Bill 22 (2025)",
     "Bill 40 (2025)",
+    "Bill 74 (2023)",
+    "Bill 74 (2024)",
     "Bill 74 (2025)"
   ],
   "timeline": [
@@ -790,6 +793,136 @@
         "endTs": "0:08:05"
       },
       "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-01-24",
+      "text": "The chair deferred both bills without setting a new date.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MvWxkKS3gjU",
+        "ts": "2:37:15",
+        "retrievedISO": "2026-10-22T14:26:50.175Z",
+        "endTs": "2:37:45"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-01-24",
+      "text": "The bills do not have to be on the February 7th agenda and can be scheduled whenever the chair chooses.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MvWxkKS3gjU",
+        "ts": "2:35:42",
+        "retrievedISO": "2026-10-22T14:26:50.175Z",
+        "endTs": "2:36:12"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-01-24",
+      "text": "Staff advised deferring both bills and posting a new agenda to follow the Sunshine Law.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MvWxkKS3gjU",
+        "ts": "2:34:31",
+        "retrievedISO": "2026-10-22T14:26:50.175Z",
+        "endTs": "2:35:02"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-01-24",
+      "text": "A testifier speaking for fire-displaced residents supported both bills.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MvWxkKS3gjU",
+        "ts": "1:43:29",
+        "retrievedISO": "2026-10-22T14:26:50.175Z",
+        "endTs": "1:43:59"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-01-24",
+      "text": "A testifier for a housing group opposed both bills, calling them bad policy.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MvWxkKS3gjU",
+        "ts": "1:19:42",
+        "retrievedISO": "2026-10-22T14:26:50.175Z",
+        "endTs": "1:20:22"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-01-24",
+      "text": "The department said it has no major objections to Bill 74 but asked to reinstate its waiver power.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MvWxkKS3gjU",
+        "ts": "1:07:04",
+        "retrievedISO": "2026-10-22T14:26:50.175Z",
+        "endTs": "1:07:34"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-01-24",
+      "text": "For below-moderate income buyers, the restriction would go from 10 years to 20 years.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MvWxkKS3gjU",
+        "ts": "0:07:29",
+        "retrievedISO": "2026-10-22T14:26:50.175Z",
+        "endTs": "0:07:59"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-01-24",
+      "text": "Bill 12 would lengthen deed restrictions, which keep a home affordable for a set time.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MvWxkKS3gjU",
+        "ts": "0:07:21",
+        "retrievedISO": "2026-10-22T14:26:50.175Z",
+        "endTs": "0:07:51"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-01-24",
+      "text": "The committee weighed two bills to lengthen and restart deed restrictions on affordable homes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MvWxkKS3gjU",
+        "ts": "0:07:16",
+        "retrievedISO": "2026-10-22T14:26:50.175Z",
+        "endTs": "0:08:05"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2023-08-04",
+      "text": "Bill 74 (2023), deed restricted periods for residential workforce housing units: A bill on deed-restricted workforce housing was sent to the Housing and Land Use Committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V9uZ8P0O9W8",
+        "ts": "4:41:31",
+        "retrievedISO": "2026-10-22T20:43:56.274Z",
+        "endTs": "4:42:47"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

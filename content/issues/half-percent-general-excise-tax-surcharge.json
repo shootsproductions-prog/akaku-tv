@@ -1,7 +1,7 @@
 {
   "slug": "half-percent-general-excise-tax-surcharge",
   "title": "Half-percent general excise tax surcharge",
-  "summary": "The county will reimburse costs from its general excise tax (GET) surcharge account, the latest step on Maui County's half-percent GET surcharge for infrastructure. In June 2023 the council amended the bill to allow housing infrastructure, sidewalks near public schools and water reuse. Many testifiers warned the tax would burden low-income families and businesses, while the administration said it needs a budget amendment to recognize the revenue.",
+  "summary": "In March 2026, officials said a reimbursement will be paid from the general excise tax (GET) surcharge account. Bill 38, discussed in March 2025, lets surcharge money for water projects go to the water department, be tracked separately and be returned when the project ends. The Council created the surcharge in 2023 after heated testimony, with an end date of December 31, 2030, and a 20% set-aside for Hawaiian homestead development.",
   "topics": [
     "economy",
     "housing",
@@ -27,6 +27,13 @@
       ]
     },
     {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
+      ]
+    },
+    {
       "name": "Maui County Council",
       "group": "council",
       "short": []
@@ -37,16 +44,15 @@
       "short": [
         "WAI"
       ]
-    },
-    {
-      "name": "Government Relations, Ethics, and Transparency Committee",
-      "group": "council",
-      "short": [
-        "GREAT"
-      ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 38 (2025)",
+    "Bill 38 (2026)",
+    "Bill 49 (2023)",
+    "Bill 2023 (2023)",
+    "Resolution 23-172"
+  ],
   "timeline": [
     {
       "dateISO": "2026-03-03",
@@ -60,6 +66,123 @@
         "endTs": "0:42:30"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-03-11",
+      "text": "Bill 38 lets surcharge money for water projects go to the water department, be tracked separately and be returned when the project is done.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "dMDYRDqhhNU",
+        "ts": "0:37:23",
+        "retrievedISO": "2026-10-21T19:46:47.024Z",
+        "endTs": "0:38:05"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-02-27",
+      "text": "The chair said the County expects its first GET (general excise tax) surcharge check from the state in April.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ri9eXFUd2Vs",
+        "ts": "1:42:08",
+        "retrievedISO": "2026-10-19T15:26:16.479Z",
+        "endTs": "1:42:39"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-11-28",
+      "text": "The deputy managing director said the county plans to use the GET money for county projects, not grants to private developers.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "52fjNui9ey8",
+        "ts": "0:36:39",
+        "retrievedISO": "2026-10-22T17:43:32.825Z",
+        "endTs": "0:37:18"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-08-02",
+      "text": "Resolution 23-172 would widen uses of the county surcharge on state tax.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "kFDdvjH2Q_g",
+        "ts": "1:25:34",
+        "retrievedISO": "2026-10-22T21:03:42.405Z",
+        "endTs": "1:26:13"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-07-07",
+      "text": "That change passed with eight ayes and one no; the chair voted no.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FYv2UpG9_0g",
+        "ts": "1:12:37",
+        "retrievedISO": "2026-10-22T21:43:10.527Z",
+        "endTs": "1:13:07"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-07-07",
+      "text": "If state law extends the surcharge, the Council would need to pass another ordinance, and people could testify again.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FYv2UpG9_0g",
+        "ts": "1:10:07",
+        "retrievedISO": "2026-10-22T21:43:10.527Z",
+        "endTs": "1:10:42"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-07-07",
+      "text": "A council member moved to require that the surcharge end no later than December 31, 2030.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FYv2UpG9_0g",
+        "ts": "1:09:54",
+        "retrievedISO": "2026-10-22T21:43:10.527Z",
+        "endTs": "1:10:24"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-07-07",
+      "text": "The Council took up Bill 49, which would add a general excise and use tax surcharge (an extra tax on purchases).",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FYv2UpG9_0g",
+        "ts": "0:54:21",
+        "retrievedISO": "2026-10-22T21:43:10.527Z",
+        "endTs": "0:54:53"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-07-07",
+      "text": "One testifier said taxes should not rise now because some people are just getting back on their feet.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FYv2UpG9_0g",
+        "ts": "0:48:04",
+        "retrievedISO": "2026-10-22T21:43:10.527Z",
+        "endTs": "0:48:34"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2023-07-06",
@@ -736,6 +859,19 @@
         "endTs": "0:05:43"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-05-23",
+      "text": "Bill 49, 2023 referral: The general excise tax surcharge bill was sent to the budget committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "exrYvBwIb5U",
+        "ts": "5:06:05",
+        "retrievedISO": "2026-10-22T23:30:31.309Z",
+        "endTs": "5:06:53"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2023-02-21",

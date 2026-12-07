@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2025-02-04",
+  "firstSeenISO": "2023-11-02",
   "lastSeenISO": "2026-08-30",
   "signals": {
     "meetingsLast30d": 0,
@@ -29,6 +29,11 @@
       "short": [
         "BFED"
       ]
+    },
+    {
+      "name": "County Council Efficiency Solutions and Circular Systems Committee",
+      "group": "council",
+      "short": []
     }
   ],
   "bills": [],
@@ -264,6 +269,32 @@
         "endTs": "1:02:55"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-11-02",
+      "text": "One testifier suggested using some of the money to buy the Salvation Army and 505 properties.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "oxBJSXZ3cF8",
+        "ts": "1:09:46",
+        "retrievedISO": "2026-10-22T18:46:29.750Z",
+        "endTs": "1:10:21"
+      },
+      "body": "County Council Efficiency Solutions and Circular Systems Committee"
+    },
+    {
+      "dateISO": "2023-11-02",
+      "text": "A former nonprofit director said fully restoring the pond would need more surface water flowing into it.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "oxBJSXZ3cF8",
+        "ts": "0:12:01",
+        "retrievedISO": "2026-10-22T18:46:29.750Z",
+        "endTs": "0:12:31"
+      },
+      "body": "County Council Efficiency Solutions and Circular Systems Committee"
     }
   ],
   "sourceTypes": [

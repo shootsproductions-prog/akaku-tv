@@ -45,7 +45,9 @@
       ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 132 (2024)"
+  ],
   "timeline": [
     {
       "dateISO": "2026-10-20",
@@ -812,6 +814,45 @@
         "endTs": "1:24:34"
       },
       "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-09-13",
+      "text": "Bill 132 (budget amendment for federal wildfire recovery grant), first reading: The council passed Bill 132 on first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LCu-CQSz_5k",
+        "ts": "1:39:59",
+        "retrievedISO": "2026-10-19T12:43:58.982Z",
+        "endTs": "1:41:26"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-09-13",
+      "text": "The vice chair said the request is time sensitive because the funds relate to wildfire recovery.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LCu-CQSz_5k",
+        "ts": "1:39:13",
+        "retrievedISO": "2026-10-19T12:43:58.982Z",
+        "endTs": "1:39:43"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-04-26",
+      "text": "The County's first request to HUD for long-term recovery money was $1.2 billion.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zrvj8__hQuU",
+        "ts": "2:08:13",
+        "retrievedISO": "2026-10-22T11:50:26.210Z",
+        "endTs": "2:08:50"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     },
     {
       "dateISO": "2024-04-16",

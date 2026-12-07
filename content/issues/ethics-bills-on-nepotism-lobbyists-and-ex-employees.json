@@ -1,18 +1,18 @@
 {
   "slug": "ethics-bills-on-nepotism-lobbyists-and-ex-employees",
   "title": "Ethics bills on nepotism, lobbyists and ex-employees",
-  "summary": "Bill 99, the nepotism ordinance, is set for a committee hearing on November 17th. Bill 100, the lobbyist ordinance, passed out of a Council committee on October 20th, and Bill 55, which lets the Board of Ethics pursue former County workers for up to six years instead of one, passed first reading at the Council on October 23rd. The Board of Ethics has said it lost three recent cases because employees had left county service.",
+  "summary": "On November 17, a council committee took up Bill 99-2026, the nepotism bill, and voted 8–0 to move its start date to January 4, 2027. A motion to cover officers, including council members, was made, but no vote on it or on adopting Bill 99 CD1 appears. Bill 55 (six-year limit on ethics cases) passed final reading 9–0 on November 13, and Bill 100 (lobbyist rules) passed first reading 9–0.",
   "topics": [
     "government"
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-06-22",
-  "lastSeenISO": "2026-11-04",
+  "firstSeenISO": "2026-03-17",
+  "lastSeenISO": "2026-11-13",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 3,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 4,
+    "mentionsLast30d": 1,
     "upcomingEvent": {
       "dateISO": "2027-01-04",
       "what": "Ordinance takes effect",
@@ -27,13 +27,13 @@
   "asOfISO": "2026-12-07",
   "boards": [
     {
-      "name": "Maui Board of Ethics",
-      "group": "board",
+      "name": "Maui County Council",
+      "group": "council",
       "short": []
     },
     {
-      "name": "Maui County Council",
-      "group": "council",
+      "name": "Maui Board of Ethics",
+      "group": "board",
       "short": []
     },
     {
@@ -50,6 +50,19 @@
     "Bill 100 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-11-13",
+      "text": "Bill 55, CD1, FD1, 2025, relating to the Code of Ethics: Bill 55 passed on second and final reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "gfs2Zc1WllU",
+        "ts": "0:24:30",
+        "retrievedISO": "2026-11-14T04:06:11.668Z",
+        "endTs": "0:25:22"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-11-04",
       "text": "Bill 99, a nepotism ordinance (rules on hiring relatives), is set for a committee hearing on November 17th.",
@@ -528,6 +541,71 @@
         "ts": "1:21:40",
         "retrievedISO": "2026-10-16T17:46:34.541Z",
         "endTs": "1:22:10"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-03-17",
+      "text": "The chair said draft nepotism, lobbyist, and jurisdiction rules will go to the Board of Ethics before coming back to the committee over the summer.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "J_DbdcX9tQQ",
+        "ts": "0:57:33",
+        "retrievedISO": "2026-10-17T06:24:16.298Z",
+        "endTs": "0:58:06"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-03-17",
+      "text": "The director said the board loses its power over a case when the accused person resigns, which happened this month.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "J_DbdcX9tQQ",
+        "ts": "0:14:31",
+        "retrievedISO": "2026-10-17T06:24:16.298Z",
+        "endTs": "0:15:06"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-03-17",
+      "text": "The director said the board plans to review draft lobbyist rules in May.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "J_DbdcX9tQQ",
+        "ts": "0:12:42",
+        "retrievedISO": "2026-10-17T06:24:16.298Z",
+        "endTs": "0:13:12"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-03-17",
+      "text": "The director said Maui County is the only county in Hawaiʻi without comprehensive lobbyist rules.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "J_DbdcX9tQQ",
+        "ts": "0:12:03",
+        "retrievedISO": "2026-10-17T06:24:16.298Z",
+        "endTs": "0:12:33"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-03-17",
+      "text": "The director said Maui County has no countywide anti-nepotism rule (a rule against favoring relatives in jobs).",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "J_DbdcX9tQQ",
+        "ts": "0:10:01",
+        "retrievedISO": "2026-10-17T06:24:16.298Z",
+        "endTs": "0:10:31"
       },
       "body": "County Council Government Relations, Ethics, and Transparency Committee"
     }

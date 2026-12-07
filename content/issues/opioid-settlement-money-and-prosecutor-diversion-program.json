@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-02-06",
+  "firstSeenISO": "2023-08-04",
   "lastSeenISO": "2026-11-12",
   "signals": {
     "meetingsLast30d": 1,
@@ -32,7 +32,8 @@
     }
   ],
   "bills": [
-    "Bill 24 (2026)"
+    "Bill 24 (2026)",
+    "Bill 73 (2023)"
   ],
   "timeline": [
     {
@@ -123,6 +124,84 @@
         "ts": "2:02:49",
         "retrievedISO": "2026-10-17T09:43:58.708Z",
         "endTs": "2:03:23"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-10-17",
+      "text": "Motion to recommend passage on first reading of Bill 73 (2023), opioid settlement agreement: The committee recommended passage of Bill 73 on first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "kMXBYJferH8",
+        "ts": "0:38:04",
+        "retrievedISO": "2026-10-19T09:44:20.099Z",
+        "endTs": "0:38:48"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-10-17",
+      "text": "The prosecuting attorney said opioid-related cases coming to his office are increasing sharply.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "kMXBYJferH8",
+        "ts": "0:34:24",
+        "retrievedISO": "2026-10-19T09:44:20.099Z",
+        "endTs": "0:34:54"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-10-17",
+      "text": "The prosecuting attorney said a second agreement on how the opioid funds will be used will be sent for legal review after this step.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "kMXBYJferH8",
+        "ts": "0:24:53",
+        "retrievedISO": "2026-10-19T09:44:20.099Z",
+        "endTs": "0:25:23"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-10-17",
+      "text": "Maui County's share is estimated at $1,245,720, set aside mainly for treating opioid addiction.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "kMXBYJferH8",
+        "ts": "0:17:32",
+        "retrievedISO": "2026-10-19T09:44:20.099Z",
+        "endTs": "0:18:05"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-10-17",
+      "text": "Bill 73 would let the mayor sign an agreement with the State of Hawaiʻi and local governments on opioid lawsuit settlement money.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "kMXBYJferH8",
+        "ts": "0:16:46",
+        "retrievedISO": "2026-10-19T09:44:20.099Z",
+        "endTs": "0:17:16"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-08-04",
+      "text": "Bill 73 (2023), intergovernmental agreement on opioid litigation settlement proceeds: A bill on an opioid settlement agreement was sent to the Government Relations, Ethics, and Transparency Committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V9uZ8P0O9W8",
+        "ts": "4:41:03",
+        "retrievedISO": "2026-10-22T20:43:56.274Z",
+        "endTs": "4:41:46"
       },
       "body": "County Council Meeting"
     }

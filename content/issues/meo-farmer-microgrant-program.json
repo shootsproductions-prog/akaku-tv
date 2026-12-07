@@ -1,14 +1,14 @@
 {
   "slug": "meo-farmer-microgrant-program",
   "title": "MEO farmer microgrant program",
-  "summary": "On May 15, 2026, the council changed agricultural microgrant rules to favor farmers carrying out the Maui County Food and Nutrition Security Plan 2025–2030. No more than 10% of each microgrant may be used for fencing. A nonprofit business center runs the county's small-farm grant program and said it helped 118 small food-producing farms in Maui County last year.",
+  "summary": "On May 15, 2026, the council changed the agricultural microgrant rules to favor farmers carrying out the Maui County Food and Nutrition Security Plan 2025–2030, and capped fencing at 10% of each grant. MEO received $2 million in fiscal year 25 and $3.1 million in fiscal year 26 for the program, and hopes to have a data report by the end of this grant period. The program, run since 2021, helped 118 small farms last year.",
   "topics": [
     "food-security",
     "economy"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2025-04-17",
+  "firstSeenISO": "2024-04-15",
   "lastSeenISO": "2026-05-15",
   "signals": {
     "meetingsLast30d": 0,
@@ -22,6 +22,18 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Kōmike Aloha ʻĀina",
+      "group": "council",
+      "short": []
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
   "bills": [],
@@ -51,6 +63,84 @@
         "endTs": "2:24:56"
       },
       "body": "County Council Notice of Public Hearing"
+    },
+    {
+      "dateISO": "2026-03-19",
+      "text": "The chair said the Kula district received 105 grants, among the most of any district.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1Vf_a0HLbyQ",
+        "ts": "0:38:44",
+        "retrievedISO": "2026-10-17T05:46:08.019Z",
+        "endTs": "0:39:14"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2026-03-19",
+      "text": "The chair said first-time applicants get first preference for the grants.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1Vf_a0HLbyQ",
+        "ts": "0:38:14",
+        "retrievedISO": "2026-10-17T05:46:08.019Z",
+        "endTs": "0:38:44"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2026-03-19",
+      "text": "The Agriculture director said the farmers in the program are helping improve food security in their communities.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1Vf_a0HLbyQ",
+        "ts": "0:14:07",
+        "retrievedISO": "2026-10-17T05:46:08.019Z",
+        "endTs": "0:14:37"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2026-03-19",
+      "text": "MEO received $2 million in fiscal year 25 and $3.1 million in fiscal year 26 for the program.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1Vf_a0HLbyQ",
+        "ts": "0:13:52",
+        "retrievedISO": "2026-10-17T05:46:08.019Z",
+        "endTs": "0:14:22"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2026-03-19",
+      "text": "MEO hopes to have a data report by the end of this grant period.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1Vf_a0HLbyQ",
+        "ts": "0:11:44",
+        "retrievedISO": "2026-10-17T05:46:08.019Z",
+        "endTs": "0:12:14"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2026-03-19",
+      "text": "Last year's budget set aside $100,000 of microgrant money for data collection on the program's impact.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1Vf_a0HLbyQ",
+        "ts": "0:07:43",
+        "retrievedISO": "2026-10-17T05:46:08.019Z",
+        "endTs": "0:08:26"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
     },
     {
       "dateISO": "2025-04-17",
@@ -90,6 +180,32 @@
         "endTs": "1:13:05"
       },
       "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-04-15",
+      "text": "The budget includes $3 million in microgrants for farmers countywide.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "n5XmtHBff70",
+        "ts": "0:04:07",
+        "retrievedISO": "2026-10-19T13:10:30.312Z",
+        "endTs": "0:04:37"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-04-15",
+      "text": "The Molokaʻi council member listed island budget items, including $3 million in farmer microgrants countywide.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "n5XmtHBff70",
+        "ts": "0:03:59",
+        "retrievedISO": "2026-10-19T13:10:30.312Z",
+        "endTs": "0:04:29"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

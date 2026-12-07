@@ -1,7 +1,7 @@
 {
   "slug": "bill-15-dispute-over-51-million-carryover-savings",
   "title": "Bill 15 dispute over $51 million carryover savings",
-  "summary": "On April 16, the chair deferred Bill 15 to the next day's council meeting without a committee vote. The bill would use about $51 million in carryover savings, and the administration has asked the council to rescind it by filing it. One member supports filing, noting that passing it would require cutting the budget by $51 million, which was counted as carryover savings in the fiscal year 26 budget.",
+  "summary": "On January 27, the chair again deferred the carryover savings item and asked staff to request the department's carryover savings record for the last three years. Bill 4 would add $5 million from general fund carryover and savings to the fiscal year 26 budget. Earlier, Bill 15 would have used about $51 million in carryover savings, and the administration asked the council to rescind it.",
   "topics": [
     "government",
     "economy"
@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2025-02-07",
-  "lastSeenISO": "2025-04-16",
+  "lastSeenISO": "2026-01-15",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -32,10 +32,38 @@
     }
   ],
   "bills": [
+    "Bill 4 (2026)",
     "Bill 15 (2025)",
+    "Bill 15 (2026)",
     "Bill 2025 (2025)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-01-15",
+      "text": "The chair deferred the carryover savings item.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "oLNQOtn0xpk",
+        "ts": "1:41:02",
+        "retrievedISO": "2026-10-17T10:48:45.010Z",
+        "endTs": "1:41:32"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-01-15",
+      "text": "Bill 4 would add $5 million from general fund carryover and savings to the fiscal year 26 budget.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "oLNQOtn0xpk",
+        "ts": "0:07:19",
+        "retrievedISO": "2026-10-17T10:48:45.010Z",
+        "endTs": "0:07:49"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
     {
       "dateISO": "2025-04-16",
       "text": "Bill 15: The chair deferred Bill 15 to the next day's council meeting without a committee vote.",

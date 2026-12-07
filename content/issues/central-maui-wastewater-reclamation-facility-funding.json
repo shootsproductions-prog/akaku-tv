@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2025-03-21",
+  "firstSeenISO": "2023-03-20",
   "lastSeenISO": "2026-12-02",
   "signals": {
     "meetingsLast30d": 2,
@@ -41,6 +41,13 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
+      "group": "council",
+      "short": [
+        "ADEPT"
+      ]
     }
   ],
   "bills": [
@@ -505,6 +512,71 @@
       "body": "County Council Meeting"
     },
     {
+      "dateISO": "2026-03-20",
+      "text": "The vice chair said the funding will keep the project on track.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_LEP3gLcea0",
+        "ts": "0:39:38",
+        "retrievedISO": "2026-10-17T05:43:43.731Z",
+        "endTs": "0:40:08"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "The vice chair said the project supports housing, commercial development, and wastewater capacity in Central Maui.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_LEP3gLcea0",
+        "ts": "0:39:31",
+        "retrievedISO": "2026-10-17T05:43:43.731Z",
+        "endTs": "0:40:01"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "The vice chair said earlier state grant-in-aid funds for the project had lapsed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_LEP3gLcea0",
+        "ts": "0:39:25",
+        "retrievedISO": "2026-10-17T05:43:43.731Z",
+        "endTs": "0:39:55"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "Bill 30 adds $3.5 million to close a funding gap for the Central Maui wastewater reclamation facility.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_LEP3gLcea0",
+        "ts": "0:39:18",
+        "retrievedISO": "2026-10-17T05:43:43.731Z",
+        "endTs": "0:39:48"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "The committee report raises the facility's funding from $10.5 million to $14 million.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_LEP3gLcea0",
+        "ts": "0:38:47",
+        "retrievedISO": "2026-10-17T05:43:43.731Z",
+        "endTs": "0:39:17"
+      },
+      "body": "County Council Meeting"
+    },
+    {
       "dateISO": "2026-03-09",
       "text": "The department said $10.5 million covers the design phase of the Central Maui facility.",
       "basis": "said-at-meeting",
@@ -558,6 +630,32 @@
     },
     {
       "dateISO": "2026-03-03",
+      "text": "The committee recommended passing Bill 30 on first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wDGCRbz8LdE",
+        "ts": "0:54:05",
+        "retrievedISO": "2026-10-17T08:06:53.264Z",
+        "endTs": "0:54:35"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-03-03",
+      "text": "The facility is expected to be running in late 2029 or early 2030.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wDGCRbz8LdE",
+        "ts": "0:41:59",
+        "retrievedISO": "2026-10-17T08:06:53.264Z",
+        "endTs": "0:42:29"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-03-03",
       "text": "The budget amendment before the committee is meant to fill that gap.",
       "basis": "said-at-meeting",
       "source": {
@@ -584,6 +682,32 @@
     },
     {
       "dateISO": "2026-03-03",
+      "text": "The county plans to use $10.5 million it requested from the state, if granted, to cover the shortfall.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wDGCRbz8LdE",
+        "ts": "0:30:38",
+        "retrievedISO": "2026-10-17T08:06:53.264Z",
+        "endTs": "0:31:09"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-03-03",
+      "text": "Finance said a new grant process is in place to keep this from happening again.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wDGCRbz8LdE",
+        "ts": "0:28:08",
+        "retrievedISO": "2026-10-17T08:06:53.264Z",
+        "endTs": "0:28:40"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-03-03",
       "text": "The budget director said the money lapsed because of miscommunication and staff turnover.",
       "basis": "said-at-meeting",
       "source": {
@@ -592,6 +716,32 @@
         "ts": "0:25:26",
         "retrievedISO": "2026-10-17T08:08:41.637Z",
         "endTs": "0:25:56"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-03-03",
+      "text": "The committee chair said many housing projects are connected to the facility.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wDGCRbz8LdE",
+        "ts": "0:24:22",
+        "retrievedISO": "2026-10-17T08:06:53.264Z",
+        "endTs": "0:24:52"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-03-03",
+      "text": "The administration said $3.5 million in state money for the project lapsed after miscommunication and staff turnover.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wDGCRbz8LdE",
+        "ts": "0:20:02",
+        "retrievedISO": "2026-10-17T08:06:53.264Z",
+        "endTs": "0:20:40"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },
@@ -607,6 +757,45 @@
         "endTs": "1:25:39"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-08-03",
+      "text": "The director said a new Waikapū treatment plant is estimated to be done in 2029.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ZxQUnW8Zqpk",
+        "ts": "2:03:48",
+        "retrievedISO": "2026-10-19T13:26:20.934Z",
+        "endTs": "2:04:18"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-04-04",
+      "text": "An official said the Central Maui Wastewater Reclamation Facility project is working on its environmental impact statement (a study of its effects).",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "P0LL_dILTGQ",
+        "ts": "2:38:49",
+        "retrievedISO": "2026-10-23T03:07:16.916Z",
+        "endTs": "2:39:51"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-03-20",
+      "text": "He said a new Central Maui wastewater treatment plant is planned for construction in fiscal year 27.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YKBK7fKumUg",
+        "ts": "0:18:51",
+        "retrievedISO": "2026-10-18T01:23:49.806Z",
+        "endTs": "0:19:21"
+      },
+      "body": "County Council Water and Infrastructure Committee"
     }
   ],
   "sourceTypes": [

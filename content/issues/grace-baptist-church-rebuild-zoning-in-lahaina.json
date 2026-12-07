@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-08-07",
+  "firstSeenISO": "2024-03-22",
   "lastSeenISO": "2024-09-16",
   "signals": {
     "meetingsLast30d": 0,
@@ -279,6 +279,45 @@
         "endTs": "0:57:55"
       },
       "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "The chair planned to recommend sending the church's request to the Planning Commission today.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "0NkDKrsQZbc",
+        "ts": "1:18:43",
+        "retrievedISO": "2026-10-20T01:24:51.946Z",
+        "endTs": "1:19:54"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "A Lahaina pastor said his church was destroyed in the fire.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "0NkDKrsQZbc",
+        "ts": "1:14:51",
+        "retrievedISO": "2026-10-20T01:24:51.946Z",
+        "endTs": "1:15:27"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "It voted to send a Grace Baptist Church proposal to the Planning Commission.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "VUDrhwh4rQ0",
+        "ts": "0:37:33",
+        "retrievedISO": "2026-10-19T09:28:00.136Z",
+        "endTs": "0:39:00"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

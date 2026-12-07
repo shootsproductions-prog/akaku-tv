@@ -1,14 +1,14 @@
 {
   "slug": "voter-service-centers-and-election-use-of-council-chambers",
   "title": "Voter service centers and election use of council chambers",
-  "summary": "A pop-up voter service center in Hāna opens tomorrow, running from 10 to 3. Separately, the Council held its last meeting in its chambers for a while, so the election crew can take over the space.",
+  "summary": "The Council held its last meeting in its chambers on October 23, 2026, so election crews can take over the space. Access to council offices and chambers is cut off until everything is unlocked by 8 a.m. on November 12. Voters can use the Wailuku voter service center, open Saturday, and a Hāna pop-up opens tomorrow from 10 to 3.",
   "topics": [
     "elections",
     "government"
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-10-23",
+  "firstSeenISO": "2024-04-17",
   "lastSeenISO": "2026-10-23",
   "signals": {
     "meetingsLast30d": 0,
@@ -22,6 +22,13 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
   "bills": [],
@@ -64,6 +71,19 @@
         "endTs": "0:01:00"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-04-17",
+      "text": "The clerk's office said Molokaʻi and Lānaʻi will have ballot drop boxes for the first time.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cJ0_FTLmRzg",
+        "ts": "0:12:00",
+        "retrievedISO": "2026-10-22T01:48:57.679Z",
+        "endTs": "0:12:33"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

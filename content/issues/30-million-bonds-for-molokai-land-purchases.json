@@ -1,7 +1,7 @@
 {
   "slug": "30-million-bonds-for-molokai-land-purchases",
   "title": "$30 million bonds for Molokaʻi land purchases",
-  "summary": "Bills 150 and 151 would let the county borrow $30 million in bonds to buy land on Molokaʻi. The vice chair said the bills do not name parcels, acreage, sellers or values. The managing director said the county must get council approval before buying any property.",
+  "summary": "On November 13, Bills 150 and 151, which set aside $30 million in the 2027 budget for Molokaʻi land purchases, were discussed again. Vice Chair Sugimura kept a no position, saying the public should get more information first. A council member said the bills would buy land the county already uses for community facilities, and a Molokaʻi resident backed them because much of that land is leased.",
   "topics": [
     "land-use",
     "government"
@@ -9,11 +9,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-10-23",
-  "lastSeenISO": "2026-10-23",
+  "lastSeenISO": "2026-11-13",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-07",
@@ -29,6 +29,32 @@
     "Bill 151 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-11-13",
+      "text": "Bill 150 relates to $30 million for Molokaʻi land acquisitions.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "8bvG9FJJWkk",
+        "ts": "1:53:22",
+        "retrievedISO": "2026-11-23T22:08:41.824Z",
+        "endTs": "1:53:52"
+      },
+      "body": "Maui County Council: REG"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "A council member said the bills would buy land the county already uses for community facilities.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HnDSv9rUuiU",
+        "ts": "0:27:12",
+        "retrievedISO": "2026-11-14T02:45:14.862Z",
+        "endTs": "0:27:52"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-10-23",
       "text": "Bills 150 and 151 would borrow $30 million for Molokaʻi land purchases.",

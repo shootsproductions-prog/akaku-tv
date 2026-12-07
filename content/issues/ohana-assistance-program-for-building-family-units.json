@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-01-12",
+  "firstSeenISO": "2023-04-19",
   "lastSeenISO": "2026-04-21",
   "signals": {
     "meetingsLast30d": 0,
@@ -36,11 +36,22 @@
       "short": [
         "ADEPT"
       ]
+    },
+    {
+      "name": "Housing and Land Use Committee",
+      "group": "council",
+      "short": [
+        "HLU"
+      ]
     }
   ],
   "bills": [
+    "Bill 38 (2023)",
     "Bill 38 (2024)",
-    "Bill 184 (2024)"
+    "Bill 184 (2024)",
+    "Bill 187 (2024)",
+    "Bill 189 (2024)",
+    "Resolution 23-131"
   ],
   "timeline": [
     {
@@ -92,6 +103,19 @@
         "ts": "0:14:16",
         "retrievedISO": "2026-10-22T03:48:56.054Z",
         "endTs": "0:15:39"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-12-23",
+      "text": "Bill 187 (ʻohana assistance program funds) and Bill 189 (fire department highway safety grant): Both budget bills passed first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "n29SoCaOk-Y",
+        "ts": "2:09:53",
+        "retrievedISO": "2026-10-21T17:48:52.045Z",
+        "endTs": "2:10:44"
       },
       "body": "County Council Meeting"
     },
@@ -265,6 +289,32 @@
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },
     {
+      "dateISO": "2024-04-18",
+      "text": "A member said her office gets several phone calls a week about the ʻOhana Assistance Program.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "hk5GFvApsv4",
+        "ts": "1:49:50",
+        "retrievedISO": "2026-10-22T01:46:25.411Z",
+        "endTs": "1:50:20"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-01-26",
+      "text": "A Lahaina resident testified for Bill 38 to help build ʻohana units for displaced family.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "RlUyM3bTTA4",
+        "ts": "0:16:24",
+        "retrievedISO": "2026-10-22T14:05:23.556Z",
+        "endTs": "0:17:49"
+      },
+      "body": "County Council Meeting"
+    },
+    {
       "dateISO": "2024-01-25",
       "text": "The council chair said Bill 38, at the next day's council meeting, would help farmers with worker housing through the ʻohana assistance program.",
       "basis": "said-at-meeting",
@@ -328,6 +378,149 @@
         "endTs": "1:23:16"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-11-29",
+      "text": "The committee passed the revised bill, with eight ayes and one excused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ye2pfVtAgzs",
+        "ts": "2:30:09",
+        "retrievedISO": "2026-10-22T17:27:05.459Z",
+        "endTs": "2:30:39"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2023-11-29",
+      "text": "That amendment passed by voice vote with eight ayes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ye2pfVtAgzs",
+        "ts": "2:25:36",
+        "retrievedISO": "2026-10-22T17:27:05.459Z",
+        "endTs": "2:26:12"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2023-11-29",
+      "text": "A member moved to ban vacation rentals in the units at all times.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ye2pfVtAgzs",
+        "ts": "2:18:01",
+        "retrievedISO": "2026-10-22T17:27:05.459Z",
+        "endTs": "2:19:04"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2023-11-29",
+      "text": "A Housing department deputy director said the department supports these changes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ye2pfVtAgzs",
+        "ts": "1:50:04",
+        "retrievedISO": "2026-10-22T17:27:05.459Z",
+        "endTs": "1:50:34"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2023-11-29",
+      "text": "Her version shortens the deed restriction (a binding rule on the property) from forever to 10 years.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ye2pfVtAgzs",
+        "ts": "1:47:44",
+        "retrievedISO": "2026-10-22T17:27:05.459Z",
+        "endTs": "1:48:24"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2023-11-29",
+      "text": "The revised bill raises the top grant from $50,000 to $100,000.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ye2pfVtAgzs",
+        "ts": "1:46:13",
+        "retrievedISO": "2026-10-22T17:27:05.459Z",
+        "endTs": "1:46:43"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2023-11-29",
+      "text": "The committee took up Bill 38-2023, a program to help add ʻohana units (extra homes) to existing residential properties.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Ye2pfVtAgzs",
+        "ts": "0:58:37",
+        "retrievedISO": "2026-10-22T17:27:05.459Z",
+        "endTs": "0:59:07"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2023-04-28",
+      "text": "Resolution 23-131, urging a pilot ʻohana assistance program: The resolution was sent to the Housing and Land Use Committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "5uv7tLah75o",
+        "ts": "1:18:47",
+        "retrievedISO": "2026-10-23T01:05:57.465Z",
+        "endTs": "1:20:06"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-04-19",
+      "text": "A proposed pilot program would give homeowners up to $50,000 to build ʻohana units for long-term rent.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "RrN6AVHDe2M",
+        "ts": "5:07:19",
+        "retrievedISO": "2026-10-23T02:07:14.894Z",
+        "endTs": "5:07:49"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-04-19",
+      "text": "The ʻohana grants would be for owner-occupants renting long term, not vacation rentals or bed and breakfasts.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "RrN6AVHDe2M",
+        "ts": "5:05:22",
+        "retrievedISO": "2026-10-23T02:07:14.894Z",
+        "endTs": "5:05:52"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-04-19",
+      "text": "The bill's sponsor asked that the program be funded in this budget and sent to committee for more work.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "RrN6AVHDe2M",
+        "ts": "5:04:18",
+        "retrievedISO": "2026-10-23T02:07:14.894Z",
+        "endTs": "5:05:09"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

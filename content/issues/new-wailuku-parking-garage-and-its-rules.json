@@ -1,14 +1,14 @@
 {
   "slug": "new-wailuku-parking-garage-and-its-rules",
   "title": "New Wailuku parking garage and its rules",
-  "summary": "On October 16, members voted to add impounding for cars parked without a valid permit, and voted 9 to 0 both to drop \"photography\" from the garage's commercial activity ban and to amend garage hours. Bill 87 sets parking zones and garage rules in Wailuku, and the county was waiting on these rules before opening the new garage, with a goal of November. Parking fees are on hold because of the emergency, and officials will watch use and length of stay and report back to the council.",
+  "summary": "On November 3, 2023, the council passed Bill 87, which sets rules for the Wailuku parking garage, on first reading, 9-0. The county was waiting for these rules before opening the garage, which has its certificate of occupancy and is aimed to open in November. Parking fees are on hold because of the emergency, and the bond payment is about three million a year.",
   "topics": [
     "transportation"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2023-10-16",
-  "lastSeenISO": "2023-10-16",
+  "firstSeenISO": "2023-09-15",
+  "lastSeenISO": "2023-11-03",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -17,6 +17,11 @@
   },
   "asOfISO": "2026-12-07",
   "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Water and Infrastructure Committee",
       "group": "council",
@@ -29,6 +34,19 @@
     "Bill 87 (2023)"
   ],
   "timeline": [
+    {
+      "dateISO": "2023-11-03",
+      "text": "The council passed Bill 87, which sets rules for the Wailuku parking garage, on first reading, 9-0.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "oPk_8MSQb5U",
+        "ts": "0:24:53",
+        "retrievedISO": "2026-10-22T18:44:14.914Z",
+        "endTs": "0:26:30"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2023-10-16",
       "text": "Members voted to add impounding (holding a towed car) for cars parked without a valid permit.",
@@ -132,6 +150,19 @@
         "endTs": "0:05:39"
       },
       "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2023-09-15",
+      "text": "Referral of Bill 87 on Wailuku paid and permit parking: Bill 87 on Wailuku parking was sent to the Water and Infrastructure Committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_0O9xQ7qQAQ",
+        "ts": "1:55:38",
+        "retrievedISO": "2026-10-19T17:25:15.669Z",
+        "endTs": "1:56:18"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

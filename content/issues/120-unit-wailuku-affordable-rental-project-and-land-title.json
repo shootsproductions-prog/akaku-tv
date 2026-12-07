@@ -1,7 +1,7 @@
 {
   "slug": "120-unit-wailuku-affordable-rental-project-and-land-title",
   "title": "120-unit Wailuku affordable rental project and land title",
-  "summary": "On August 27, a proposal to require a final court judgment on the land's title failed, four ayes to five noes, as Bill 28 moved forward. The bill changes Wailuku land from the agricultural to the urban state land use district for about 120 affordable rentals. The committee passed it in April with a preference for Maui residents and wildfire-displaced people, and a testifier again urged clearing the title.",
+  "summary": "On August 26, 2025, the council was weighing Resolution 25-167, which would exempt a 119-unit affordable rental project from county rules. A motion to send it to committee so the public could speak failed, four to five. The Wailuku project needed Bill 28 to move land from agricultural to urban use.",
   "topics": [
     "housing",
     "land-use",
@@ -10,7 +10,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2024-03-06",
-  "lastSeenISO": "2024-08-27",
+  "lastSeenISO": "2025-08-26",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -25,6 +25,13 @@
       "short": []
     },
     {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    },
+    {
       "name": "Housing and Land Use Committee",
       "group": "council",
       "short": [
@@ -33,9 +40,89 @@
     }
   ],
   "bills": [
-    "Bill 28 (2024)"
+    "Bill 28 (2024)",
+    "Bill 28 (2025)",
+    "Resolution 25-167"
   ],
   "timeline": [
+    {
+      "dateISO": "2025-08-26",
+      "text": "The chair said she hopes the next testimony focuses on the four exemptions, not land title.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DhOgwFUnW6k",
+        "ts": "1:42:41",
+        "retrievedISO": "2026-10-20T00:44:40.932Z",
+        "endTs": "1:43:11"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-08-26",
+      "text": "A motion to send the resolution to committee failed, four ayes to five noes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DhOgwFUnW6k",
+        "ts": "1:36:41",
+        "retrievedISO": "2026-10-20T00:44:40.932Z",
+        "endTs": "1:37:26"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-08-26",
+      "text": "A council member moved to send the resolution to committee, saying the public needs a chance to speak.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DhOgwFUnW6k",
+        "ts": "1:18:20",
+        "retrievedISO": "2026-10-20T00:44:40.932Z",
+        "endTs": "1:19:41"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-08-26",
+      "text": "The council is weighing exemptions from county rules for a 119-unit affordable rental project.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DhOgwFUnW6k",
+        "ts": "0:38:58",
+        "retrievedISO": "2026-10-20T00:44:40.932Z",
+        "endTs": "0:40:08"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-08-26",
+      "text": "Another testifier spoke in strong opposition to the exemptions in Resolution 25-167.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DhOgwFUnW6k",
+        "ts": "0:11:36",
+        "retrievedISO": "2026-10-20T00:44:40.932Z",
+        "endTs": "0:12:09"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-03-11",
+      "text": "The project proposes 120 rental units with two to four bedrooms.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "dMDYRDqhhNU",
+        "ts": "1:30:32",
+        "retrievedISO": "2026-10-21T19:46:47.024Z",
+        "endTs": "1:31:02"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
     {
       "dateISO": "2024-08-27",
       "text": "That proposal failed, four ayes to five noes.",

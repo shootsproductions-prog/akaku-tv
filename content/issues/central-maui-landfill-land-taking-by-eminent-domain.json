@@ -31,9 +31,16 @@
       "short": [
         "BFED"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
   "bills": [
+    "Bill 55 (2024)",
+    "Resolution 24-57",
     "Resolution 25-43",
     "Resolution 25-201"
   ],
@@ -167,6 +174,58 @@
         "endTs": "1:10:56"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-04-05",
+      "text": "Resolution 24-57, eminent domain for land for the Central Maui Landfill phase four expansion: A motion to adopt the resolution on second and final reading was made, but the vote does not appear in the meeting video.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-EynYQ7kf6c",
+        "ts": "2:16:12",
+        "retrievedISO": "2026-10-22T04:11:49.347Z",
+        "endTs": "2:17:01"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "The vice chair said Bill 55 addresses funding for the eminent domain action and needs two readings.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "0NkDKrsQZbc",
+        "ts": "1:46:20",
+        "retrievedISO": "2026-10-20T01:24:51.946Z",
+        "endTs": "1:46:50"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "Motion to waive Rule 7G committee referral and report for Resolution 24-57: The council waived the committee review rule so it could vote on Resolution 24-57 at this meeting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "0NkDKrsQZbc",
+        "ts": "1:39:52",
+        "retrievedISO": "2026-10-20T01:24:51.946Z",
+        "endTs": "1:40:55"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "The Director of Environmental Management urged eminent domain (taking private land for public use) to expand the landfill.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "0NkDKrsQZbc",
+        "ts": "1:36:42",
+        "retrievedISO": "2026-10-20T01:24:51.946Z",
+        "endTs": "1:37:27"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2024-03-19",

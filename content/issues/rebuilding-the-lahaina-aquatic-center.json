@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-06-18",
+  "firstSeenISO": "2024-01-22",
   "lastSeenISO": "2026-04-07",
   "signals": {
     "meetingsLast30d": 0,
@@ -23,6 +23,13 @@
       "group": "council",
       "short": [
         "BFED"
+      ]
+    },
+    {
+      "name": "Water Authority, Social Services, and Parks Committee",
+      "group": "council",
+      "short": [
+        "WASSP"
       ]
     }
   ],
@@ -53,6 +60,32 @@
         "endTs": "1:14:22"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-01-22",
+      "text": "Work at the Lahaina Aquatic Center cannot begin until it has a steady water supply.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "oMefAwts_bg",
+        "ts": "2:30:16",
+        "retrievedISO": "2026-10-22T14:46:59.799Z",
+        "endTs": "2:30:54"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2024-01-22",
+      "text": "The department is trucking in water to keep the aquatic center pool filled and protect its tiles.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "oMefAwts_bg",
+        "ts": "0:50:29",
+        "retrievedISO": "2026-10-22T14:46:59.799Z",
+        "endTs": "0:51:09"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
     }
   ],
   "sourceTypes": [

@@ -1,7 +1,7 @@
 {
   "slug": "central-maui-transit-hub-construction-and-security",
   "title": "Central Maui Transit Hub construction and security",
-  "summary": "On April 21, 2026, members added $170,000 for security at the bus hub, with nine ayes. Back in December 2023, the transportation director hoped the hub would open early in the new year. He said it would connect to a planned state mixed-use project with affordable rental housing, and it sits across the street from a senior affordable rental housing project.",
+  "summary": "On April 21, 2026, members added $170,000 for security at the bus hub, with nine ayes. In 2024, Transportation said the hub might get its certificate of occupancy around April 26, after a March 25 completion target. The council approved Bill 127 in January 2024, a 65-year state lease for the Maui Bus transit hub.",
   "topics": [
     "transportation"
   ],
@@ -30,9 +30,17 @@
       "short": [
         "ADEPT"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 127 (2024)",
+    "Bill 127 (2026)"
+  ],
   "timeline": [
     {
       "dateISO": "2026-04-21",
@@ -59,6 +67,32 @@
         "endTs": "0:43:51"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-02-22",
+      "text": "A new bus hub has a target completion date of March 25.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SNSzTAyzcfA",
+        "ts": "2:26:47",
+        "retrievedISO": "2026-10-22T12:45:18.564Z",
+        "endTs": "2:27:17"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2024-01-26",
+      "text": "The council approved Bill 127, a 65-year state lease for the Maui Bus transit hub.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "RlUyM3bTTA4",
+        "ts": "2:55:15",
+        "retrievedISO": "2026-10-22T14:05:23.556Z",
+        "endTs": "2:56:05"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2023-12-14",

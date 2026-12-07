@@ -1,19 +1,19 @@
 {
   "slug": "county-condo-purchases-for-fire-displaced-kupuna",
   "title": "County condo purchases for fire-displaced kūpuna",
-  "summary": "On July 7, 2026, a resolution to buy a Lahaina condo unit for up to $278,000 with federal CDBG funds was amended to add the unit's appraisal report. A testifier said the county kūpuna housing program now houses 10 people in 8 units, and over half of its 41 waitlisted households are still in FEMA housing. The program serves low- to moderate-income kūpuna displaced by the 2023 wildfires.",
+  "summary": "On November 13, 2026, the Council tabled Resolutions 26-187 and 26-188 until its November 25 meeting, 9–0. They would buy two Kīhei condo units, for up to $387,000 and $365,000, as affordable rentals for kūpuna displaced by the Maui wildfires, using CDBG grant money. One unit's price is $28,000 above its appraised value.",
   "topics": [
     "housing",
     "disaster-recovery"
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2024-03-19",
-  "lastSeenISO": "2026-07-07",
+  "firstSeenISO": "2023-11-17",
+  "lastSeenISO": "2026-11-13",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-07",
@@ -36,8 +36,129 @@
       "short": []
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 109 (2023)",
+    "Resolution 26-187",
+    "Resolution 26-188"
+  ],
   "timeline": [
+    {
+      "dateISO": "2026-11-13",
+      "text": "Resolutions 26-187 and 26-188, Kīhei property purchases: The Council tabled both resolutions until the November 25th, 2026 meeting, 9 to 0.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "8bvG9FJJWkk",
+        "ts": "4:27:40",
+        "retrievedISO": "2026-11-23T22:08:41.824Z",
+        "endTs": "4:28:18"
+      },
+      "body": "Maui County Council: REG"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "Tenants rent the units and pay 30 percent of their income, and the County covers the rest.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "8bvG9FJJWkk",
+        "ts": "4:22:46",
+        "retrievedISO": "2026-11-23T22:08:41.824Z",
+        "endTs": "4:23:25"
+      },
+      "body": "Maui County Council: REG"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "One unit's agreed price is $28,000 above its appraised value after negotiation with the seller.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "8bvG9FJJWkk",
+        "ts": "4:20:30",
+        "retrievedISO": "2026-11-23T22:08:41.824Z",
+        "endTs": "4:21:42"
+      },
+      "body": "Maui County Council: REG"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "Two condo purchases will provide affordable rentals for kūpuna (elders) displaced by the Maui wildfires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "8bvG9FJJWkk",
+        "ts": "4:17:22",
+        "retrievedISO": "2026-11-23T22:08:41.824Z",
+        "endTs": "4:17:52"
+      },
+      "body": "Maui County Council: REG"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "Resolutions 26-187 and 26-188 were tabled (set aside) until the November 25th Council meeting, 9–0.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SEq1bSB7ooc",
+        "ts": "0:30:11",
+        "retrievedISO": "2026-11-14T04:02:41.322Z",
+        "endTs": "0:30:41"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "The Water and Infrastructure Committee will discuss the land purchases before the Council takes up the resolutions.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SEq1bSB7ooc",
+        "ts": "0:29:20",
+        "retrievedISO": "2026-11-14T04:02:41.322Z",
+        "endTs": "0:29:53"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "The selling price for Parkview Square Apartment Unit 206 is $28,000 above its appraised value.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SEq1bSB7ooc",
+        "ts": "0:23:04",
+        "retrievedISO": "2026-11-14T04:02:41.322Z",
+        "endTs": "0:23:34"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "Two resolutions buy condominium units as affordable rentals for kūpuna (elders) displaced by the wildfires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SEq1bSB7ooc",
+        "ts": "0:19:47",
+        "retrievedISO": "2026-11-14T04:02:41.322Z",
+        "endTs": "0:20:17"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "A Department of Housing program manager said stable housing lets kūpuna stay connected to their community and keep access to services and health care.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "8bvG9FJJWkk",
+        "ts": "0:16:52",
+        "retrievedISO": "2026-11-23T22:08:41.824Z",
+        "endTs": "0:17:22"
+      },
+      "body": "Maui County Council: REG"
+    },
     {
       "dateISO": "2026-07-07",
       "text": "An amendment added the unit's appraisal report to the resolution.",
@@ -273,6 +394,58 @@
       "body": "County Council Meeting"
     },
     {
+      "dateISO": "2024-12-23",
+      "text": "A member said the leases come one at a time because the county leases directly, not through a nonprofit.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "n29SoCaOk-Y",
+        "ts": "1:54:03",
+        "retrievedISO": "2026-10-21T17:48:52.045Z",
+        "endTs": "1:54:37"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-12-23",
+      "text": "The county's attorney said county code requires council approval of county leases.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "n29SoCaOk-Y",
+        "ts": "1:52:05",
+        "retrievedISO": "2026-10-21T17:48:52.045Z",
+        "endTs": "1:52:35"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-12-23",
+      "text": "Five leases will let people move into five county-bought housing units, the vice chair said.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "n29SoCaOk-Y",
+        "ts": "1:50:46",
+        "retrievedISO": "2026-10-21T17:48:52.045Z",
+        "endTs": "1:51:20"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-12-23",
+      "text": "The vice chair said acting that day would let people preparing to move in do so sooner.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "n29SoCaOk-Y",
+        "ts": "1:49:43",
+        "retrievedISO": "2026-10-21T17:48:52.045Z",
+        "endTs": "1:50:13"
+      },
+      "body": "County Council Meeting"
+    },
+    {
       "dateISO": "2024-11-14",
       "text": "The Cameron Center is offering affordable rentals for kūpuna (elders) affected by the wildfires.",
       "basis": "said-at-meeting",
@@ -349,6 +522,97 @@
         "endTs": "2:03:48"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-05-03",
+      "text": "Staff said the funds will subsidize rent for each unit and pay for property management.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "z9urfXFt5c4",
+        "ts": "0:39:27",
+        "retrievedISO": "2026-10-18T15:45:00.721Z",
+        "endTs": "0:40:00"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-05-03",
+      "text": "The County's grant office has bought five housing units, and two more are pending in committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "z9urfXFt5c4",
+        "ts": "0:39:22",
+        "retrievedISO": "2026-10-18T15:45:00.721Z",
+        "endTs": "0:39:52"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-04-10",
+      "text": "The block grant program proposed $100,000 a year to support rental units for kūpuna displaced by the wildfires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "UXpB2fbkSBc",
+        "ts": "0:42:11",
+        "retrievedISO": "2026-10-22T03:26:28.244Z",
+        "endTs": "0:42:53"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-04-05",
+      "text": "The Council approved buying condo units in Lahaina, Wailuku and Kīhei for kūpuna (elders) displaced by the wildfire.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-EynYQ7kf6c",
+        "ts": "1:29:41",
+        "retrievedISO": "2026-10-22T04:11:49.347Z",
+        "endTs": "1:31:24"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-04-05",
+      "text": "One unit is a two-bedroom condo in Kīhei for 625,000.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-EynYQ7kf6c",
+        "ts": "1:27:30",
+        "retrievedISO": "2026-10-22T04:11:49.347Z",
+        "endTs": "1:28:04"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-04-05",
+      "text": "One unit is a one-bedroom condo in Wailuku for 440,000.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-EynYQ7kf6c",
+        "ts": "1:27:12",
+        "retrievedISO": "2026-10-22T04:11:49.347Z",
+        "endTs": "1:27:45"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-04-05",
+      "text": "One unit is a one-bedroom condo in Lahaina for $530,000.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-EynYQ7kf6c",
+        "ts": "1:26:52",
+        "retrievedISO": "2026-10-22T04:11:49.347Z",
+        "endTs": "1:27:27"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2024-03-19",
@@ -438,6 +702,305 @@
         "ts": "0:05:23",
         "retrievedISO": "2026-10-19T10:22:36.260Z",
         "endTs": "0:05:57"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-01-23",
+      "text": "CDBG staff will come back to tell the council which units they plan to buy.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ztiBQzrOj5k",
+        "ts": "2:22:48",
+        "retrievedISO": "2026-10-22T14:43:27.435Z",
+        "endTs": "2:23:18"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-01-23",
+      "text": "Staff have identified three units in buildings with elevators.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ztiBQzrOj5k",
+        "ts": "2:22:26",
+        "retrievedISO": "2026-10-22T14:43:27.435Z",
+        "endTs": "2:22:57"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-01-23",
+      "text": "The program is seeking a nonprofit to provide property management for the units.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ztiBQzrOj5k",
+        "ts": "2:21:02",
+        "retrievedISO": "2026-10-22T14:43:27.435Z",
+        "endTs": "2:21:33"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-12-12",
+      "text": "The two resolutions are set for a special council meeting on December 21 at nine o'clock.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YTq6PSampmI",
+        "ts": "2:16:51",
+        "retrievedISO": "2026-10-22T16:29:00.989Z",
+        "endTs": "2:17:21"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-12-12",
+      "text": "The chair deferred both resolutions and Bill 109.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YTq6PSampmI",
+        "ts": "2:10:44",
+        "retrievedISO": "2026-10-22T16:29:00.989Z",
+        "endTs": "2:11:14"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-12-12",
+      "text": "The County's lawyer will work with CDBG and staff on accurate wording about the funding deadline.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YTq6PSampmI",
+        "ts": "2:10:00",
+        "retrievedISO": "2026-10-22T16:29:00.989Z",
+        "endTs": "2:10:35"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-12-12",
+      "text": "Committee staff will submit the chair's amendment forms along with the resolutions for posting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YTq6PSampmI",
+        "ts": "2:04:44",
+        "retrievedISO": "2026-10-22T16:29:00.989Z",
+        "endTs": "2:05:14"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-12-12",
+      "text": "A County staff member handling the purchases said seven days before the deadline would not be enough time to close.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YTq6PSampmI",
+        "ts": "1:42:16",
+        "retrievedISO": "2026-10-22T16:29:00.989Z",
+        "endTs": "1:42:49"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-12-12",
+      "text": "Rent collected would help pay association or maintenance fees.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YTq6PSampmI",
+        "ts": "1:08:40",
+        "retrievedISO": "2026-10-22T16:29:00.989Z",
+        "endTs": "1:09:10"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-12-12",
+      "text": "A nonprofit property management company would manage the units and select tenants.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YTq6PSampmI",
+        "ts": "0:52:12",
+        "retrievedISO": "2026-10-22T16:29:00.989Z",
+        "endTs": "0:52:42"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-12-12",
+      "text": "The CDBG program leader said the condos would be offered to kūpuna displaced by the Maui wildfires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YTq6PSampmI",
+        "ts": "0:40:28",
+        "retrievedISO": "2026-10-22T16:29:00.989Z",
+        "endTs": "0:41:05"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-12-12",
+      "text": "A second resolution would buy a two-bedroom Lahaina condo for up to $525,000.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YTq6PSampmI",
+        "ts": "0:26:23",
+        "retrievedISO": "2026-10-22T16:29:00.989Z",
+        "endTs": "0:27:03"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-12-12",
+      "text": "One resolution would let the County buy a one-bedroom Lahaina condo for up to $490,000.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YTq6PSampmI",
+        "ts": "0:25:15",
+        "retrievedISO": "2026-10-22T16:29:00.989Z",
+        "endTs": "0:26:00"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-11-17",
+      "text": "CDBG grant cancellations and reprogramming: The chair deferred the block grant item until more information comes in.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "v_DkmVPonjs",
+        "ts": "1:18:51",
+        "retrievedISO": "2026-10-22T18:09:36.038Z",
+        "endTs": "1:19:21"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-11-17",
+      "text": "The director said the office intends to keep the units affordable in perpetuity (forever).",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "v_DkmVPonjs",
+        "ts": "1:18:26",
+        "retrievedISO": "2026-10-22T18:09:36.038Z",
+        "endTs": "1:18:56"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-11-17",
+      "text": "The chair said the committee will send the grant office its information requests, including a resolution and an appraisal.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "v_DkmVPonjs",
+        "ts": "1:13:32",
+        "retrievedISO": "2026-10-22T18:09:36.038Z",
+        "endTs": "1:14:02"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-11-17",
+      "text": "The director said the condos being looked at average about $470,000.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "v_DkmVPonjs",
+        "ts": "1:05:19",
+        "retrievedISO": "2026-10-22T18:09:36.038Z",
+        "endTs": "1:05:49"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-11-17",
+      "text": "The director said the total available for buying condos is over $3 million.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "v_DkmVPonjs",
+        "ts": "0:58:06",
+        "retrievedISO": "2026-10-22T18:09:36.038Z",
+        "endTs": "0:58:37"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-11-17",
+      "text": "The county's block grant office plans to buy condos in Lahaina or the West Side for low- to moderate-income kūpuna displaced by the wildfires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "v_DkmVPonjs",
+        "ts": "0:50:07",
+        "retrievedISO": "2026-10-22T18:09:36.038Z",
+        "endTs": "0:50:46"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-11-17",
+      "text": "The director said program year 2023 grant recipients left an unspent balance of $1,463,467.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "v_DkmVPonjs",
+        "ts": "0:46:52",
+        "retrievedISO": "2026-10-22T18:09:36.038Z",
+        "endTs": "0:47:22"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-11-17",
+      "text": "The director said program year 22 grant recipients left an unspent balance of $1,470,087.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "v_DkmVPonjs",
+        "ts": "0:46:38",
+        "retrievedISO": "2026-10-22T18:09:36.038Z",
+        "endTs": "0:47:08"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-11-17",
+      "text": "The grant director said moving existing grant money was the only way to get funds right away for recovery.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "v_DkmVPonjs",
+        "ts": "0:46:02",
+        "retrievedISO": "2026-10-22T18:09:36.038Z",
+        "endTs": "0:46:32"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-11-17",
+      "text": "The county's federal block grant director said HUD wrote that it had no disaster grant funds available for Maui County.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "v_DkmVPonjs",
+        "ts": "0:45:06",
+        "retrievedISO": "2026-10-22T18:09:36.038Z",
+        "endTs": "0:45:36"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     }

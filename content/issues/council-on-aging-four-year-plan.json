@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2024-12-10",
+  "firstSeenISO": "2023-12-11",
   "lastSeenISO": "2026-11-10",
   "signals": {
     "meetingsLast30d": 1,
@@ -27,6 +27,13 @@
       "name": "Council on Aging",
       "group": "board",
       "short": []
+    },
+    {
+      "name": "Water Authority, Social Services, and Parks Committee",
+      "group": "council",
+      "short": [
+        "WASSP"
+      ]
     }
   ],
   "bills": [],
@@ -119,6 +126,71 @@
         "endTs": "0:52:56"
       },
       "body": "Maui County Council"
+    },
+    {
+      "dateISO": "2023-12-11",
+      "text": "The committee deferred (set aside for a later meeting) the aging plan item with no objections.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2vbSgBUgA28",
+        "ts": "1:21:46",
+        "retrievedISO": "2026-10-22T16:42:10.511Z",
+        "endTs": "1:22:16"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2023-12-11",
+      "text": "Closing testimony on the aging plan item: The committee closed testimony on the first item with no objections.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2vbSgBUgA28",
+        "ts": "1:08:07",
+        "retrievedISO": "2026-10-22T16:42:10.511Z",
+        "endTs": "1:08:37"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2023-12-11",
+      "text": "Housing was listed among the top concerns of older adults.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2vbSgBUgA28",
+        "ts": "0:18:55",
+        "retrievedISO": "2026-10-22T16:42:10.511Z",
+        "endTs": "0:19:25"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2023-12-11",
+      "text": "The plan covers October 1, 2023, through September 30, 2027.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2vbSgBUgA28",
+        "ts": "0:08:51",
+        "retrievedISO": "2026-10-22T16:42:10.511Z",
+        "endTs": "0:09:21"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2023-12-11",
+      "text": "The first item was an update on the County's four-year area plan on aging.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2vbSgBUgA28",
+        "ts": "0:05:46",
+        "retrievedISO": "2026-10-22T16:42:10.511Z",
+        "endTs": "0:06:16"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
     }
   ],
   "sourceTypes": [

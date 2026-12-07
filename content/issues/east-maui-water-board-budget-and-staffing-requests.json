@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2023-04-25",
+  "firstSeenISO": "2023-04-14",
   "lastSeenISO": "2026-11-06",
   "signals": {
     "meetingsLast30d": 0,
@@ -46,6 +46,11 @@
       "short": [
         "WASSP"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
   "bills": [],
@@ -374,6 +379,58 @@
       "body": "East Maui Regional Community Board"
     },
     {
+      "dateISO": "2024-04-04",
+      "text": "The authority's board chair said the board approved the mayor's proposed budget, with one reservation.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ZdSZZ2TO12w",
+        "ts": "3:59:24",
+        "retrievedISO": "2026-10-23T10:02:51.546Z",
+        "endTs": "3:59:54"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-02-06",
+      "text": "Once the authority's group meets, it will hire a director.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "BOS4Q4xldbE",
+        "ts": "0:23:43",
+        "retrievedISO": "2026-10-19T12:46:58.909Z",
+        "endTs": "0:24:13"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-02-06",
+      "text": "A budget specialist said $20,000 the council set aside for the authority stays dedicated to it.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "BOS4Q4xldbE",
+        "ts": "0:19:25",
+        "retrievedISO": "2026-10-19T12:46:58.909Z",
+        "endTs": "0:20:00"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-02-06",
+      "text": "Money for three East Maui Water Authority positions is moving out of the Office of the Mayor.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "BOS4Q4xldbE",
+        "ts": "0:17:03",
+        "retrievedISO": "2026-10-19T12:46:58.909Z",
+        "endTs": "0:17:36"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
       "dateISO": "2023-04-25",
       "text": "Professional services funding for a water authority financial plan, business model, engineering assessment and grant research: The motion failed on a 4–4 roll call vote with one member excused.",
       "basis": "said-at-meeting",
@@ -424,6 +481,45 @@
         "endTs": "0:33:32"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-04-14",
+      "text": "The testifier also asked for an administrative assistant to help the water authority board.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "QCVfOhyotkc",
+        "ts": "1:36:38",
+        "retrievedISO": "2026-10-23T02:26:01.974Z",
+        "endTs": "1:37:08"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2023-04-14",
+      "text": "The testifier said the current six months is too short to get anything rolling.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "QCVfOhyotkc",
+        "ts": "1:36:32",
+        "retrievedISO": "2026-10-23T02:26:01.974Z",
+        "endTs": "1:37:02"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2023-04-14",
+      "text": "A testifier asked for 10 months of pay for the director of a new water authority, instead of six.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "QCVfOhyotkc",
+        "ts": "1:36:22",
+        "retrievedISO": "2026-10-23T02:26:01.974Z",
+        "endTs": "1:36:52"
+      },
+      "body": "County Council Public Hearing"
     }
   ],
   "sourceTypes": [

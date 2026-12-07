@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-04-16",
+  "firstSeenISO": "2023-11-28",
   "lastSeenISO": "2025-12-02",
   "signals": {
     "meetingsLast30d": 0,
@@ -34,9 +34,18 @@
       "name": "Police Commission",
       "group": "board",
       "short": []
+    },
+    {
+      "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
+      "group": "council",
+      "short": [
+        "ADEPT"
+      ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 125 (2023)"
+  ],
   "timeline": [
     {
       "dateISO": "2025-12-02",
@@ -217,6 +226,110 @@
         "ts": "0:15:00",
         "retrievedISO": "2026-10-22T02:06:28.632Z",
         "endTs": "0:15:37"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-02-27",
+      "text": "The recovery team said large federal repayments for repair work may not arrive for about three to five years.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HdXt4jOKj1o",
+        "ts": "0:15:00",
+        "retrievedISO": "2026-10-19T09:03:37.314Z",
+        "endTs": "0:15:31"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-02-27",
+      "text": "The county has to pay repair costs up front and seek federal repayment later.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HdXt4jOKj1o",
+        "ts": "0:14:06",
+        "retrievedISO": "2026-10-19T09:03:37.314Z",
+        "endTs": "0:14:36"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-02-22",
+      "text": "Staff said they asked FEMA to repay just under $200,000 in fire-related costs.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SNSzTAyzcfA",
+        "ts": "1:26:00",
+        "retrievedISO": "2026-10-22T12:45:18.564Z",
+        "endTs": "1:26:34"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-11-28",
+      "text": "An official said 70 to 80% of recovery management spending likely won't be repaid by FEMA.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "52fjNui9ey8",
+        "ts": "1:44:31",
+        "retrievedISO": "2026-10-22T17:43:32.825Z",
+        "endTs": "1:45:05"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-11-28",
+      "text": "Bill 125, intergovernmental agreement with the Hawaiʻi Emergency Management Agency for wildfire public assistance grants: The committee recommended passage of Bill 125 on first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "52fjNui9ey8",
+        "ts": "1:31:53",
+        "retrievedISO": "2026-10-22T17:43:32.825Z",
+        "endTs": "1:32:48"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-11-28",
+      "text": "A county lawyer said without these agreements, money cannot reach the departments that suffered damage.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "52fjNui9ey8",
+        "ts": "1:29:28",
+        "retrievedISO": "2026-10-22T17:43:32.825Z",
+        "endTs": "1:29:58"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-11-28",
+      "text": "A county lawyer said the money goes from FEMA to the state emergency agency, which passes it to each county department.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "52fjNui9ey8",
+        "ts": "1:28:36",
+        "retrievedISO": "2026-10-22T17:43:32.825Z",
+        "endTs": "1:29:06"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-11-28",
+      "text": "A county lawyer said any error in the agreement's county list would be fixed before it is signed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "52fjNui9ey8",
+        "ts": "1:20:06",
+        "retrievedISO": "2026-10-22T17:43:32.825Z",
+        "endTs": "1:20:36"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     }

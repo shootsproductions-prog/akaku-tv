@@ -7,7 +7,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2025-02-18",
+  "firstSeenISO": "2024-04-17",
   "lastSeenISO": "2026-06-30",
   "signals": {
     "meetingsLast30d": 0,
@@ -22,6 +22,13 @@
       "group": "council",
       "short": [
         "GREAT"
+      ]
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
       ]
     }
   ],
@@ -208,6 +215,19 @@
         "endTs": "0:51:22"
       },
       "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2024-04-17",
+      "text": "The county auditor said his office reported possible fraud, waste and abuse in COVID emergency purchases to authorities.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cJ0_FTLmRzg",
+        "ts": "0:07:30",
+        "retrievedISO": "2026-10-22T01:48:57.679Z",
+        "endTs": "0:08:00"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

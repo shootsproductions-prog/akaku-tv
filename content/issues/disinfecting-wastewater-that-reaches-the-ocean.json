@@ -9,7 +9,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2024-01-12",
+  "firstSeenISO": "2023-08-03",
   "lastSeenISO": "2026-10-19",
   "signals": {
     "meetingsLast30d": 0,
@@ -44,6 +44,13 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
+      "group": "council",
+      "short": [
+        "ADEPT"
+      ]
     }
   ],
   "bills": [],
@@ -203,6 +210,45 @@
         "endTs": "5:11:25"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-08-03",
+      "text": "A wastewater official gave no definite date for starting disinfection of injected wastewater at Kīhei.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ZxQUnW8Zqpk",
+        "ts": "2:04:38",
+        "retrievedISO": "2026-10-19T13:26:20.934Z",
+        "endTs": "2:05:27"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-08-03",
+      "text": "Another presenter said the Kahului plant stopped chlorine disinfection of its wastewater in 2018.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ZxQUnW8Zqpk",
+        "ts": "1:37:07",
+        "retrievedISO": "2026-10-19T13:26:20.934Z",
+        "endTs": "1:37:37"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-08-03",
+      "text": "A testifier said 2010 studies found most positive tests for human-specific bacteria and viruses near injection wells (underground wastewater disposal wells).",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ZxQUnW8Zqpk",
+        "ts": "0:11:31",
+        "retrievedISO": "2026-10-19T13:26:20.934Z",
+        "endTs": "0:12:35"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
     }
   ],
   "sourceTypes": [

@@ -1,13 +1,13 @@
 {
   "slug": "boys-and-girls-clubs-clubhouse-on-molokai",
   "title": "Boys and Girls Clubs clubhouse on Molokaʻi",
-  "summary": "Bill 51 passed on April 2, 2026, by a vote of nine ayes to zero noes. The measure moves $180,000 to the Boys and Girls Clubs of Maui on Molokaʻi.",
+  "summary": "The new CEO of Boys and Girls Clubs of Maui supported a lease for a clubhouse on Molokaʻi on November 13, 2026. The clubhouse was set to open in time for summer programming, and Bill 51, which moves $180,000 to the club on Molokaʻi, passed nine to zero on April 2, 2026. Bills 51 and 79 had earlier passed second and final reading, eight to zero, in June 2024.",
   "topics": [
     "education"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2026-04-02",
+  "firstSeenISO": "2024-06-21",
   "lastSeenISO": "2026-04-02",
   "signals": {
     "meetingsLast30d": 0,
@@ -24,7 +24,10 @@
     }
   ],
   "bills": [
-    "Bill 51 (2026)"
+    "Bill 51 (2024)",
+    "Bill 51 (2026)",
+    "Bill 79 (2024)",
+    "Bill 79 (2026)"
   ],
   "timeline": [
     {
@@ -37,6 +40,19 @@
         "ts": "2:31:06",
         "retrievedISO": "2026-10-17T05:06:39.649Z",
         "endTs": "2:32:43"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-06-21",
+      "text": "Bills 51 and 79 passed on second and final reading with eight ayes and zero noes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "v9dlOUUf-Kw",
+        "ts": "2:35:02",
+        "retrievedISO": "2026-10-21T17:26:55.838Z",
+        "endTs": "2:36:18"
       },
       "body": "County Council Meeting"
     }

@@ -9,11 +9,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2025-12-02",
-  "lastSeenISO": "2026-08-18",
+  "lastSeenISO": "2026-11-17",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-07",
@@ -31,6 +31,97 @@
     "Bill 73 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-11-17",
+      "text": "Staff said guidelines on grant manager staffing will be brought to the Council during the FY28 budget process.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "H2JQjERSH1s",
+        "ts": "1:42:11",
+        "retrievedISO": "2026-11-23T22:02:02.791Z",
+        "endTs": "1:42:55"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-11-17",
+      "text": "Staff said agreements signed after December 1st will fall under the new rules.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "H2JQjERSH1s",
+        "ts": "1:38:17",
+        "retrievedISO": "2026-11-23T22:02:02.791Z",
+        "endTs": "1:38:51"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-11-17",
+      "text": "Finance said the new rules make audits easier for smaller grant recipients.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "H2JQjERSH1s",
+        "ts": "1:22:39",
+        "retrievedISO": "2026-11-23T22:02:02.791Z",
+        "endTs": "1:23:32"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-11-17",
+      "text": "Staff said the code now allows grant advances of 10 percent or more, instead of 25 percent.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "H2JQjERSH1s",
+        "ts": "1:07:12",
+        "retrievedISO": "2026-11-23T22:02:02.791Z",
+        "endTs": "1:07:48"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-11-17",
+      "text": "A County official said their office aims to pass agreements to the next step within two days.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "H2JQjERSH1s",
+        "ts": "1:04:59",
+        "retrievedISO": "2026-11-23T22:02:02.791Z",
+        "endTs": "1:05:29"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-11-17",
+      "text": "She asked for a notice to proceed letter to avoid another delay like that.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "H2JQjERSH1s",
+        "ts": "1:02:51",
+        "retrievedISO": "2026-11-23T22:02:02.791Z",
+        "endTs": "1:03:23"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-11-17",
+      "text": "A testifier said four County signatures on a grant took three and a half weeks the last time.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "H2JQjERSH1s",
+        "ts": "0:45:13",
+        "retrievedISO": "2026-11-23T22:02:02.791Z",
+        "endTs": "0:45:44"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
     {
       "dateISO": "2026-08-18",
       "text": "The chair deferred the grants item and adjourned the meeting.",

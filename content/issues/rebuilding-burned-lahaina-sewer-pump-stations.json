@@ -1,15 +1,15 @@
 {
   "slug": "rebuilding-burned-lahaina-sewer-pump-stations",
   "title": "Rebuilding burned Lahaina sewer pump stations",
-  "summary": "The EPA has completed a damage assessment of about 90,000 linear feet of sewer.",
+  "summary": "On April 26, the committee approved the managing director's wildfire funding letter, raising the pump station repair line from $4 million to $5 million. The general excise tax fund lists up to $5.5 million each for Lahaina wastewater pump stations five and six. Two of the four fire-zone pump stations were ruined and two partly damaged, and the EPA has assessed about 90,000 linear feet of sewer.",
   "topics": [
     "water",
     "disaster-recovery"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-04-02",
-  "lastSeenISO": "2024-04-02",
+  "firstSeenISO": "2024-01-23",
+  "lastSeenISO": "2024-04-26",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -29,6 +29,32 @@
   "bills": [],
   "timeline": [
     {
+      "dateISO": "2024-04-26",
+      "text": "Accept the managing director's letter on wildfire funding changes: The committee approved the managing director's wildfire funding letter, with pump station repairs changed from $4 million to $5 million.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "zrvj8__hQuU",
+        "ts": "2:52:04",
+        "retrievedISO": "2026-10-22T11:50:26.210Z",
+        "endTs": "2:53:40"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-04-18",
+      "text": "The general excise tax fund lists up to $5.5 million each for wastewater pump stations five and six in Lahaina.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "hk5GFvApsv4",
+        "ts": "1:53:45",
+        "retrievedISO": "2026-10-22T01:46:25.411Z",
+        "endTs": "1:54:15"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
       "dateISO": "2024-04-02",
       "text": "The EPA completed a damage assessment of about 90,000 linear feet of sewer.",
       "basis": "said-at-meeting",
@@ -38,6 +64,71 @@
         "ts": "0:13:03",
         "retrievedISO": "2026-10-22T04:26:08.219Z",
         "endTs": "0:13:33"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-01-23",
+      "text": "Pump station six is estimated at $1.2 million for design, $2.9 million for construction and $1.6 million for a bypass.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ztiBQzrOj5k",
+        "ts": "1:30:20",
+        "retrievedISO": "2026-10-22T14:43:27.435Z",
+        "endTs": "1:30:50"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-01-23",
+      "text": "Pump station five is estimated at $1.2 million for design, $3.1 million for construction and $1.6 million for a bypass.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ztiBQzrOj5k",
+        "ts": "1:29:54",
+        "retrievedISO": "2026-10-22T14:43:27.435Z",
+        "endTs": "1:30:35"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-01-23",
+      "text": "The EPA is helping assess damage to the Lahaina sewer collection system.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ztiBQzrOj5k",
+        "ts": "1:23:26",
+        "retrievedISO": "2026-10-22T14:43:27.435Z",
+        "endTs": "1:24:03"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-01-23",
+      "text": "Talks with federal agencies may lead to 100% federal funding for the design and construction.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ztiBQzrOj5k",
+        "ts": "1:16:32",
+        "retrievedISO": "2026-10-22T14:43:27.435Z",
+        "endTs": "1:17:02"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-01-23",
+      "text": "A GET funding bill would redesign and rebuild two Lahaina wastewater pump stations lost in the Lahaina fire.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ztiBQzrOj5k",
+        "ts": "1:15:28",
+        "retrievedISO": "2026-10-22T14:43:27.435Z",
+        "endTs": "1:16:24"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     }

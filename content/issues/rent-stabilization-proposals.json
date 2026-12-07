@@ -1,13 +1,13 @@
 {
   "slug": "rent-stabilization-proposals",
   "title": "Rent stabilization proposals",
-  "summary": "On Oct. 9, one testifier backed rent stabilization and fewer short-term rentals. The committee is discussing limits on rent increases with no bill before it, and the chair said on Sept. 25 she is not entertaining a rent-regulation law now, though she is open to future incentives and earlier said she plans to introduce a bill at some point. The Maui Tenants and Workers Association has urged mandatory stabilization, and the housing director expects current rent information by year's end.",
+  "summary": "On June 23, 2025, a speaker asked the council to consider rent stabilization after it decided Bill 9. In September 2024 the housing committee heard a tenants group's call for mandatory limits on rent increases, but the chair said she was not entertaining any rent-regulating law then, though open to future incentives. The county planned to have current rent information by the end of 2024.",
   "topics": [
     "housing"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-04-12",
+  "firstSeenISO": "2024-03-22",
   "lastSeenISO": "2024-10-09",
   "signals": {
     "meetingsLast30d": 0,
@@ -30,9 +30,16 @@
       "short": [
         "BFED"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 9 (2024)"
+  ],
   "timeline": [
     {
       "dateISO": "2024-10-09",
@@ -345,6 +352,19 @@
         "endTs": "4:40:01"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "The pro tem thanked the mayor for raising rent stabilization to address rising rents.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "0NkDKrsQZbc",
+        "ts": "0:08:20",
+        "retrievedISO": "2026-10-20T01:24:51.946Z",
+        "endTs": "0:08:50"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

@@ -1,14 +1,14 @@
 {
   "slug": "buying-kihei-wetland-parcels-for-flood-control",
   "title": "Buying Kīhei wetland parcels for flood control",
-  "summary": "On April 14, 2026, a request was made for $5 million more to buy back wetlands to help with flooding. In March 2025, the committee deferred Resolution 25-54 on wetland parcel recommendations, after a motion to adopt it was withdrawn and a council member said the committee was not ready to act. The chair said he will try to bring it up again.",
+  "summary": "On April 14, 2026, a request was made for $5 million more to buy back wetlands to help with flooding. In March 2025 a committee deferred Resolution 25-54, which would have the Conservation Planning Committee recommend priorities for wetland parcels, after a Planning Department representative said the department lacks the expertise and capacity to act on specific parcels. Earlier, a 2023 resolution on conservation land failed 3-4, and $5 million had been budgeted to buy South Maui properties.",
   "topics": [
     "environment",
     "land-use"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2025-03-20",
+  "firstSeenISO": "2023-05-23",
   "lastSeenISO": "2026-04-14",
   "signals": {
     "meetingsLast30d": 0,
@@ -31,9 +31,15 @@
       "short": [
         "ADEPT"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
   "bills": [
+    "Resolution 23-146",
     "Resolution 25-54"
   ],
   "timeline": [
@@ -218,6 +224,32 @@
         "endTs": "0:03:02"
       },
       "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-05-23",
+      "text": "Resolution 23-146 referral: A resolution asking the Conservation Planning Committee to review land for conservation purchase was sent to a council committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "exrYvBwIb5U",
+        "ts": "4:51:01",
+        "retrievedISO": "2026-10-22T23:30:31.309Z",
+        "endTs": "4:51:38"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-05-23",
+      "text": "A council member said the conservation land list will be narrowed down in committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "exrYvBwIb5U",
+        "ts": "1:17:54",
+        "retrievedISO": "2026-10-22T23:30:31.309Z",
+        "endTs": "1:18:24"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

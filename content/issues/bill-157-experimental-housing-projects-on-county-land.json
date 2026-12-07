@@ -16,21 +16,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-07",
-  "timeline": [
-    {
-      "dateISO": "2026-11-13",
-      "text": "A housing nonprofit leader testified for a 37-unit affordable rental project on Well Street.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "SEq1bSB7ooc",
-        "ts": "0:41:02",
-        "endTs": "0:41:32",
-        "retrievedISO": "2026-11-14T04:02:41.322Z"
-      },
-      "body": "County Council Meeting"
-    }
-  ],
   "boards": [
     {
       "name": "Maui County Council",
@@ -40,6 +25,24 @@
   ],
   "bills": [
     "Bill 157 (2026)"
+  ],
+  "timeline": [
+    {
+      "dateISO": "2026-11-13",
+      "text": "A housing nonprofit leader testified for a 37-unit affordable rental project on Well Street.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "SEq1bSB7ooc",
+        "ts": "0:41:02",
+        "retrievedISO": "2026-11-14T04:02:41.322Z",
+        "endTs": "0:41:32"
+      },
+      "body": "County Council Meeting"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

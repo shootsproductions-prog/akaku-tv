@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2024-10-09",
+  "firstSeenISO": "2024-04-10",
   "lastSeenISO": "2026-10-28",
   "signals": {
     "meetingsLast30d": 0,
@@ -22,6 +22,13 @@
       "name": "Liquor Control Commission",
       "group": "board",
       "short": []
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
   "bills": [],
@@ -257,6 +264,32 @@
         "endTs": "1:32:05"
       },
       "body": "Liquor Control Commission"
+    },
+    {
+      "dateISO": "2024-04-10",
+      "text": "The department created a process to let those businesses relocate their liquor licenses.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "UXpB2fbkSBc",
+        "ts": "0:15:00",
+        "retrievedISO": "2026-10-22T03:26:28.244Z",
+        "endTs": "0:15:30"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-04-10",
+      "text": "The liquor department said 36 licensed businesses were destroyed or left unable to operate by the August 8, 2023 wildfires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "UXpB2fbkSBc",
+        "ts": "0:14:55",
+        "retrievedISO": "2026-10-22T03:26:28.244Z",
+        "endTs": "0:15:25"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

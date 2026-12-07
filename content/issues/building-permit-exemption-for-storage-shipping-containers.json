@@ -1,14 +1,14 @@
 {
   "slug": "building-permit-exemption-for-storage-shipping-containers",
   "title": "Building permit exemption for storage shipping containers",
-  "summary": "How it ended (July 19, 2024): Bill 96 passed on July 19, 2024. The measure exempts storage shipping containers in industrial zones from building permits.",
+  "summary": "How it ended (July 19, 2024): Bill 96 passed on July 19, 2024. Bill 96 passed on July 19, 2024, exempting storage shipping containers in industrial zones from building permits. A committee amended it June 20 to require 10 feet of clearance, drop agricultural zones, allow general storage, and add a declaration filing with Public Works, a site map and a 90-day rollout. The bill aims to clarify that a shipping container is not a structure.",
   "topics": [
     "land-use",
     "economy"
   ],
   "status": "resolved",
   "pinned": false,
-  "firstSeenISO": "2024-07-19",
+  "firstSeenISO": "2024-01-11",
   "lastSeenISO": "2024-07-19",
   "signals": {
     "meetingsLast30d": 0,
@@ -22,6 +22,13 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Water and Infrastructure Committee",
+      "group": "council",
+      "short": [
+        "WAI"
+      ]
     }
   ],
   "bills": [
@@ -40,6 +47,71 @@
         "endTs": "2:06:10"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-01-11",
+      "text": "The committee deferred the shipping container item.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "to2xB26-uJM",
+        "ts": "1:11:10",
+        "retrievedISO": "2026-10-22T15:04:56.691Z",
+        "endTs": "1:11:40"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-01-11",
+      "text": "The planning official said the most direct fix would be to exempt shipping containers from building permits in Title 16.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "to2xB26-uJM",
+        "ts": "0:54:51",
+        "retrievedISO": "2026-10-22T15:04:56.691Z",
+        "endTs": "0:55:21"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-01-11",
+      "text": "The chair said the bill aims to clarify that a shipping container is not a structure.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "to2xB26-uJM",
+        "ts": "0:22:02",
+        "retrievedISO": "2026-10-22T15:04:56.691Z",
+        "endTs": "0:22:43"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-01-11",
+      "text": "A planning official said a building permit is already required to place a shipping container in the county.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "to2xB26-uJM",
+        "ts": "0:18:33",
+        "retrievedISO": "2026-10-22T15:04:56.691Z",
+        "endTs": "0:19:03"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-01-11",
+      "text": "The first item was a resolution to send a bill on using shipping containers for storage to the Planning Commission.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "to2xB26-uJM",
+        "ts": "0:08:33",
+        "retrievedISO": "2026-10-22T15:04:56.691Z",
+        "endTs": "0:09:15"
+      },
+      "body": "County Council Water and Infrastructure Committee"
     }
   ],
   "sourceTypes": [

@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-04-17",
+  "firstSeenISO": "2024-04-01",
   "lastSeenISO": "2026-10-20",
   "signals": {
     "meetingsLast30d": 0,
@@ -175,6 +175,58 @@
         "endTs": "2:28:57"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-04-18",
+      "text": "The chair said questions about emergency fund spending should go in the committee report.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "hk5GFvApsv4",
+        "ts": "1:00:25",
+        "retrievedISO": "2026-10-22T01:46:25.411Z",
+        "endTs": "1:00:55"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-04-18",
+      "text": "The budget director said the mayor used the emergency fund last fiscal year under an emergency proclamation.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "hk5GFvApsv4",
+        "ts": "0:54:05",
+        "retrievedISO": "2026-10-22T01:46:25.411Z",
+        "endTs": "0:54:35"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-04-17",
+      "text": "Budget staff said the emergency fund should have $57 million left at year end, after $20 million spent on the wildfire.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cJ0_FTLmRzg",
+        "ts": "3:10:52",
+        "retrievedISO": "2026-10-22T01:48:57.679Z",
+        "endTs": "3:11:22"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-04-01",
+      "text": "The proposed $20 million for the emergency fund restores money taken out this year because of the emergency proclamation.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "W4-9UurZfbY",
+        "ts": "0:51:40",
+        "retrievedISO": "2026-10-22T04:47:34.026Z",
+        "endTs": "0:52:10"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

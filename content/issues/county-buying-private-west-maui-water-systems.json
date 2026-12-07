@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2024-03-21",
+  "firstSeenISO": "2023-11-02",
   "lastSeenISO": "2026-09-30",
   "signals": {
     "meetingsLast30d": 0,
@@ -42,6 +42,13 @@
       "group": "council",
       "short": [
         "WAI"
+      ]
+    },
+    {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
       ]
     }
   ],
@@ -1286,6 +1293,19 @@
       "body": "County Council Meeting"
     },
     {
+      "dateISO": "2025-05-02",
+      "text": "A council member said West Maui's water is unequally shared, with 77% under private control.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "dAMGoAVmfu0",
+        "ts": "0:04:37",
+        "retrievedISO": "2026-10-22T05:27:44.489Z",
+        "endTs": "0:05:27"
+      },
+      "body": "County Council Meeting"
+    },
+    {
       "dateISO": "2025-04-23",
       "text": "The member then proposed lowering the amount to $5 million.",
       "basis": "said-at-meeting",
@@ -1323,6 +1343,32 @@
         "endTs": "1:47:38"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "The budget office asked to hold the water proposal until the state legislature acts.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ScQXyrVL-DY",
+        "ts": "4:21:18",
+        "retrievedISO": "2026-10-22T06:14:12.297Z",
+        "endTs": "4:22:01"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-04-23",
+      "text": "A member proposed $1.5 million to buy private water systems and wells.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ScQXyrVL-DY",
+        "ts": "4:20:02",
+        "retrievedISO": "2026-10-22T06:14:12.297Z",
+        "endTs": "4:20:32"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     },
     {
       "dateISO": "2024-03-21",
@@ -1375,6 +1421,32 @@
         "endTs": "1:11:19"
       },
       "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2023-11-02",
+      "text": "A member said the Water Department is talking with owners about buying private water systems.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "En9P_7GzqyQ",
+        "ts": "1:44:45",
+        "retrievedISO": "2026-10-19T20:24:58.948Z",
+        "endTs": "1:45:15"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-11-02",
+      "text": "A member said they heard only 25% of the water is under municipal control.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "En9P_7GzqyQ",
+        "ts": "1:44:17",
+        "retrievedISO": "2026-10-19T20:24:58.948Z",
+        "endTs": "1:44:47"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
     }
   ],
   "sourceTypes": [

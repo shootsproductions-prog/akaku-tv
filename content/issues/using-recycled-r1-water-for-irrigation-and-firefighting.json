@@ -47,6 +47,13 @@
       ]
     },
     {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
+      ]
+    },
+    {
       "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
       "group": "council",
       "short": [
@@ -54,11 +61,9 @@
       ]
     },
     {
-      "name": "Government Relations, Ethics, and Transparency Committee",
+      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
       "group": "council",
-      "short": [
-        "GREAT"
-      ]
+      "short": []
     }
   ],
   "bills": [
@@ -392,6 +397,19 @@
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },
     {
+      "dateISO": "2023-10-25",
+      "text": "A testifier supported using R1 water, which is treated wastewater, for farming and other uses.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HALhKhFukrA",
+        "ts": "1:14:27",
+        "retrievedISO": "2026-10-19T12:05:40.182Z",
+        "endTs": "1:14:57"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
       "dateISO": "2023-10-19",
       "text": "The director said that, with the disaster on the west side, the County must decide how to split limited funds between reuse upgrades and basic sewer service.",
       "basis": "said-at-meeting",
@@ -533,6 +551,188 @@
         "endTs": "0:15:14"
       },
       "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-09-14",
+      "text": "The presenter said using recycled water is probably viable, depending on restrictions.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "hU-omvOsSjg",
+        "ts": "1:14:24",
+        "retrievedISO": "2026-10-18T11:24:21.864Z",
+        "endTs": "1:14:54"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-09-14",
+      "text": "The chair asked about using recycled R1 water for fire breaks.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "hU-omvOsSjg",
+        "ts": "1:12:14",
+        "retrievedISO": "2026-10-18T11:24:21.864Z",
+        "endTs": "1:13:16"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-08-30",
+      "text": "The fire chief said R1 hydrants are a different color, so crews would know to use R1 water before drinking water.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DNgoxsxM9oo",
+        "ts": "1:12:04",
+        "retrievedISO": "2026-10-18T14:05:37.834Z",
+        "endTs": "1:12:34"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-08-30",
+      "text": "The fire chief said the Kīhei Fire Station waters its grass with R1 water.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DNgoxsxM9oo",
+        "ts": "1:08:57",
+        "retrievedISO": "2026-10-18T14:05:37.834Z",
+        "endTs": "1:09:27"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-08-30",
+      "text": "He said R1 water currently reaches a reservoir above a golf course.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xdVUEyU5FVI",
+        "ts": "1:01:07",
+        "retrievedISO": "2026-10-18T18:06:26.292Z",
+        "endTs": "1:01:37"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-08-30",
+      "text": "He said he would hate to see another missed opportunity to use the R1 water the plant keeps making.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xdVUEyU5FVI",
+        "ts": "0:57:47",
+        "retrievedISO": "2026-10-18T18:06:26.292Z",
+        "endTs": "0:58:17"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-08-30",
+      "text": "He said flows at the plant were cut in half because of the fire.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xdVUEyU5FVI",
+        "ts": "0:57:35",
+        "retrievedISO": "2026-10-18T18:06:26.292Z",
+        "endTs": "0:58:05"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-08-30",
+      "text": "A county wastewater worker urged making R1 water from wastewater plants ready for first responders to use.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xdVUEyU5FVI",
+        "ts": "0:57:24",
+        "retrievedISO": "2026-10-18T18:06:26.292Z",
+        "endTs": "0:58:08"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-08-30",
+      "text": "He said the plant has only two main users of its water in West Maui.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xdVUEyU5FVI",
+        "ts": "0:56:39",
+        "retrievedISO": "2026-10-18T18:06:26.292Z",
+        "endTs": "0:57:09"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-08-30",
+      "text": "Fire officials said they will use R1 water, which is not drinking water, for firefighting wherever they can find it.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DNgoxsxM9oo",
+        "ts": "0:37:07",
+        "retrievedISO": "2026-10-18T14:05:37.834Z",
+        "endTs": "0:37:37"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-04-04",
+      "text": "A council member said R1 recycled water in South Maui could free up one to two million gallons a day of drinking water.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "P0LL_dILTGQ",
+        "ts": "2:12:12",
+        "retrievedISO": "2026-10-23T03:07:16.916Z",
+        "endTs": "2:12:42"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-04-04",
+      "text": "A federal grant will help the department determine what infrastructure is needed to extend its recycled water system north.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "P0LL_dILTGQ",
+        "ts": "1:59:44",
+        "retrievedISO": "2026-10-23T03:07:16.916Z",
+        "endTs": "2:00:14"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-04-04",
+      "text": "The county received a federal grant of roughly $600,000 to extend its R1 recycled water system to the north end of Kīhei.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "P0LL_dILTGQ",
+        "ts": "1:59:11",
+        "retrievedISO": "2026-10-23T03:07:16.916Z",
+        "endTs": "1:59:41"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-03-20",
+      "text": "A testifier urged using recycled wastewater for irrigation to free up fresh water for affordable housing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YKBK7fKumUg",
+        "ts": "0:29:39",
+        "retrievedISO": "2026-10-18T01:23:49.806Z",
+        "endTs": "0:30:26"
+      },
+      "body": "County Council Water and Infrastructure Committee"
     },
     {
       "dateISO": "2023-02-21",

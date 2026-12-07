@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-10-17",
+  "firstSeenISO": "2024-03-20",
   "lastSeenISO": "2025-01-24",
   "signals": {
     "meetingsLast30d": 0,
@@ -21,6 +21,11 @@
     {
       "name": "Fire and Public Safety Commission",
       "group": "board",
+      "short": []
+    },
+    {
+      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
+      "group": "council",
       "short": []
     }
   ],
@@ -89,6 +94,19 @@
         "endTs": "0:07:24"
       },
       "body": "Fire and Public Safety Commission"
+    },
+    {
+      "dateISO": "2024-03-20",
+      "text": "The emergency management administrator is almost done with a request for proposals to get a review of the agency's wildfire response.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ichPifwGQ9I",
+        "ts": "1:00:51",
+        "retrievedISO": "2026-10-22T07:06:47.059Z",
+        "endTs": "1:01:21"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
     }
   ],
   "sourceTypes": [

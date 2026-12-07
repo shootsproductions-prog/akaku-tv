@@ -1,14 +1,14 @@
 {
   "slug": "fire-hazard-removal-fund-and-enforcement",
   "title": "Fire hazard removal fund and enforcement",
-  "summary": "On May 14, 2025, a committee voted 6–0, with three members excused, to recommend passing Bill 39 (2025) on first reading. The bill updates an out-of-date fire code reference for civil fines tied to fire hazard removal. Earlier, the committee passed the related Bill 142 (2024) 7–0, sending fines to the fire hazard removal revolving fund, which holds $48,126 for fiscal year 2025.",
+  "summary": "On June 30, 2025, the council passed Bill 39 on second and final reading, giving authority for fire hazard removal. The bill updates an out-of-date fire code reference for civil fines tied to hazard removal. In April 2025 the committee earmarked $250,000 for the Fire Hazard Removal Revolving Fund, which held $48,126 for fiscal year 2025.",
   "topics": [
     "public-safety",
     "environment"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-06-17",
+  "firstSeenISO": "2023-08-30",
   "lastSeenISO": "2025-05-14",
   "signals": {
     "meetingsLast30d": 0,
@@ -29,6 +29,13 @@
       "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
   "bills": [
@@ -281,6 +288,71 @@
         "ts": "0:17:59",
         "retrievedISO": "2026-10-21T09:43:56.070Z",
         "endTs": "0:18:32"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-04-18",
+      "text": "A member said the fire chief is budgeting for seven inspectors.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "hk5GFvApsv4",
+        "ts": "0:16:31",
+        "retrievedISO": "2026-10-22T01:46:25.411Z",
+        "endTs": "0:17:01"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-04-18",
+      "text": "A member said the fire hazard removal fund was surprisingly low, given neglected properties and the Lahaina fires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "hk5GFvApsv4",
+        "ts": "0:14:03",
+        "retrievedISO": "2026-10-22T01:46:25.411Z",
+        "endTs": "0:14:48"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-08-30",
+      "text": "The fire chief said budget season would be a good time to discuss growing the fire hazard removal fund.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DNgoxsxM9oo",
+        "ts": "1:14:29",
+        "retrievedISO": "2026-10-18T14:05:37.834Z",
+        "endTs": "1:14:59"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-08-30",
+      "text": "A council member said the county's Fire Hazard Removal Fund currently holds $3,394.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xdVUEyU5FVI",
+        "ts": "0:54:40",
+        "retrievedISO": "2026-10-18T18:06:26.292Z",
+        "endTs": "0:55:10"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-08-30",
+      "text": "The fire chief said $50,000 was added this year to pay vendors who clear fire hazards, held by the Department of Finance.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DNgoxsxM9oo",
+        "ts": "0:31:11",
+        "retrievedISO": "2026-10-18T14:05:37.834Z",
+        "endTs": "0:31:41"
       },
       "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
     }

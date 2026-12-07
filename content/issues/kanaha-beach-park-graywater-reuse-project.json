@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-11-26",
+  "firstSeenISO": "2023-04-28",
   "lastSeenISO": "2024-11-26",
   "signals": {
     "meetingsLast30d": 0,
@@ -21,6 +21,11 @@
     {
       "name": "Maui Planning Commission",
       "group": "board",
+      "short": []
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
       "short": []
     }
   ],
@@ -103,6 +108,32 @@
         "endTs": "0:19:43"
       },
       "body": "Maui Planning Commission"
+    },
+    {
+      "dateISO": "2023-04-28",
+      "text": "A county official estimated the project would save 12 to 15 million gallons of water a year.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "5uv7tLah75o",
+        "ts": "2:17:41",
+        "retrievedISO": "2026-10-23T01:05:57.465Z",
+        "endTs": "2:18:25"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-04-28",
+      "text": "Water from park bathroom sinks and faucets would be treated and reused for landscape irrigation and toilet flushing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "5uv7tLah75o",
+        "ts": "2:16:24",
+        "retrievedISO": "2026-10-23T01:05:57.465Z",
+        "endTs": "2:16:55"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

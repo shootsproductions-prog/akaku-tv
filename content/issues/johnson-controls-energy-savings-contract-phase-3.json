@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2024-05-29",
+  "firstSeenISO": "2023-03-07",
   "lastSeenISO": "2026-07-07",
   "signals": {
     "meetingsLast30d": 0,
@@ -29,9 +29,18 @@
       "short": [
         "BFED"
       ]
+    },
+    {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
+      ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Resolution 23-34"
+  ],
   "timeline": [
     {
       "dateISO": "2026-07-07",
@@ -186,6 +195,71 @@
         "ts": "0:08:35",
         "retrievedISO": "2026-10-16T21:14:24.748Z",
         "endTs": "0:09:05"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-08-06",
+      "text": "The chair said the committee will hear from the administration on how it will handle the $2.3 million payment.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FY9oJeu1-mc",
+        "ts": "1:21:01",
+        "retrievedISO": "2026-10-18T23:03:02.016Z",
+        "endTs": "1:21:31"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-08-06",
+      "text": "The budget director proposed moving about $2.3 million out of the debt service line into a new \"other obligations\" line to cover this payment.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FY9oJeu1-mc",
+        "ts": "1:06:22",
+        "retrievedISO": "2026-10-18T23:03:02.016Z",
+        "endTs": "1:07:01"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-08-06",
+      "text": "A Johnson Controls representative said the contract has a two-year construction period and then 20 years of guaranteed savings.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FY9oJeu1-mc",
+        "ts": "0:44:27",
+        "retrievedISO": "2026-10-18T23:03:02.016Z",
+        "endTs": "0:45:06"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-08-06",
+      "text": "A county official said the county is expected to save about $2 million a year to offset the cost.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FY9oJeu1-mc",
+        "ts": "0:41:14",
+        "retrievedISO": "2026-10-18T23:03:02.016Z",
+        "endTs": "0:41:47"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-08-06",
+      "text": "The committee took up the financing of the Johnson Controls Inc. energy performance contract.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FY9oJeu1-mc",
+        "ts": "0:32:55",
+        "retrievedISO": "2026-10-18T23:03:02.016Z",
+        "endTs": "0:33:47"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },
@@ -539,6 +613,45 @@
         "endTs": "0:45:42"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-03-07",
+      "text": "Council staff suggested taking up a new special counsel resolution as a fresh item at the full council.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_U-HF09d8Os",
+        "ts": "0:31:45",
+        "retrievedISO": "2026-10-19T08:26:19.215Z",
+        "endTs": "0:32:17"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-03-07",
+      "text": "Council staff recommended deferring because the resolution did not list the lawyer's pay, which the charter requires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_U-HF09d8Os",
+        "ts": "0:11:42",
+        "retrievedISO": "2026-10-19T08:26:19.215Z",
+        "endTs": "0:12:34"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-03-07",
+      "text": "The committee took up Resolution 23-34 to hire special counsel (an outside lawyer) for the County's energy performance contract.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_U-HF09d8Os",
+        "ts": "0:07:20",
+        "retrievedISO": "2026-10-19T08:26:19.215Z",
+        "endTs": "0:07:50"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
     }
   ],
   "sourceTypes": [

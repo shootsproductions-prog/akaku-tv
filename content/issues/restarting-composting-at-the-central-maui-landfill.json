@@ -1,14 +1,14 @@
 {
   "slug": "restarting-composting-at-the-central-maui-landfill",
   "title": "Restarting composting at the Central Maui Landfill",
-  "summary": "As of March 2026, the department plans to submit a permit for its compost program shortly. It says keeping green waste out of the landfill is a priority, and the green waste it receives is needed to mix with sewage sludge so the sludge can be landfilled. In December 2023, a county recycling official said composting at Central Maui Landfill could restart in about six months, and county officials said it could supply local compost and cut off-island purchases.",
+  "summary": "As of March 2026, the department says it expects to submit a permit for its compost program shortly. It calls keeping green waste out of the landfill a priority, and it needs green waste to mix with sewage sludge so the sludge can be landfilled. Composting stopped in 2023 for lack of space, and a $200,000 state grant now pays to haul Central Maui green waste to the landfill for compost.",
   "topics": [
     "environment",
     "food-security"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2023-12-14",
+  "firstSeenISO": "2023-04-04",
   "lastSeenISO": "2026-03-09",
   "signals": {
     "meetingsLast30d": 0,
@@ -30,6 +30,13 @@
       "group": "council",
       "short": [
         "ADEPT"
+      ]
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
       ]
     }
   ],
@@ -99,6 +106,45 @@
         "endTs": "0:52:52"
       },
       "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-04-04",
+      "text": "A department official estimated the county could start producing compost for farmers in about two years.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "P0LL_dILTGQ",
+        "ts": "3:29:50",
+        "retrievedISO": "2026-10-23T03:07:16.916Z",
+        "endTs": "3:30:28"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-04-04",
+      "text": "A council member said the compost facility in Kīhei has closed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "P0LL_dILTGQ",
+        "ts": "3:29:22",
+        "retrievedISO": "2026-10-23T03:07:16.916Z",
+        "endTs": "3:29:52"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-04-04",
+      "text": "The department said it had to stop co-composting (making compost from sewage sludge and mulch) at a landfill for lack of space.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "P0LL_dILTGQ",
+        "ts": "3:21:51",
+        "retrievedISO": "2026-10-23T03:07:16.916Z",
+        "endTs": "3:22:25"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

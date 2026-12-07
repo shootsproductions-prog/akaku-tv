@@ -9,7 +9,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-07-19",
+  "firstSeenISO": "2024-01-25",
   "lastSeenISO": "2025-05-14",
   "signals": {
     "meetingsLast30d": 0,
@@ -42,6 +42,13 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Water and Infrastructure Committee",
+      "group": "council",
+      "short": [
+        "WAI"
+      ]
     }
   ],
   "bills": [
@@ -622,6 +629,71 @@
         "endTs": "1:19:56"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-01-25",
+      "text": "The administrator said owners would still be limited by infrastructure.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "J6nB3Bx8ngY",
+        "ts": "2:08:03",
+        "retrievedISO": "2026-10-22T14:23:14.500Z",
+        "endTs": "2:08:33"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-01-25",
+      "text": "The administrator said roughly 1,000 lots could each have up to four living spaces if all owners took part.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "J6nB3Bx8ngY",
+        "ts": "2:06:35",
+        "retrievedISO": "2026-10-22T14:23:14.500Z",
+        "endTs": "2:07:05"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-01-25",
+      "text": "The administrator said a proposal could allow up to four living spaces on roughly 1,000 lots.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "J6nB3Bx8ngY",
+        "ts": "2:06:28",
+        "retrievedISO": "2026-10-22T14:23:14.500Z",
+        "endTs": "2:06:58"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-01-25",
+      "text": "The administrator said a proposal would let owners add two kitchenettes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "J6nB3Bx8ngY",
+        "ts": "2:05:40",
+        "retrievedISO": "2026-10-22T14:23:14.500Z",
+        "endTs": "2:06:10"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-01-25",
+      "text": "The administrator said the proposal would not let people move in until all services are provided.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "J6nB3Bx8ngY",
+        "ts": "1:25:56",
+        "retrievedISO": "2026-10-22T14:23:14.500Z",
+        "endTs": "1:26:26"
+      },
+      "body": "County Council Water and Infrastructure Committee"
     }
   ],
   "sourceTypes": [

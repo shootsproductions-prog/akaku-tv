@@ -1,7 +1,7 @@
 {
   "slug": "bill-to-track-emergency-donations-deferred",
   "title": "Bill to track emergency donations deferred",
-  "summary": "On October 20, the committee reviewed three bills on money donated to the County during an emergency, and a member moved to recommend Bill 142 for passage on first reading. The chair called a recess to settle the amendment wording before any vote. Bill 142 would let the mayor accept and use disaster donations during a declared emergency, and for one year after, without prior council approval.",
+  "summary": "As of November 13, the committee is weighing Bills 132 and 142 on emergency donations. Bill 142 would let the mayor use disaster donations without prior council approval during a declared emergency and for a year after, with written mayoral approval for each expenditure. Bill 132 would add a $100,000 disaster donation line item with quarterly reporting.",
   "topics": [
     "government",
     "disaster-recovery"
@@ -9,15 +9,20 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-09-01",
-  "lastSeenISO": "2026-10-20",
+  "lastSeenISO": "2026-11-13",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-07",
   "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Budget, Finance, and Economic Development Committee",
       "group": "council",
@@ -34,6 +39,71 @@
     "Bill 2026 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-11-13",
+      "text": "The committee chair said the bills would allow faster use of disaster donations while keeping spending controls and Council oversight.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "8bvG9FJJWkk",
+        "ts": "2:31:14",
+        "retrievedISO": "2026-11-23T22:08:41.824Z",
+        "endTs": "2:31:44"
+      },
+      "body": "Maui County Council: REG"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "The bill would require quarterly reports.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "8bvG9FJJWkk",
+        "ts": "2:30:40",
+        "retrievedISO": "2026-11-23T22:08:41.824Z",
+        "endTs": "2:31:10"
+      },
+      "body": "Maui County Council: REG"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "Donations would be used only for emergency management functions.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "8bvG9FJJWkk",
+        "ts": "2:30:24",
+        "retrievedISO": "2026-11-23T22:08:41.824Z",
+        "endTs": "2:30:54"
+      },
+      "body": "Maui County Council: REG"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "Bill 132 would add a disaster monetary donation line item of 100,000 with quarterly reporting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HnDSv9rUuiU",
+        "ts": "1:04:01",
+        "retrievedISO": "2026-11-14T02:45:14.862Z",
+        "endTs": "1:04:31"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "Each expenditure would require written approval from the mayor.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HnDSv9rUuiU",
+        "ts": "1:03:22",
+        "retrievedISO": "2026-11-14T02:45:14.862Z",
+        "endTs": "1:03:52"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-10-20",
       "text": "The chair called a 10-minute recess to get the amendment wording right.",

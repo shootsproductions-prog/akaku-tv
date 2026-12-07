@@ -1,47 +1,136 @@
 {
   "slug": "hoonani-village-housing-and-well-funding",
   "title": "Hoʻonani Village housing and well funding",
-  "summary": "On April 24, 2026, a member moved to set aside up to $9 million in excise tax funds for well and water work at the Hoʻonani Village project, with the aim of providing housing sooner. The project can seek a budget amendment to remove the condition if it becomes unfeasible. Bills 163, 164 and 165 would change land plans and zoning for 1,608 apartments in Kahului, but the Maui Planning Commission never reviewed them and the site lies outside the current sewer service area.",
+  "summary": "Bill 165, a zoning change for Hoʻonani Village in Kahului, was sent to the next council term on December 2, 2026, and goes to the Council Chair for the term starting January 2, 2027. Testifiers backed it, saying people near the area already live in their cars. In April the committee set aside up to $9 million for well and water work, and the developer's plan calls for 1,608 apartments.",
   "topics": [
     "housing",
     "water"
   ],
-  "status": "quiet",
+  "status": "active",
   "pinned": false,
   "firstSeenISO": "2025-11-05",
-  "lastSeenISO": "2026-04-24",
+  "lastSeenISO": "2026-12-02",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-07",
   "boards": [
-    {
-      "name": "Budget, Finance, and Economic Development Committee",
-      "group": "council",
-      "short": [
-        "BFED"
-      ]
-    },
     {
       "name": "Disaster Recovery, International Affairs, and Planning Committee",
       "group": "council",
       "short": [
         "DRIP"
       ]
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
   "bills": [
     "Bill 163 (2025)",
-    "Bill 163 (2026)",
     "Bill 164 (2025)",
-    "Bill 164 (2026)",
     "Bill 165 (2025)",
     "Bill 165 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-02",
+      "text": "The bill goes to the Council Chair for the term starting January 2, 2027.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Xzp0QHwQgug",
+        "ts": "0:24:54",
+        "retrievedISO": "2026-12-03T00:42:06.212Z",
+        "endTs": "0:25:38"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "He said he will probably testify on the bill later.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Xzp0QHwQgug",
+        "ts": "0:18:32",
+        "retrievedISO": "2026-12-03T00:42:06.212Z",
+        "endTs": "0:19:02"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "He said noise can be eased with things like double-pane windows.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Xzp0QHwQgug",
+        "ts": "0:18:25",
+        "retrievedISO": "2026-12-03T00:42:06.212Z",
+        "endTs": "0:18:55"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "A testifier said people already live in their cars near the area, and having a house is better than not having one.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Xzp0QHwQgug",
+        "ts": "0:18:15",
+        "retrievedISO": "2026-12-03T00:42:06.212Z",
+        "endTs": "0:18:45"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "A testifier said he supports mixed-use development.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Xzp0QHwQgug",
+        "ts": "0:18:02",
+        "retrievedISO": "2026-12-03T00:42:06.212Z",
+        "endTs": "0:18:32"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "A second testifier supported Bill 165, saying people near that area already live in their cars.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Xzp0QHwQgug",
+        "ts": "0:17:54",
+        "retrievedISO": "2026-12-03T00:42:06.212Z",
+        "endTs": "0:18:40"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "Bill 165, a zoning change for Hoʻonani Village in Kahului, was on the list of bills sent to the next council term.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Xzp0QHwQgug",
+        "ts": "0:07:47",
+        "retrievedISO": "2026-12-03T00:42:06.212Z",
+        "endTs": "0:08:17"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
     {
       "dateISO": "2026-04-24",
       "text": "A member said the whole town burnt down and the project rebuilds county assets as prices rise.",

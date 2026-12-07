@@ -1,7 +1,7 @@
 {
   "slug": "olelo-hawaii-bilingual-agendas-and-government",
   "title": "ʻŌlelo Hawaiʻi bilingual agendas and government",
-  "summary": "Bill 141 (2025), the bilingual government bill, passed second and final reading on October 24, 2025. It follows Bill 127 (2024), which requires Maui County to operate bilingually and publish meeting agendas in English and ʻōlelo Hawaiʻi, with a September start date. The office could not hire a second Hawaiian language translator, and posting deadlines may need to move earlier to allow translation time.",
+  "summary": "On March 19, 2026, the committee deferred the item on Maui County's transition to a bilingual government and took an informal poll, not a vote, to guide staff. Members favored a side-by-side English and ʻōlelo Hawaiʻi agenda format, and staff will work with Granicus on it. Bill 127 took effect September 1, 2025, and Bill 141 passed in October 2025, giving agencies until December 31, 2025 to post bilingual agendas.",
   "topics": [
     "culture",
     "government"
@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2024-08-05",
-  "lastSeenISO": "2025-10-24",
+  "lastSeenISO": "2026-03-19",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -19,12 +19,12 @@
   "asOfISO": "2026-12-07",
   "boards": [
     {
-      "name": "Maui County Council",
+      "name": "Kōmike Aloha ʻĀina",
       "group": "council",
       "short": []
     },
     {
-      "name": "Kōmike Aloha ʻĀina",
+      "name": "Maui County Council",
       "group": "council",
       "short": []
     },
@@ -37,10 +37,90 @@
   "bills": [
     "Bill 127 (2024)",
     "Bill 127 (2025)",
+    "Bill 127 (2026)",
     "Bill 141 (2025)",
+    "Bill 141 (2026)",
     "Bill 2024 (2024)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-03-19",
+      "text": "Defer the bilingual government transition item: The committee deferred the item on Maui County's transition to a bilingual government.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1Vf_a0HLbyQ",
+        "ts": "2:25:21",
+        "retrievedISO": "2026-10-17T05:46:08.019Z",
+        "endTs": "2:25:51"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2026-03-19",
+      "text": "The Council Services director said staff will work with the contractor Granicus to see what they can do on the side-by-side format.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1Vf_a0HLbyQ",
+        "ts": "2:22:11",
+        "retrievedISO": "2026-10-17T05:46:08.019Z",
+        "endTs": "2:22:47"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2026-03-19",
+      "text": "The chair said members would not vote but would take an informal poll to guide staff.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1Vf_a0HLbyQ",
+        "ts": "2:15:58",
+        "retrievedISO": "2026-10-17T05:46:08.019Z",
+        "endTs": "2:16:28"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2026-03-19",
+      "text": "A council member said she received complaints about the agenda format, not about including Hawaiian.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1Vf_a0HLbyQ",
+        "ts": "1:57:08",
+        "retrievedISO": "2026-10-17T05:46:08.019Z",
+        "endTs": "1:58:06"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2026-03-19",
+      "text": "A Molokaʻi school principal testified in support of the county's move to a bilingual government.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1Vf_a0HLbyQ",
+        "ts": "1:28:43",
+        "retrievedISO": "2026-10-17T05:46:08.019Z",
+        "endTs": "1:29:24"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2026-03-19",
+      "text": "The chair said she was asked to use a new agenda format separating English and ʻōlelo Hawaiʻi.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1Vf_a0HLbyQ",
+        "ts": "1:24:11",
+        "retrievedISO": "2026-10-17T05:46:08.019Z",
+        "endTs": "1:24:48"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
     {
       "dateISO": "2025-10-24",
       "text": "Bill 141 (2025): The bilingual government bill passed second and final reading.",

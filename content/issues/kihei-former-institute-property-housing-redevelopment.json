@@ -7,7 +7,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-03-05",
+  "firstSeenISO": "2023-05-23",
   "lastSeenISO": "2026-04-06",
   "signals": {
     "meetingsLast30d": 0,
@@ -30,9 +30,16 @@
       "short": [
         "HLU"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 44 (2024)"
+  ],
   "timeline": [
     {
       "dateISO": "2026-04-06",
@@ -295,6 +302,110 @@
       "body": "County Council Housing and Land Use Committee"
     },
     {
+      "dateISO": "2024-03-22",
+      "text": "The vice chair said the property would be affordable rental housing, with at least 25% of units for teacher households.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6C9CV5YmLUA",
+        "ts": "0:10:37",
+        "retrievedISO": "2026-10-18T02:01:39.126Z",
+        "endTs": "0:11:07"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "The vice chair said that once HHFDC gets the property, it would sign a 75-year ground lease with the County, to begin by May 2025.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6C9CV5YmLUA",
+        "ts": "0:10:27",
+        "retrievedISO": "2026-10-18T02:01:39.126Z",
+        "endTs": "0:10:57"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "Motion to pass Bill 44-2024 on second and final reading: The council passed Bill 44-2024 on second and final reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6C9CV5YmLUA",
+        "ts": "0:09:58",
+        "retrievedISO": "2026-10-18T02:01:39.126Z",
+        "endTs": "0:11:11"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "Another testifier asked the County to build a shelter at a nearby bus stop.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6C9CV5YmLUA",
+        "ts": "0:08:52",
+        "retrievedISO": "2026-10-18T02:01:39.126Z",
+        "endTs": "0:09:22"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "He said the north-south collector road needs to go through.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6C9CV5YmLUA",
+        "ts": "0:08:25",
+        "retrievedISO": "2026-10-18T02:01:39.126Z",
+        "endTs": "0:08:55"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "A speaker for the Kīhei Community Association said the group supports Bill 44.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6C9CV5YmLUA",
+        "ts": "0:07:34",
+        "retrievedISO": "2026-10-18T02:01:39.126Z",
+        "endTs": "0:08:04"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "The resident said one road closing can cause gridlock that keeps neighbors in their driveways.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6C9CV5YmLUA",
+        "ts": "0:05:44",
+        "retrievedISO": "2026-10-18T02:01:39.126Z",
+        "endTs": "0:06:14"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "A resident speaking for a Kīhei homeowners group testified first on Bill 44-2024.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6C9CV5YmLUA",
+        "ts": "0:04:26",
+        "retrievedISO": "2026-10-18T02:01:39.126Z",
+        "endTs": "0:04:59"
+      },
+      "body": "County Council Special Meeting"
+    },
+    {
       "dateISO": "2024-03-05",
       "text": "The administration will check the property's community plan designation and report back before Friday's vote.",
       "basis": "said-at-meeting",
@@ -410,6 +521,19 @@
         "endTs": "2:38:19"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-05-23",
+      "text": "The Council set aside up to $5.5 million to turn a former Kīhei hotel and retreat center into affordable housing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "exrYvBwIb5U",
+        "ts": "3:02:29",
+        "retrievedISO": "2026-10-22T23:30:31.309Z",
+        "endTs": "3:03:18"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

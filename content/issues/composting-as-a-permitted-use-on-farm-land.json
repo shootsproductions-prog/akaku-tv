@@ -9,7 +9,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2023-11-20",
+  "firstSeenISO": "2023-11-01",
   "lastSeenISO": "2024-07-25",
   "signals": {
     "meetingsLast30d": 0,
@@ -30,6 +30,13 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Housing and Land Use Committee",
+      "group": "council",
+      "short": [
+        "HLU"
+      ]
     }
   ],
   "bills": [
@@ -128,6 +135,45 @@
         "endTs": "0:41:11"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-11-01",
+      "text": "The composting resolution moves to the full council with a recommendation to approve.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_t0v_gRfsO0",
+        "ts": "2:39:40",
+        "retrievedISO": "2026-10-22T19:02:12.247Z",
+        "endTs": "2:40:10"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2023-11-01",
+      "text": "The committee voted 8 to 0, with one member excused, to recommend approval of the composting resolution.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_t0v_gRfsO0",
+        "ts": "2:39:22",
+        "retrievedISO": "2026-10-22T19:02:12.247Z",
+        "endTs": "2:39:55"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2023-11-01",
+      "text": "Members considered a resolution to send a farm-land composting change to the three planning commissions.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_t0v_gRfsO0",
+        "ts": "2:13:56",
+        "retrievedISO": "2026-10-22T19:02:12.247Z",
+        "endTs": "2:14:46"
+      },
+      "body": "County Council Housing and Land Use Committee"
     }
   ],
   "sourceTypes": [

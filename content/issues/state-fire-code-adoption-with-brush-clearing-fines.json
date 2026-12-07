@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2024-06-17",
-  "lastSeenISO": "2024-12-04",
+  "lastSeenISO": "2024-12-23",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -18,6 +18,11 @@
   },
   "asOfISO": "2026-12-07",
   "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
       "group": "council",
@@ -30,9 +35,36 @@
     }
   ],
   "bills": [
-    "Bill 142 (2024)"
+    "Bill 142 (2024)",
+    "Bill 185 (2024)"
   ],
   "timeline": [
+    {
+      "dateISO": "2024-12-23",
+      "text": "The fire department confirmed brochures and public meetings on the new fire code once Bill 185 is enacted.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "n29SoCaOk-Y",
+        "ts": "2:40:28",
+        "retrievedISO": "2026-10-21T17:48:52.045Z",
+        "endTs": "2:40:58"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-12-23",
+      "text": "Bill 185, adopting the Hawaiʻi State Fire Code with county amendments: Bill 185 passed on second and final reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "n29SoCaOk-Y",
+        "ts": "2:39:35",
+        "retrievedISO": "2026-10-21T17:48:52.045Z",
+        "endTs": "2:41:08"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2024-12-04",
       "text": "Bill amending the state fire code: The chair deferred the fire code item with no objection.",

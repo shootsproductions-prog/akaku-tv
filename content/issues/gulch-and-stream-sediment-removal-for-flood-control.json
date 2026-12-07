@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2024-03-07",
+  "firstSeenISO": "2024-02-28",
   "lastSeenISO": "2026-12-02",
   "signals": {
     "meetingsLast30d": 1,
@@ -169,6 +169,19 @@
     },
     {
       "dateISO": "2024-03-22",
+      "text": "The Kīhei Community Association supported a gulch sediment removal project to help with flooding.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "0NkDKrsQZbc",
+        "ts": "1:00:21",
+        "retrievedISO": "2026-10-20T01:24:51.946Z",
+        "endTs": "1:01:09"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
       "text": "A member said the Council has been hearing and reading about mudslides every time there was a storm.",
       "basis": "said-at-meeting",
       "source": {
@@ -283,6 +296,19 @@
         "endTs": "0:37:29"
       },
       "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-02-28",
+      "text": "Bill 41 (2024): Bill 41 on a stream sediment removal project was referred to the Water and Infrastructure Committee with no objections.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "E8gk8pg5RVY",
+        "ts": "1:21:23",
+        "retrievedISO": "2026-10-22T12:29:36.799Z",
+        "endTs": "1:22:00"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

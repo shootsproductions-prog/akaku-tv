@@ -1,14 +1,14 @@
 {
   "slug": "water-department-engineer-shortage",
   "title": "Water department engineer shortage",
-  "summary": "Staffing has improved: 13 of 16 engineering jobs are now filled, up from seven two years ago, according to the director. A shortage of engineers had been the main limit on processing meter applications, staff said in early 2024.",
+  "summary": "The water department has now filled 13 of 16 engineering jobs, up from seven two years ago, according to its director. A shortage of engineers had been the main limit on processing meter applications and had kept projects from being finished. In 2023 the department had about half the engineers it needed and planned to hire private consultants if it could not fill the posts.",
   "topics": [
     "water",
     "government"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-01-24",
+  "firstSeenISO": "2023-02-21",
   "lastSeenISO": "2025-02-03",
   "signals": {
     "meetingsLast30d": 0,
@@ -30,6 +30,20 @@
       "group": "county",
       "short": [
         "DWS"
+      ]
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    },
+    {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
       ]
     }
   ],
@@ -60,6 +74,58 @@
         "endTs": "0:46:35"
       },
       "body": "Department of Water Supply"
+    },
+    {
+      "dateISO": "2023-04-19",
+      "text": "The water director said projects have not been completed because of a lack of engineering staff.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "RrN6AVHDe2M",
+        "ts": "3:33:40",
+        "retrievedISO": "2026-10-23T02:07:14.894Z",
+        "endTs": "3:34:10"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-04-12",
+      "text": "The department plans to use private consultants for engineering if it cannot hire enough engineers.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GEG65Bh2NFQ",
+        "ts": "2:47:43",
+        "retrievedISO": "2026-10-23T02:42:00.615Z",
+        "endTs": "2:48:13"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-04-12",
+      "text": "The director said the department's vacancies are mostly in engineering.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GEG65Bh2NFQ",
+        "ts": "0:35:01",
+        "retrievedISO": "2026-10-23T02:42:00.615Z",
+        "endTs": "0:35:31"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-02-21",
+      "text": "He said the engineering branch has about half the engineers it needs and he needs to fill existing positions, not add new ones.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "blBW6ChLfIE",
+        "ts": "3:07:52",
+        "retrievedISO": "2026-10-23T12:42:33.838Z",
+        "endTs": "3:08:22"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
     }
   ],
   "sourceTypes": [

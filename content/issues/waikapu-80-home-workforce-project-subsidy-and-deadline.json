@@ -1,14 +1,14 @@
 {
   "slug": "waikapu-80-home-workforce-project-subsidy-and-deadline",
   "title": "Waikapū 80-home workforce project subsidy and deadline",
-  "summary": "On Nov. 26, 2024, the developer described an 80-unit, 100% residential workforce housing project backed by a $10.65 million county grant, and said construction could start within 8 to 12 months once grant money can be drawn. In May 2024 the committee reviewed a revised resolution to extend the deadline to September 2029, adding a county first right of refusal and a permanent ban on rentals under 180 days. Owners would have to live in the homes for 30 years.",
+  "summary": "On Dec. 6, 2024, the county agreed to a $10.65 million Affordable Housing Fund grant for the 80-home Waikapū project. The homes will be priced for families earning 70 to 140 percent of area median income and carry a 30-year owner-occupancy deed restriction. In June 2024 the deadline was extended to September 7, 2029, and the developer said construction could start within 8 to 12 months once grant money can be drawn.",
   "topics": [
     "housing"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2023-05-10",
-  "lastSeenISO": "2024-11-26",
+  "firstSeenISO": "2023-04-26",
+  "lastSeenISO": "2024-12-06",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -37,12 +37,59 @@
       "short": [
         "HLU"
       ]
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
   "bills": [
+    "Bill 107 (2023)",
     "Resolution 24-94"
   ],
   "timeline": [
+    {
+      "dateISO": "2024-12-06",
+      "text": "The homes will carry a 30-year deed restriction requiring owners to live in them.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "meJI_t5Mjpk",
+        "ts": "1:17:48",
+        "retrievedISO": "2026-10-22T00:49:41.258Z",
+        "endTs": "1:18:18"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-12-06",
+      "text": "The county agreed to a $10.65 million grant from the Affordable Housing Fund for the project.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "meJI_t5Mjpk",
+        "ts": "1:17:37",
+        "retrievedISO": "2026-10-22T00:49:41.258Z",
+        "endTs": "1:18:07"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-12-06",
+      "text": "The 80 homes will be priced for families earning 70 to 140 percent of area median income.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "meJI_t5Mjpk",
+        "ts": "1:17:32",
+        "retrievedISO": "2026-10-22T00:49:41.258Z",
+        "endTs": "1:18:02"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2024-11-26",
       "text": "The developer said construction could start within 8 to 12 months once grant money can be drawn.",
@@ -356,6 +403,32 @@
       "body": "County Council Housing and Land Use Committee"
     },
     {
+      "dateISO": "2023-05-23",
+      "text": "That motion failed with four ayes and five noes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "exrYvBwIb5U",
+        "ts": "3:50:26",
+        "retrievedISO": "2026-10-22T23:30:31.309Z",
+        "endTs": "3:50:56"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-05-23",
+      "text": "A motion would have required homes in a $10.65 million Waikapu housing grant to stay owner-occupied for 50 years.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "exrYvBwIb5U",
+        "ts": "3:32:22",
+        "retrievedISO": "2026-10-22T23:30:31.309Z",
+        "endTs": "3:33:17"
+      },
+      "body": "County Council Meeting"
+    },
+    {
       "dateISO": "2023-05-10",
       "text": "The committee deferred (put off) the housing item without objection.",
       "basis": "said-at-meeting",
@@ -562,6 +635,45 @@
         "endTs": "0:06:03"
       },
       "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2023-04-26",
+      "text": "Release of the grant money depends on the council amending the project's resolution to extend its construction deadline.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "qOVA0NmuMxA",
+        "ts": "5:22:07",
+        "retrievedISO": "2026-10-23T01:24:11.032Z",
+        "endTs": "5:22:43"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-04-26",
+      "text": "A council member moved to grant $10,650,000 from the Affordable Housing Fund for an 80-unit project in Waikapū.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "qOVA0NmuMxA",
+        "ts": "5:21:24",
+        "retrievedISO": "2026-10-23T01:24:11.032Z",
+        "endTs": "5:22:22"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-04-26",
+      "text": "A testifier for a housing project asked for $10.65 million if Bill 107 must apply to it.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "qOVA0NmuMxA",
+        "ts": "0:56:17",
+        "retrievedISO": "2026-10-23T01:24:11.032Z",
+        "endTs": "0:56:47"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

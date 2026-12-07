@@ -1,14 +1,14 @@
 {
   "slug": "federal-discharge-permit-for-lahaina-wastewater-injection-we",
   "title": "Federal discharge permit for Lahaina wastewater injection wells",
-  "summary": "At the November 12, 2026 meeting, testifiers objected to the County's use of tax dollars on lawyers in a contested case over the Lahaina wastewater facility's permit. One said the County is seeking to remove fecal bacteria limits and monitoring, warning of a statewide precedent, and asked to meet with the mayor. In June 2025 the committee recommended hiring special counsel, as the environmental management director said the draft permit was so strict the County would violate it from day one.",
+  "summary": "At the November 12, 2026 meeting, testifiers objected to the County spending tax dollars on lawyers in a contested case over the Lahaina wastewater permit. One said the County is arguing before the Department of Health to remove fecal bacteria limits and monitoring, which could weaken similar permits statewide. In June 2025, members voted 8–0 to hire outside counsel for up to $250,000, after the environmental management director said the draft permit was so strict the County would be in violation from day one.",
   "topics": [
     "water",
     "environment"
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2024-04-02",
+  "firstSeenISO": "2023-08-04",
   "lastSeenISO": "2026-11-12",
   "signals": {
     "meetingsLast30d": 1,
@@ -31,6 +31,11 @@
       "short": [
         "BFED"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
   "bills": [
@@ -179,6 +184,84 @@
         "endTs": "0:32:25"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-08-04",
+      "text": "The Council adopted the resolution nine to zero.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V9uZ8P0O9W8",
+        "ts": "3:09:35",
+        "retrievedISO": "2026-10-22T20:43:56.274Z",
+        "endTs": "3:10:05"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-08-04",
+      "text": "A member said the Department of Health holds a hearing only if there is substantial interest, and hoped the resolution would count.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V9uZ8P0O9W8",
+        "ts": "3:05:29",
+        "retrievedISO": "2026-10-22T20:43:56.274Z",
+        "endTs": "3:06:10"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-08-04",
+      "text": "Public comment on the permit is due August 14th.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V9uZ8P0O9W8",
+        "ts": "3:05:17",
+        "retrievedISO": "2026-10-22T20:43:56.274Z",
+        "endTs": "3:05:47"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-08-04",
+      "text": "The member who brought the resolution said a hearing is not guaranteed on what has been a decades-long issue.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V9uZ8P0O9W8",
+        "ts": "3:03:32",
+        "retrievedISO": "2026-10-22T20:43:56.274Z",
+        "endTs": "3:04:04"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-08-04",
+      "text": "The Council asked the State Department of Health to hold a public hearing on a federal water discharge permit for the Lahaina Wastewater Reclamation Facility.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V9uZ8P0O9W8",
+        "ts": "3:02:44",
+        "retrievedISO": "2026-10-22T20:43:56.274Z",
+        "endTs": "3:03:14"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-08-04",
+      "text": "A testifier with 30 years of experience said the community deserves an explanation of the permit from the Department of Health.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V9uZ8P0O9W8",
+        "ts": "1:07:33",
+        "retrievedISO": "2026-10-22T20:43:56.274Z",
+        "endTs": "1:08:03"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

@@ -1,18 +1,18 @@
 {
   "slug": "workforce-housing-fee-waivers-and-repayment-bill",
   "title": "Workforce housing fee waivers and repayment bill",
-  "summary": "Bill 130 (2026), which would make developers repay fee waivers when affordable homes later sell in higher price tiers, was moved on first reading on September 29, with no vote shown. Its sponsor said the original waivers were rushed through before the budget and that a developer that had flipped homes out of affordability came back asking for money. In April, members added the earlier workforce housing fee waivers to Appendix B rates and fees.",
+  "summary": "On November 13, the council postponed County Communication 2630, a proposed amendment to Bill 130-2026, until the bill itself is taken up, with no objection. Bill 130 would make developers repay fee waivers when affordable homes sell in higher price tiers, and a member moved to make it take effective July 1, 2027. The Department of Housing needs a system to track what the waivers cost.",
   "topics": [
     "housing"
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-04-02",
-  "lastSeenISO": "2026-09-29",
+  "firstSeenISO": "2026-03-20",
+  "lastSeenISO": "2026-11-13",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-07",
@@ -36,6 +36,58 @@
     "Bill 2026 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-11-13",
+      "text": "County Communication 2630, proposed amendment to Bill 130-2026 on repayment of fee waivers for affordable housing: County Communication 2630 was postponed until Bill 130-2026 is taken up, with no objection.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HnDSv9rUuiU",
+        "ts": "0:43:24",
+        "retrievedISO": "2026-11-14T02:45:14.862Z",
+        "endTs": "0:43:54"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "County Communication 2630 sends a proposed amendment to Bill 130-2026 on repaying fee waivers for affordable housing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HnDSv9rUuiU",
+        "ts": "0:43:09",
+        "retrievedISO": "2026-11-14T02:45:14.862Z",
+        "endTs": "0:43:39"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "The Department of Housing needs to develop a system to track what the fee waivers cost.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "gfs2Zc1WllU",
+        "ts": "0:34:17",
+        "retrievedISO": "2026-11-14T04:06:11.668Z",
+        "endTs": "0:34:47"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "A member moved to make Bill 130, on repaying fee waivers for affordable housing, take effect July 1st, 2027.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "gfs2Zc1WllU",
+        "ts": "0:32:54",
+        "retrievedISO": "2026-11-14T04:06:11.668Z",
+        "endTs": "0:34:11"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-09-29",
       "text": "The sponsor said a developer that had flipped homes out of affordability came back asking for money.",
@@ -150,6 +202,32 @@
         "ts": "1:36:13",
         "retrievedISO": "2026-10-17T05:06:39.649Z",
         "endTs": "1:36:44"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "A council member said the bill encourages these projects and cuts down debate over what qualifies for a waiver.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_LEP3gLcea0",
+        "ts": "1:12:23",
+        "retrievedISO": "2026-10-17T05:43:43.731Z",
+        "endTs": "1:12:53"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-03-20",
+      "text": "The amendment lets the Housing Director decide which workforce housing units qualify for a fee waiver.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_LEP3gLcea0",
+        "ts": "1:04:54",
+        "retrievedISO": "2026-10-17T05:43:43.731Z",
+        "endTs": "1:05:31"
       },
       "body": "County Council Meeting"
     }

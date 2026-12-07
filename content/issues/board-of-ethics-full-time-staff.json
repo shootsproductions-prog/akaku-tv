@@ -7,7 +7,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2024-10-08",
+  "firstSeenISO": "2024-06-04",
   "lastSeenISO": "2026-10-02",
   "signals": {
     "meetingsLast30d": 0,
@@ -54,6 +54,7 @@
   ],
   "bills": [
     "Bill 18 (2025)",
+    "Resolution 24-95",
     "Resolution 25-169",
     "Resolution 25-170"
   ],
@@ -225,6 +226,58 @@
         "endTs": "0:33:37"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-06-21",
+      "text": "One would let the Board of Ethics hire staff through a charter change (a change to the County's main rules).",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "v9dlOUUf-Kw",
+        "ts": "1:50:04",
+        "retrievedISO": "2026-10-21T17:26:55.838Z",
+        "endTs": "1:50:38"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-06-04",
+      "text": "First reading at the full council is scheduled for June 21.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Zvi-EHjsKwQ",
+        "ts": "4:15:25",
+        "retrievedISO": "2026-10-22T06:28:24.799Z",
+        "endTs": "4:15:57"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2024-06-04",
+      "text": "The committee backed it with seven ayes and two members excused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Zvi-EHjsKwQ",
+        "ts": "4:13:42",
+        "retrievedISO": "2026-10-22T06:28:24.799Z",
+        "endTs": "4:14:23"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2024-06-04",
+      "text": "Resolution 24-95 asks voters whether the Board of Ethics may hire full-time staff, including an executive director.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Zvi-EHjsKwQ",
+        "ts": "3:33:46",
+        "retrievedISO": "2026-10-22T06:28:24.799Z",
+        "endTs": "3:34:38"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
     }
   ],
   "sourceTypes": [

@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2024-09-26",
+  "firstSeenISO": "2024-09-13",
   "lastSeenISO": "2026-10-20",
   "signals": {
     "meetingsLast30d": 0,
@@ -31,6 +31,11 @@
       "short": [
         "ADEPT"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
   "bills": [
@@ -219,6 +224,32 @@
         "endTs": "0:03:50"
       },
       "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2024-09-13",
+      "text": "Referral of Bill 131 (pesticide and fertilizer use on county property): The council referred Bill 131 to a committee without objection.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LCu-CQSz_5k",
+        "ts": "1:36:58",
+        "retrievedISO": "2026-10-19T12:43:58.982Z",
+        "endTs": "1:38:41"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-09-13",
+      "text": "The chair said the pesticide bill would go to committee, not pass that day.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LCu-CQSz_5k",
+        "ts": "0:11:21",
+        "retrievedISO": "2026-10-19T12:43:58.982Z",
+        "endTs": "0:11:51"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

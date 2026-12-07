@@ -1,14 +1,14 @@
 {
   "slug": "rebuilding-lahaina-small-boat-harbor",
   "title": "Rebuilding Lahaina Small Boat Harbor",
-  "summary": "The committee deferred the Lahaina Harbor update on August 22 with no objections. The harbor office may begin to rebuild in September, according to reports, and the fuel dock reopened earlier this month. Rebuilding is estimated to cost $30 million.",
+  "summary": "On August 22, 2024, the committee deferred its Lahaina Small Boat Harbor update with no objections. The fuel dock reopened earlier this month, and the harbor office may begin rebuilding in September, at an estimated cost of $30 million. Nearly 90 boats were destroyed in the August 8th fire last year, leaving many owners without a livelihood.",
   "topics": [
     "disaster-recovery",
     "economy"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-08-22",
+  "firstSeenISO": "2023-11-02",
   "lastSeenISO": "2024-08-22",
   "signals": {
     "meetingsLast30d": 0,
@@ -23,6 +23,13 @@
       "group": "council",
       "short": [
         "ADEPT"
+      ]
+    },
+    {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
       ]
     }
   ],
@@ -105,6 +112,19 @@
         "endTs": "1:09:29"
       },
       "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-11-02",
+      "text": "He asked the Council to help persuade the state to let his business operate from another harbor for now.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "En9P_7GzqyQ",
+        "ts": "0:10:38",
+        "retrievedISO": "2026-10-19T20:24:58.948Z",
+        "endTs": "0:11:45"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
     }
   ],
   "sourceTypes": [

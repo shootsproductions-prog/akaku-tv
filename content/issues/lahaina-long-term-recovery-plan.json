@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-03-15",
+  "firstSeenISO": "2023-10-25",
   "lastSeenISO": "2025-05-13",
   "signals": {
     "meetingsLast30d": 0,
@@ -43,9 +43,18 @@
       "short": [
         "WAI"
       ]
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Resolution 23-194"
+  ],
   "timeline": [
     {
       "dateISO": "2025-05-13",
@@ -319,6 +328,45 @@
         "endTs": "2:14:30"
       },
       "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-02-27",
+      "text": "FEMA has agreed to pay about $3.8 million for the county's long-term recovery plan.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HdXt4jOKj1o",
+        "ts": "0:12:01",
+        "retrievedISO": "2026-10-19T09:03:37.314Z",
+        "endTs": "0:12:31"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-10-25",
+      "text": "The committee will meet on this item again with subject matter experts and County administration on how to build the plan.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HALhKhFukrA",
+        "ts": "2:32:37",
+        "retrievedISO": "2026-10-19T12:05:40.182Z",
+        "endTs": "2:33:07"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-10-25",
+      "text": "The committee took public testimony on Resolution 23-194, which aims to build a recovery and resiliency plan after the August 2023 fires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HALhKhFukrA",
+        "ts": "0:01:23",
+        "retrievedISO": "2026-10-19T12:05:40.182Z",
+        "endTs": "0:01:53"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
     }
   ],
   "sourceTypes": [

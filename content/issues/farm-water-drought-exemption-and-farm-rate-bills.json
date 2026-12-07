@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2023-06-23",
-  "lastSeenISO": "2023-06-23",
+  "lastSeenISO": "2024-01-26",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -25,9 +25,101 @@
     }
   ],
   "bills": [
-    "Bill 20 (2023)"
+    "Bill 20 (2024)",
+    "Bill 79 (2023)"
   ],
   "timeline": [
+    {
+      "dateISO": "2024-01-26",
+      "text": "Bill 20 adds a non-dwelling agricultural water rate of $1.04 per 1,000 gallons to the budget.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "RlUyM3bTTA4",
+        "ts": "2:37:40",
+        "retrievedISO": "2026-10-22T14:05:23.556Z",
+        "endTs": "2:38:10"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-01-26",
+      "text": "The vice chair said the council already passed the rate, and this bill lets the county charge it.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "RlUyM3bTTA4",
+        "ts": "2:36:56",
+        "retrievedISO": "2026-10-22T14:05:23.556Z",
+        "endTs": "2:37:26"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-07-07",
+      "text": "The three bills passed nine to zero on second and final reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FYv2UpG9_0g",
+        "ts": "1:56:55",
+        "retrievedISO": "2026-10-22T21:43:10.527Z",
+        "endTs": "1:57:25"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-07-07",
+      "text": "A council member said the bills extend farmers' water use during drought and set a farm water rate that matches their use.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FYv2UpG9_0g",
+        "ts": "1:56:30",
+        "retrievedISO": "2026-10-22T21:43:10.527Z",
+        "endTs": "1:57:00"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-07-07",
+      "text": "A council member said the bills are a way to make sure farmers get the water they need.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FYv2UpG9_0g",
+        "ts": "1:56:15",
+        "retrievedISO": "2026-10-22T21:43:10.527Z",
+        "endTs": "1:56:45"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-07-07",
+      "text": "The Council passed three bills meant to help farmers get the water they need.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FYv2UpG9_0g",
+        "ts": "1:56:11",
+        "retrievedISO": "2026-10-22T21:43:10.527Z",
+        "endTs": "1:57:18"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-07-07",
+      "text": "Bill 79 deals with exemptions for agricultural water users from restrictions during water shortages.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FYv2UpG9_0g",
+        "ts": "1:55:07",
+        "retrievedISO": "2026-10-22T21:43:10.527Z",
+        "endTs": "1:55:37"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2023-06-23",
       "text": "A member said surprise meter removals keep landowners from leasing to tenant farmers, a barrier to food security.",
