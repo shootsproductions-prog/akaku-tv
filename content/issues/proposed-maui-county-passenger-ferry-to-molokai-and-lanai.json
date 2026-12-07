@@ -10,9 +10,9 @@
   "firstSeenISO": "2024-02-22",
   "lastSeenISO": "2026-12-03",
   "signals": {
-    "meetingsLast30d": 1,
-    "meetingsLast90d": 2,
-    "mentionsLast30d": 3,
+    "meetingsLast30d": 2,
+    "meetingsLast90d": 3,
+    "mentionsLast30d": 4,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-07",
@@ -23,6 +23,11 @@
       "short": [
         "ADEPT"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     },
     {
       "name": "Department of Transportation",
@@ -201,6 +206,19 @@
         "endTs": "0:19:12"
       },
       "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2026-11-25",
+      "text": "Bill 152 would create a county ferry system.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xltpleEW67I",
+        "ts": "0:49:08",
+        "retrievedISO": "2026-11-26T20:29:09.881Z",
+        "endTs": "0:49:38"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2026-10-09",

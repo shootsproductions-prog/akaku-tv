@@ -10,7 +10,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2024-01-25",
-  "lastSeenISO": "2025-05-14",
+  "lastSeenISO": "2025-06-30",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -19,6 +19,11 @@
   },
   "asOfISO": "2026-12-07",
   "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Disaster Recovery, International Affairs, and Planning Committee",
       "group": "council",
@@ -39,11 +44,6 @@
       ]
     },
     {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
-    },
-    {
       "name": "Water and Infrastructure Committee",
       "group": "council",
       "short": [
@@ -58,6 +58,84 @@
     "Bill 104 (2025)"
   ],
   "timeline": [
+    {
+      "dateISO": "2025-06-30",
+      "text": "Members removed the refrigerator size limit for kitchenettes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DtIPMYgN_oc",
+        "ts": "0:36:01",
+        "retrievedISO": "2026-10-19T11:29:22.991Z",
+        "endTs": "0:36:31"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-06-30",
+      "text": "The county's lawyer said he would report back on which department would check residency papers for kitchenette units.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DtIPMYgN_oc",
+        "ts": "0:31:26",
+        "retrievedISO": "2026-10-19T11:29:22.991Z",
+        "endTs": "0:31:56"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-06-30",
+      "text": "The bill cuts the number of kitchenettes and wet bars allowed from two to one of each.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DtIPMYgN_oc",
+        "ts": "0:26:13",
+        "retrievedISO": "2026-10-19T11:29:22.991Z",
+        "endTs": "0:26:43"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-06-30",
+      "text": "For safety, kitchenettes must be reachable from inside, are not allowed in accessory dwelling units, and cannot have gas appliances.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DtIPMYgN_oc",
+        "ts": "0:25:58",
+        "retrievedISO": "2026-10-19T11:29:22.991Z",
+        "endTs": "0:26:28"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-06-30",
+      "text": "Homes with a kitchenette would have to be lived in on a long-term basis.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DtIPMYgN_oc",
+        "ts": "0:25:45",
+        "retrievedISO": "2026-10-19T11:29:22.991Z",
+        "endTs": "0:26:15"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-06-30",
+      "text": "Bill 104 would allow kitchenettes (small kitchens) in homes on Maui and Lānaʻi that are lived in long-term.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DtIPMYgN_oc",
+        "ts": "0:24:34",
+        "retrievedISO": "2026-10-19T11:29:22.991Z",
+        "endTs": "0:25:04"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2025-05-14",
       "text": "The committee voted 7–0 to substitute the amended version.",

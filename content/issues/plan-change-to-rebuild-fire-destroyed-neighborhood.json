@@ -10,7 +10,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2024-10-22",
-  "lastSeenISO": "2024-11-15",
+  "lastSeenISO": "2024-12-10",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -30,8 +30,75 @@
       "short": []
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 154 (2024)"
+  ],
   "timeline": [
+    {
+      "dateISO": "2024-12-10",
+      "text": "He said he would hate to watch things wash away on Front Street 20 years from now.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Wd9Qob3OveM",
+        "ts": "0:09:08",
+        "retrievedISO": "2026-10-17T22:01:56.761Z",
+        "endTs": "0:09:38"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-12-10",
+      "text": "He said he had misunderstood how the setback rules (required distances from the shoreline) are written.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Wd9Qob3OveM",
+        "ts": "0:08:19",
+        "retrievedISO": "2026-10-17T22:01:56.761Z",
+        "endTs": "0:08:49"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-12-10",
+      "text": "A testifier raised concern about people rebuilding on Front Street out over the water.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Wd9Qob3OveM",
+        "ts": "0:08:13",
+        "retrievedISO": "2026-10-17T22:01:56.761Z",
+        "endTs": "0:08:45"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-12-10",
+      "text": "The hearing was on Bill 154, a bill relating to the community plan for an area between Front Street and a highway.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Wd9Qob3OveM",
+        "ts": "0:03:51",
+        "retrievedISO": "2026-10-17T22:01:56.761Z",
+        "endTs": "0:04:45"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-12-10",
+      "text": "A public hearing on a community plan for an area along Front Street came to order.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Wd9Qob3OveM",
+        "ts": "0:00:30",
+        "retrievedISO": "2026-10-17T22:01:56.761Z",
+        "endTs": "0:01:00"
+      },
+      "body": "County Council Public Hearing"
+    },
     {
       "dateISO": "2024-11-15",
       "text": "A homeowner said the plan mismatch has already slowed rebuilding by nearly six months.",

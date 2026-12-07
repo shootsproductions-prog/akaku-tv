@@ -27,7 +27,8 @@
     }
   ],
   "bills": [
-    "Bill 101 (2026)"
+    "Bill 101 (2026)",
+    "Bill 141 (2024)"
   ],
   "timeline": [
     {
@@ -248,6 +249,71 @@
         "ts": "0:16:30",
         "retrievedISO": "2026-10-16T08:26:24.523Z",
         "endTs": "0:17:11"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-10-22",
+      "text": "The committee voted nine ayes on the amended taxi bill.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2AzGL3fDqHg",
+        "ts": "1:00:29",
+        "retrievedISO": "2026-10-20T01:10:44.183Z",
+        "endTs": "1:00:59"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-10-22",
+      "text": "Members voted nine ayes so wheelchairs, motorized or not, ride free when with their user.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2AzGL3fDqHg",
+        "ts": "0:58:28",
+        "retrievedISO": "2026-10-20T01:10:44.183Z",
+        "endTs": "0:59:58"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-10-22",
+      "text": "Members voted nine ayes to strike a section about taxi metal signs.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2AzGL3fDqHg",
+        "ts": "0:56:58",
+        "retrievedISO": "2026-10-20T01:10:44.183Z",
+        "endTs": "0:57:38"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-10-22",
+      "text": "A taxi driver testified that Maui taxi rates were last raised on January 6, 2006.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2AzGL3fDqHg",
+        "ts": "0:22:02",
+        "retrievedISO": "2026-10-20T01:10:44.183Z",
+        "endTs": "0:22:32"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-10-22",
+      "text": "Bill 141 adds a $5 airport pickup fee and a $20 flat rate for taxi trips of three miles or less.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2AzGL3fDqHg",
+        "ts": "0:15:45",
+        "retrievedISO": "2026-10-20T01:10:44.183Z",
+        "endTs": "0:16:18"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },

@@ -11,9 +11,9 @@
   "firstSeenISO": "2023-03-20",
   "lastSeenISO": "2026-12-02",
   "signals": {
-    "meetingsLast30d": 2,
-    "meetingsLast90d": 3,
-    "mentionsLast30d": 6,
+    "meetingsLast30d": 3,
+    "meetingsLast90d": 4,
+    "mentionsLast30d": 7,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-07",
@@ -26,6 +26,11 @@
       ]
     },
     {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
+    {
       "name": "Maui Planning Commission",
       "group": "board",
       "short": []
@@ -36,11 +41,6 @@
       "short": [
         "WAI"
       ]
-    },
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
     },
     {
       "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
@@ -146,6 +146,19 @@
         "endTs": "0:32:45"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-11-25",
+      "text": "Bill 180 would add a $10.5 million state grant for the Central Maui Regional Wastewater Reclamation Facility in Waikapū.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xltpleEW67I",
+        "ts": "0:14:14",
+        "retrievedISO": "2026-11-26T20:29:09.881Z",
+        "endTs": "0:14:46"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2026-11-10",

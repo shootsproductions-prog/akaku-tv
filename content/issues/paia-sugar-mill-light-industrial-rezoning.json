@@ -9,26 +9,26 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2024-08-21",
-  "lastSeenISO": "2026-09-02",
+  "lastSeenISO": "2026-11-25",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 1,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-07",
   "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Housing and Land Use Committee",
       "group": "council",
       "short": [
         "HLU"
       ]
-    },
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
     }
   ],
   "bills": [
@@ -36,6 +36,19 @@
     "Bill 115 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-11-25",
+      "text": "Bills 109 and 115 for the Pāʻia Sugar Mill redevelopment project passed 9-0.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xltpleEW67I",
+        "ts": "0:27:44",
+        "retrievedISO": "2026-11-26T20:29:09.881Z",
+        "endTs": "0:28:46"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-09-02",
       "text": "Members took a roll call vote on counting the evacuation route as open space.",

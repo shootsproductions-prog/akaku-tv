@@ -1,7 +1,7 @@
 {
   "slug": "lanai-landfill-running-out-of-space",
   "title": "Lānaʻi landfill running out of space",
-  "summary": "The department is talking with a landowner about acquiring land for landfill use at a different site on Lānaʻi. The Lānaʻi landfill's estimated remaining life has dropped from 16 years to 10, because housing construction sped up how fast it is filling. The department stored extra soil from a housing project there to use as cover, and a council member said landfill space should not hold up affordable housing.",
+  "summary": "The Lānaʻi landfill is running out of space faster than expected. On April 8, a councilmember said it has 10.1 years left, down from 22 years last year. The director said faster housing construction sped up the filling, and the department is talking with a landowner about acquiring land for landfill use at a different site.",
   "topics": [
     "environment",
     "housing"
@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2024-04-02",
-  "lastSeenISO": "2024-04-02",
+  "lastSeenISO": "2024-04-08",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -28,6 +28,19 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2024-04-08",
+      "text": "A councilmember said the Lānaʻi landfill has 10.1 years left, down from 22 years last year.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "odTahEOHbCI",
+        "ts": "0:02:03",
+        "retrievedISO": "2026-10-18T20:21:43.845Z",
+        "endTs": "0:02:33"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
     {
       "dateISO": "2024-04-02",
       "text": "The department stored extra soil from a housing project at the Lānaʻi landfill to use as cover.",

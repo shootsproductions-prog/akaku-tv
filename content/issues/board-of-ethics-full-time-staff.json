@@ -40,16 +40,16 @@
       "short": []
     },
     {
-      "name": "Board of Ethics",
-      "group": "board",
-      "short": []
-    },
-    {
       "name": "Budget, Finance, and Economic Development Committee",
       "group": "council",
       "short": [
         "BFED"
       ]
+    },
+    {
+      "name": "Board of Ethics",
+      "group": "board",
+      "short": []
     }
   ],
   "bills": [
@@ -148,6 +148,19 @@
         "endTs": "2:01:19"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-04-27",
+      "text": "Restore the Board of Ethics salary cut included by mistake in the expansion-position cuts: A vote was called to restore about $70,000 for the Board of Ethics, but the result was not stated.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "0ysJ7tXaGrA",
+        "ts": "2:41:42",
+        "retrievedISO": "2026-10-22T00:42:37.646Z",
+        "endTs": "2:42:55"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     },
     {
       "dateISO": "2025-04-17",

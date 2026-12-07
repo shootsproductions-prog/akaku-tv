@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2025-02-07",
-  "lastSeenISO": "2026-01-15",
+  "lastSeenISO": "2026-01-27",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -38,6 +38,32 @@
     "Bill 2025 (2025)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-01-27",
+      "text": "The chair deferred, or put off, the carryover savings item.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2_gJfqGPv6Q",
+        "ts": "1:57:48",
+        "retrievedISO": "2026-10-17T10:04:22.839Z",
+        "endTs": "1:58:18"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-01-27",
+      "text": "The chair asked staff to request the department's carryover savings record for the last three years.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2_gJfqGPv6Q",
+        "ts": "1:45:27",
+        "retrievedISO": "2026-10-17T10:04:22.839Z",
+        "endTs": "1:45:57"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
     {
       "dateISO": "2026-01-15",
       "text": "The chair deferred the carryover savings item.",

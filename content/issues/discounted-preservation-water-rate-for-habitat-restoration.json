@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2025-05-02",
-  "lastSeenISO": "2025-08-12",
+  "lastSeenISO": "2025-09-05",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -18,6 +18,13 @@
   },
   "asOfISO": "2026-12-07",
   "boards": [
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    },
     {
       "name": "Maui County Council",
       "group": "council",
@@ -36,6 +43,123 @@
     "Bill 99 (2025)"
   ],
   "timeline": [
+    {
+      "dateISO": "2025-09-05",
+      "text": "The committee approved that change by a show of hands, with eight ayes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xSovH1t8OkA",
+        "ts": "1:33:01",
+        "retrievedISO": "2026-10-19T18:05:10.895Z",
+        "endTs": "1:33:31"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-09-05",
+      "text": "A member moved to make the new rate match the agricultural rates.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xSovH1t8OkA",
+        "ts": "1:26:15",
+        "retrievedISO": "2026-10-19T18:05:10.895Z",
+        "endTs": "1:26:45"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-09-05",
+      "text": "The water director said two nonprofits were denied the agricultural rate but will meet the rules for this new rate.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xSovH1t8OkA",
+        "ts": "1:18:46",
+        "retrievedISO": "2026-10-19T18:05:10.895Z",
+        "endTs": "1:19:16"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-09-05",
+      "text": "The committee voted to use the revised bill, with nine ayes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xSovH1t8OkA",
+        "ts": "1:14:52",
+        "retrievedISO": "2026-10-19T18:05:10.895Z",
+        "endTs": "1:15:41"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-09-05",
+      "text": "The administration's revised bill renames it the \"preservation rate.\"",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xSovH1t8OkA",
+        "ts": "1:12:35",
+        "retrievedISO": "2026-10-19T18:05:10.895Z",
+        "endTs": "1:13:08"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-09-05",
+      "text": "The water director said water costs the department about $7 per 1,000 gallons to deliver.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xSovH1t8OkA",
+        "ts": "1:09:32",
+        "retrievedISO": "2026-10-19T18:05:10.895Z",
+        "endTs": "1:10:11"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-09-05",
+      "text": "The water director said a lower rate would have a very small effect on revenue.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xSovH1t8OkA",
+        "ts": "1:06:28",
+        "retrievedISO": "2026-10-19T18:05:10.895Z",
+        "endTs": "1:06:59"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-09-05",
+      "text": "The rate first proposed was $4.98 per 1,000 gallons.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xSovH1t8OkA",
+        "ts": "0:52:37",
+        "retrievedISO": "2026-10-19T18:05:10.895Z",
+        "endTs": "0:53:07"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-09-05",
+      "text": "Bill 99 adds a new water rate to support preservation and restoration of native species habitat.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xSovH1t8OkA",
+        "ts": "0:45:48",
+        "retrievedISO": "2026-10-19T18:05:10.895Z",
+        "endTs": "0:46:23"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
     {
       "dateISO": "2025-08-12",
       "text": "The sponsor said Bill 99 sets that rate in the budget.",
