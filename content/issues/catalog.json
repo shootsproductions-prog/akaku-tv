@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:38:13.022Z",
+  "updatedAt": "2026-12-07T08:26:19.065Z",
   "count": 336,
   "issues": [
     {
@@ -20395,7 +20395,7 @@
     {
       "slug": "tracking-public-accessibility-complaints",
       "title": "Tracking public accessibility complaints",
-      "summary": "A commissioner has volunteered to work on a way to track public accessibility complaints and report back. In July, the commission voted 5-0 to explore a list of accessibility problems reported by the public. That followed a request that it check whether county restrooms, elevators and crosswalks work for blind people, and county officials are to send a response letter, with no date given.",
+      "summary": "On November 12, the commission moved the item on tracking public accessibility concerns to next month's agenda. In August, a commissioner volunteered to work on a way to track public accessibility complaints and report back. In July, the commission voted 5-0 to explore a list of accessibility problems reported by the public, and county officials are to send a response letter, with no date given.",
       "topics": [
         "health",
         "government"
@@ -20403,11 +20403,11 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-07-09",
-      "lastSeenISO": "2026-08-13",
+      "lastSeenISO": "2026-11-12",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 0,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 1,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-06",
@@ -20420,6 +20420,19 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-11-12",
+          "text": "Tracking public accessibility concerns: The commission moved the item on tracking public accessibility concerns to next month's agenda.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Q70bUB3ohSw",
+            "ts": "0:59:10",
+            "retrievedISO": "2026-12-07T07:30:06.157Z",
+            "endTs": "0:59:48"
+          },
+          "body": "Commission on Persons with Disabilities"
+        },
         {
           "dateISO": "2026-08-13",
           "text": "A commissioner volunteered to work on a way to track public accessibility complaints and report back.",
