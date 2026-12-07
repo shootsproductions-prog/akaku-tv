@@ -1,0 +1,126 @@
+{
+  "slug": "police-department-strategic-plan",
+  "title": "Police department strategic plan",
+  "summary": "The police chief plans to give a strategic plan update in next month's chief's report, set for after the May 20, 2026 meeting. The department's 2023–2028 plan was its first formal one in over 18 years, and the committee deferred it in July 2023. The chief said progress would go to the police commission every quarter.",
+  "topics": [
+    "public-safety"
+  ],
+  "status": "quiet",
+  "pinned": false,
+  "firstSeenISO": "2023-07-12",
+  "lastSeenISO": "2026-05-20",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 0,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-07",
+  "timeline": [
+    {
+      "dateISO": "2026-05-20",
+      "text": "The chief plans a strategic plan update in next month's chief's report.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "7U6qV2DXCW8",
+        "ts": "0:44:55",
+        "endTs": "0:45:25",
+        "retrievedISO": "2026-10-14T06:40:13.308Z"
+      },
+      "body": "Police Commission"
+    },
+    {
+      "dateISO": "2023-07-12",
+      "text": "The committee deferred the strategic plan, setting it aside for now.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "AT00-S-rm4Q",
+        "ts": "1:40:31",
+        "endTs": "1:41:02",
+        "retrievedISO": "2026-10-22T21:25:33.910Z"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-07-12",
+      "text": "The chief said he may return next year with an annual update on the plan.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "AT00-S-rm4Q",
+        "ts": "1:28:52",
+        "endTs": "1:29:22",
+        "retrievedISO": "2026-10-22T21:25:33.910Z"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-07-12",
+      "text": "The chief said the police department will not do homeless sweeps.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "AT00-S-rm4Q",
+        "ts": "1:05:46",
+        "endTs": "1:06:16",
+        "retrievedISO": "2026-10-22T21:25:33.910Z"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-07-12",
+      "text": "Progress on the strategic plan will be reported to the police commission every quarter.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "AT00-S-rm4Q",
+        "ts": "0:36:55",
+        "endTs": "0:37:25",
+        "retrievedISO": "2026-10-22T21:25:33.910Z"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-07-12",
+      "text": "The police chief said the department had gone over 18 years without a formal strategic plan.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "AT00-S-rm4Q",
+        "ts": "0:12:23",
+        "endTs": "0:12:53",
+        "retrievedISO": "2026-10-22T21:25:33.910Z"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-07-12",
+      "text": "The committee heard two items: the police department's 2023–2028 strategic plan and public information when rural areas are cut off.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "AT00-S-rm4Q",
+        "ts": "0:05:07",
+        "endTs": "0:05:37",
+        "retrievedISO": "2026-10-22T21:25:33.910Z"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Police Commission",
+      "group": "board",
+      "short": []
+    },
+    {
+      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
+      "group": "council",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
