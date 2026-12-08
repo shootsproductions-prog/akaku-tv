@@ -13,7 +13,7 @@
   "signals": {
     "meetingsLast30d": 1,
     "meetingsLast90d": 2,
-    "mentionsLast30d": 1,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-08",
@@ -45,6 +45,19 @@
         "ts": "0:14:48",
         "retrievedISO": "2026-12-02T02:21:16.800Z",
         "endTs": "0:15:18"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "The testifier said the commission met with a quorum all year and did not miss one meeting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "5rwdIf-CYfc",
+        "ts": "0:10:44",
+        "retrievedISO": "2026-12-02T02:21:16.800Z",
+        "endTs": "0:11:14"
       },
       "body": "County Council Government Relations, Ethics, and Transparency Committee"
     },

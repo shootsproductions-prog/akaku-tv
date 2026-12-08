@@ -10,7 +10,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2025-05-13",
-  "lastSeenISO": "2026-04-01",
+  "lastSeenISO": "2026-04-24",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -48,6 +48,19 @@
     "Bill 170 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-04-24",
+      "text": "A member said changing property tax tiers for non-owner-occupied homes would raise $5,668,013 without changing rates.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "KhrHZUeNlAw",
+        "ts": "1:48:08",
+        "retrievedISO": "2026-10-17T01:27:46.895Z",
+        "endTs": "1:49:30"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
     {
       "dateISO": "2026-04-01",
       "text": "Finance staff said a new circuit breaker (a tax limit) was created this year for longer-term residents.",
