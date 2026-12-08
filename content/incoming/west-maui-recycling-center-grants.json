@@ -1,0 +1,67 @@
+{
+  "slug": "west-maui-recycling-center-grants",
+  "title": "West Maui recycling center grants",
+  "summary": "Bill 125, 2026, which would raise a grant for West Maui recycling by $1,457,065, was moved on first reading on September 29. Earlier, in March, the county said it had received $3.6 million from the Environmental Protection Agency for a West Maui Recycling Center. A West Maui redemption center was also expected to open in March or April.",
+  "topics": [
+    "environment",
+    "disaster-recovery"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2026-03-12",
+  "lastSeenISO": "2026-09-29",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-07",
+  "timeline": [
+    {
+      "dateISO": "2026-09-29",
+      "text": "Bill 125, 2026, $1,457,065 grant increase for recycling in West Maui: The bill was moved on first reading, but no vote is in the meeting video.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "CWTHDPLTwS0",
+        "ts": "1:04:29",
+        "endTs": "1:05:24",
+        "retrievedISO": "2026-10-16T04:23:58.786Z"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-03-12",
+      "text": "The county received $3.6 million from the Environmental Protection Agency for a West Maui Recycling Center.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-sRGkSAXeXI",
+        "ts": "2:01:06",
+        "endTs": "2:01:36",
+        "retrievedISO": "2026-10-17T06:26:27.073Z"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
+    {
+      "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
+      "group": "council",
+      "short": [
+        "ADEPT"
+      ]
+    }
+  ],
+  "bills": [
+    "Bill 125 (2026)",
+    "Bill 2026 (2026)"
+  ],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
