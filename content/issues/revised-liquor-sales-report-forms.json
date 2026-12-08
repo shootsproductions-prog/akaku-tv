@@ -1,0 +1,60 @@
+{
+  "slug": "revised-liquor-sales-report-forms",
+  "title": "Revised liquor sales report forms",
+  "summary": "Commissioners agreed on November 12 to put off the revised gross liquor sales report forms until their December meeting. The department said it is open to taking another look at the forms with outside input.",
+  "topics": [
+    "economy",
+    "government"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2026-11-12",
+  "lastSeenISO": "2026-11-12",
+  "signals": {
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 2,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-08",
+  "boards": [
+    {
+      "name": "Liquor Control Commission",
+      "group": "board",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "timeline": [
+    {
+      "dateISO": "2026-11-12",
+      "text": "Revised gross liquor sales report forms: Commissioners agreed to put off the revised liquor sales report forms to the December meeting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-_32YWWsXRA",
+        "ts": "2:11:14",
+        "retrievedISO": "2026-11-17T07:30:07.868Z",
+        "endTs": "2:12:12"
+      },
+      "body": "Liquor Control Commission"
+    },
+    {
+      "dateISO": "2026-11-12",
+      "text": "The department said it is open to taking another look at the sales report forms with outside input.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-_32YWWsXRA",
+        "ts": "2:08:08",
+        "retrievedISO": "2026-11-17T07:30:07.868Z",
+        "endTs": "2:09:06"
+      },
+      "body": "Liquor Control Commission"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
+  ],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}

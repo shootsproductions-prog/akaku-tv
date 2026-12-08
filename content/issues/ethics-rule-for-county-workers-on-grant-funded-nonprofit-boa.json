@@ -1,0 +1,66 @@
+{
+  "slug": "ethics-rule-for-county-workers-on-grant-funded-nonprofit-boa",
+  "title": "Ethics rule for county workers on grant-funded nonprofit boards",
+  "summary": "Staff plan to revise the rule on county employees serving on boards of nonprofits that receive county money early next year. Earlier, in April, staff said a Board of Ethics opinion on county employees tied to grant-receiving groups would be released once a copy is available.",
+  "topics": [
+    "government"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2026-04-09",
+  "lastSeenISO": "2026-11-04",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-08",
+  "boards": [
+    {
+      "name": "Maui Board of Ethics",
+      "group": "board",
+      "short": []
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    }
+  ],
+  "bills": [],
+  "timeline": [
+    {
+      "dateISO": "2026-11-04",
+      "text": "Staff will revise the rule on county employees serving on nonprofit boards that get county money early next year.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "COZSeMAHJy0",
+        "ts": "1:02:21",
+        "retrievedISO": "2026-12-05T07:30:08.903Z",
+        "endTs": "1:02:55"
+      },
+      "body": "Maui Board of Ethics"
+    },
+    {
+      "dateISO": "2026-04-09",
+      "text": "Staff said a Board of Ethics opinion on county employees tied to grant-receiving groups will be released once a copy is available.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aMPQDHqr_CA",
+        "ts": "2:57:40",
+        "retrievedISO": "2026-10-17T04:24:35.446Z",
+        "endTs": "2:58:21"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
+  ],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
