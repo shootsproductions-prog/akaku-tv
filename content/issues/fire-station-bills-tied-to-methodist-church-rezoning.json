@@ -11,9 +11,9 @@
   "firstSeenISO": "2026-07-01",
   "lastSeenISO": "2026-11-25",
   "signals": {
-    "meetingsLast30d": 1,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 1,
+    "meetingsLast30d": 2,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 4,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-07",
@@ -45,6 +45,97 @@
         "ts": "0:20:14",
         "retrievedISO": "2026-11-26T20:29:09.881Z",
         "endTs": "0:21:46"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "The fire station bills passed first reading with six ayes, two noes and one member recused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LGYDuSUepAY",
+        "ts": "0:41:05",
+        "retrievedISO": "2026-11-14T03:04:06.734Z",
+        "endTs": "0:41:42"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "The fire department and another County department will send their fire station commitments in writing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LGYDuSUepAY",
+        "ts": "0:39:37",
+        "retrievedISO": "2026-11-14T03:04:06.734Z",
+        "endTs": "0:40:16"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "One member opposed the fire station bills, saying a station should not cut ʻohana off from their ancestral ʻāina.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LGYDuSUepAY",
+        "ts": "0:35:48",
+        "retrievedISO": "2026-11-14T03:04:06.734Z",
+        "endTs": "0:37:14"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "Without a Planning Commission report, the charter lets the Council pass Bill 94 with at least two-thirds of its full membership.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LGYDuSUepAY",
+        "ts": "0:18:41",
+        "retrievedISO": "2026-11-14T03:04:06.734Z",
+        "endTs": "0:19:11"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "The committee removed the zoning conditions and rounded the acreage from 3.255 to 3.26 acres.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LGYDuSUepAY",
+        "ts": "0:18:16",
+        "retrievedISO": "2026-11-14T03:04:06.734Z",
+        "endTs": "0:18:50"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "The church, its school and other buildings were destroyed by the August 2023 wildfires, and the zoning change will help the church rebuild.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LGYDuSUepAY",
+        "ts": "0:18:03",
+        "retrievedISO": "2026-11-14T03:04:06.734Z",
+        "endTs": "0:18:33"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "Bill 94 would rezone about 3.26 acres in Lahaina for Lahaina United Methodist Church.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LGYDuSUepAY",
+        "ts": "0:16:38",
+        "retrievedISO": "2026-11-14T03:04:06.734Z",
+        "endTs": "0:17:16"
       },
       "body": "County Council Meeting"
     },

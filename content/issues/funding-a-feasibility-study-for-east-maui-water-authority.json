@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2023-03-06",
-  "lastSeenISO": "2024-09-24",
+  "lastSeenISO": "2024-10-11",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -19,16 +19,16 @@
   "asOfISO": "2026-12-07",
   "boards": [
     {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
+    {
       "name": "Budget, Finance, and Economic Development Committee",
       "group": "council",
       "short": [
         "BFED"
       ]
-    },
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
     },
     {
       "name": "Water Authority, Social Services, and Parks Committee",
@@ -43,6 +43,71 @@
     "Bill 134 (2024)"
   ],
   "timeline": [
+    {
+      "dateISO": "2024-10-11",
+      "text": "The council voted nine ayes to zero noes to file both bills.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HEXRVNQbWyw",
+        "ts": "0:50:32",
+        "retrievedISO": "2026-10-19T19:08:32.378Z",
+        "endTs": "0:51:02"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-10-11",
+      "text": "The administration is to develop a new proposal for a study that best meets the authority's needs.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HEXRVNQbWyw",
+        "ts": "0:49:51",
+        "retrievedISO": "2026-10-19T19:08:32.378Z",
+        "endTs": "0:50:21"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-10-11",
+      "text": "The director also recommended an engineering study of the East Maui Irrigation (EMI) water system.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HEXRVNQbWyw",
+        "ts": "0:49:45",
+        "retrievedISO": "2026-10-19T19:08:32.378Z",
+        "endTs": "0:50:15"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-10-11",
+      "text": "The Director of Water Supply opposed using the Water Fund for an authority-related study.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HEXRVNQbWyw",
+        "ts": "0:49:38",
+        "retrievedISO": "2026-10-19T19:08:32.378Z",
+        "endTs": "0:50:08"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-10-11",
+      "text": "The bill set $250,000 for a contract to prepare a feasibility study and business plan for the East Maui Water Authority.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HEXRVNQbWyw",
+        "ts": "0:48:43",
+        "retrievedISO": "2026-10-19T19:08:32.378Z",
+        "endTs": "0:49:16"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2024-09-24",
       "text": "The committee voted to file, or set aside, both bills with eight ayes and one member excused.",

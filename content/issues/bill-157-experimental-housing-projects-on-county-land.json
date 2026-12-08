@@ -7,7 +7,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-11-13",
+  "firstSeenISO": "2025-04-16",
   "lastSeenISO": "2026-11-25",
   "signals": {
     "meetingsLast30d": 3,
@@ -21,6 +21,13 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
     }
   ],
   "bills": [
@@ -130,6 +137,19 @@
         "endTs": "0:41:32"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-04-16",
+      "text": "The mayor's office said the Department of Housing plans to seek proposals for experimental housing projects if the council approves the money.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "hEW7_Y9Y_Dw",
+        "ts": "3:47:34",
+        "retrievedISO": "2026-10-22T07:45:15.569Z",
+        "endTs": "3:48:04"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

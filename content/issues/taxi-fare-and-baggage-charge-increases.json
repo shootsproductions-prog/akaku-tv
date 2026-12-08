@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2024-08-20",
+  "firstSeenISO": "2024-07-05",
   "lastSeenISO": "2026-08-04",
   "signals": {
     "meetingsLast30d": 0,
@@ -24,6 +24,11 @@
       "short": [
         "BFED"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
   "bills": [
@@ -368,6 +373,45 @@
         "endTs": "0:24:57"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-07-05",
+      "text": "A resolution asks the mayor to name a committee to review taxi rules, reporting before September 1, 2024.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "JM45bxxDpGA",
+        "ts": "1:37:10",
+        "retrievedISO": "2026-10-21T17:07:03.312Z",
+        "endTs": "1:37:42"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-07-05",
+      "text": "The taxi meter rate proposal will be taken up in committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "JM45bxxDpGA",
+        "ts": "0:58:18",
+        "retrievedISO": "2026-10-21T17:07:03.312Z",
+        "endTs": "0:58:48"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-07-05",
+      "text": "Taxi drivers asked the council to raise meter rates, which they said were last raised in 2006.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "JM45bxxDpGA",
+        "ts": "0:55:16",
+        "retrievedISO": "2026-10-21T17:07:03.312Z",
+        "endTs": "0:56:24"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

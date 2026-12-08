@@ -9,7 +9,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-02-06",
+  "firstSeenISO": "2025-04-16",
   "lastSeenISO": "2026-10-23",
   "signals": {
     "meetingsLast30d": 0,
@@ -137,6 +137,32 @@
         "endTs": "1:10:37"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-04-16",
+      "text": "The testifier said they do not know where to send homeowners with these complaints.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "hEW7_Y9Y_Dw",
+        "ts": "0:35:06",
+        "retrievedISO": "2026-10-22T07:45:15.569Z",
+        "endTs": "0:35:36"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-04-16",
+      "text": "A testifier said homeowners rebuilding in Lahaina and Kula are asking how to check contractor licenses and report poor work.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "hEW7_Y9Y_Dw",
+        "ts": "0:34:09",
+        "retrievedISO": "2026-10-22T07:45:15.569Z",
+        "endTs": "0:34:43"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

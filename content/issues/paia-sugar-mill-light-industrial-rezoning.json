@@ -11,9 +11,9 @@
   "firstSeenISO": "2024-08-21",
   "lastSeenISO": "2026-11-25",
   "signals": {
-    "meetingsLast30d": 1,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 1,
+    "meetingsLast30d": 2,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-07",
@@ -46,6 +46,19 @@
         "ts": "0:27:44",
         "retrievedISO": "2026-11-26T20:29:09.881Z",
         "endTs": "0:28:46"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "The Pāʻia sugar mill redevelopment bills passed first reading nine to zero.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LGYDuSUepAY",
+        "ts": "0:47:45",
+        "retrievedISO": "2026-11-14T03:04:06.734Z",
+        "endTs": "0:48:16"
       },
       "body": "County Council Meeting"
     },

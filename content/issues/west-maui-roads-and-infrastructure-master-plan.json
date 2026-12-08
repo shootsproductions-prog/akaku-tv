@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2024-02-28",
-  "lastSeenISO": "2024-04-05",
+  "lastSeenISO": "2025-04-16",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -18,6 +18,13 @@
   },
   "asOfISO": "2026-12-07",
   "boards": [
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    },
     {
       "name": "Maui County Council",
       "group": "council",
@@ -35,6 +42,19 @@
     "Resolution 24-50"
   ],
   "timeline": [
+    {
+      "dateISO": "2025-04-16",
+      "text": "Council Services said a memo on the West Maui fire-affected area road master plan may come that afternoon.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "hEW7_Y9Y_Dw",
+        "ts": "2:43:05",
+        "retrievedISO": "2026-10-22T07:45:15.569Z",
+        "endTs": "2:43:41"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
     {
       "dateISO": "2024-04-05",
       "text": "The chair said she will gather members' ideas for the master plan, bring them back for approval, and then seek bids.",

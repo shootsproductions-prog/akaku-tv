@@ -33,7 +33,8 @@
   ],
   "bills": [
     "Resolution 24-38",
-    "Resolution 24-62"
+    "Resolution 24-62",
+    "Resolution 24-108"
   ],
   "timeline": [
     {
@@ -100,6 +101,45 @@
         "endTs": "1:57:34"
       },
       "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2024-06-07",
+      "text": "Board and commission nominees will be reviewed again in committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "mHF14MCnPW0",
+        "ts": "2:49:07",
+        "retrievedISO": "2026-10-22T02:30:10.341Z",
+        "endTs": "2:49:37"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-06-07",
+      "text": "Following a court order, the council canceled certain board and commission appointments.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "mHF14MCnPW0",
+        "ts": "2:47:25",
+        "retrievedISO": "2026-10-22T02:30:10.341Z",
+        "endTs": "2:48:28"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-06-07",
+      "text": "Waive Rule 7G for Resolution 24-108: The council skipped committee review for the resolution canceling board and commission appointments.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "mHF14MCnPW0",
+        "ts": "2:46:22",
+        "retrievedISO": "2026-10-22T02:30:10.341Z",
+        "endTs": "2:47:25"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2024-04-19",

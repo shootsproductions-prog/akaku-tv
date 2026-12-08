@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-11-21",
+  "firstSeenISO": "2024-07-05",
   "lastSeenISO": "2025-02-07",
   "signals": {
     "meetingsLast30d": 0,
@@ -257,6 +257,19 @@
         "endTs": "0:16:07"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-07-05",
+      "text": "The council approved buying the Kula Community Center property.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "JM45bxxDpGA",
+        "ts": "1:40:46",
+        "retrievedISO": "2026-10-21T17:07:03.312Z",
+        "endTs": "1:41:38"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [
