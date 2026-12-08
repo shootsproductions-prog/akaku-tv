@@ -10,9 +10,9 @@
   "firstSeenISO": "2026-11-13",
   "lastSeenISO": "2026-11-25",
   "signals": {
-    "meetingsLast30d": 2,
-    "meetingsLast90d": 2,
-    "mentionsLast30d": 4,
+    "meetingsLast30d": 3,
+    "meetingsLast90d": 3,
+    "mentionsLast30d": 6,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-07",
@@ -89,6 +89,32 @@
         "ts": "0:54:08",
         "retrievedISO": "2026-11-27T00:27:07.205Z",
         "endTs": "0:54:38"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "The deputy housing director said state law requires a public hearing on both housing parcels.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LtVXzMPscLw",
+        "ts": "1:43:23",
+        "retrievedISO": "2026-11-14T02:42:45.898Z",
+        "endTs": "1:43:53"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "The Department of Housing said Bill 157 would fund two projects through the Experimental and Demonstration Housing Fund.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LtVXzMPscLw",
+        "ts": "0:44:43",
+        "retrievedISO": "2026-11-14T02:42:45.898Z",
+        "endTs": "0:45:15"
       },
       "body": "County Council Meeting"
     },

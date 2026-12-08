@@ -11,9 +11,9 @@
   "firstSeenISO": "2023-11-17",
   "lastSeenISO": "2026-11-13",
   "signals": {
-    "meetingsLast30d": 1,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 3,
+    "meetingsLast30d": 2,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 6,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-07",
@@ -34,6 +34,13 @@
       "name": "Committee on Persons with Disabilities",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
+      ]
     }
   ],
   "bills": [
@@ -122,6 +129,58 @@
     },
     {
       "dateISO": "2026-11-13",
+      "text": "The department said the one-bedroom unit has an elevator and is ADA accessible.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LtVXzMPscLw",
+        "ts": "0:24:46",
+        "retrievedISO": "2026-11-14T02:42:45.898Z",
+        "endTs": "0:25:16"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "The department said the money for the condo purchases is CDBG grant money.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LtVXzMPscLw",
+        "ts": "0:24:34",
+        "retrievedISO": "2026-11-14T02:42:45.898Z",
+        "endTs": "0:25:04"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "The department asked the council to adopt the resolutions on the floor today because of the seller's closing deadlines.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LtVXzMPscLw",
+        "ts": "0:24:05",
+        "retrievedISO": "2026-11-14T02:42:45.898Z",
+        "endTs": "0:24:35"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "The department said the need for affordable housing remains one of the greatest challenges facing wildfire survivors.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LtVXzMPscLw",
+        "ts": "0:23:05",
+        "retrievedISO": "2026-11-14T02:42:45.898Z",
+        "endTs": "0:23:35"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
       "text": "The selling price for Parkview Square Apartment Unit 206 is $28,000 above its appraised value.",
       "basis": "said-at-meeting",
       "source": {
@@ -130,6 +189,45 @@
         "ts": "0:23:04",
         "retrievedISO": "2026-11-14T04:02:41.322Z",
         "endTs": "0:23:34"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "The department said low- to moderate-income seniors have found safe housing through the program.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LtVXzMPscLw",
+        "ts": "0:22:54",
+        "retrievedISO": "2026-11-14T02:42:45.898Z",
+        "endTs": "0:23:24"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "A Department of Housing program has housed kūpuna displaced by the Maui wildfires for two and a half years.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LtVXzMPscLw",
+        "ts": "0:22:43",
+        "retrievedISO": "2026-11-14T02:42:45.898Z",
+        "endTs": "0:23:13"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "The Department of Housing asked the council to approve buying two condo units for kūpuna (elders) displaced by the Maui wildfires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LtVXzMPscLw",
+        "ts": "0:22:28",
+        "retrievedISO": "2026-11-14T02:42:45.898Z",
+        "endTs": "0:23:09"
       },
       "body": "County Council Meeting"
     },
@@ -457,6 +555,45 @@
         "endTs": "1:04:57"
       },
       "body": "Committee on Persons with Disabilities"
+    },
+    {
+      "dateISO": "2024-09-24",
+      "text": "The committee vice chair said she needs to see Lahaina kūpuna actually placed in the county's units.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "uiWVUZe_Slc",
+        "ts": "1:35:04",
+        "retrievedISO": "2026-10-19T15:45:36.390Z",
+        "endTs": "1:35:34"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2024-09-24",
+      "text": "The director said unspent money was reprogrammed under HUD advice after a review following the wildfires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "uiWVUZe_Slc",
+        "ts": "1:20:20",
+        "retrievedISO": "2026-10-19T15:45:36.390Z",
+        "endTs": "1:20:50"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2024-09-24",
+      "text": "The county is paying association dues on the units but has no mortgage on them.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "uiWVUZe_Slc",
+        "ts": "0:51:22",
+        "retrievedISO": "2026-10-19T15:45:36.390Z",
+        "endTs": "0:52:11"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
     },
     {
       "dateISO": "2024-05-15",

@@ -9,7 +9,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-03-06",
+  "firstSeenISO": "2024-02-16",
   "lastSeenISO": "2025-08-26",
   "signals": {
     "meetingsLast30d": 0,
@@ -915,6 +915,58 @@
         "endTs": "1:27:14"
       },
       "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2024-02-16",
+      "text": "Bill 28 was sent to the Housing and Land Use Committee for review.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "jhVf1Zwucs4",
+        "ts": "1:40:07",
+        "retrievedISO": "2026-10-22T13:24:52.137Z",
+        "endTs": "1:41:26"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-02-16",
+      "text": "A nearby resident opposed the project, saying local roads cannot support more people.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "jhVf1Zwucs4",
+        "ts": "0:58:44",
+        "retrievedISO": "2026-10-22T13:24:52.137Z",
+        "endTs": "0:59:46"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-02-16",
+      "text": "A testifier said housing is needed and 120 families could be housed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "jhVf1Zwucs4",
+        "ts": "0:54:52",
+        "retrievedISO": "2026-10-22T13:24:52.137Z",
+        "endTs": "0:55:22"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-02-16",
+      "text": "A carpenters union supported it, saying it would add 120 family units.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "jhVf1Zwucs4",
+        "ts": "0:41:44",
+        "retrievedISO": "2026-10-22T13:24:52.137Z",
+        "endTs": "0:43:08"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

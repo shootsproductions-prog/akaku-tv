@@ -1,14 +1,14 @@
 {
   "slug": "lead-service-line-inventory-with-state-loan",
   "title": "Lead service line inventory with state loan",
-  "summary": "On April 19, the council passed Bills 48 and 49 on final reading, nine to zero. Bill 48 adds $1,502,403 in state loan money to the water budget for lead and copper rule work, and Bill 49 lets the mayor sign the state Drinking Water State Revolving Fund loan agreement. About 50.8% of the loan will be forgiven, and workers must check the pipe material of close to 40,000 service lines by the end of October.",
+  "summary": "On April 19 the council passed Bills 48 and 49 on final reading, nine to zero. Bill 48 amends the fiscal year 2024 Department of Water Supply capital budget to add $1,502,403 in state loan money for lead and copper rule work. Bill 49 lets the mayor sign the loan agreement with the State's Drinking Water State Revolving Fund.",
   "topics": [
     "water",
     "health"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-03-19",
+  "firstSeenISO": "2024-03-08",
   "lastSeenISO": "2024-04-19",
   "signals": {
     "meetingsLast30d": 0,
@@ -178,6 +178,45 @@
         "endTs": "0:59:21"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-03-08",
+      "text": "The loan in Bill 49 would come from the State of Hawaiʻi's Drinking Water State Revolving Fund.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MmGmqlALdc0",
+        "ts": "4:29:24",
+        "retrievedISO": "2026-10-22T10:12:48.113Z",
+        "endTs": "4:29:54"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-08",
+      "text": "Bill 49, referral: A bill for a state drinking water loan to meet lead and copper rule changes was sent to the budget committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MmGmqlALdc0",
+        "ts": "4:29:19",
+        "retrievedISO": "2026-10-22T10:12:48.113Z",
+        "endTs": "4:30:02"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-08",
+      "text": "Bill 48 would amend Department of Water Supply capital projects in this year's budget.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MmGmqlALdc0",
+        "ts": "4:28:59",
+        "retrievedISO": "2026-10-22T10:12:48.113Z",
+        "endTs": "4:29:31"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

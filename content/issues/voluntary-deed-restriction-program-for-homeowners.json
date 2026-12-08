@@ -28,6 +28,13 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Housing and Land Use Committee",
+      "group": "council",
+      "short": [
+        "HLU"
+      ]
     }
   ],
   "bills": [
@@ -72,6 +79,19 @@
         "endTs": "2:17:46"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-03-18",
+      "text": "The Molokaʻi Voluntary Deed Restriction Pilot Program has $500,000 set aside.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "sgLlvur_9ZM",
+        "ts": "1:49:53",
+        "retrievedISO": "2026-10-17T06:02:36.733Z",
+        "endTs": "1:50:23"
+      },
+      "body": "County Council Housing and Land Use Committee"
     },
     {
       "dateISO": "2025-05-02",

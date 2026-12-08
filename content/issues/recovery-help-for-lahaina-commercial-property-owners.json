@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2025-12-05",
+  "firstSeenISO": "2025-10-14",
   "lastSeenISO": "2026-09-29",
   "signals": {
     "meetingsLast30d": 0,
@@ -20,6 +20,11 @@
   "boards": [
     {
       "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
+    {
+      "name": "County Council Special Committee on Real Property Tax Reform",
       "group": "council",
       "short": []
     }
@@ -116,6 +121,19 @@
         "endTs": "0:24:38"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-10-14",
+      "text": "She said economic recovery programs for commercial properties will begin in January 2026.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "r2KwJzOZOy0",
+        "ts": "2:07:51",
+        "retrievedISO": "2026-10-22T02:22:21.905Z",
+        "endTs": "2:08:21"
+      },
+      "body": "County Council Special Committee on Real Property Tax Reform"
     }
   ],
   "sourceTypes": [

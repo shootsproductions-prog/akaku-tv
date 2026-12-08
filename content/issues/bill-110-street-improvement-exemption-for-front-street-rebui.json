@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2024-07-19",
-  "lastSeenISO": "2025-11-07",
+  "lastSeenISO": "2025-11-21",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -38,6 +38,45 @@
     "Bill 110 (2025)"
   ],
   "timeline": [
+    {
+      "dateISO": "2025-11-21",
+      "text": "Bill 110 excuses properties damaged in the August 2023 Maui wildfires from building or improving public streets while rebuilding.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1MDm0QCXFXs",
+        "ts": "1:43:05",
+        "retrievedISO": "2026-10-19T21:43:54.863Z",
+        "endTs": "1:43:55"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-11-21",
+      "text": "Bill 110 passed on final reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1MDm0QCXFXs",
+        "ts": "1:42:45",
+        "retrievedISO": "2026-10-19T21:43:54.863Z",
+        "endTs": "1:44:27"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-11-21",
+      "text": "A testifier said kūpuna want Lahaina back the way it was, with narrow streets and awnings over sidewalks.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1MDm0QCXFXs",
+        "ts": "1:10:12",
+        "retrievedISO": "2026-10-19T21:43:54.863Z",
+        "endTs": "1:10:42"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2025-11-07",
       "text": "That change passed, eight ayes to zero.",
@@ -89,6 +128,71 @@
         "endTs": "0:57:44"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-10-21",
+      "text": "Motion to substitute Bill 110 with the proposed CD1 (revised) version: A motion to swap in the revised version of Bill 110 was made and seconded, but the vote on it is not in the meeting video.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tHc3Dj8mPns",
+        "ts": "0:59:40",
+        "retrievedISO": "2026-10-19T21:49:11.394Z",
+        "endTs": "1:00:25"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-10-21",
+      "text": "A Front Street owner testified these rules had been a complete roadblock for many owners.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tHc3Dj8mPns",
+        "ts": "0:15:49",
+        "retrievedISO": "2026-10-19T21:49:11.394Z",
+        "endTs": "0:16:19"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-10-21",
+      "text": "A revised version limits it to damaged Front Street structures between Shaw Street and Baker Street.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tHc3Dj8mPns",
+        "ts": "0:04:38",
+        "retrievedISO": "2026-10-19T21:49:11.394Z",
+        "endTs": "0:05:11"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-10-21",
+      "text": "The chair said many Lahaina owners rebuilding after the August 2023 wildfires faced adding curbs, sidewalks or pavement.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tHc3Dj8mPns",
+        "ts": "0:04:16",
+        "retrievedISO": "2026-10-19T21:49:11.394Z",
+        "endTs": "0:04:46"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-10-21",
+      "text": "The committee took up Bill 110, on street improvement rules for rebuilding after a disaster.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tHc3Dj8mPns",
+        "ts": "0:04:04",
+        "retrievedISO": "2026-10-19T21:49:11.394Z",
+        "endTs": "0:04:34"
+      },
+      "body": "County Council Water and Infrastructure Committee"
     },
     {
       "dateISO": "2024-08-22",

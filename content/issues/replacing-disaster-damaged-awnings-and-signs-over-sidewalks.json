@@ -1,15 +1,15 @@
 {
   "slug": "replacing-disaster-damaged-awnings-and-signs-over-sidewalks",
   "title": "Replacing disaster-damaged awnings and signs over sidewalks",
-  "summary": "Bill 156 would let owners replace awnings, canopies and signs over the public right of way that were damaged in a declared disaster.",
+  "summary": "Bill 156 passed final reading on November 21. It lets owners replace awnings, signs and similar structures over the public right of way that were damaged in a declared disaster. A county official said it applies to any historic Maui County town hit by such a disaster.",
   "topics": [
     "disaster-recovery",
     "land-use"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2025-11-07",
-  "lastSeenISO": "2025-11-07",
+  "firstSeenISO": "2025-10-10",
+  "lastSeenISO": "2025-11-21",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -22,12 +22,59 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Water and Infrastructure Committee",
+      "group": "council",
+      "short": [
+        "WAI"
+      ]
     }
   ],
   "bills": [
-    "Bill 156 (2025)"
+    "Bill 156 (2025)",
+    "Bill 2025 (2025)"
   ],
   "timeline": [
+    {
+      "dateISO": "2025-11-21",
+      "text": "Bill 156 allows replacing awnings, signs and similar structures over the public right of way that were damaged in a declared disaster.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1MDm0QCXFXs",
+        "ts": "1:49:18",
+        "retrievedISO": "2026-10-19T21:43:54.863Z",
+        "endTs": "1:49:48"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-11-21",
+      "text": "Bill 156 passed on final reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1MDm0QCXFXs",
+        "ts": "1:49:06",
+        "retrievedISO": "2026-10-19T21:43:54.863Z",
+        "endTs": "1:50:14"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-11-21",
+      "text": "A testifier said kūpuna want Lahaina back the way it was, with narrow streets and awnings over sidewalks.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1MDm0QCXFXs",
+        "ts": "1:10:12",
+        "retrievedISO": "2026-10-19T21:43:54.863Z",
+        "endTs": "1:10:42"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2025-11-07",
       "text": "Bill 156 lets owners replace awnings, canopies and signs over the public right of way that a declared disaster damaged.",
@@ -38,6 +85,58 @@
         "ts": "1:52:03",
         "retrievedISO": "2026-10-21T18:26:44.447Z",
         "endTs": "1:52:43"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-10-21",
+      "text": "A county official said it applies to any historic Maui County town damaged in a declared disaster.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tHc3Dj8mPns",
+        "ts": "1:47:08",
+        "retrievedISO": "2026-10-19T21:49:11.394Z",
+        "endTs": "1:47:45"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-10-21",
+      "text": "One testifier worried awnings would take the place of shade trees Lahaina needs.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tHc3Dj8mPns",
+        "ts": "1:17:47",
+        "retrievedISO": "2026-10-19T21:49:11.394Z",
+        "endTs": "1:18:19"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-10-21",
+      "text": "The committee took up Bill 156, about replacing awnings, canopies, marquees and signs over public sidewalks.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tHc3Dj8mPns",
+        "ts": "1:02:37",
+        "retrievedISO": "2026-10-19T21:49:11.394Z",
+        "endTs": "1:03:07"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-10-10",
+      "text": "Referral of Bill 156, 2025: Bill 156, on public rights of way, was referred to the Water and Infrastructure Committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FDqewgipfaM",
+        "ts": "1:40:33",
+        "retrievedISO": "2026-10-21T12:24:40.012Z",
+        "endTs": "1:41:09"
       },
       "body": "County Council Meeting"
     }

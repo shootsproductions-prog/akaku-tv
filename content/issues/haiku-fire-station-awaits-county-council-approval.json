@@ -10,9 +10,9 @@
   "firstSeenISO": "2024-03-20",
   "lastSeenISO": "2026-11-25",
   "signals": {
-    "meetingsLast30d": 2,
-    "meetingsLast90d": 3,
-    "mentionsLast30d": 3,
+    "meetingsLast30d": 3,
+    "meetingsLast90d": 4,
+    "mentionsLast30d": 4,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-07",
@@ -94,6 +94,19 @@
         "ts": "0:56:30",
         "retrievedISO": "2026-11-14T02:45:14.862Z",
         "endTs": "0:57:00"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "A firefighter spoke in support of a Haʻikū fire station.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LtVXzMPscLw",
+        "ts": "0:34:31",
+        "retrievedISO": "2026-11-14T02:42:45.898Z",
+        "endTs": "0:35:03"
       },
       "body": "County Council Meeting"
     },

@@ -1,14 +1,14 @@
 {
   "slug": "west-maui-recycling-center-grants",
   "title": "West Maui recycling center grants",
-  "summary": "Bill 125 (2026) moved on first reading on September 29, 2026. It would increase a grant for recycling in West Maui by $1,457,065. No vote on the bill appears in the meeting video.",
+  "summary": "Bill 125, 2026, which would raise a grant for West Maui recycling by $1,457,065, was moved on first reading on September 29. Earlier, in March, the county said it had received $3.6 million from the Environmental Protection Agency for a West Maui Recycling Center. A West Maui redemption center was also expected to open in March or April.",
   "topics": [
     "environment",
     "disaster-recovery"
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-09-29",
+  "firstSeenISO": "2026-03-12",
   "lastSeenISO": "2026-09-29",
   "signals": {
     "meetingsLast30d": 0,
@@ -22,6 +22,13 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
+      "group": "council",
+      "short": [
+        "ADEPT"
+      ]
     }
   ],
   "bills": [
@@ -41,6 +48,19 @@
         "endTs": "1:05:24"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-03-12",
+      "text": "The county received $3.6 million from the Environmental Protection Agency for a West Maui Recycling Center.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-sRGkSAXeXI",
+        "ts": "2:01:06",
+        "retrievedISO": "2026-10-17T06:26:27.073Z",
+        "endTs": "2:01:36"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
     }
   ],
   "sourceTypes": [

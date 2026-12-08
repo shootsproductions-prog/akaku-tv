@@ -9,7 +9,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-03-04",
+  "firstSeenISO": "2024-02-16",
   "lastSeenISO": "2024-03-22",
   "signals": {
     "meetingsLast30d": 0,
@@ -33,7 +33,8 @@
     }
   ],
   "bills": [
-    "Bill 26 (2024)"
+    "Bill 26 (2024)",
+    "Bill 2024 (2024)"
   ],
   "timeline": [
     {
@@ -139,6 +140,19 @@
         "endTs": "1:12:05"
       },
       "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2024-02-16",
+      "text": "Bill 26, 2024: Bill 26, 2024, an agreement with Purdue University, was referred to the Water Authority, Social Services and Parks Committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "jhVf1Zwucs4",
+        "ts": "1:39:49",
+        "retrievedISO": "2026-10-22T13:24:52.137Z",
+        "endTs": "1:40:22"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

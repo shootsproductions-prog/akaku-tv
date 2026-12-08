@@ -8,11 +8,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-03-17",
-  "lastSeenISO": "2026-11-13",
+  "lastSeenISO": "2026-11-17",
   "signals": {
-    "meetingsLast30d": 1,
-    "meetingsLast90d": 4,
-    "mentionsLast30d": 1,
+    "meetingsLast30d": 2,
+    "meetingsLast90d": 5,
+    "mentionsLast30d": 5,
     "upcomingEvent": {
       "dateISO": "2027-01-04",
       "what": "Ordinance takes effect",
@@ -27,6 +27,13 @@
   "asOfISO": "2026-12-07",
   "boards": [
     {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
+      ]
+    },
+    {
       "name": "Maui County Council",
       "group": "council",
       "short": []
@@ -35,13 +42,6 @@
       "name": "Maui Board of Ethics",
       "group": "board",
       "short": []
-    },
-    {
-      "name": "Government Relations, Ethics, and Transparency Committee",
-      "group": "council",
-      "short": [
-        "GREAT"
-      ]
     }
   ],
   "bills": [
@@ -50,6 +50,136 @@
     "Bill 100 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-11-17",
+      "text": "A motion to make the rules apply to officers, including council members, was moved and seconded.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_CQv4ET9pR4",
+        "ts": "1:51:12",
+        "retrievedISO": "2026-11-18T03:21:46.823Z",
+        "endTs": "1:52:56"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-11-17",
+      "text": "The chair asked staff to include the delayed enforcement date in the committee report.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_CQv4ET9pR4",
+        "ts": "1:50:41",
+        "retrievedISO": "2026-11-18T03:21:46.823Z",
+        "endTs": "1:51:11"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-11-17",
+      "text": "Amend Section 4 effective date to January 4, 2027: The committee voted 8–0 to amend Section 4 so the ordinance takes effect January 4, 2027.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_CQv4ET9pR4",
+        "ts": "1:50:28",
+        "retrievedISO": "2026-11-18T03:21:46.823Z",
+        "endTs": "1:51:23"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-11-17",
+      "text": "The main motion on the floor was to adopt a version of the bill called Bill 99 CD1.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_CQv4ET9pR4",
+        "ts": "1:50:16",
+        "retrievedISO": "2026-11-18T03:21:46.823Z",
+        "endTs": "1:50:46"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-11-17",
+      "text": "The director said the penalty would be $1,000 per violation, not a criminal penalty.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_CQv4ET9pR4",
+        "ts": "1:20:23",
+        "retrievedISO": "2026-11-18T03:21:46.823Z",
+        "endTs": "1:20:58"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-11-17",
+      "text": "The committee heard that, as written, the ban covers employees but not officers, such as elected officials.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_CQv4ET9pR4",
+        "ts": "1:17:37",
+        "retrievedISO": "2026-11-18T03:21:46.823Z",
+        "endTs": "1:18:31"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-11-17",
+      "text": "One testifier said he was at first against the bill because the language seemed too restrictive.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_CQv4ET9pR4",
+        "ts": "0:20:58",
+        "retrievedISO": "2026-11-18T03:21:46.823Z",
+        "endTs": "0:21:29"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-11-17",
+      "text": "She said enforcement for existing cases of a relative supervising another would be delayed six months after the law is adopted.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_CQv4ET9pR4",
+        "ts": "0:16:58",
+        "retrievedISO": "2026-11-18T03:21:46.823Z",
+        "endTs": "0:17:41"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-11-17",
+      "text": "She said the bill does not bar relatives from county jobs but covers hiring, supervising and discipline involving relatives.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_CQv4ET9pR4",
+        "ts": "0:13:16",
+        "retrievedISO": "2026-11-18T03:21:46.823Z",
+        "endTs": "0:13:46"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-11-17",
+      "text": "The committee took up Bill 99-2026, which would set rules against nepotism, or favoring relatives, in county jobs.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_CQv4ET9pR4",
+        "ts": "0:08:32",
+        "retrievedISO": "2026-11-18T03:21:46.823Z",
+        "endTs": "0:09:02"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
     {
       "dateISO": "2026-11-13",
       "text": "Bill 55, CD1, FD1, 2025, relating to the Code of Ethics: Bill 55 passed on second and final reading.",
@@ -60,6 +190,32 @@
         "ts": "0:24:30",
         "retrievedISO": "2026-11-14T04:06:11.668Z",
         "endTs": "0:25:22"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "The board asked for a wording change so ethics and lobbyist penalties do not conflict.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LtVXzMPscLw",
+        "ts": "0:20:58",
+        "retrievedISO": "2026-11-14T02:42:45.898Z",
+        "endTs": "0:21:50"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-13",
+      "text": "The Board of Ethics asked for passage of Bill 55, which sets a six-year time limit for ethics cases.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LtVXzMPscLw",
+        "ts": "0:18:40",
+        "retrievedISO": "2026-11-14T02:42:45.898Z",
+        "endTs": "0:19:32"
       },
       "body": "County Council Meeting"
     },

@@ -7,7 +7,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-03-20",
+  "firstSeenISO": "2026-03-18",
   "lastSeenISO": "2026-11-13",
   "signals": {
     "meetingsLast30d": 1,
@@ -27,6 +27,13 @@
       "group": "council",
       "short": [
         "BFED"
+      ]
+    },
+    {
+      "name": "Housing and Land Use Committee",
+      "group": "council",
+      "short": [
+        "HLU"
       ]
     }
   ],
@@ -230,6 +237,32 @@
         "endTs": "1:05:31"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-03-18",
+      "text": "Bill 48, on fee waivers, is on the council agenda this Friday.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "sgLlvur_9ZM",
+        "ts": "2:16:51",
+        "retrievedISO": "2026-10-17T06:02:36.733Z",
+        "endTs": "2:17:21"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-03-18",
+      "text": "The housing director supported waiving fees on the affordable parts of projects that are not fully affordable.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "sgLlvur_9ZM",
+        "ts": "2:07:33",
+        "retrievedISO": "2026-10-17T06:02:36.733Z",
+        "endTs": "2:08:03"
+      },
+      "body": "County Council Housing and Land Use Committee"
     }
   ],
   "sourceTypes": [

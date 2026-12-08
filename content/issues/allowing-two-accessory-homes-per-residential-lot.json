@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2025-11-07",
+  "firstSeenISO": "2025-10-10",
   "lastSeenISO": "2026-06-19",
   "signals": {
     "meetingsLast30d": 0,
@@ -55,7 +55,10 @@
     }
   ],
   "bills": [
+    "Bill 21 (2025)",
+    "Bill 78 (2025)",
     "Bill 78 (2026)",
+    "Bill 2025 (2025)",
     "Resolution 25-203"
   ],
   "timeline": [
@@ -303,6 +306,19 @@
         "ts": "0:39:03",
         "retrievedISO": "2026-10-21T18:26:44.447Z",
         "endTs": "0:39:36"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-10-10",
+      "text": "Bill 21, CD1, 2025 and Bill 78, CD1, 2025 on second and final reading: Bills 21 and 78 passed second and final reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FDqewgipfaM",
+        "ts": "1:42:08",
+        "retrievedISO": "2026-10-21T12:24:40.012Z",
+        "endTs": "1:42:48"
       },
       "body": "County Council Meeting"
     }

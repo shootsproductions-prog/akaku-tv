@@ -1,14 +1,14 @@
 {
   "slug": "bills-128-and-129-for-countywide-water-upgrades",
   "title": "Bills 128 and 129 for countywide water upgrades",
-  "summary": "Bill 129 FD1, which authorizes a loan from the state's drinking water revolving fund for water supply projects, was taken up on October 23. The bill first surfaced September 29 as a proposed loan from the Drinking Water State Revolving Fund. Also that day, Bill 128 would re-fund $3 million for countywide water upgrades after last year's money lapsed, and a first-reading vote was taken.",
+  "summary": "Bill 129 FD1, which authorizes a loan from the state's drinking water revolving fund for water supply projects, was the latest item, dated October 23, 2026. Bill 129 was first introduced to allow that loan, and a substitute FD1 version was approved on October 10, 2025. Bill 128 would re-fund $3 million for countywide water upgrades after last year's money lapsed; its first-reading vote count is cut off in the meeting video.",
   "topics": [
     "water",
     "government"
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-09-29",
+  "firstSeenISO": "2025-10-10",
   "lastSeenISO": "2026-10-23",
   "signals": {
     "meetingsLast30d": 0,
@@ -26,7 +26,9 @@
   ],
   "bills": [
     "Bill 128 (2026)",
+    "Bill 129 (2025)",
     "Bill 129 (2026)",
+    "Bill 2025 (2025)",
     "Bill 2026 (2026)"
   ],
   "timeline": [
@@ -79,6 +81,19 @@
         "ts": "1:08:38",
         "retrievedISO": "2026-10-16T04:23:58.786Z",
         "endTs": "1:09:22"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-10-10",
+      "text": "Motion to substitute Bill 129, 2025 with the FD1 version: A substitute version (FD1) of Bill 129 was approved.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FDqewgipfaM",
+        "ts": "2:07:27",
+        "retrievedISO": "2026-10-21T12:24:40.012Z",
+        "endTs": "2:09:04"
       },
       "body": "County Council Meeting"
     }

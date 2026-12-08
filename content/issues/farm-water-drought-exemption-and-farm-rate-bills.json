@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2023-06-23",
+  "firstSeenISO": "2023-06-08",
   "lastSeenISO": "2024-01-26",
   "signals": {
     "meetingsLast30d": 0,
@@ -22,11 +22,21 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
+      "group": "council",
+      "short": [
+        "ADEPT"
+      ]
     }
   ],
   "bills": [
     "Bill 20 (2024)",
-    "Bill 79 (2023)"
+    "Bill 79 (2023)",
+    "Bill 83 (2022)",
+    "Bill 83 (2023)",
+    "Bill 104 (2023)"
   ],
   "timeline": [
     {
@@ -210,6 +220,84 @@
         "endTs": "0:42:19"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-06-08",
+      "text": "The committee voted six ayes to recommend passing Bill 104, as amended, on first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "9uWm7Hl5Qg8",
+        "ts": "0:56:51",
+        "retrievedISO": "2026-10-18T16:23:18.913Z",
+        "endTs": "0:58:27"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-06-08",
+      "text": "Motion to recommend passage of Bill 83 (2022) on first reading: The committee voted to recommend passing Bill 83 on first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "9uWm7Hl5Qg8",
+        "ts": "0:50:39",
+        "retrievedISO": "2026-10-18T16:23:18.913Z",
+        "endTs": "0:51:11"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-06-08",
+      "text": "Right now, these users pay general rates on the first 15,000 gallons.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "9uWm7Hl5Qg8",
+        "ts": "0:44:01",
+        "retrievedISO": "2026-10-18T16:23:18.913Z",
+        "endTs": "0:44:31"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-06-08",
+      "text": "Bill 83 would let farm water users on lots with no house pay the farm rate from the first gallon.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "9uWm7Hl5Qg8",
+        "ts": "0:43:49",
+        "retrievedISO": "2026-10-18T16:23:18.913Z",
+        "endTs": "0:44:19"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-06-08",
+      "text": "The county water and agriculture departments both said they support Bill 79.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "9uWm7Hl5Qg8",
+        "ts": "0:36:54",
+        "retrievedISO": "2026-10-18T16:23:18.913Z",
+        "endTs": "0:37:34"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-06-08",
+      "text": "The committee considered three bills on how the county handles water for farm users.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "9uWm7Hl5Qg8",
+        "ts": "0:05:58",
+        "retrievedISO": "2026-10-18T16:23:18.913Z",
+        "endTs": "0:06:41"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
     }
   ],
   "sourceTypes": [

@@ -9,15 +9,22 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2023-04-25",
-  "lastSeenISO": "2026-10-23",
+  "lastSeenISO": "2026-11-17",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 3,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 4,
+    "mentionsLast30d": 1,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-07",
   "boards": [
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    },
     {
       "name": "Maui County Council",
       "group": "council",
@@ -43,13 +50,6 @@
       "short": [
         "WAI"
       ]
-    },
-    {
-      "name": "Budget, Finance, and Economic Development Committee",
-      "group": "council",
-      "short": [
-        "BFED"
-      ]
     }
   ],
   "bills": [
@@ -57,6 +57,19 @@
     "Resolution 26-150"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-11-17",
+      "text": "An official said a grantee in a stalled safe parking project will be reimbursed for money spent.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "nBsTyqq82h4",
+        "ts": "1:24:29",
+        "retrievedISO": "2026-11-17T23:23:10.341Z",
+        "endTs": "1:24:59"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
     {
       "dateISO": "2026-10-23",
       "text": "The County's lawyer said people may drive in without registration or a license but must agree not to move those vehicles until all conditions are met.",

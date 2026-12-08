@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2023-08-30",
-  "lastSeenISO": "2025-05-14",
+  "lastSeenISO": "2025-06-30",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -19,6 +19,11 @@
   "asOfISO": "2026-12-07",
   "boards": [
     {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
+    {
       "name": "Disaster Recovery, International Affairs, and Planning Committee",
       "group": "council",
       "short": [
@@ -26,16 +31,16 @@
       ]
     },
     {
-      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
-      "group": "council",
-      "short": []
-    },
-    {
       "name": "Budget, Finance, and Economic Development Committee",
       "group": "council",
       "short": [
         "BFED"
       ]
+    },
+    {
+      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
+      "group": "council",
+      "short": []
     }
   ],
   "bills": [
@@ -44,6 +49,19 @@
     "Bill 142 (2024)"
   ],
   "timeline": [
+    {
+      "dateISO": "2025-06-30",
+      "text": "Bill 39, second and final reading: The council passed Bill 39, on authority for fire hazard removal, on second and final reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LWwygeCmfNo",
+        "ts": "1:27:45",
+        "retrievedISO": "2026-10-19T11:44:24.692Z",
+        "endTs": "1:28:44"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2025-05-14",
       "text": "The committee voted 6–0, with three members excused, to recommend passing Bill 39 on first reading.",
@@ -69,6 +87,19 @@
         "endTs": "0:06:13"
       },
       "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-04-22",
+      "text": "Add earmark language to the fire prevention program transferring $250,000 to the Fire Hazard Removal Revolving Fund: The committee added an earmark moving $250,000 to the Fire Hazard Removal Revolving Fund.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "48I4lIYAxvE",
+        "ts": "5:16:50",
+        "retrievedISO": "2026-10-22T08:49:57.879Z",
+        "endTs": "5:18:20"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     },
     {
       "dateISO": "2024-10-21",

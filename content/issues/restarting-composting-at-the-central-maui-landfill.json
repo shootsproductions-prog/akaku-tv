@@ -26,6 +26,13 @@
       ]
     },
     {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    },
+    {
       "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
       "group": "council",
       "short": [
@@ -33,11 +40,9 @@
       ]
     },
     {
-      "name": "Budget, Finance, and Economic Development Committee",
+      "name": "Maui County Council",
       "group": "council",
-      "short": [
-        "BFED"
-      ]
+      "short": []
     }
   ],
   "bills": [],
@@ -82,6 +87,19 @@
       "body": "County Council Water and Infrastructure Committee"
     },
     {
+      "dateISO": "2024-04-03",
+      "text": "Agriculture said a $200,000 state grant will pay to haul green waste from Central Maui to the landfill for compost.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "OspLhKyZSC4",
+        "ts": "0:41:28",
+        "retrievedISO": "2026-10-22T06:46:43.416Z",
+        "endTs": "0:42:05"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
       "dateISO": "2023-12-14",
       "text": "A county recycling official said composting at Central Maui Landfill could restart in about six months, not a year.",
       "basis": "said-at-meeting",
@@ -106,6 +124,19 @@
         "endTs": "0:52:52"
       },
       "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-06-06",
+      "text": "The director said the landfill is filling faster because mulch and sludge are being buried while composting is stopped.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "e1L3XViBv6Y",
+        "ts": "0:16:23",
+        "retrievedISO": "2026-10-19T13:42:23.075Z",
+        "endTs": "0:17:02"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2023-04-04",

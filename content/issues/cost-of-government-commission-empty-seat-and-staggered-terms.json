@@ -1,14 +1,14 @@
 {
   "slug": "cost-of-government-commission-empty-seat-and-staggered-terms",
   "title": "Cost of Government Commission empty seat and staggered terms",
-  "summary": "As of August 13, 2026, one commission seat remains empty with no nominee, and the chair asked members to recruit candidates and have them fill out application forms. The chair will follow up on the vacancy and consult corporation counsel on staggered terms, a plan that did not make the ballot. A possible letter asking county lawyers to clarify the vacancy was still an action item in November 2024.",
+  "summary": "As of August 13, 2026, the commission still has one empty seat with no nominee, and County Council's window to nominate the ninth member closes September 8th. A staggered-terms plan did not make the ballot, so the chair will follow up on the seat and consult corporation counsel. Staggering was first raised in 2024, when a council member drafted a bill so a nine-member board loses at most three members a year.",
   "topics": [
     "government",
     "elections"
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2024-11-14",
+  "firstSeenISO": "2024-09-24",
   "lastSeenISO": "2026-08-13",
   "signals": {
     "meetingsLast30d": 0,
@@ -22,6 +22,13 @@
       "name": "Cost of Government Commission",
       "group": "board",
       "short": []
+    },
+    {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
+      ]
     }
   ],
   "bills": [],
@@ -101,6 +108,58 @@
         "retrievedISO": "2026-10-15T06:35:28.600Z",
         "endTs": "1:33:45"
       }
+    },
+    {
+      "dateISO": "2024-09-24",
+      "text": "A council member offered to send her draft bill on terms and appointments to the committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "uiWVUZe_Slc",
+        "ts": "0:34:06",
+        "retrievedISO": "2026-10-19T15:45:36.390Z",
+        "endTs": "0:34:36"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2024-09-24",
+      "text": "A council member said she drafted a bill to stagger terms and spread out appointments.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "uiWVUZe_Slc",
+        "ts": "0:32:15",
+        "retrievedISO": "2026-10-19T15:45:36.390Z",
+        "endTs": "0:33:40"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2024-09-24",
+      "text": "The committee chair said she wants to work with the commission's interim chair on staggering board terms.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "uiWVUZe_Slc",
+        "ts": "0:27:27",
+        "retrievedISO": "2026-10-19T15:45:36.390Z",
+        "endTs": "0:27:57"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2024-09-24",
+      "text": "He asked that terms be staggered so a nine-member board loses at most three members a year.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "uiWVUZe_Slc",
+        "ts": "0:11:50",
+        "retrievedISO": "2026-10-19T15:45:36.390Z",
+        "endTs": "0:12:20"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
     }
   ],
   "sourceTypes": [

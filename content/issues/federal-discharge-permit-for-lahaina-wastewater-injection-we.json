@@ -26,6 +26,11 @@
       ]
     },
     {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
+    {
       "name": "Budget, Finance, and Economic Development Committee",
       "group": "council",
       "short": [
@@ -33,9 +38,11 @@
       ]
     },
     {
-      "name": "Maui County Council",
+      "name": "Water and Infrastructure Committee",
       "group": "council",
-      "short": []
+      "short": [
+        "WAI"
+      ]
     }
   ],
   "bills": [
@@ -93,6 +100,19 @@
         "endTs": "0:12:31"
       },
       "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2025-06-30",
+      "text": "One report in the legal group would hire outside lawyers, for up to $250,000, to help with a water discharge permit for the Lahaina Wastewater Facility.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LWwygeCmfNo",
+        "ts": "0:41:06",
+        "retrievedISO": "2026-10-19T11:44:24.692Z",
+        "endTs": "0:41:41"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2025-06-02",
@@ -184,6 +204,19 @@
         "endTs": "0:32:25"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-02-22",
+      "text": "New permit testing and reporting rules at the Lahaina treatment plant will lead to budget requests for new positions.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PMOUOscpPqQ",
+        "ts": "1:52:36",
+        "retrievedISO": "2026-10-22T12:47:15.077Z",
+        "endTs": "1:53:25"
+      },
+      "body": "County Council Water and Infrastructure Committee"
     },
     {
       "dateISO": "2023-08-04",

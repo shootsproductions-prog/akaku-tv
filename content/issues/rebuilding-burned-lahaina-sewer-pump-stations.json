@@ -24,6 +24,13 @@
       "short": [
         "BFED"
       ]
+    },
+    {
+      "name": "Water and Infrastructure Committee",
+      "group": "council",
+      "short": [
+        "WAI"
+      ]
     }
   ],
   "bills": [],
@@ -66,6 +73,32 @@
         "endTs": "0:13:33"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-02-22",
+      "text": "EPA is helping camera-inspect the entire sewer system for fire damage.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PMOUOscpPqQ",
+        "ts": "1:50:44",
+        "retrievedISO": "2026-10-22T12:47:15.077Z",
+        "endTs": "1:51:28"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-02-22",
+      "text": "Two of four Lahaina sewer pump stations in the fire zone were ruined and two were partly damaged.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PMOUOscpPqQ",
+        "ts": "1:49:58",
+        "retrievedISO": "2026-10-22T12:47:15.077Z",
+        "endTs": "1:50:31"
+      },
+      "body": "County Council Water and Infrastructure Committee"
     },
     {
       "dateISO": "2024-01-23",

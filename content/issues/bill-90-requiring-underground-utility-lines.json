@@ -9,8 +9,8 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-07-02",
-  "lastSeenISO": "2025-02-25",
+  "firstSeenISO": "2023-09-27",
+  "lastSeenISO": "2025-06-30",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -25,13 +25,39 @@
       "short": [
         "WAI"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
+    {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
+      ]
     }
   ],
   "bills": [
+    "Bill 90 (2023)",
     "Bill 90 (2024)",
     "Bill 90 (2025)"
   ],
   "timeline": [
+    {
+      "dateISO": "2025-06-30",
+      "text": "A council member said 85% of residents in a 2024 county engagement report wanted utilities moved underground.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4TdutslmdZw",
+        "ts": "0:30:25",
+        "retrievedISO": "2026-10-18T20:03:50.172Z",
+        "endTs": "0:31:00"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
     {
       "dateISO": "2025-02-25",
       "text": "The chair said the committee will bring in the Housing department and keep working on the bill.",
@@ -239,6 +265,32 @@
         "endTs": "0:06:06"
       },
       "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2023-10-06",
+      "text": "Bill 90 (2023), relating to utility lines and facilities: Bill 90 was sent to the Water and Infrastructure Committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Jv66b3w2PdI",
+        "ts": "6:32:55",
+        "retrievedISO": "2026-10-22T19:48:57.488Z",
+        "endTs": "6:33:27"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-09-27",
+      "text": "A council member said a bill to bury power lines is being written.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "gzEqFmE24K0",
+        "ts": "0:31:36",
+        "retrievedISO": "2026-10-22T20:24:42.533Z",
+        "endTs": "0:32:06"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
     }
   ],
   "sourceTypes": [

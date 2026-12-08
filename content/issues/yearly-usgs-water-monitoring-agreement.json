@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2023-10-16",
+  "firstSeenISO": "2023-10-06",
   "lastSeenISO": "2026-10-23",
   "signals": {
     "meetingsLast30d": 0,
@@ -496,6 +496,19 @@
       "body": "County Council Water and Infrastructure Committee"
     },
     {
+      "dateISO": "2024-09-27",
+      "text": "Bill 133 keeps the Department of Water Supply in a U.S. Geological Survey water monitoring program.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "N2ehX1gEe40",
+        "ts": "2:16:43",
+        "retrievedISO": "2026-10-21T13:28:41.444Z",
+        "endTs": "2:17:13"
+      },
+      "body": "County Council Meeting"
+    },
+    {
       "dateISO": "2024-09-13",
       "text": "Bill 133 keeps the Water Supply department in a federal water monitoring program.",
       "basis": "said-at-meeting",
@@ -780,6 +793,19 @@
         "endTs": "1:06:49"
       },
       "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2023-10-06",
+      "text": "Bill 89 (2023), agreement with the U.S. Geological Survey for water resource monitoring: Bill 89 was sent to the Water and Infrastructure Committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Jv66b3w2PdI",
+        "ts": "6:32:29",
+        "retrievedISO": "2026-10-22T19:48:57.488Z",
+        "endTs": "6:33:09"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

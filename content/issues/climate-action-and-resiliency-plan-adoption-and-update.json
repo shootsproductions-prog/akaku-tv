@@ -33,9 +33,16 @@
       "name": "County Council Efficiency Solutions and Circular Systems Committee",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 136 (2024)"
+  ],
   "timeline": [
     {
       "dateISO": "2026-03-19",
@@ -309,6 +316,19 @@
         "endTs": "0:05:45"
       },
       "body": "County Council Efficiency Solutions and Circular Systems Committee"
+    },
+    {
+      "dateISO": "2024-09-27",
+      "text": "Bill 136, referral: Bill 136, a Climate Action and Resiliency Plan, was sent to a different committee than first named, at a member's request.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "N2ehX1gEe40",
+        "ts": "2:08:32",
+        "retrievedISO": "2026-10-21T13:28:41.444Z",
+        "endTs": "2:09:14"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2024-02-20",

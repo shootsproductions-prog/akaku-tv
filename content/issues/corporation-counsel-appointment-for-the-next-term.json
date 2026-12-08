@@ -1,7 +1,7 @@
 {
   "slug": "corporation-counsel-appointment-for-the-next-term",
   "title": "Corporation counsel appointment for the next term",
-  "summary": "On November 12, the committee deferred the corporation counsel nomination without voting, after closing oral testimony; written testimony is still accepted, and the full council has both nominations set for the next day. The mayor's nominee, a Maui County lawyer for 37 years, would start January 2, 2027. She said the department has vacancies and will seek a new litigator, while one testifier voiced distrust.",
+  "summary": "On November 13 the Council approved the corporation counsel appointment in Resolution 26-179 by nine to zero, to take effect January 2, 2027. Testifiers asked the council to wait, and one who backed the nominee called the process rushed. The nominee has practiced law in Maui County for 37 years, and the mayor says steady legal leadership matters for Lahaina's recovery.",
   "topics": [
     "government",
     "elections"
@@ -9,11 +9,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-11-12",
-  "lastSeenISO": "2026-11-12",
+  "lastSeenISO": "2026-11-13",
   "signals": {
-    "meetingsLast30d": 1,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 3,
+    "meetingsLast30d": 2,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 4,
     "upcomingEvent": {
       "dateISO": "2027-01-02",
       "what": "appointment would start",
@@ -28,6 +28,11 @@
   "asOfISO": "2026-12-07",
   "boards": [
     {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
+    {
       "name": "Government Relations, Ethics, and Transparency Committee",
       "group": "council",
       "short": [
@@ -35,8 +40,23 @@
       ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Resolution 26-179"
+  ],
   "timeline": [
+    {
+      "dateISO": "2026-11-13",
+      "text": "Another testifier supported the corporation counsel nominee but called the process rushed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "LtVXzMPscLw",
+        "ts": "1:15:25",
+        "retrievedISO": "2026-11-14T02:42:45.898Z",
+        "endTs": "1:16:06"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-11-12",
       "text": "The committee deferred (put off) the first resolution without objection.",

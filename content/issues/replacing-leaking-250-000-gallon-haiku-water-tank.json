@@ -32,7 +32,8 @@
   ],
   "bills": [
     "Bill 149 (2025)",
-    "Bill 153 (2025)"
+    "Bill 153 (2025)",
+    "Bill 2025 (2025)"
   ],
   "timeline": [
     {
@@ -45,6 +46,58 @@
         "ts": "1:31:30",
         "retrievedISO": "2026-10-19T17:04:28.486Z",
         "endTs": "1:32:15"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-10-10",
+      "text": "The 250,000-gallon tank can only be used at half its capacity because of a leak in its upper half.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FDqewgipfaM",
+        "ts": "1:33:54",
+        "retrievedISO": "2026-10-21T12:24:40.012Z",
+        "endTs": "1:34:24"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-10-10",
+      "text": "Bill 149 would accept a $1,526,031 EPA grant to replace a water tank in Haʻikū.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FDqewgipfaM",
+        "ts": "1:33:40",
+        "retrievedISO": "2026-10-21T12:24:40.012Z",
+        "endTs": "1:34:10"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-10-10",
+      "text": "Bill 149 passed first reading with seven ayes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FDqewgipfaM",
+        "ts": "1:33:37",
+        "retrievedISO": "2026-10-21T12:24:40.012Z",
+        "endTs": "1:34:46"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-10-10",
+      "text": "Bill 149, 2025 on first reading: Bill 149, accepting an EPA grant for the Department of Water Supply, passed first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FDqewgipfaM",
+        "ts": "1:33:23",
+        "retrievedISO": "2026-10-21T12:24:40.012Z",
+        "endTs": "1:34:46"
       },
       "body": "County Council Meeting"
     },

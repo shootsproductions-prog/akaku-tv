@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2026-04-16",
+  "firstSeenISO": "2025-04-15",
   "lastSeenISO": "2026-04-23",
   "signals": {
     "meetingsLast30d": 0,
@@ -259,6 +259,32 @@
         "ts": "1:06:16",
         "retrievedISO": "2026-10-17T03:06:25.513Z",
         "endTs": "1:06:54"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-04-15",
+      "text": "A testifier asked for a $1.25 million budget item for a community wastewater project.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "7nCl4TlsptE",
+        "ts": "1:23:57",
+        "retrievedISO": "2026-10-22T05:04:41.822Z",
+        "endTs": "1:24:27"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-04-15",
+      "text": "A civil engineer testified that nutrients from a community's injection wells reach the nearshore ocean.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "7nCl4TlsptE",
+        "ts": "1:18:39",
+        "retrievedISO": "2026-10-22T05:04:41.822Z",
+        "endTs": "1:19:09"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     }

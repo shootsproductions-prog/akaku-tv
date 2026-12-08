@@ -31,6 +31,11 @@
       ]
     },
     {
+      "name": "County Council Special Committee on Real Property Tax Reform",
+      "group": "council",
+      "short": []
+    },
+    {
       "name": "Budget, Finance, and Economic Development Committee",
       "group": "council",
       "short": [
@@ -45,7 +50,9 @@
       ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 145 (2025)"
+  ],
   "timeline": [
     {
       "dateISO": "2026-11-13",
@@ -85,6 +92,58 @@
         "endTs": "2:04:15"
       },
       "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2025-10-14",
+      "text": "The County's lawyer noted the exemption would require owners to file and would not be automatic.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "r2KwJzOZOy0",
+        "ts": "2:32:52",
+        "retrievedISO": "2026-10-22T02:22:21.905Z",
+        "endTs": "2:33:22"
+      },
+      "body": "County Council Special Committee on Real Property Tax Reform"
+    },
+    {
+      "dateISO": "2025-10-14",
+      "text": "Finance staff said land without a water meter is already given a discount in its assessed value.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "r2KwJzOZOy0",
+        "ts": "2:30:13",
+        "retrievedISO": "2026-10-22T02:22:21.905Z",
+        "endTs": "2:30:43"
+      },
+      "body": "County Council Special Committee on Real Property Tax Reform"
+    },
+    {
+      "dateISO": "2025-10-14",
+      "text": "The Upcountry list has more than 1,400 parcels, with some applicants waiting since 2003.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "r2KwJzOZOy0",
+        "ts": "2:28:20",
+        "retrievedISO": "2026-10-22T02:22:21.905Z",
+        "endTs": "2:28:50"
+      },
+      "body": "County Council Special Committee on Real Property Tax Reform"
+    },
+    {
+      "dateISO": "2025-10-14",
+      "text": "Bill 145 would give a tax exemption to vacant land on the Upcountry water meter priority list.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "r2KwJzOZOy0",
+        "ts": "2:27:43",
+        "retrievedISO": "2026-10-22T02:22:21.905Z",
+        "endTs": "2:28:13"
+      },
+      "body": "County Council Special Committee on Real Property Tax Reform"
     },
     {
       "dateISO": "2024-10-21",

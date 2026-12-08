@@ -31,7 +31,10 @@
       ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Resolution 24-38",
+    "Resolution 24-62"
+  ],
   "timeline": [
     {
       "dateISO": "2025-02-21",
@@ -147,6 +150,97 @@
         "ts": "1:31:13",
         "retrievedISO": "2026-10-22T01:44:02.040Z",
         "endTs": "1:31:56"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "A council member asked to reconsider Resolution 24-38 for the Molokaʻi Planning Commission to make an amendment.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "VssI8evFxyE",
+        "ts": "2:31:42",
+        "retrievedISO": "2026-10-22T04:51:03.788Z",
+        "endTs": "2:32:27"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "Members voted nine to zero to list South Maui next to the appointee's name.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "VssI8evFxyE",
+        "ts": "2:17:05",
+        "retrievedISO": "2026-10-22T04:51:03.788Z",
+        "endTs": "2:17:57"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "The council voted to place the committee chair's choice in the seat.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "VssI8evFxyE",
+        "ts": "2:12:48",
+        "retrievedISO": "2026-10-22T04:51:03.788Z",
+        "endTs": "2:13:42"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "A motion to add a second applicant to that seat failed, five noes to four ayes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "VssI8evFxyE",
+        "ts": "2:09:39",
+        "retrievedISO": "2026-10-22T04:51:03.788Z",
+        "endTs": "2:10:34"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "A council member said Resolution 24-62, later on the agenda, has the same appointments as 24-26 FD1 plus one more.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "VssI8evFxyE",
+        "ts": "1:13:29",
+        "retrievedISO": "2026-10-22T04:51:03.788Z",
+        "endTs": "1:13:59"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "The council voted to pull the resolutions out of committee to act before the deadline.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "VssI8evFxyE",
+        "ts": "1:02:18",
+        "retrievedISO": "2026-10-22T04:51:03.788Z",
+        "endTs": "1:03:00"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-03-22",
+      "text": "The committee chair said the mayor's nominations arrived 59 days before terms end on March 31, 2024, but the charter requires at least 60 days.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "VssI8evFxyE",
+        "ts": "1:01:26",
+        "retrievedISO": "2026-10-22T04:51:03.788Z",
+        "endTs": "1:02:33"
       },
       "body": "County Council Meeting"
     },

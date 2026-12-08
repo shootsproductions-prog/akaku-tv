@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2023-11-03",
+  "firstSeenISO": "2023-10-04",
   "lastSeenISO": "2025-04-09",
   "signals": {
     "meetingsLast30d": 0,
@@ -34,6 +34,11 @@
     },
     {
       "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
+    {
+      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
       "group": "council",
       "short": []
     }
@@ -251,6 +256,19 @@
         "endTs": "1:26:49"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-10-04",
+      "text": "The county recovery office is preparing a budget amendment for council for funding and staffing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "BmYMUvVRorc",
+        "ts": "0:41:19",
+        "retrievedISO": "2026-10-22T20:04:43.253Z",
+        "endTs": "0:41:49"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
     }
   ],
   "sourceTypes": [

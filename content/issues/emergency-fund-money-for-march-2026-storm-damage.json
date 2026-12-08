@@ -8,7 +8,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-03-20",
+  "firstSeenISO": "2026-03-17",
   "lastSeenISO": "2026-10-20",
   "signals": {
     "meetingsLast30d": 0,
@@ -458,6 +458,19 @@
         "endTs": "0:15:55"
       },
       "body": "County Council Emergency Meeting"
+    },
+    {
+      "dateISO": "2026-03-17",
+      "text": "The chair said the committee will be looking at emergency funds.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "iZ7jFPrRZLM",
+        "ts": "2:38:01",
+        "retrievedISO": "2026-10-17T06:22:07.401Z",
+        "endTs": "2:38:31"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

@@ -8,7 +8,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2023-02-21",
-  "lastSeenISO": "2025-11-07",
+  "lastSeenISO": "2025-11-21",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -38,9 +38,37 @@
     }
   ],
   "bills": [
-    "Bill 166 (2025)"
+    "Bill 147 (2025)",
+    "Bill 166 (2025)",
+    "Bill 167 (2025)"
   ],
   "timeline": [
+    {
+      "dateISO": "2025-11-21",
+      "text": "Bills 147, 166 and 167 passed on final reading, seven to zero, with one member excused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1MDm0QCXFXs",
+        "ts": "1:47:29",
+        "retrievedISO": "2026-10-19T21:43:54.863Z",
+        "endTs": "1:48:54"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-11-21",
+      "text": "Bill 166 adds $350,000 for Department of Water Supply upper Kula transmission improvements.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "1MDm0QCXFXs",
+        "ts": "1:46:32",
+        "retrievedISO": "2026-10-19T21:43:54.863Z",
+        "endTs": "1:47:10"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2025-11-07",
       "text": "A council member said two diversions were destroyed in 2018 by Hurricane Olivia.",
