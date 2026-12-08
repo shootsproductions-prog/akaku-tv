@@ -108,6 +108,19 @@
     },
     {
       "dateISO": "2024-12-10",
+      "text": "An online testifier said she was not prepared and was in another meeting at the same time.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Wd9Qob3OveM",
+        "ts": "0:04:50",
+        "retrievedISO": "2026-10-17T22:01:56.761Z",
+        "endTs": "0:05:20"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2024-12-10",
       "text": "The hearing was on Bill 154, a bill relating to the community plan for an area between Front Street and a highway.",
       "basis": "said-at-meeting",
       "source": {

@@ -1,14 +1,14 @@
 {
   "slug": "new-wailuku-parking-garage-and-its-rules",
   "title": "New Wailuku parking garage and its rules",
-  "summary": "On November 3, the council passed Bill 87, which sets parking zones and rules for the new Wailuku garage, on first reading, 9-0. Before that, members voted 9-0 to amend the garage hours and to drop \"photography\" from the commercial activity ban, and added impounding for cars parked without a valid permit. The county is waiting on these rules and aims to open the garage in November, with parking fees on hold because of the emergency.",
+  "summary": "On November 3, 2023, the council passed Bill 87, which sets rules for the Wailuku parking garage, on first reading, 9-0. The county was waiting for these rules before opening the garage, which has its certificate of occupancy and is aimed to open in November. Parking fees are on hold because of the emergency, and the bond payment is about three million a year.",
   "topics": [
     "transportation"
   ],
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2023-09-15",
-  "lastSeenISO": "2023-11-03",
+  "lastSeenISO": "2024-04-03",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -17,6 +17,13 @@
   },
   "asOfISO": "2026-12-08",
   "boards": [
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    },
     {
       "name": "Maui County Council",
       "group": "council",
@@ -31,9 +38,23 @@
     }
   ],
   "bills": [
-    "Bill 87 (2023)"
+    "Bill 87 (2023)",
+    "Bill 87 (2024)"
   ],
   "timeline": [
+    {
+      "dateISO": "2024-04-03",
+      "text": "Transportation said that after the wildfires it started paid parking only at the Wailuku garage.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "OspLhKyZSC4",
+        "ts": "3:04:39",
+        "retrievedISO": "2026-10-22T06:46:43.416Z",
+        "endTs": "3:05:09"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
     {
       "dateISO": "2023-11-03",
       "text": "The council passed Bill 87, which sets rules for the Wailuku parking garage, on first reading, 9-0.",
