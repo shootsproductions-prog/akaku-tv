@@ -1,0 +1,132 @@
+{
+  "slug": "water-department-engineer-shortage",
+  "title": "Water department engineer shortage",
+  "summary": "The water department has now filled 13 of 16 engineering jobs, up from seven two years ago, according to its director. A shortage of engineers had been the main limit on processing meter applications and had kept projects from being finished. In 2023 the department had about half the engineers it needed and planned to hire private consultants if it could not fill the posts.",
+  "topics": [
+    "water",
+    "government"
+  ],
+  "status": "quiet",
+  "pinned": false,
+  "firstSeenISO": "2023-02-21",
+  "lastSeenISO": "2025-02-03",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 0,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-09",
+  "timeline": [
+    {
+      "dateISO": "2025-02-03",
+      "text": "The director said 13 of 16 engineering jobs are filled, up from seven two years ago.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-pv64t-dU6M",
+        "ts": "0:46:03",
+        "endTs": "0:46:33",
+        "retrievedISO": "2026-10-19T17:06:16.540Z"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2024-01-24",
+      "text": "Staff said a shortage of engineers has been the main limit on processing meter applications.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Qk0CE0sVrAw",
+        "ts": "0:46:05",
+        "endTs": "0:46:35",
+        "retrievedISO": "2026-10-09T06:35:09.669Z"
+      },
+      "body": "Department of Water Supply"
+    },
+    {
+      "dateISO": "2023-04-19",
+      "text": "The water director said projects have not been completed because of a lack of engineering staff.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "RrN6AVHDe2M",
+        "ts": "3:33:40",
+        "endTs": "3:34:10",
+        "retrievedISO": "2026-10-23T02:07:14.894Z"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-04-12",
+      "text": "The department plans to use private consultants for engineering if it cannot hire enough engineers.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GEG65Bh2NFQ",
+        "ts": "2:47:43",
+        "endTs": "2:48:13",
+        "retrievedISO": "2026-10-23T02:42:00.615Z"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-04-12",
+      "text": "The director said the department's vacancies are mostly in engineering.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GEG65Bh2NFQ",
+        "ts": "0:35:01",
+        "endTs": "0:35:31",
+        "retrievedISO": "2026-10-23T02:42:00.615Z"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-02-21",
+      "text": "He said the engineering branch has about half the engineers it needs and he needs to fill existing positions, not add new ones.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "blBW6ChLfIE",
+        "ts": "3:07:52",
+        "endTs": "3:08:22",
+        "retrievedISO": "2026-10-23T12:42:33.838Z"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Water and Infrastructure Committee",
+      "group": "council",
+      "short": [
+        "WAI"
+      ]
+    },
+    {
+      "name": "Department of Water Supply",
+      "group": "county",
+      "short": [
+        "DWS"
+      ]
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    },
+    {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
+      ]
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "filling-an-urban-design-review-board-seat-after-resignation",
+  "title": "Filling an Urban Design Review Board seat after resignation",
+  "summary": "A recommendation to fill a vacant seat on the Urban Design Review Board is due January 29, 2027. The seat opened when a board member resigned, effective December 1st, as planning staff announced in early November. The recommendation goes to the appointing authority.",
+  "topics": [
+    "government",
+    "disaster-recovery"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2026-11-04",
+  "lastSeenISO": "2026-12-02",
+  "signals": {
+    "meetingsLast30d": 2,
+    "meetingsLast90d": 3,
+    "mentionsLast30d": 2,
+    "upcomingEvent": {
+      "dateISO": "2027-01-29",
+      "what": "Recommendation due for Urban Design Review Board seat",
+      "source": {
+        "type": "meeting",
+        "videoId": "wjQD2OzGHTk",
+        "ts": "0:07:12",
+        "retrievedISO": "2026-11-26T07:30:08.465Z"
+      }
+    }
+  },
+  "asOfISO": "2026-12-09",
+  "timeline": [
+    {
+      "dateISO": "2026-12-02",
+      "text": "A recommendation to fill a seat on the Urban Design Review Board is due 1-29-2027.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "FpeM12Czzdo",
+        "ts": "0:02:02",
+        "endTs": "0:02:32",
+        "retrievedISO": "2026-12-04T01:05:51.422Z"
+      }
+    },
+    {
+      "dateISO": "2026-11-23",
+      "text": "A recommendation to fill an Urban Design Review Board seat left by a resignation is due January 29, 2027.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wjQD2OzGHTk",
+        "ts": "0:07:12",
+        "endTs": "0:07:42",
+        "retrievedISO": "2026-11-26T07:30:08.465Z"
+      },
+      "body": "Boards & Commissions Nominating Board"
+    },
+    {
+      "dateISO": "2026-11-04",
+      "text": "Planning staff announced that a board member resigned, effective December 1st.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "AZ9hCcf02xk",
+        "ts": "0:24:29",
+        "endTs": "0:24:59",
+        "retrievedISO": "2026-12-05T07:30:09.865Z"
+      }
+    }
+  ],
+  "boards": [
+    {
+      "name": "Boards & Commissions Nominating Board",
+      "group": "board",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}

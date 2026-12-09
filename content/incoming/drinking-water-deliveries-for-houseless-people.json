@@ -1,0 +1,60 @@
+{
+  "slug": "drinking-water-deliveries-for-houseless-people",
+  "title": "Drinking water deliveries for houseless people",
+  "summary": "At an April 10 meeting, a testifier said about 2,400 gallons of water are given out each month. Another testifier said his group delivers clean drinking water to over 200 houseless people each week.",
+  "topics": [
+    "water",
+    "housing",
+    "health"
+  ],
+  "status": "quiet",
+  "pinned": false,
+  "firstSeenISO": "2025-04-10",
+  "lastSeenISO": "2025-04-10",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 0,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-09",
+  "timeline": [
+    {
+      "dateISO": "2025-04-10",
+      "text": "The testifier said about 2,400 gallons of water are given out each month.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "UvNUu0jri6M",
+        "ts": "1:07:51",
+        "endTs": "1:08:21",
+        "retrievedISO": "2026-10-22T06:22:36.084Z"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-04-10",
+      "text": "A testifier said his group delivers clean drinking water to over 200 houseless people each week.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "UvNUu0jri6M",
+        "ts": "1:07:38",
+        "endTs": "1:08:08",
+        "retrievedISO": "2026-10-22T06:22:36.084Z"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
