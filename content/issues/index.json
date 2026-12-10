@@ -416,12 +416,16 @@
     "revised-liquor-sales-report-forms.json",
     "short-term-rental-appeals-paused-by-bankruptcy.json",
     "shortage-of-911-dispatchers.json",
-    "setting-up-the-county-housing-advisory-board.json"
+    "setting-up-the-county-housing-advisory-board.json",
+    "bill-54-community-workforce-agreements-on-county-projects.json",
+    "prosecuting-attorney-appointment-for-the-next-term.json",
+    "upcountry-water-treatment-plant-filter-upgrade.json",
+    "war-memorial-stadium-bleacher-rebuild.json"
   ],
   "aliases": {},
   "defaultFollows": [],
-  "updatedAt": "2026-12-10T00:43:35.691Z",
-  "etag": "6f0ff61064220a484653e394863c71b21590d22041ae6a597d764121a48c829a",
+  "updatedAt": "2026-12-10T00:44:23.904Z",
+  "etag": "69e4fe8b76b0dd762e326a6c251296f339480a79d439aa04d2065b8fe7f17d7a",
   "files": {
     "2027-mass-nominations-for-county-boards.json": {
       "updatedAt": "2026-12-09T10:26:17.686Z",
@@ -2090,6 +2094,22 @@
     "setting-up-the-county-housing-advisory-board.json": {
       "updatedAt": "2026-12-10T00:43:35.691Z",
       "sha256": "b6e4b0d93142d3d4b8b358a7800698f9599c3ad3287500f4eb7cddeb1946e216"
+    },
+    "bill-54-community-workforce-agreements-on-county-projects.json": {
+      "updatedAt": "2026-12-10T00:44:23.904Z",
+      "sha256": "304cb726966af8b4afca7949b0636d45eb63b69bc5b65a333daef24e70e4596a"
+    },
+    "prosecuting-attorney-appointment-for-the-next-term.json": {
+      "updatedAt": "2026-12-10T00:44:23.904Z",
+      "sha256": "20b4be2db075ca15cfb717d171befee87c5b5d396ddd0d9d50b9a0c3b4638e60"
+    },
+    "upcountry-water-treatment-plant-filter-upgrade.json": {
+      "updatedAt": "2026-12-10T00:44:23.904Z",
+      "sha256": "08f620714eb2964d0e27f1da5ea9bce7bce072c2b8e24cbd3470da97a2bd2e51"
+    },
+    "war-memorial-stadium-bleacher-rebuild.json": {
+      "updatedAt": "2026-12-10T00:44:23.904Z",
+      "sha256": "859118f25024a4ccf9ed4a82c076e8da0f1ab6e20074bdbc74e34db752905145"
     }
   }
 }

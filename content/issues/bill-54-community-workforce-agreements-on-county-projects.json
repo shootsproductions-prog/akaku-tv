@@ -17,60 +17,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-09",
-  "timeline": [
-    {
-      "dateISO": "2025-04-28",
-      "text": "Members voted to recommend sending Bill 54 to committee, with nine ayes.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "0ex7ZF0zGF4",
-        "ts": "0:10:05",
-        "endTs": "0:11:33",
-        "retrievedISO": "2026-10-18T15:04:56.465Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    },
-    {
-      "dateISO": "2025-04-27",
-      "text": "The county's lawyers asked for more time to review a bill on community workforce agreements.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "0ysJ7tXaGrA",
-        "ts": "3:15:00",
-        "endTs": "3:15:37",
-        "retrievedISO": "2026-10-22T00:42:37.646Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    },
-    {
-      "dateISO": "2025-04-25",
-      "text": "A construction company employee testified against Bill 54, about labor agreements on county projects.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "0KHDYvxivrs",
-        "ts": "0:16:47",
-        "endTs": "0:17:53",
-        "retrievedISO": "2026-10-22T17:04:34.959Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    },
-    {
-      "dateISO": "2025-04-09",
-      "text": "The administration will follow up in writing on a member's question about a project labor agreement to hire Maui workers first.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "XAZtcz_cjPw",
-        "ts": "2:46:28",
-        "endTs": "2:47:12",
-        "retrievedISO": "2026-10-21T19:24:36.901Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    }
-  ],
   "boards": [
     {
       "name": "Budget, Finance, and Economic Development Committee",
@@ -82,6 +28,63 @@
   ],
   "bills": [
     "Bill 54 (2025)"
+  ],
+  "timeline": [
+    {
+      "dateISO": "2025-04-28",
+      "text": "Members voted to recommend sending Bill 54 to committee, with nine ayes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "0ex7ZF0zGF4",
+        "ts": "0:10:05",
+        "retrievedISO": "2026-10-18T15:04:56.465Z",
+        "endTs": "0:11:33"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-04-27",
+      "text": "The county's lawyers asked for more time to review a bill on community workforce agreements.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "0ysJ7tXaGrA",
+        "ts": "3:15:00",
+        "retrievedISO": "2026-10-22T00:42:37.646Z",
+        "endTs": "3:15:37"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-04-25",
+      "text": "A construction company employee testified against Bill 54, about labor agreements on county projects.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "0KHDYvxivrs",
+        "ts": "0:16:47",
+        "retrievedISO": "2026-10-22T17:04:34.959Z",
+        "endTs": "0:17:53"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-04-09",
+      "text": "The administration will follow up in writing on a member's question about a project labor agreement to hire Maui workers first.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "XAZtcz_cjPw",
+        "ts": "2:46:28",
+        "retrievedISO": "2026-10-21T19:24:36.901Z",
+        "endTs": "2:47:12"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }
