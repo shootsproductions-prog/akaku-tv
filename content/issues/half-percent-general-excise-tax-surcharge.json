@@ -1,20 +1,20 @@
 {
   "slug": "half-percent-general-excise-tax-surcharge",
   "title": "Half-percent general excise tax surcharge",
-  "summary": "In March 2026, officials said a reimbursement will be paid from the general excise tax (GET) surcharge account. Bill 38, discussed in March 2025, lets surcharge money for water projects go to the water department, be tracked separately and be returned when the project ends. The Council created the surcharge in 2023 after heated testimony, with an end date of December 31, 2030, and a 20% set-aside for Hawaiian homestead development.",
+  "summary": "This year the county allocated $75 million from the general excise tax (GET) surcharge, and a March 2026 reimbursement is to come out of that account. Bill 38 lets surcharge money for water projects go to the water department, be tracked separately and be returned when the project is done. The Council added the surcharge in 2023 over objections about costs to residents, and the first state check was expected in April 2024.",
   "topics": [
     "economy",
     "housing",
     "government"
   ],
-  "status": "quiet",
+  "status": "active",
   "pinned": false,
   "firstSeenISO": "2023-02-21",
-  "lastSeenISO": "2026-03-03",
+  "lastSeenISO": "2026-12-02",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 1,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-09",
@@ -54,6 +54,19 @@
     "Resolution 23-172"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-02",
+      "text": "This year the county allocated $75 million from the GET surcharge.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "8K41cAl3HGk",
+        "ts": "0:40:49",
+        "retrievedISO": "2026-12-02T20:22:06.898Z",
+        "endTs": "0:41:19"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
     {
       "dateISO": "2026-03-03",
       "text": "The reimbursement will come out of the general excise tax (GET) surcharge account.",
