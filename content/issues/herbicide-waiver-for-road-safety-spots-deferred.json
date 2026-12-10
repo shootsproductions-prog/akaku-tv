@@ -11,9 +11,9 @@
   "firstSeenISO": "2026-07-24",
   "lastSeenISO": "2026-11-30",
   "signals": {
-    "meetingsLast30d": 2,
-    "meetingsLast90d": 2,
-    "mentionsLast30d": 6,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-09",
@@ -266,19 +266,6 @@
         "ts": "0:09:20",
         "retrievedISO": "2026-12-01T02:01:20.899Z",
         "endTs": "0:09:50"
-      },
-      "body": "County Council Water and Infrastructure Committee"
-    },
-    {
-      "dateISO": "2026-11-30",
-      "text": "Its first item was a Public Works request for a two-year waiver to use certain herbicides (weed killers) on county property.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "ip0gy4ko-P0",
-        "ts": "0:09:07",
-        "retrievedISO": "2026-12-01T02:01:20.899Z",
-        "endTs": "0:09:37"
       },
       "body": "County Council Water and Infrastructure Committee"
     },
