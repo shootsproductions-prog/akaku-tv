@@ -424,12 +424,14 @@
     "covid-19-hazard-pay-settlement-for-county-workers.json",
     "aloha-house-funding-gap-and-license-renewal.json",
     "bill-111-resident-priority-list-for-affordable-homes.json",
-    "proposed-gates-on-holomua-road.json"
+    "proposed-gates-on-holomua-road.json",
+    "outdoor-lighting-rules-and-seabird-protection.json",
+    "recruiting-and-keeping-ocean-safety-lifeguards.json"
   ],
   "aliases": {},
   "defaultFollows": [],
-  "updatedAt": "2026-12-10T00:45:15.788Z",
-  "etag": "917b82ca37d4abedd5145cca01f12460c771eaaa01d9d8673ae42714982a7c50",
+  "updatedAt": "2026-12-10T00:46:23.814Z",
+  "etag": "feb399e2a05f1e5559ff7bc42f2072debafcccbd068b2ab61a2670743d8b153c",
   "files": {
     "2027-mass-nominations-for-county-boards.json": {
       "updatedAt": "2026-12-09T10:26:17.686Z",
@@ -2130,6 +2132,14 @@
     "proposed-gates-on-holomua-road.json": {
       "updatedAt": "2026-12-10T00:45:15.788Z",
       "sha256": "49c16de216ec334ba4e4fd8f5c0b5dcc6638616f438ff1d0428e96fb780ecdbf"
+    },
+    "outdoor-lighting-rules-and-seabird-protection.json": {
+      "updatedAt": "2026-12-10T00:46:23.814Z",
+      "sha256": "a38684f21d620da1abc0fd93b6a8abc4dcc54a0e23d64cfc8a150e1c2532bb08"
+    },
+    "recruiting-and-keeping-ocean-safety-lifeguards.json": {
+      "updatedAt": "2026-12-10T00:46:23.814Z",
+      "sha256": "289cf4bc463dc242ef5f64461e0aa6d8ceb1a7de3c3aa2b487072bbf37a9dd13"
     }
   }
 }
