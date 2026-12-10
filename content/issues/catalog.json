@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:46:23.814Z",
+  "updatedAt": "2026-12-10T01:26:13.203Z",
   "count": 427,
   "issues": [
     {
@@ -26111,7 +26111,7 @@
       "signals": {
         "meetingsLast30d": 1,
         "meetingsLast90d": 2,
-        "mentionsLast30d": 2,
+        "mentionsLast30d": 1,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-09",
@@ -26133,19 +26133,6 @@
         "Bill 118 (2026)"
       ],
       "timeline": [
-        {
-          "dateISO": "2026-12-01",
-          "text": "One item up for possible referral was Bill 118, which would repeal the County code chapter on the Commission on Children and Youth.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "5rwdIf-CYfc",
-            "ts": "0:14:48",
-            "retrievedISO": "2026-12-02T02:21:16.800Z",
-            "endTs": "0:15:18"
-          },
-          "body": "County Council Government Relations, Ethics, and Transparency Committee"
-        },
         {
           "dateISO": "2026-12-01",
           "text": "The testifier said the commission met with a quorum all year and did not miss one meeting.",
@@ -32017,22 +32004,15 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-07-20",
-      "lastSeenISO": "2026-12-01",
+      "lastSeenISO": "2026-10-19",
       "signals": {
-        "meetingsLast30d": 1,
-        "meetingsLast90d": 3,
-        "mentionsLast30d": 1,
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 0,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-09",
       "boards": [
-        {
-          "name": "Government Relations, Ethics, and Transparency Committee",
-          "group": "council",
-          "short": [
-            "GREAT"
-          ]
-        },
         {
           "name": "Maui Council on Children & Youth",
           "group": "board",
@@ -32056,19 +32036,6 @@
       ],
       "bills": [],
       "timeline": [
-        {
-          "dateISO": "2026-12-01",
-          "text": "The testifier said the commission's Youth Advisory Group held its first meeting in October.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "5rwdIf-CYfc",
-            "ts": "0:12:02",
-            "retrievedISO": "2026-12-02T02:21:16.800Z",
-            "endTs": "0:12:32"
-          },
-          "body": "County Council Government Relations, Ethics, and Transparency Committee"
-        },
         {
           "dateISO": "2026-10-19",
           "text": "Youth have signed up from Molokaʻi, Hāna, Baldwin High and Wailuku.",
@@ -35055,7 +35022,7 @@
       "signals": {
         "meetingsLast30d": 3,
         "meetingsLast90d": 4,
-        "mentionsLast30d": 7,
+        "mentionsLast30d": 6,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-09",
@@ -35100,19 +35067,6 @@
       "timeline": [
         {
           "dateISO": "2026-12-02",
-          "text": "The chair said a school is tied to this project and the Department of Education wants it done.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "8K41cAl3HGk",
-            "ts": "0:45:36",
-            "retrievedISO": "2026-12-02T20:22:06.898Z",
-            "endTs": "0:46:07"
-          },
-          "body": "County Council Budget, Finance, and Economic Development Committee"
-        },
-        {
-          "dateISO": "2026-12-02",
           "text": "He said sewer rates won't rise directly because of this plant.",
           "basis": "said-at-meeting",
           "source": {
@@ -35126,19 +35080,6 @@
         },
         {
           "dateISO": "2026-12-02",
-          "text": "The plant's total cost is estimated at roughly $400 million.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "8K41cAl3HGk",
-            "ts": "0:41:09",
-            "retrievedISO": "2026-12-02T20:22:06.898Z",
-            "endTs": "0:41:39"
-          },
-          "body": "County Council Budget, Finance, and Economic Development Committee"
-        },
-        {
-          "dateISO": "2026-12-02",
           "text": "This year the county allocated $75 million from the GET surcharge.",
           "basis": "said-at-meeting",
           "source": {
@@ -35147,58 +35088,6 @@
             "ts": "0:40:49",
             "retrievedISO": "2026-12-02T20:22:06.898Z",
             "endTs": "0:41:19"
-          },
-          "body": "County Council Budget, Finance, and Economic Development Committee"
-        },
-        {
-          "dateISO": "2026-12-02",
-          "text": "The remaining funding gap will be discussed with the budget director and managing director.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "8K41cAl3HGk",
-            "ts": "0:36:42",
-            "retrievedISO": "2026-12-02T20:22:06.898Z",
-            "endTs": "0:37:12"
-          },
-          "body": "County Council Budget, Finance, and Economic Development Committee"
-        },
-        {
-          "dateISO": "2026-12-02",
-          "text": "The environmental management director said costs have risen and a funding gap remains.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "8K41cAl3HGk",
-            "ts": "0:36:16",
-            "retrievedISO": "2026-12-02T20:22:06.898Z",
-            "endTs": "0:36:46"
-          },
-          "body": "County Council Budget, Finance, and Economic Development Committee"
-        },
-        {
-          "dateISO": "2026-12-02",
-          "text": "The grant would pay for construction management and engineering services.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "8K41cAl3HGk",
-            "ts": "0:34:41",
-            "retrievedISO": "2026-12-02T20:22:06.898Z",
-            "endTs": "0:35:11"
-          },
-          "body": "County Council Budget, Finance, and Economic Development Committee"
-        },
-        {
-          "dateISO": "2026-12-02",
-          "text": "Bill 180 would add a $10.5 million state grant for the Central Maui wastewater plant in Waikapū.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "8K41cAl3HGk",
-            "ts": "0:32:07",
-            "retrievedISO": "2026-12-02T20:22:06.898Z",
-            "endTs": "0:32:45"
           },
           "body": "County Council Budget, Finance, and Economic Development Committee"
         },
@@ -100307,7 +100196,7 @@
       "signals": {
         "meetingsLast30d": 1,
         "meetingsLast90d": 2,
-        "mentionsLast30d": 3,
+        "mentionsLast30d": 2,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-09",
@@ -100359,19 +100248,6 @@
         },
         {
           "dateISO": "2026-12-02",
-          "text": "The county's highways division already cleaned the Lahaina flood control channel, so that cost cannot be reimbursed.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "8K41cAl3HGk",
-            "ts": "0:12:36",
-            "retrievedISO": "2026-12-02T20:22:06.898Z",
-            "endTs": "0:13:32"
-          },
-          "body": "County Council Budget, Finance, and Economic Development Committee"
-        },
-        {
-          "dateISO": "2026-12-02",
           "text": "Once the grant is signed, the county will hire design services to set a baseline for sediment removal.",
           "basis": "said-at-meeting",
           "source": {
@@ -100380,19 +100256,6 @@
             "ts": "0:10:37",
             "retrievedISO": "2026-12-02T20:22:06.898Z",
             "endTs": "0:11:08"
-          },
-          "body": "County Council Budget, Finance, and Economic Development Committee"
-        },
-        {
-          "dateISO": "2026-12-02",
-          "text": "A Public Works engineer said contracts must wait until the federal grant is signed.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "8K41cAl3HGk",
-            "ts": "0:09:38",
-            "retrievedISO": "2026-12-02T20:22:06.898Z",
-            "endTs": "0:10:23"
           },
           "body": "County Council Budget, Finance, and Economic Development Committee"
         },
@@ -138306,9 +138169,9 @@
       "firstSeenISO": "2026-06-22",
       "lastSeenISO": "2026-12-01",
       "signals": {
-        "meetingsLast30d": 2,
-        "meetingsLast90d": 2,
-        "mentionsLast30d": 6,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 3,
         "upcomingEvent": {
           "dateISO": "2027-08-19",
           "what": "discovery closes",
@@ -138332,19 +138195,6 @@
       ],
       "bills": [],
       "timeline": [
-        {
-          "dateISO": "2026-12-01",
-          "text": "Motion to convene an executive meeting on the lawsuit update: The committee voted to convene an executive session to consult with legal counsel on the lawsuit.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "5rwdIf-CYfc",
-            "ts": "0:29:08",
-            "retrievedISO": "2026-12-02T02:21:16.800Z",
-            "endTs": "0:30:30"
-          },
-          "body": "County Council Government Relations, Ethics, and Transparency Committee"
-        },
         {
           "dateISO": "2026-12-01",
           "text": "The attorney said the lawsuit is not personal and is only against the County.",

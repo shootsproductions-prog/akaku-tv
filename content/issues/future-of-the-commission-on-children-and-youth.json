@@ -13,7 +13,7 @@
   "signals": {
     "meetingsLast30d": 1,
     "meetingsLast90d": 2,
-    "mentionsLast30d": 2,
+    "mentionsLast30d": 1,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-09",
@@ -35,19 +35,6 @@
     "Bill 118 (2026)"
   ],
   "timeline": [
-    {
-      "dateISO": "2026-12-01",
-      "text": "One item up for possible referral was Bill 118, which would repeal the County code chapter on the Commission on Children and Youth.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "5rwdIf-CYfc",
-        "ts": "0:14:48",
-        "retrievedISO": "2026-12-02T02:21:16.800Z",
-        "endTs": "0:15:18"
-      },
-      "body": "County Council Government Relations, Ethics, and Transparency Committee"
-    },
     {
       "dateISO": "2026-12-01",
       "text": "The testifier said the commission met with a quorum all year and did not miss one meeting.",

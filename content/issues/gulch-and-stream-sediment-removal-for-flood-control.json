@@ -13,7 +13,7 @@
   "signals": {
     "meetingsLast30d": 1,
     "meetingsLast90d": 2,
-    "mentionsLast30d": 3,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-09",
@@ -65,19 +65,6 @@
     },
     {
       "dateISO": "2026-12-02",
-      "text": "The county's highways division already cleaned the Lahaina flood control channel, so that cost cannot be reimbursed.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "8K41cAl3HGk",
-        "ts": "0:12:36",
-        "retrievedISO": "2026-12-02T20:22:06.898Z",
-        "endTs": "0:13:32"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    },
-    {
-      "dateISO": "2026-12-02",
       "text": "Once the grant is signed, the county will hire design services to set a baseline for sediment removal.",
       "basis": "said-at-meeting",
       "source": {
@@ -86,19 +73,6 @@
         "ts": "0:10:37",
         "retrievedISO": "2026-12-02T20:22:06.898Z",
         "endTs": "0:11:08"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    },
-    {
-      "dateISO": "2026-12-02",
-      "text": "A Public Works engineer said contracts must wait until the federal grant is signed.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "8K41cAl3HGk",
-        "ts": "0:09:38",
-        "retrievedISO": "2026-12-02T20:22:06.898Z",
-        "endTs": "0:10:23"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },

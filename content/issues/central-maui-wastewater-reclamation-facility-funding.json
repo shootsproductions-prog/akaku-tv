@@ -13,7 +13,7 @@
   "signals": {
     "meetingsLast30d": 3,
     "meetingsLast90d": 4,
-    "mentionsLast30d": 7,
+    "mentionsLast30d": 6,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-09",
@@ -58,19 +58,6 @@
   "timeline": [
     {
       "dateISO": "2026-12-02",
-      "text": "The chair said a school is tied to this project and the Department of Education wants it done.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "8K41cAl3HGk",
-        "ts": "0:45:36",
-        "retrievedISO": "2026-12-02T20:22:06.898Z",
-        "endTs": "0:46:07"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    },
-    {
-      "dateISO": "2026-12-02",
       "text": "He said sewer rates won't rise directly because of this plant.",
       "basis": "said-at-meeting",
       "source": {
@@ -84,19 +71,6 @@
     },
     {
       "dateISO": "2026-12-02",
-      "text": "The plant's total cost is estimated at roughly $400 million.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "8K41cAl3HGk",
-        "ts": "0:41:09",
-        "retrievedISO": "2026-12-02T20:22:06.898Z",
-        "endTs": "0:41:39"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    },
-    {
-      "dateISO": "2026-12-02",
       "text": "This year the county allocated $75 million from the GET surcharge.",
       "basis": "said-at-meeting",
       "source": {
@@ -105,58 +79,6 @@
         "ts": "0:40:49",
         "retrievedISO": "2026-12-02T20:22:06.898Z",
         "endTs": "0:41:19"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    },
-    {
-      "dateISO": "2026-12-02",
-      "text": "The remaining funding gap will be discussed with the budget director and managing director.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "8K41cAl3HGk",
-        "ts": "0:36:42",
-        "retrievedISO": "2026-12-02T20:22:06.898Z",
-        "endTs": "0:37:12"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    },
-    {
-      "dateISO": "2026-12-02",
-      "text": "The environmental management director said costs have risen and a funding gap remains.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "8K41cAl3HGk",
-        "ts": "0:36:16",
-        "retrievedISO": "2026-12-02T20:22:06.898Z",
-        "endTs": "0:36:46"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    },
-    {
-      "dateISO": "2026-12-02",
-      "text": "The grant would pay for construction management and engineering services.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "8K41cAl3HGk",
-        "ts": "0:34:41",
-        "retrievedISO": "2026-12-02T20:22:06.898Z",
-        "endTs": "0:35:11"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    },
-    {
-      "dateISO": "2026-12-02",
-      "text": "Bill 180 would add a $10.5 million state grant for the Central Maui wastewater plant in Waikapū.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "8K41cAl3HGk",
-        "ts": "0:32:07",
-        "retrievedISO": "2026-12-02T20:22:06.898Z",
-        "endTs": "0:32:45"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },
