@@ -421,12 +421,15 @@
     "prosecuting-attorney-appointment-for-the-next-term.json",
     "upcountry-water-treatment-plant-filter-upgrade.json",
     "war-memorial-stadium-bleacher-rebuild.json",
-    "covid-19-hazard-pay-settlement-for-county-workers.json"
+    "covid-19-hazard-pay-settlement-for-county-workers.json",
+    "aloha-house-funding-gap-and-license-renewal.json",
+    "bill-111-resident-priority-list-for-affordable-homes.json",
+    "proposed-gates-on-holomua-road.json"
   ],
   "aliases": {},
   "defaultFollows": [],
-  "updatedAt": "2026-12-10T00:44:49.293Z",
-  "etag": "d9e88055725c1b98777c4ba36be715c6ec4d61acf02a256120db976295b71385",
+  "updatedAt": "2026-12-10T00:45:15.788Z",
+  "etag": "917b82ca37d4abedd5145cca01f12460c771eaaa01d9d8673ae42714982a7c50",
   "files": {
     "2027-mass-nominations-for-county-boards.json": {
       "updatedAt": "2026-12-09T10:26:17.686Z",
@@ -2115,6 +2118,18 @@
     "covid-19-hazard-pay-settlement-for-county-workers.json": {
       "updatedAt": "2026-12-10T00:44:49.293Z",
       "sha256": "c9bf2bd02e5e597d94becfd1671eb4585f99d93faa5576b2983f4fa8d11801e1"
+    },
+    "aloha-house-funding-gap-and-license-renewal.json": {
+      "updatedAt": "2026-12-10T00:45:15.788Z",
+      "sha256": "c7c19a3ce4202aeb5581d4d87ef2f5842069d401b24f3ff6a1cfcc57751a1919"
+    },
+    "bill-111-resident-priority-list-for-affordable-homes.json": {
+      "updatedAt": "2026-12-10T00:45:15.788Z",
+      "sha256": "22debb07fcf596ffdd6f07bf0ceadd52183e3655c1776f78d731896840030c73"
+    },
+    "proposed-gates-on-holomua-road.json": {
+      "updatedAt": "2026-12-10T00:45:15.788Z",
+      "sha256": "49c16de216ec334ba4e4fd8f5c0b5dcc6638616f438ff1d0428e96fb780ecdbf"
     }
   }
 }

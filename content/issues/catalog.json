@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T00:44:49.293Z",
-  "count": 422,
+  "updatedAt": "2026-12-10T00:45:15.788Z",
+  "count": 425,
   "issues": [
     {
       "slug": "2027-mass-nominations-for-county-boards",
@@ -141781,6 +141781,444 @@
             "endTs": "0:50:32"
           },
           "body": "County Council Budget, Finance, and Economic Development Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "aloha-house-funding-gap-and-license-renewal",
+      "title": "Aloha House funding gap and license renewal",
+      "summary": "On April 6, Aloha House asked for $2 million to buy two new sober living homes. A committee had deferred the item on March 9 without objection. At that meeting, the CEO of Maui Behavioral Health Resources said Aloha House is about 85% funded by Medicaid, that federal Medicaid cuts are starting to have impacts, and that payroll, especially nursing, drives its funding gap.",
+      "topics": [
+        "health"
+      ],
+      "status": "quiet",
+      "pinned": false,
+      "firstSeenISO": "2026-02-06",
+      "lastSeenISO": "2026-04-06",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": {
+          "dateISO": "2026-12-26",
+          "what": "Aloha House license expires",
+          "source": {
+            "type": "meeting",
+            "videoId": "8bvG9FJJWkk",
+            "ts": "4:24:39",
+            "retrievedISO": "2026-11-23T22:08:41.824Z"
+          }
+        }
+      },
+      "asOfISO": "2026-12-09",
+      "boards": [
+        {
+          "name": "Budget, Finance, and Economic Development Committee",
+          "group": "council",
+          "short": [
+            "BFED"
+          ]
+        },
+        {
+          "name": "Water Authority, Social Services, and Parks Committee",
+          "group": "council",
+          "short": [
+            "WASSP"
+          ]
+        },
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-04-06",
+          "text": "Aloha House asked for $2 million to buy two new sober living homes.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "YGuzDd85eAQ",
+            "ts": "1:19:21",
+            "retrievedISO": "2026-10-17T04:46:58.271Z",
+            "endTs": "1:19:51"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-03-09",
+          "text": "The committee deferred the item without objection.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Gjw_tbHieQw",
+            "ts": "1:15:30",
+            "retrievedISO": "2026-10-17T07:45:16.907Z",
+            "endTs": "1:16:00"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-03-09",
+          "text": "She said about 50% of people who come to Aloha House are unhoused.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Gjw_tbHieQw",
+            "ts": "0:50:03",
+            "retrievedISO": "2026-10-17T07:45:16.907Z",
+            "endTs": "0:50:33"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-03-09",
+          "text": "She said the gap is mostly payroll, especially nursing staff.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Gjw_tbHieQw",
+            "ts": "0:43:51",
+            "retrievedISO": "2026-10-17T07:45:16.907Z",
+            "endTs": "0:44:23"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-03-09",
+          "text": "She said wildfire work in Lāhainā drew nurses and counselors away with higher pay.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Gjw_tbHieQw",
+            "ts": "0:34:55",
+            "retrievedISO": "2026-10-17T07:45:16.907Z",
+            "endTs": "0:35:25"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-03-09",
+          "text": "She said federal Medicaid cuts in the \"big beautiful bill\" are starting to have impacts.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Gjw_tbHieQw",
+            "ts": "0:15:32",
+            "retrievedISO": "2026-10-17T07:45:16.907Z",
+            "endTs": "0:16:04"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-03-09",
+          "text": "She said Aloha House is about 85% funded by Medicaid.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Gjw_tbHieQw",
+            "ts": "0:15:24",
+            "retrievedISO": "2026-10-17T07:45:16.907Z",
+            "endTs": "0:15:54"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-03-09",
+          "text": "The CEO of Maui Behavioral Health Resources said Aloha House has served the community since 1977.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Gjw_tbHieQw",
+            "ts": "0:07:20",
+            "retrievedISO": "2026-10-17T07:45:16.907Z",
+            "endTs": "0:08:09"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-03-09",
+          "text": "The first item was Continuum of Care for Substance Abuse, focused on Aloha House.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Gjw_tbHieQw",
+            "ts": "0:05:32",
+            "retrievedISO": "2026-10-17T07:45:16.907Z",
+            "endTs": "0:06:02"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-02-06",
+          "text": "A council committee will hear presentations on Monday, including one from Aloha House on substance abuse.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "HSRuDsy799k",
+            "ts": "2:48:47",
+            "retrievedISO": "2026-10-17T09:43:58.708Z",
+            "endTs": "2:49:17"
+          },
+          "body": "County Council Meeting"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "bill-111-resident-priority-list-for-affordable-homes",
+      "title": "Bill 111 resident priority list for affordable homes",
+      "summary": "On May 29, 2026, a resident asked the board to put Bill 111, a 2021 bill she said was never enacted, into effect. She said it would create a county list of people wanting affordable housing and use a lottery favoring those who have lived on Maui longest. In 2023, testifiers backed funding for Bills 107 and 111 and opposed a proposed $2 million cut to the housing department.",
+      "topics": [
+        "housing"
+      ],
+      "status": "quiet",
+      "pinned": false,
+      "firstSeenISO": "2023-04-25",
+      "lastSeenISO": "2026-05-29",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-09",
+      "boards": [
+        {
+          "name": "Housing Advisory Board",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Budget, Finance, and Economic Development Committee",
+          "group": "council",
+          "short": [
+            "BFED"
+          ]
+        }
+      ],
+      "bills": [
+        "Bill 107 (2023)",
+        "Bill 107 (2026)",
+        "Bill 111 (2023)",
+        "Bill 111 (2026)"
+      ],
+      "timeline": [
+        {
+          "dateISO": "2026-05-29",
+          "text": "She said a lottery would give priority to people who have lived on Maui the longest.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "mVuGcb3aGEI",
+            "ts": "0:03:42",
+            "retrievedISO": "2026-10-14T06:40:12.420Z",
+            "endTs": "0:04:27"
+          },
+          "body": "Housing Advisory Board"
+        },
+        {
+          "dateISO": "2026-05-29",
+          "text": "She said the bill creates a county list of people who want affordable housing.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "mVuGcb3aGEI",
+            "ts": "0:03:13",
+            "retrievedISO": "2026-10-14T06:40:12.420Z",
+            "endTs": "0:03:53"
+          },
+          "body": "Housing Advisory Board"
+        },
+        {
+          "dateISO": "2026-05-29",
+          "text": "A resident asked the board to put into effect Bill 111, a 2021 bill not yet enacted.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "mVuGcb3aGEI",
+            "ts": "0:02:23",
+            "retrievedISO": "2026-10-14T06:40:12.420Z",
+            "endTs": "0:03:02"
+          },
+          "body": "Housing Advisory Board"
+        },
+        {
+          "dateISO": "2023-04-26",
+          "text": "A testifier called Bills 111 and 107 some of the most important housing policies the council has passed.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "qOVA0NmuMxA",
+            "ts": "0:26:03",
+            "retrievedISO": "2026-10-23T01:24:11.032Z",
+            "endTs": "0:26:33"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2023-04-26",
+          "text": "A Kīhei resident testified in support of funding the housing programs in Bills 107 and 111.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "qOVA0NmuMxA",
+            "ts": "0:20:11",
+            "retrievedISO": "2026-10-23T01:24:11.032Z",
+            "endTs": "0:20:57"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2023-04-25",
+          "text": "A testifier said the proposed $2 million cut to the Department of Housing and Human Concerns was for Bills 107 and 111.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "uel6Nf01Moo",
+            "ts": "0:07:40",
+            "retrievedISO": "2026-10-23T01:27:51.250Z",
+            "endTs": "0:08:10"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "proposed-gates-on-holomua-road",
+      "title": "Proposed gates on Holomua Road",
+      "summary": "At the latest meeting, a resident opposed a proposal to put up gates and close a road on the north shore. In April 2026, a Pāʻia resident asked for $750,000 or more for gates on Holomoa Road, and another testifier asked what the final amount would be. Back in 2024, an outreach leader said a gate is needed but questioned a 7 p.m. to 7 a.m. curfew, and a council member suggested a pilot safe parking area.",
+      "topics": [
+        "transportation",
+        "public-safety",
+        "housing"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2024-06-18",
+      "lastSeenISO": "2026-10-06",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-09",
+      "boards": [
+        {
+          "name": "Maui MPO Technical Advisory Committee",
+          "group": "board",
+          "short": [
+            "MPO TAC"
+          ]
+        },
+        {
+          "name": "Budget, Finance, and Economic Development Committee",
+          "group": "council",
+          "short": [
+            "BFED"
+          ]
+        },
+        {
+          "name": "Water Authority, Social Services, and Parks Committee",
+          "group": "council",
+          "short": [
+            "WASSP"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-10-06",
+          "text": "The resident opposed a proposal to put up gates and close a road on the north shore.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "f_ubbsOcBHI",
+            "ts": "0:10:58",
+            "retrievedISO": "2026-10-07T20:19:45.348Z",
+            "endTs": "0:11:28"
+          },
+          "body": "Maui MPO Technical Advisory Committee"
+        },
+        {
+          "dateISO": "2026-04-02",
+          "text": "The last testifier asked what the final amount for Holomoa Road gates will be.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "o0pW5IrMGCY",
+            "ts": "1:41:02",
+            "retrievedISO": "2026-10-17T05:02:21.329Z",
+            "endTs": "1:41:32"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-04-02",
+          "text": "A Pāʻia resident asked for $750,000 or more for gates on Holomoa Road.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "o0pW5IrMGCY",
+            "ts": "0:23:30",
+            "retrievedISO": "2026-10-17T05:02:21.329Z",
+            "endTs": "0:24:06"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2024-06-18",
+          "text": "A council member suggested a pilot safe parking area as a compromise.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "mVUNNNMFZ1Q",
+            "ts": "3:25:04",
+            "retrievedISO": "2026-10-21T20:46:40.300Z",
+            "endTs": "3:25:52"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2024-06-18",
+          "text": "The outreach leader said a gate is needed but questioned a 7 p.m. to 7 a.m. curfew.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "mVUNNNMFZ1Q",
+            "ts": "3:10:15",
+            "retrievedISO": "2026-10-21T20:46:40.300Z",
+            "endTs": "3:10:49"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2024-06-18",
+          "text": "The committee reviewed the Puʻuhonua o Nene temporary shelter and conditions for unsheltered people on Holomua Road.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "mVUNNNMFZ1Q",
+            "ts": "0:04:21",
+            "retrievedISO": "2026-10-21T20:46:40.300Z",
+            "endTs": "0:04:51"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
         }
       ],
       "sourceTypes": [
