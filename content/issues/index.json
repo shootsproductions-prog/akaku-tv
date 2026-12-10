@@ -420,12 +420,13 @@
     "bill-54-community-workforce-agreements-on-county-projects.json",
     "prosecuting-attorney-appointment-for-the-next-term.json",
     "upcountry-water-treatment-plant-filter-upgrade.json",
-    "war-memorial-stadium-bleacher-rebuild.json"
+    "war-memorial-stadium-bleacher-rebuild.json",
+    "covid-19-hazard-pay-settlement-for-county-workers.json"
   ],
   "aliases": {},
   "defaultFollows": [],
-  "updatedAt": "2026-12-10T00:44:23.904Z",
-  "etag": "69e4fe8b76b0dd762e326a6c251296f339480a79d439aa04d2065b8fe7f17d7a",
+  "updatedAt": "2026-12-10T00:44:49.293Z",
+  "etag": "d9e88055725c1b98777c4ba36be715c6ec4d61acf02a256120db976295b71385",
   "files": {
     "2027-mass-nominations-for-county-boards.json": {
       "updatedAt": "2026-12-09T10:26:17.686Z",
@@ -2110,6 +2111,10 @@
     "war-memorial-stadium-bleacher-rebuild.json": {
       "updatedAt": "2026-12-10T00:44:23.904Z",
       "sha256": "859118f25024a4ccf9ed4a82c076e8da0f1ab6e20074bdbc74e34db752905145"
+    },
+    "covid-19-hazard-pay-settlement-for-county-workers.json": {
+      "updatedAt": "2026-12-10T00:44:49.293Z",
+      "sha256": "c9bf2bd02e5e597d94becfd1671eb4585f99d93faa5576b2983f4fa8d11801e1"
     }
   }
 }

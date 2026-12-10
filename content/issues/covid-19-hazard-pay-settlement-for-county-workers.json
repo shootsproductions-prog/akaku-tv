@@ -17,47 +17,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-09",
-  "timeline": [
-    {
-      "dateISO": "2025-07-25",
-      "text": "The council approved the firefighter COVID-19 hazard pay settlement with five ayes.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "IdiAmc4W5Zo",
-        "ts": "2:16:13",
-        "endTs": "2:17:31",
-        "retrievedISO": "2026-10-21T22:24:51.067Z"
-      },
-      "body": "County Council Meeting"
-    },
-    {
-      "dateISO": "2025-07-25",
-      "text": "Firefighters testified in support of a settlement for temporary hazard pay.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "IdiAmc4W5Zo",
-        "ts": "0:09:17",
-        "endTs": "0:09:51",
-        "retrievedISO": "2026-10-21T22:24:51.067Z"
-      },
-      "body": "County Council Meeting"
-    },
-    {
-      "dateISO": "2025-04-27",
-      "text": "Members cut $1 million in firefighter hazard pay and $5 million for post-employment obligations (future retiree costs).",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "0ysJ7tXaGrA",
-        "ts": "0:49:53",
-        "endTs": "0:50:32",
-        "retrievedISO": "2026-10-22T00:42:37.646Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    }
-  ],
   "boards": [
     {
       "name": "Maui County Council",
@@ -73,5 +32,49 @@
     }
   ],
   "bills": [],
+  "timeline": [
+    {
+      "dateISO": "2025-07-25",
+      "text": "The council approved the firefighter COVID-19 hazard pay settlement with five ayes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "IdiAmc4W5Zo",
+        "ts": "2:16:13",
+        "retrievedISO": "2026-10-21T22:24:51.067Z",
+        "endTs": "2:17:31"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-07-25",
+      "text": "Firefighters testified in support of a settlement for temporary hazard pay.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "IdiAmc4W5Zo",
+        "ts": "0:09:17",
+        "retrievedISO": "2026-10-21T22:24:51.067Z",
+        "endTs": "0:09:51"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-04-27",
+      "text": "Members cut $1 million in firefighter hazard pay and $5 million for post-employment obligations (future retiree costs).",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "0ysJ7tXaGrA",
+        "ts": "0:49:53",
+        "retrievedISO": "2026-10-22T00:42:37.646Z",
+        "endTs": "0:50:32"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
+  ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }
