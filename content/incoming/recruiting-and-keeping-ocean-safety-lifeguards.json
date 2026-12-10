@@ -1,0 +1,64 @@
+{
+  "slug": "recruiting-and-keeping-ocean-safety-lifeguards",
+  "title": "Recruiting and keeping ocean safety lifeguards",
+  "summary": "Of 45 people who passed the ocean safety test, only three passed the agility test. Earlier, in November 2025, a testifier had asked for higher wages for ocean safety officers.",
+  "topics": [
+    "public-safety",
+    "housing"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2025-11-17",
+  "lastSeenISO": "2026-10-15",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-10",
+  "timeline": [
+    {
+      "dateISO": "2026-10-15",
+      "text": "Of 45 people who passed the ocean safety test, only three passed the agility test.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6fIOWfH2zPA",
+        "ts": "0:19:01",
+        "endTs": "0:19:31",
+        "retrievedISO": "2026-11-04T07:35:07.900Z"
+      },
+      "body": "Fire Commission"
+    },
+    {
+      "dateISO": "2025-11-17",
+      "text": "Another testifier asked for higher wages for ocean safety officers.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GJlrmT5L61U",
+        "ts": "0:23:33",
+        "endTs": "0:24:03",
+        "retrievedISO": "2026-10-21T11:01:54.432Z"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Fire Commission",
+      "group": "board",
+      "short": []
+    },
+    {
+      "name": "Water Authority, Social Services, and Parks Committee",
+      "group": "council",
+      "short": [
+        "WASSP"
+      ]
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
