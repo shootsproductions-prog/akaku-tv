@@ -14,7 +14,16 @@
     "meetingsLast30d": 0,
     "meetingsLast90d": 3,
     "mentionsLast30d": 0,
-    "upcomingEvent": null
+    "upcomingEvent": {
+      "dateISO": "2026-12-18",
+      "what": "The county and other parties must respond to the applicants' opening brief by December 18.",
+      "source": {
+        "type": "meeting",
+        "videoId": "lVEx1B4fmQc",
+        "ts": "1:08:56",
+        "retrievedISO": "2026-12-11T07:30:05.918Z"
+      }
+    }
   },
   "asOfISO": "2026-12-10",
   "boards": [
