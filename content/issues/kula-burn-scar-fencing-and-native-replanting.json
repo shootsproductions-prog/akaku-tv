@@ -9,22 +9,22 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2024-12-05",
-  "lastSeenISO": "2026-09-21",
+  "lastSeenISO": "2026-12-09",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-10",
   "boards": [
     {
-      "name": "Arborist Committee",
+      "name": "Maui Arborist Committee",
       "group": "council",
       "short": []
     },
     {
-      "name": "Maui Arborist Committee",
+      "name": "Arborist Committee",
       "group": "council",
       "short": []
     },
@@ -43,6 +43,32 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-09",
+      "text": "The group works with fire-affected landowners across about two miles of gulch.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "RN_S91gTDLg",
+        "ts": "1:05:18",
+        "retrievedISO": "2026-12-11T07:30:07.257Z",
+        "endTs": "1:05:48"
+      },
+      "body": "Maui Arborist Committee"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "A Kula watershed group is moving tens of thousands of nursery plants into the burn scar.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "RN_S91gTDLg",
+        "ts": "1:05:05",
+        "retrievedISO": "2026-12-11T07:30:07.257Z",
+        "endTs": "1:05:35"
+      },
+      "body": "Maui Arborist Committee"
+    },
     {
       "dateISO": "2026-09-21",
       "text": "The Kula Community Watershed Alliance announced it joined the regional Maui Resilience Partnership to scale up native reforestation and fire-break fencing.",
@@ -265,8 +291,8 @@
     }
   ],
   "sourceTypes": [
-    "other",
-    "meeting"
+    "meeting",
+    "other"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

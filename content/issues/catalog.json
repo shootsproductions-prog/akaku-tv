@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:42:12.082Z",
+  "updatedAt": "2026-12-11T08:26:11.710Z",
   "count": 427,
   "issues": [
     {
@@ -1006,22 +1006,22 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2024-01-11",
-      "lastSeenISO": "2026-09-09",
+      "lastSeenISO": "2026-12-09",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 0,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 2,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-10",
       "boards": [
         {
-          "name": "Arborist Committee",
+          "name": "Maui Arborist Committee",
           "group": "council",
           "short": []
         },
         {
-          "name": "Maui Arborist Committee",
+          "name": "Arborist Committee",
           "group": "council",
           "short": []
         },
@@ -1035,6 +1035,32 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-12-09",
+          "text": "The tall beams will not go back up yet because more wind could come.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "RN_S91gTDLg",
+            "ts": "0:02:51",
+            "retrievedISO": "2026-12-11T07:30:07.257Z",
+            "endTs": "0:03:21"
+          },
+          "body": "Maui Arborist Committee"
+        },
+        {
+          "dateISO": "2026-12-09",
+          "text": "Hurricane winds knocked down some tall support beams under the banyan tree, and no one was hurt.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "RN_S91gTDLg",
+            "ts": "0:02:41",
+            "retrievedISO": "2026-12-11T07:30:07.257Z",
+            "endTs": "0:03:11"
+          },
+          "body": "Maui Arborist Committee"
+        },
         {
           "dateISO": "2026-09-09",
           "text": "The chair said the banyan tree will stay closed for another year and a half.",
@@ -8638,7 +8664,7 @@
     {
       "slug": "bed-and-breakfast-permit-closure-appeal",
       "title": "Bed and breakfast permit closure appeal",
-      "summary": "The board has postponed the appeal of a Planning Director's decision closing a bed and breakfast permit to December 10th, 2026. Both sides agreed, and the board approved the continuance by unanimous consent on November 12. The hearing had been set for November 12 by unanimous consent at the September 10 meeting.",
+      "summary": "On December 10, the board continued the Haʻikū bed and breakfast permit appeal to January 28th with no objection, after a county attorney said the parties are very close to settling. Filings are due January 14th. The appeal challenges a planning director's decision closing the permit, and it was earlier postponed from November 12th to December 10th.",
       "topics": [
         "land-use",
         "housing"
@@ -8646,15 +8672,20 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-09-10",
-      "lastSeenISO": "2026-11-12",
+      "lastSeenISO": "2026-12-10",
       "signals": {
-        "meetingsLast30d": 1,
-        "meetingsLast90d": 1,
-        "mentionsLast30d": 3,
+        "meetingsLast30d": 2,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 6,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-10",
       "boards": [
+        {
+          "name": "Maui Board of Variances and Appeals",
+          "group": "board",
+          "short": []
+        },
         {
           "name": "Maui Board of Administrative Appeals",
           "group": "board",
@@ -8670,6 +8701,58 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-12-10",
+          "text": "Filings in that case are due January 14th.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TxCvlXPPFLM",
+            "ts": "0:10:33",
+            "retrievedISO": "2026-12-11T07:30:08.340Z",
+            "endTs": "0:11:03"
+          },
+          "body": "Maui Board of Variances and Appeals"
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "With no objection, the board continued that case to January 28th.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TxCvlXPPFLM",
+            "ts": "0:10:20",
+            "retrievedISO": "2026-12-11T07:30:08.340Z",
+            "endTs": "0:10:50"
+          },
+          "body": "Maui Board of Variances and Appeals"
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "A county attorney said the parties are very close to settling that case.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TxCvlXPPFLM",
+            "ts": "0:08:42",
+            "retrievedISO": "2026-12-11T07:30:08.340Z",
+            "endTs": "0:09:12"
+          },
+          "body": "Maui Board of Variances and Appeals"
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "Another appeal challenges a planning director's decision about closing a bed and breakfast home permit in Haʻikū.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TxCvlXPPFLM",
+            "ts": "0:07:30",
+            "retrievedISO": "2026-12-11T07:30:08.340Z",
+            "endTs": "0:08:22"
+          },
+          "body": "Maui Board of Variances and Appeals"
+        },
         {
           "dateISO": "2026-11-12",
           "text": "The board approved the continuance by unanimous consent.",
@@ -15644,15 +15727,20 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-09-10",
-      "lastSeenISO": "2026-09-10",
+      "lastSeenISO": "2026-12-10",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 0,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 3,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-10",
       "boards": [
+        {
+          "name": "Maui Board of Variances and Appeals",
+          "group": "board",
+          "short": []
+        },
         {
           "name": "Board of Variances and Appeals",
           "group": "board",
@@ -15663,6 +15751,71 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-12-10",
+          "text": "Filings in that case are due January 28th.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TxCvlXPPFLM",
+            "ts": "0:07:12",
+            "retrievedISO": "2026-12-11T07:30:08.340Z",
+            "endTs": "0:07:42"
+          },
+          "body": "Maui Board of Variances and Appeals"
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "The board continued that case to February 11th.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TxCvlXPPFLM",
+            "ts": "0:06:54",
+            "retrievedISO": "2026-12-11T07:30:08.340Z",
+            "endTs": "0:07:24"
+          },
+          "body": "Maui Board of Variances and Appeals"
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "The board agreed by unanimous consent to reschedule that case's status conference.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TxCvlXPPFLM",
+            "ts": "0:05:26",
+            "retrievedISO": "2026-12-11T07:30:08.340Z",
+            "endTs": "0:05:56"
+          },
+          "body": "Maui Board of Variances and Appeals"
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "The chair said the parties in the first scheduling case may work it out before February 11th.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TxCvlXPPFLM",
+            "ts": "0:02:58",
+            "retrievedISO": "2026-12-11T07:30:08.340Z",
+            "endTs": "0:03:28"
+          },
+          "body": "Maui Board of Variances and Appeals"
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "The appellants' attorney said the area will likely be rezoned, so the appeal likely won't be needed.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TxCvlXPPFLM",
+            "ts": "0:02:37",
+            "retrievedISO": "2026-12-11T07:30:08.340Z",
+            "endTs": "0:03:07"
+          },
+          "body": "Maui Board of Variances and Appeals"
+        },
         {
           "dateISO": "2026-09-10",
           "text": "The board approved the delay by unanimous consent.",
@@ -46836,7 +46989,7 @@
     {
       "slug": "exceptional-tree-list-update-after-the-fire",
       "title": "Exceptional tree list update after the fire",
-      "summary": "As of September 2026, members are being asked to confirm their logins and begin measuring trees chosen from the exceptional tree list. The chair is doing tree value assessments so families can recover more money from the lawsuit. Trees lost in the fire will be removed from the list through an ordinance update, and in July the committee added 22 monkeypod trees at the University of Hawaiʻi Maui campus parking lot and an ʻulu tree by the fire station.",
+      "summary": "As of December 2026, the new exceptional tree nominations must go to the county as an amendment to the exceptional tree list, and trees that died in the 2023 fire must be removed from it. In July, the committee agreed to add 22 monkeypod trees at the University of Hawaiʻi Maui campus parking lot and the ʻulu tree next to the fire station. In September, members were asked to measure trees from the list once they have their logins.",
       "topics": [
         "environment",
         "disaster-recovery"
@@ -46844,28 +46997,54 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2024-10-09",
-      "lastSeenISO": "2026-09-09",
+      "lastSeenISO": "2026-12-09",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 0,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 2,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-10",
       "boards": [
         {
-          "name": "Arborist Committee",
+          "name": "Maui Arborist Committee",
           "group": "council",
           "short": []
         },
         {
-          "name": "Maui Arborist Committee",
+          "name": "Arborist Committee",
           "group": "council",
           "short": []
         }
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-12-09",
+          "text": "Trees that died in the 2023 fire need to be removed from the exceptional tree list.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "RN_S91gTDLg",
+            "ts": "1:02:29",
+            "retrievedISO": "2026-12-11T07:30:07.257Z",
+            "endTs": "1:02:59"
+          },
+          "body": "Maui Arborist Committee"
+        },
+        {
+          "dateISO": "2026-12-09",
+          "text": "The new exceptional tree nominations need to go to the county as an amendment to the exceptional tree list.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "RN_S91gTDLg",
+            "ts": "1:01:31",
+            "retrievedISO": "2026-12-11T07:30:07.257Z",
+            "endTs": "1:02:01"
+          },
+          "body": "Maui Arborist Committee"
+        },
         {
           "dateISO": "2026-09-09",
           "text": "The chair is doing tree value assessments so families can get more money back from the lawsuit.",
@@ -50388,22 +50567,22 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2024-12-05",
-      "lastSeenISO": "2026-09-21",
+      "lastSeenISO": "2026-12-09",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 0,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 2,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-10",
       "boards": [
         {
-          "name": "Arborist Committee",
+          "name": "Maui Arborist Committee",
           "group": "council",
           "short": []
         },
         {
-          "name": "Maui Arborist Committee",
+          "name": "Arborist Committee",
           "group": "council",
           "short": []
         },
@@ -50422,6 +50601,32 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-12-09",
+          "text": "The group works with fire-affected landowners across about two miles of gulch.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "RN_S91gTDLg",
+            "ts": "1:05:18",
+            "retrievedISO": "2026-12-11T07:30:07.257Z",
+            "endTs": "1:05:48"
+          },
+          "body": "Maui Arborist Committee"
+        },
+        {
+          "dateISO": "2026-12-09",
+          "text": "A Kula watershed group is moving tens of thousands of nursery plants into the burn scar.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "RN_S91gTDLg",
+            "ts": "1:05:05",
+            "retrievedISO": "2026-12-11T07:30:07.257Z",
+            "endTs": "1:05:35"
+          },
+          "body": "Maui Arborist Committee"
+        },
         {
           "dateISO": "2026-09-21",
           "text": "The Kula Community Watershed Alliance announced it joined the regional Maui Resilience Partnership to scale up native reforestation and fire-break fencing.",
@@ -50644,8 +50849,8 @@
         }
       ],
       "sourceTypes": [
-        "other",
-        "meeting"
+        "meeting",
+        "other"
       ],
       "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
     },

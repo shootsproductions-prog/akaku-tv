@@ -1,7 +1,7 @@
 {
   "slug": "exceptional-tree-list-update-after-the-fire",
   "title": "Exceptional tree list update after the fire",
-  "summary": "As of September 2026, members are being asked to confirm their logins and begin measuring trees chosen from the exceptional tree list. The chair is doing tree value assessments so families can recover more money from the lawsuit. Trees lost in the fire will be removed from the list through an ordinance update, and in July the committee added 22 monkeypod trees at the University of Hawaiʻi Maui campus parking lot and an ʻulu tree by the fire station.",
+  "summary": "As of December 2026, the new exceptional tree nominations must go to the county as an amendment to the exceptional tree list, and trees that died in the 2023 fire must be removed from it. In July, the committee agreed to add 22 monkeypod trees at the University of Hawaiʻi Maui campus parking lot and the ʻulu tree next to the fire station. In September, members were asked to measure trees from the list once they have their logins.",
   "topics": [
     "environment",
     "disaster-recovery"
@@ -9,28 +9,54 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2024-10-09",
-  "lastSeenISO": "2026-09-09",
+  "lastSeenISO": "2026-12-09",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-10",
   "boards": [
     {
-      "name": "Arborist Committee",
+      "name": "Maui Arborist Committee",
       "group": "council",
       "short": []
     },
     {
-      "name": "Maui Arborist Committee",
+      "name": "Arborist Committee",
       "group": "council",
       "short": []
     }
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-09",
+      "text": "Trees that died in the 2023 fire need to be removed from the exceptional tree list.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "RN_S91gTDLg",
+        "ts": "1:02:29",
+        "retrievedISO": "2026-12-11T07:30:07.257Z",
+        "endTs": "1:02:59"
+      },
+      "body": "Maui Arborist Committee"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "The new exceptional tree nominations need to go to the county as an amendment to the exceptional tree list.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "RN_S91gTDLg",
+        "ts": "1:01:31",
+        "retrievedISO": "2026-12-11T07:30:07.257Z",
+        "endTs": "1:02:01"
+      },
+      "body": "Maui Arborist Committee"
+    },
     {
       "dateISO": "2026-09-09",
       "text": "The chair is doing tree value assessments so families can get more money back from the lawsuit.",

@@ -10,22 +10,22 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2024-01-11",
-  "lastSeenISO": "2026-09-09",
+  "lastSeenISO": "2026-12-09",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-10",
   "boards": [
     {
-      "name": "Arborist Committee",
+      "name": "Maui Arborist Committee",
       "group": "council",
       "short": []
     },
     {
-      "name": "Maui Arborist Committee",
+      "name": "Arborist Committee",
       "group": "council",
       "short": []
     },
@@ -39,6 +39,32 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-09",
+      "text": "The tall beams will not go back up yet because more wind could come.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "RN_S91gTDLg",
+        "ts": "0:02:51",
+        "retrievedISO": "2026-12-11T07:30:07.257Z",
+        "endTs": "0:03:21"
+      },
+      "body": "Maui Arborist Committee"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "Hurricane winds knocked down some tall support beams under the banyan tree, and no one was hurt.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "RN_S91gTDLg",
+        "ts": "0:02:41",
+        "retrievedISO": "2026-12-11T07:30:07.257Z",
+        "endTs": "0:03:11"
+      },
+      "body": "Maui Arborist Committee"
+    },
     {
       "dateISO": "2026-09-09",
       "text": "The chair said the banyan tree will stay closed for another year and a half.",
