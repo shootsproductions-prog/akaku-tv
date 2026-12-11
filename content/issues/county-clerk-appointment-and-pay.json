@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-10-22",
+  "firstSeenISO": "2023-02-03",
   "lastSeenISO": "2024-10-22",
   "signals": {
     "meetingsLast30d": 0,
@@ -24,6 +24,11 @@
       "short": [
         "GREAT"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
   "bills": [
@@ -68,6 +73,45 @@
         "endTs": "0:56:08"
       },
       "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-02-03",
+      "text": "Council staff will tell clerk applicants they may be asked questions when the item is called up.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xFIkgOrWfwA",
+        "ts": "0:58:44",
+        "retrievedISO": "2026-10-23T05:26:41.919Z",
+        "endTs": "0:59:14"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-02-03",
+      "text": "One applicant for the clerk jobs told the council about his experience.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xFIkgOrWfwA",
+        "ts": "0:55:11",
+        "retrievedISO": "2026-10-23T05:26:41.919Z",
+        "endTs": "0:55:41"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-02-03",
+      "text": "A testifier called the proposed pay raise for the county clerk excessive.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xFIkgOrWfwA",
+        "ts": "0:22:52",
+        "retrievedISO": "2026-10-23T05:26:41.919Z",
+        "endTs": "0:23:28"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

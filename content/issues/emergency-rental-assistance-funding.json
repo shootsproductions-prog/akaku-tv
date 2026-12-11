@@ -7,7 +7,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2023-11-06",
+  "firstSeenISO": "2023-01-27",
   "lastSeenISO": "2023-11-20",
   "signals": {
     "meetingsLast30d": 0,
@@ -30,7 +30,9 @@
       ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 207 (2023)"
+  ],
   "timeline": [
     {
       "dateISO": "2023-11-20",
@@ -187,6 +189,71 @@
         "endTs": "0:13:09"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-01-27",
+      "text": "Another member said the bill allows an initial $5 million in rental assistance.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "nuOU9D6oE_0",
+        "ts": "6:30:07",
+        "retrievedISO": "2026-10-23T05:48:31.746Z",
+        "endTs": "6:30:37"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-01-27",
+      "text": "A member said 2,360 households received help through the program.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "nuOU9D6oE_0",
+        "ts": "6:29:28",
+        "retrievedISO": "2026-10-23T05:48:31.746Z",
+        "endTs": "6:29:58"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-01-27",
+      "text": "Members took up Bill 207, which changes the budget for emergency rental assistance.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "nuOU9D6oE_0",
+        "ts": "6:28:39",
+        "retrievedISO": "2026-10-23T05:48:31.746Z",
+        "endTs": "6:29:28"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-01-27",
+      "text": "A member said funding for the program was already in place, so the timing was not urgent.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "nuOU9D6oE_0",
+        "ts": "6:27:09",
+        "retrievedISO": "2026-10-23T05:48:31.746Z",
+        "endTs": "6:27:42"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-01-27",
+      "text": "A member said people are struggling to pay rent and asked the council to act with urgency.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "nuOU9D6oE_0",
+        "ts": "6:26:36",
+        "retrievedISO": "2026-10-23T05:48:31.746Z",
+        "endTs": "6:27:07"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

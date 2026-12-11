@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2023-05-23",
+  "firstSeenISO": "2023-04-20",
   "lastSeenISO": "2026-04-14",
   "signals": {
     "meetingsLast30d": 0,
@@ -523,6 +523,19 @@
         "endTs": "1:18:24"
       },
       "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-04-20",
+      "text": "A council member proposed up to $5 million from the Open Space Fund to buy Kīhei wetlands for drainage.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-yMaueplpUU",
+        "ts": "5:23:17",
+        "retrievedISO": "2026-10-23T01:51:05.885Z",
+        "endTs": "5:24:00"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
   "sourceTypes": [

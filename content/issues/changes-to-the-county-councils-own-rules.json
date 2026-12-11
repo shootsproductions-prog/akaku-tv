@@ -1,13 +1,13 @@
 {
   "slug": "changes-to-the-county-councils-own-rules",
   "title": "Changes to the County Council's own rules",
-  "summary": "On January 2, 2025, the council passed a rule 9 to 0 sending an unscheduled bill to its author's committee, after members changed the limit from three months to 90 days. It also added Rule 19 on amending bills at final reading and approved renumbering several rules. In September 2024, it adopted Resolution 24-159, changing Rule 22.",
+  "summary": "On January 2, 2025, the council approved renumbering several rules and added Rule 19 on amending bills at final reading. It also passed, 9 to 0, a rule sending an unscheduled bill to its author's committee after 90 days, and a public hearing rule, also 9 to 0. Earlier, in September 2024, it adopted Resolution 24-159 changing Rule 22, after the 2023 rewrite was deferred.",
   "topics": [
     "government"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-09-13",
+  "firstSeenISO": "2023-02-03",
   "lastSeenISO": "2025-01-02",
   "signals": {
     "meetingsLast30d": 0,
@@ -21,9 +21,18 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
+      ]
     }
   ],
   "bills": [
+    "Resolution 23-5",
+    "Resolution 23-30",
     "Resolution 24-159"
   ],
   "timeline": [
@@ -102,6 +111,149 @@
         "ts": "1:34:36",
         "retrievedISO": "2026-10-19T12:43:58.982Z",
         "endTs": "1:35:51"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-02-24",
+      "text": "The motion to defer passed with seven ayes, one no and one excused, as announced.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2XlTojHyAoI",
+        "ts": "3:17:11",
+        "retrievedISO": "2026-10-23T05:02:42.592Z",
+        "endTs": "3:17:41"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-02-24",
+      "text": "The Council Chair said the rules would probably be taken up after budget.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2XlTojHyAoI",
+        "ts": "3:15:36",
+        "retrievedISO": "2026-10-23T05:02:42.592Z",
+        "endTs": "3:16:21"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-02-24",
+      "text": "The Council Chair moved to defer, or postpone, the rules, citing slow progress.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2XlTojHyAoI",
+        "ts": "3:13:28",
+        "retrievedISO": "2026-10-23T05:02:42.592Z",
+        "endTs": "3:14:04"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-02-24",
+      "text": "The committee's attorney said he believed amending the rules at the full council needs a two-thirds vote.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2XlTojHyAoI",
+        "ts": "2:56:21",
+        "retrievedISO": "2026-10-23T05:02:42.592Z",
+        "endTs": "2:57:22"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-02-24",
+      "text": "Motion to delete Rule 5: A member moved to delete current Rule 5.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2XlTojHyAoI",
+        "ts": "2:04:32",
+        "retrievedISO": "2026-10-23T05:02:42.592Z",
+        "endTs": "2:05:03"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-02-24",
+      "text": "Motion to reinstate current Rule 1: The motion to keep current Rule 1 failed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2XlTojHyAoI",
+        "ts": "1:34:35",
+        "retrievedISO": "2026-10-23T05:02:42.592Z",
+        "endTs": "1:36:01"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-02-24",
+      "text": "One proposed change would let the Council Chair send any new bill or resolution straight to a committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2XlTojHyAoI",
+        "ts": "1:07:39",
+        "retrievedISO": "2026-10-23T05:02:42.592Z",
+        "endTs": "1:08:56"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-02-24",
+      "text": "Motion to amend Resolution 23-30 by substituting a new Exhibit A: The Council Chair moved to substitute a new Exhibit A based on Resolution 23-5, and it was seconded.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2XlTojHyAoI",
+        "ts": "0:57:11",
+        "retrievedISO": "2026-10-23T05:02:42.592Z",
+        "endTs": "0:57:53"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-02-24",
+      "text": "The vice chair said her Resolution 23-30 was written in response to testimony on January 2.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2XlTojHyAoI",
+        "ts": "0:47:22",
+        "retrievedISO": "2026-10-23T05:02:42.592Z",
+        "endTs": "0:48:21"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-02-24",
+      "text": "A testifier said the proposed rules would limit public testimony.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "2XlTojHyAoI",
+        "ts": "0:09:21",
+        "retrievedISO": "2026-10-23T05:02:42.592Z",
+        "endTs": "0:09:51"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-02-03",
+      "text": "Members and the public were told the council rules will go to a committee, with no decisions on them planned today.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xFIkgOrWfwA",
+        "ts": "1:48:37",
+        "retrievedISO": "2026-10-23T05:26:41.919Z",
+        "endTs": "1:49:10"
       },
       "body": "County Council Meeting"
     }

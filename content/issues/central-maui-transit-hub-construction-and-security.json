@@ -7,7 +7,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2023-12-14",
+  "firstSeenISO": "2023-03-10",
   "lastSeenISO": "2026-04-21",
   "signals": {
     "meetingsLast30d": 0,
@@ -38,6 +38,8 @@
     }
   ],
   "bills": [
+    "Bill 7 (2023)",
+    "Bill 8 (2023)",
     "Bill 127 (2023)",
     "Bill 127 (2024)",
     "Bill 127 (2026)"
@@ -172,6 +174,45 @@
         "endTs": "1:43:33"
       },
       "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-04-05",
+      "text": "Transportation expects the Transit Hub to be finished by the end of this summer.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "z5my-Tclnu0",
+        "ts": "0:30:00",
+        "retrievedISO": "2026-10-23T03:04:12.688Z",
+        "endTs": "0:30:30"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-03-23",
+      "text": "The transportation director said the Transit Hub is expected to be finished this summer.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "bJ9zZZkwx7I",
+        "ts": "2:15:00",
+        "retrievedISO": "2026-10-23T03:42:01.307Z",
+        "endTs": "2:15:30"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-03-10",
+      "text": "Bills 7 and 8 passed, adding half a million dollars for a Central Maui Transit Hub.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "rABjMOpwOUk",
+        "ts": "4:43:22",
+        "retrievedISO": "2026-10-23T04:23:35.568Z",
+        "endTs": "4:44:45"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

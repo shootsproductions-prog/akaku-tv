@@ -7,7 +7,7 @@
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2024-09-10",
+  "firstSeenISO": "2023-05-22",
   "lastSeenISO": "2026-09-04",
   "signals": {
     "meetingsLast30d": 0,
@@ -32,6 +32,7 @@
   ],
   "bills": [
     "Bill 98 (2026)",
+    "Resolution 23-82",
     "Resolution 24-71",
     "Resolution 24-81",
     "Resolution 26-132"
@@ -203,6 +204,45 @@
         "ts": "0:11:39",
         "retrievedISO": "2026-10-19T13:21:59.631Z",
         "endTs": "0:12:27"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-05-22",
+      "text": "After an executive session (a closed-door discussion), the committee voted 5–0 to recommend Resolution 23-82.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "9bR4czWX4eQ",
+        "ts": "1:28:15",
+        "retrievedISO": "2026-10-22T23:42:26.741Z",
+        "endTs": "1:29:26"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-05-22",
+      "text": "A county lawyer said only whistleblower and unlawful termination claims remain in that lawsuit.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "9bR4czWX4eQ",
+        "ts": "1:17:02",
+        "retrievedISO": "2026-10-22T23:42:26.741Z",
+        "endTs": "1:17:36"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2023-05-22",
+      "text": "Resolution 23-82 would settle a lawsuit by Christopher Salem against the County.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "9bR4czWX4eQ",
+        "ts": "0:53:06",
+        "retrievedISO": "2026-10-22T23:42:26.741Z",
+        "endTs": "0:53:41"
       },
       "body": "County Council Government Relations, Ethics, and Transparency Committee"
     }

@@ -29,7 +29,9 @@
       "short": []
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 40 (2023)"
+  ],
   "timeline": [
     {
       "dateISO": "2024-11-26",
@@ -108,6 +110,19 @@
         "endTs": "0:19:43"
       },
       "body": "Maui Planning Commission"
+    },
+    {
+      "dateISO": "2023-05-09",
+      "text": "Bill 40 adds a $1.25 million state grant for the Kānaha Beach Park Greywater Reuse Project.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xFyuVW869dM",
+        "ts": "0:38:46",
+        "retrievedISO": "2026-10-18T15:09:38.100Z",
+        "endTs": "0:39:19"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2023-04-28",

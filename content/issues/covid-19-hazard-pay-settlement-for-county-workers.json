@@ -8,7 +8,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2025-04-27",
+  "firstSeenISO": "2023-03-21",
   "lastSeenISO": "2025-07-25",
   "signals": {
     "meetingsLast30d": 0,
@@ -31,7 +31,9 @@
       ]
     }
   ],
-  "bills": [],
+  "bills": [
+    "Bill 17 (2023)"
+  ],
   "timeline": [
     {
       "dateISO": "2025-07-25",
@@ -69,6 +71,32 @@
         "ts": "0:49:53",
         "retrievedISO": "2026-10-22T00:42:37.646Z",
         "endTs": "0:50:32"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-03-21",
+      "text": "The County's lawyer said the council cannot add conditions to this money.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "We2V04RjBtg",
+        "ts": "0:48:46",
+        "retrievedISO": "2026-10-23T04:04:36.169Z",
+        "endTs": "0:49:22"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-03-21",
+      "text": "Bill 17 would add $7 million from carryover savings to temporary hazard pay tied to COVID-19 grievances.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "We2V04RjBtg",
+        "ts": "0:22:33",
+        "retrievedISO": "2026-10-23T04:04:36.169Z",
+        "endTs": "0:23:11"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     }

@@ -1,14 +1,14 @@
 {
   "slug": "shortage-of-911-dispatchers",
   "title": "Shortage of 911 dispatchers",
-  "summary": "On April 24, 2024, members raised retention pay for emergency services dispatchers from $750 to $1,000 per month. In March 2024 the police chief said four dispatchers left after the fire and that 28 of the open jobs are for dispatchers. In April 2023, corporation counsel said retention pay details must be worked out between the department and the union.",
+  "summary": "On April 24, 2024, members raised retention pay for emergency services dispatchers from $750 to $1,000 per month. In March, the police chief said four dispatchers left after the fire, 28 open jobs are for dispatchers, and the department is about two dispatchers from having to stop answering some calls. In 2023, the committee approved $500,000 to maintain the 911 system during its conversion.",
   "topics": [
     "public-safety",
     "government"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2023-04-26",
+  "firstSeenISO": "2023-02-03",
   "lastSeenISO": "2024-04-24",
   "signals": {
     "meetingsLast30d": 0,
@@ -29,9 +29,21 @@
       "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
       "group": "council",
       "short": []
+    },
+    {
+      "name": "County Council Efficiency Solutions and Circular Systems Committee",
+      "group": "council",
+      "short": []
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     }
   ],
-  "bills": [],
+  "bills": [
+    "Resolution 23-29"
+  ],
   "timeline": [
     {
       "dateISO": "2024-04-24",
@@ -73,6 +85,19 @@
       "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
     },
     {
+      "dateISO": "2023-05-11",
+      "text": "Asked about 911 dispatcher shortages, she said a working group is a first step.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "94DWq065K-M",
+        "ts": "1:37:46",
+        "retrievedISO": "2026-10-22T23:44:01.547Z",
+        "endTs": "1:39:16"
+      },
+      "body": "County Council Efficiency Solutions and Circular Systems Committee"
+    },
+    {
       "dateISO": "2023-04-26",
       "text": "Corporation counsel said dispatcher retention pay details must be worked out between the department and the union.",
       "basis": "said-at-meeting",
@@ -97,6 +122,32 @@
         "endTs": "2:13:11"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-02-03",
+      "text": "Resolution 23-29 urges the administration to recognize 911 dispatchers as first responders.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "jPnOtuaVyt8",
+        "ts": "5:47:39",
+        "retrievedISO": "2026-10-23T05:29:27.689Z",
+        "endTs": "5:48:11"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-02-03",
+      "text": "A fire department assistant chief supported Resolution 23-29, which urges the administration to recognize 911 dispatchers as first responders.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xFIkgOrWfwA",
+        "ts": "1:01:10",
+        "retrievedISO": "2026-10-23T05:26:41.919Z",
+        "endTs": "1:01:53"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

@@ -7,7 +7,7 @@
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2023-08-04",
+  "firstSeenISO": "2023-01-27",
   "lastSeenISO": "2025-10-24",
   "signals": {
     "meetingsLast30d": 0,
@@ -37,7 +37,8 @@
     "Bill 40 (2025)",
     "Bill 74 (2023)",
     "Bill 74 (2024)",
-    "Bill 74 (2025)"
+    "Bill 74 (2025)",
+    "Bill 103 (2023)"
   ],
   "timeline": [
     {
@@ -1038,6 +1039,149 @@
         "ts": "4:41:31",
         "retrievedISO": "2026-10-22T20:43:56.274Z",
         "endTs": "4:42:47"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-01-27",
+      "text": "The council voted 5-4 to file the item.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V--A62MVoJM",
+        "ts": "2:09:47",
+        "retrievedISO": "2026-10-23T05:42:05.538Z",
+        "endTs": "2:10:28"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-01-27",
+      "text": "A county lawyer said that when a veto is not overridden, the bill is lost.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V--A62MVoJM",
+        "ts": "2:06:55",
+        "retrievedISO": "2026-10-23T05:42:05.538Z",
+        "endTs": "2:07:25"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-01-27",
+      "text": "The override failed, four ayes to five noes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V--A62MVoJM",
+        "ts": "2:06:24",
+        "retrievedISO": "2026-10-23T05:42:05.538Z",
+        "endTs": "2:06:54"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-01-27",
+      "text": "A council member said current deed restrictions last five, eight or 10 years, depending on income level.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V--A62MVoJM",
+        "ts": "1:55:23",
+        "retrievedISO": "2026-10-23T05:42:05.538Z",
+        "endTs": "1:55:53"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-01-27",
+      "text": "A council member said affordable homes built with county subsidies have been resold at market rates after 10 years.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V--A62MVoJM",
+        "ts": "1:46:17",
+        "retrievedISO": "2026-10-23T05:42:05.538Z",
+        "endTs": "1:46:52"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-01-27",
+      "text": "A council member said the bill keeps homes affordable for 30 years, then opens them to anyone planning to live and work here.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V--A62MVoJM",
+        "ts": "1:42:03",
+        "retrievedISO": "2026-10-23T05:42:05.538Z",
+        "endTs": "1:42:33"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-01-27",
+      "text": "A council member moved to override the veto.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V--A62MVoJM",
+        "ts": "1:36:43",
+        "retrievedISO": "2026-10-23T05:42:05.538Z",
+        "endTs": "1:37:23"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-01-27",
+      "text": "A first motion to file (set aside) the item was withdrawn.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V--A62MVoJM",
+        "ts": "1:34:30",
+        "retrievedISO": "2026-10-23T05:42:05.538Z",
+        "endTs": "1:35:00"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-01-27",
+      "text": "A realtor opposed the override, saying over half of applicants on one project did not want a 20-year deed restriction.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V--A62MVoJM",
+        "ts": "0:47:42",
+        "retrievedISO": "2026-10-23T05:42:05.538Z",
+        "endTs": "0:48:19"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-01-27",
+      "text": "A testifier backing an override (overturn) of the veto said affordable homes should not be resold at market prices.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V--A62MVoJM",
+        "ts": "0:14:01",
+        "retrievedISO": "2026-10-23T05:42:05.538Z",
+        "endTs": "0:14:35"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-01-27",
+      "text": "The first item was a veto of Bill 103, on deed restrictions (limits written into a home's deed) for workforce housing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V--A62MVoJM",
+        "ts": "0:05:43",
+        "retrievedISO": "2026-10-23T05:42:05.538Z",
+        "endTs": "0:06:18"
       },
       "body": "County Council Meeting"
     }

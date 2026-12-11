@@ -1,14 +1,14 @@
 {
   "slug": "permanent-west-maui-transit-center",
   "title": "Permanent West Maui Transit Center",
-  "summary": "Transportation is considering a site near the Pioneer Mill smokestack area for a permanent West Maui Transit Center. The center would replace the hub lost in the August 2023 wildfires. Losing that hub had forced the bus system to combine four West Maui routes into two.",
+  "summary": "Transportation is now seeking a permanent West Maui Transit Center to replace the hub lost in the August 2023 wildfires, and is considering a site near the Pioneer Mill smokestack area. Losing the hub forced the bus system to combine four West Maui routes into two. An earlier study found the Outlets of Maui and Pioneer Mill sites made the most sense, with Pioneer Mill seen as best over the long term.",
   "topics": [
     "transportation",
     "disaster-recovery"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-02-22",
+  "firstSeenISO": "2023-05-08",
   "lastSeenISO": "2026-04-07",
   "signals": {
     "meetingsLast30d": 0,
@@ -30,6 +30,13 @@
       "group": "council",
       "short": [
         "ADEPT"
+      ]
+    },
+    {
+      "name": "Water and Infrastructure Committee",
+      "group": "council",
+      "short": [
+        "WAI"
       ]
     }
   ],
@@ -73,6 +80,45 @@
         "endTs": "2:23:06"
       },
       "body": "County Council Agriculture, Diversification, Environment, and Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-05-08",
+      "text": "The council chair asked if anyone is working on a steady funding source for the hub and other improvements.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xOMrLcPXsao",
+        "ts": "1:54:18",
+        "retrievedISO": "2026-10-20T01:26:45.728Z",
+        "endTs": "1:54:52"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2023-05-08",
+      "text": "Over the long term, Pioneer Mill was seen as the best hub location.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xOMrLcPXsao",
+        "ts": "1:04:15",
+        "retrievedISO": "2026-10-20T01:26:45.728Z",
+        "endTs": "1:04:58"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2023-05-08",
+      "text": "The study found the Outlets of Maui and Pioneer Mill sites made the most sense for a transit hub.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "xOMrLcPXsao",
+        "ts": "1:02:41",
+        "retrievedISO": "2026-10-20T01:26:45.728Z",
+        "endTs": "1:03:11"
+      },
+      "body": "County Council Water and Infrastructure Committee"
     }
   ],
   "sourceTypes": [

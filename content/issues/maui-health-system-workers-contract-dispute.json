@@ -1,14 +1,14 @@
 {
   "slug": "maui-health-system-workers-contract-dispute",
   "title": "Maui Health System workers' contract dispute",
-  "summary": "On November 26, 2024, a nurse on the bargaining team testified in favor of Resolution 24-189. The resolution backs health care workers at Maui Health System.",
+  "summary": "On November 26, 2024, a nurse on the bargaining team testified in support of Resolution 24-189, which backs Maui Health System health care workers, and explained staffing ratios. This follows Resolution 23-105, adopted nine to zero in March 2023, which urged Maui Health System to resolve its labor dispute with county health care workers. At that time, a hospital worker said workers had waited over nine months for a contract.",
   "topics": [
     "health",
     "economy"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-11-26",
+  "firstSeenISO": "2023-03-10",
   "lastSeenISO": "2024-11-26",
   "signals": {
     "meetingsLast30d": 0,
@@ -25,6 +25,7 @@
     }
   ],
   "bills": [
+    "Resolution 23-105",
     "Resolution 24-189"
   ],
   "timeline": [
@@ -38,6 +39,45 @@
         "ts": "0:25:16",
         "retrievedISO": "2026-10-21T18:04:36.529Z",
         "endTs": "0:25:55"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-03-10",
+      "text": "The council adopted it with nine ayes and zero noes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "rABjMOpwOUk",
+        "ts": "4:20:28",
+        "retrievedISO": "2026-10-23T04:23:35.568Z",
+        "endTs": "4:20:58"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-03-10",
+      "text": "Resolution 23-105 urges Maui Health System to resolve its labor dispute with county health care workers.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "rABjMOpwOUk",
+        "ts": "4:01:39",
+        "retrievedISO": "2026-10-23T04:23:35.568Z",
+        "endTs": "4:02:09"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-03-10",
+      "text": "A hospital worker testified that workers have waited over nine months for a contract.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "rABjMOpwOUk",
+        "ts": "0:57:40",
+        "retrievedISO": "2026-10-23T04:23:35.568Z",
+        "endTs": "0:58:10"
       },
       "body": "County Council Meeting"
     }
