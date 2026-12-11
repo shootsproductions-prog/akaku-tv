@@ -1,7 +1,7 @@
 {
   "slug": "gulch-and-stream-sediment-removal-for-flood-control",
   "title": "Gulch and stream sediment removal for flood control",
-  "summary": "As of December 2026, deer fencing was not approved, so the Kīhei gulch work is mostly sediment removal and grass seeding. Once the grant is signed, the county will hire design services to set a baseline for removal. A request for more than $20 million to clear three gulches, with about 300,000 cubic yards of sediment, is with the USDA.",
+  "summary": "On Dec. 2, Public Works said it cannot hire contractors until the federal grant agreement is signed; after that, the county will hire design services to set a sediment removal baseline. Deer fencing was not approved, and the already-cleaned Lahaina channel cannot be reimbursed. About 300,000 cubic yards of sediment in the Kīhei gulches needs removing, and a request of over $20 million for three gulches is with the USDA.",
   "topics": [
     "environment",
     "disaster-recovery"
@@ -13,7 +13,7 @@
   "signals": {
     "meetingsLast30d": 1,
     "meetingsLast90d": 2,
-    "mentionsLast30d": 2,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-11",
@@ -52,6 +52,32 @@
   "timeline": [
     {
       "dateISO": "2026-12-02",
+      "text": "Public Works hopes to present flood solutions to the council for budget consideration.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aTEDtLUAZWk",
+        "ts": "0:27:27",
+        "retrievedISO": "2026-12-10T01:22:47.174Z",
+        "endTs": "0:27:57"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "Results from a study of water flow in the three gulches are expected sometime next year.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aTEDtLUAZWk",
+        "ts": "0:26:31",
+        "retrievedISO": "2026-12-10T01:22:47.174Z",
+        "endTs": "0:27:28"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
       "text": "Deer fencing was not approved, so the work is mostly sediment removal and grass seeding.",
       "basis": "said-at-meeting",
       "source": {
@@ -65,6 +91,32 @@
     },
     {
       "dateISO": "2026-12-02",
+      "text": "Deer fencing was requested but not approved, so it is not part of this work.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aTEDtLUAZWk",
+        "ts": "0:13:33",
+        "retrievedISO": "2026-12-10T01:22:47.174Z",
+        "endTs": "0:14:03"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "A council member said the sediment removal will help capture the mud coming down the gulches.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aTEDtLUAZWk",
+        "ts": "0:12:10",
+        "retrievedISO": "2026-12-10T01:22:47.174Z",
+        "endTs": "0:12:40"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
       "text": "Once the grant is signed, the county will hire design services to set a baseline for sediment removal.",
       "basis": "said-at-meeting",
       "source": {
@@ -73,6 +125,32 @@
         "ts": "0:10:37",
         "retrievedISO": "2026-12-02T20:22:06.898Z",
         "endTs": "0:11:08"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "The Lahaina flood control channel was already cleaned, so that cost cannot be reimbursed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aTEDtLUAZWk",
+        "ts": "0:09:29",
+        "retrievedISO": "2026-12-10T01:22:47.174Z",
+        "endTs": "0:10:24"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "Public Works said it cannot hire contractors until the federal grant agreement is signed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aTEDtLUAZWk",
+        "ts": "0:07:00",
+        "retrievedISO": "2026-12-10T01:22:47.174Z",
+        "endTs": "0:07:30"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },

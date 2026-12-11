@@ -1,7 +1,7 @@
 {
   "slug": "paia-40-acre-housing-project-rezoning",
   "title": "Pāʻia 40-acre housing project rezoning",
-  "summary": "On November 18, 2026, the committee voted to recommend Bill 167 for the roughly 170-home Pāʻia project, adding conditions: zoning takes effect only after the State Land Use Commission approves reclassification, gap homes stay owner-occupied permanently, and vacation rentals are banned. The project includes 34 permanent affordable rentals and at least 26 gap homes. Water supply remains a concern, with the county system near capacity and demand estimated at 75,000 gallons a day.",
+  "summary": "On December 9 the council passed the EC Pāʻia zoning bill, as amended, five to three with one excused. It rejected a cap on private water and sewer rates for workforce units but required yearly reports on gap and workforce housing. The bill won't return to the council; the project goes next to the county planning commission and the Land Use Commission.",
   "topics": [
     "housing",
     "land-use",
@@ -10,15 +10,20 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2025-11-06",
-  "lastSeenISO": "2026-11-18",
+  "lastSeenISO": "2026-12-09",
   "signals": {
-    "meetingsLast30d": 2,
-    "meetingsLast90d": 2,
-    "mentionsLast30d": 6,
+    "meetingsLast30d": 5,
+    "meetingsLast90d": 5,
+    "mentionsLast30d": 15,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-11",
   "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Housing and Land Use Committee",
       "group": "council",
@@ -37,11 +42,6 @@
       "short": []
     },
     {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
-    },
-    {
       "name": "Disaster Recovery, International Affairs, and Planning Committee",
       "group": "council",
       "short": [
@@ -56,6 +56,383 @@
     "Resolution 26-84"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-09",
+      "text": "The project's attorney said the rezoning might come up for second reading on the 23rd.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "WGmNyLovSEI",
+        "ts": "5:19:28",
+        "retrievedISO": "2026-12-11T04:42:24.935Z",
+        "endTs": "5:19:58"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "The attorney said 34 affordable units in perpetuity and 26 gap units are already conditions of the project.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "WGmNyLovSEI",
+        "ts": "5:18:53",
+        "retrievedISO": "2026-12-11T04:42:24.935Z",
+        "endTs": "5:19:23"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "A Lower Pāʻia homeowner spoke in strong opposition to the EC Pāʻia project.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "WGmNyLovSEI",
+        "ts": "4:52:27",
+        "retrievedISO": "2026-12-11T04:42:24.935Z",
+        "endTs": "4:53:16"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "A supporter said Pāʻia now has no income-restricted workforce housing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "WGmNyLovSEI",
+        "ts": "2:59:21",
+        "retrievedISO": "2026-12-11T04:42:24.935Z",
+        "endTs": "2:59:51"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "The council is considering Bills 167 and 168 for the EC Pāʻia project.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "WGmNyLovSEI",
+        "ts": "2:56:45",
+        "retrievedISO": "2026-12-11T04:42:24.935Z",
+        "endTs": "2:57:15"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "The final vote on the zoning bill, as amended, was five ayes, three noes and one excused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "N2JOt48d16g",
+        "ts": "2:33:19",
+        "retrievedISO": "2026-12-11T03:42:53.074Z",
+        "endTs": "2:34:27"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "A Pāʻia resident asked the council to require at least 30% of the lower 33 acres as park and open space.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "WGmNyLovSEI",
+        "ts": "2:14:32",
+        "retrievedISO": "2026-12-11T04:42:24.935Z",
+        "endTs": "2:15:02"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "The same testifier asked the council to defer its vote on Pāʻia.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "eAQujZqfmIs",
+        "ts": "2:01:35",
+        "retrievedISO": "2026-12-10T04:03:01.735Z",
+        "endTs": "2:02:26"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "A testifier said the project would include 110 market-priced houses.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "eAQujZqfmIs",
+        "ts": "2:00:50",
+        "retrievedISO": "2026-12-10T04:03:01.735Z",
+        "endTs": "2:01:20"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "A testifier said the Pāʻia aquifer is pumped at twice its sustainable yield.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "eAQujZqfmIs",
+        "ts": "1:59:28",
+        "retrievedISO": "2026-12-10T04:03:01.735Z",
+        "endTs": "1:59:58"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "Amendment adding gap housing and workforce housing information to the annual compliance reports: Members approved the reworded amendment on yearly reports for gap housing and workforce housing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "N2JOt48d16g",
+        "ts": "1:55:18",
+        "retrievedISO": "2026-12-11T03:42:53.074Z",
+        "endTs": "1:55:51"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "A reworded amendment required yearly reports on gap housing prices and workforce rent rules.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "N2JOt48d16g",
+        "ts": "1:53:47",
+        "retrievedISO": "2026-12-11T03:42:53.074Z",
+        "endTs": "1:54:48"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "The developer's attorney said some proposed conditions are not constitutional.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "N2JOt48d16g",
+        "ts": "1:53:03",
+        "retrievedISO": "2026-12-11T03:42:53.074Z",
+        "endTs": "1:53:33"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "The developer's signed agreement must be executed before the bill is posted for second and final reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "N2JOt48d16g",
+        "ts": "1:39:42",
+        "retrievedISO": "2026-12-11T03:42:53.074Z",
+        "endTs": "1:40:12"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "The zoning bill will not return to the council; the project goes next to the county planning commission and the Land Use Commission.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "N2JOt48d16g",
+        "ts": "1:37:29",
+        "retrievedISO": "2026-12-11T03:42:53.074Z",
+        "endTs": "1:37:59"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "A testifier supported the Pāʻia project, saying housing is important.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "eAQujZqfmIs",
+        "ts": "1:37:17",
+        "retrievedISO": "2026-12-10T04:03:01.735Z",
+        "endTs": "1:38:38"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "A testifier said the final vote would come two days before Christmas.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "eAQujZqfmIs",
+        "ts": "1:32:12",
+        "retrievedISO": "2026-12-10T04:03:01.735Z",
+        "endTs": "1:32:42"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "The council rejected a cap on private water and sewer rates for the project's workforce units.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "N2JOt48d16g",
+        "ts": "1:30:05",
+        "retrievedISO": "2026-12-11T03:42:53.074Z",
+        "endTs": "1:30:35"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "Amendment capping private water and sewer rates for workforce housing units at the county general water consumer rate: The amendment to cap private water and sewer rates for workforce units failed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "N2JOt48d16g",
+        "ts": "1:29:44",
+        "retrievedISO": "2026-12-11T03:42:53.074Z",
+        "endTs": "1:30:32"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "A testifier said the Pāʻia-Haʻikū Community Plan is 31 years old.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "eAQujZqfmIs",
+        "ts": "1:29:25",
+        "retrievedISO": "2026-12-10T04:03:01.735Z",
+        "endTs": "1:29:55"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "The project needs 75,000 gallons of drinking water and 55,000 gallons of non-drinking water.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "N2JOt48d16g",
+        "ts": "1:18:39",
+        "retrievedISO": "2026-12-11T03:42:53.074Z",
+        "endTs": "1:19:09"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "The developer's side said the likely water source is a skimming well already on the property.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "N2JOt48d16g",
+        "ts": "1:18:14",
+        "retrievedISO": "2026-12-11T03:42:53.074Z",
+        "endTs": "1:18:44"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "The developer's attorney said the cost should be borne by the project's residents, whichever units they live in.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "N2JOt48d16g",
+        "ts": "1:16:08",
+        "retrievedISO": "2026-12-11T03:42:53.074Z",
+        "endTs": "1:16:38"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "The member who proposed the cap said private water and sewer systems generally charge many times more than the public system, which could affect workforce unit affordability.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "N2JOt48d16g",
+        "ts": "1:14:28",
+        "retrievedISO": "2026-12-11T03:42:53.074Z",
+        "endTs": "1:14:58"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "That amendment passed with eight ayes and one excused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "N2JOt48d16g",
+        "ts": "1:13:33",
+        "retrievedISO": "2026-12-11T03:42:53.074Z",
+        "endTs": "1:14:03"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "A testifier said the project would add 270 residents and 340 or more cars going into Pāʻia.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "eAQujZqfmIs",
+        "ts": "1:09:46",
+        "retrievedISO": "2026-12-10T04:03:01.735Z",
+        "endTs": "1:10:16"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "A testifier opposed rezoning land in Pāʻia, citing traffic.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "eAQujZqfmIs",
+        "ts": "1:08:54",
+        "retrievedISO": "2026-12-10T04:03:01.735Z",
+        "endTs": "1:09:25"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "A council member proposed adding a playground and yearly compliance reports to the project's zoning conditions.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "N2JOt48d16g",
+        "ts": "1:04:29",
+        "retrievedISO": "2026-12-11T03:42:53.074Z",
+        "endTs": "1:05:40"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "The project plans about 170 rentals, including 34 workforce housing units and 26 for gap group households.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "N2JOt48d16g",
+        "ts": "0:36:49",
+        "retrievedISO": "2026-12-11T03:42:53.074Z",
+        "endTs": "0:37:19"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-11-18",
       "text": "Another amendment makes the zoning take effect only after the State Land Use Commission votes to reclassify the land from agriculture to urban.",

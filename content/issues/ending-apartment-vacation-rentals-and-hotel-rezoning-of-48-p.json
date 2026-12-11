@@ -9,11 +9,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2025-06-09",
-  "lastSeenISO": "2026-12-01",
+  "lastSeenISO": "2026-12-09",
   "signals": {
-    "meetingsLast30d": 5,
-    "meetingsLast90d": 10,
-    "mentionsLast30d": 15,
+    "meetingsLast30d": 7,
+    "meetingsLast90d": 12,
+    "mentionsLast30d": 19,
     "upcomingEvent": {
       "dateISO": "2028-12-31",
       "what": "Bill 9 ends vacation rentals in West Maui apartment districts",
@@ -28,6 +28,11 @@
   "asOfISO": "2026-12-11",
   "boards": [
     {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
+    {
       "name": "Housing and Land Use Committee",
       "group": "council",
       "short": [
@@ -37,11 +42,6 @@
     {
       "name": "Maui Planning Commission",
       "group": "board",
-      "short": []
-    },
-    {
-      "name": "Maui County Council",
-      "group": "council",
       "short": []
     },
     {
@@ -76,6 +76,58 @@
     "Resolution 26-194"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-09",
+      "text": "Proposed amendments to the apartment-to-hotel rezoning bills were postponed to be taken up with Committee Report 26-85.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "WGmNyLovSEI",
+        "ts": "5:11:56",
+        "retrievedISO": "2026-12-11T04:42:24.935Z",
+        "endTs": "5:12:27"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "Motion to recommend adoption of Resolution 26-194, incorporating any non-substantive revisions: The committee recommended adoption of Resolution 26-194.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "dAhB9ZWpfjw",
+        "ts": "2:29:23",
+        "retrievedISO": "2026-12-10T01:42:26.500Z",
+        "endTs": "2:30:54"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "The chair said amendments could maybe be made at a council meeting, but not at this committee meeting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "dAhB9ZWpfjw",
+        "ts": "1:51:45",
+        "retrievedISO": "2026-12-10T01:42:26.500Z",
+        "endTs": "1:52:15"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "The chair said the committee could discuss only the five listed properties and could not make amendments today.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "dAhB9ZWpfjw",
+        "ts": "1:51:39",
+        "retrievedISO": "2026-12-10T01:42:26.500Z",
+        "endTs": "1:52:09"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
     {
       "dateISO": "2026-12-01",
       "text": "A testifier said a household must earn $250,000 a year to afford a $1 million home under county and state guidelines.",
@@ -130,6 +182,19 @@
     },
     {
       "dateISO": "2026-12-01",
+      "text": "A Realtors Association of Maui testifier urged adding more properties to both resolutions.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "dAhB9ZWpfjw",
+        "ts": "0:55:55",
+        "retrievedISO": "2026-12-10T01:42:26.500Z",
+        "endTs": "0:56:25"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
       "text": "The family said they cannot secure financing or start rebuilding plans without clarity on transient use.",
       "basis": "said-at-meeting",
       "source": {
@@ -177,6 +242,58 @@
         "ts": "0:47:43",
         "retrievedISO": "2026-12-02T05:22:18.888Z",
         "endTs": "0:48:13"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "A member of the owner family said there is no clear path to confirm they can rebuild with the same visitor use as before the fire.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "dAhB9ZWpfjw",
+        "ts": "0:40:32",
+        "retrievedISO": "2026-12-10T01:42:26.500Z",
+        "endTs": "0:41:02"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "The family member said their goal is to rebuild what existed, not expand it.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "dAhB9ZWpfjw",
+        "ts": "0:40:05",
+        "retrievedISO": "2026-12-10T01:42:26.500Z",
+        "endTs": "0:40:35"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "A member of the owner family said they lost everything in the 2023 Lahaina wildfires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "dAhB9ZWpfjw",
+        "ts": "0:39:43",
+        "retrievedISO": "2026-12-10T01:42:26.500Z",
+        "endTs": "0:40:20"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "A representative for the property said the owners can ask the Maui Planning Commission for an Special Management Area (SMA) (special management area) permit to rebuild on the shoreline.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "dAhB9ZWpfjw",
+        "ts": "0:38:19",
+        "retrievedISO": "2026-12-10T01:42:26.500Z",
+        "endTs": "0:38:49"
       },
       "body": "County Council Housing and Land Use Committee"
     },
@@ -307,6 +424,45 @@
         "ts": "0:12:48",
         "retrievedISO": "2026-12-02T05:22:18.888Z",
         "endTs": "0:13:18"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "Resolution 26-130 includes the Makai Sunset Inn, a 21-unit hotel that burned in the Lahaina fire.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "dAhB9ZWpfjw",
+        "ts": "0:05:35",
+        "retrievedISO": "2026-12-10T01:42:26.500Z",
+        "endTs": "0:06:41"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "The chair said properties where the median unit value is at least $1 million are less likely to be attainable for local residents.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "dAhB9ZWpfjw",
+        "ts": "0:03:46",
+        "retrievedISO": "2026-12-10T01:42:26.500Z",
+        "endTs": "0:04:16"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "Taking up both agenda items together: Members agreed without objection to take up both agenda items together.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "dAhB9ZWpfjw",
+        "ts": "0:02:55",
+        "retrievedISO": "2026-12-10T01:42:26.500Z",
+        "endTs": "0:03:25"
       },
       "body": "County Council Housing and Land Use Committee"
     },

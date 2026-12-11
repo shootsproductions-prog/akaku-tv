@@ -1,7 +1,7 @@
 {
   "slug": "wailea-golf-course-redevelopment-of-about-900-homes",
   "title": "Wailea golf course redevelopment of about 900 homes",
-  "summary": "A testifier on Oct. 7 asked the County to study infrastructure, safety and costs before approving a golf course redevelopment of about 900 homes, warning it would remove open space and that about 8,000 more homes are projected in South Maui. On Oct. 5, the golf representative said no home number is set, though 225 acres could hold 600 to 1,000, and agreed with the community association president to work together on traffic. A community group's president had asked on Sept. 30 that the land not be designated until safe service is shown.",
+  "summary": "On December 2, the committee chair said no vote had been taken on the golf course redevelopment proposal, so there was nothing to remove from the South Maui plan, after a testifier asked for its removal. Testifiers have urged infrastructure, safety and cost studies before approval of about 900 homes. The golf representative said 225 acres could hold 600 to 1,000 homes, with no number set.",
   "topics": [
     "land-use",
     "housing"
@@ -9,11 +9,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-09-30",
-  "lastSeenISO": "2026-10-07",
+  "lastSeenISO": "2026-12-02",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 2,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 3,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-11",
@@ -28,6 +28,32 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-02",
+      "text": "The chair said the committee never voted on the golf proposal, so there was nothing to remove yet.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "i7cxORBaJcc",
+        "ts": "0:13:39",
+        "retrievedISO": "2026-12-10T01:02:48.883Z",
+        "endTs": "0:14:39"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "One testifier asked the committee to remove a golf course redevelopment proposal from the South Maui plan.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "i7cxORBaJcc",
+        "ts": "0:10:23",
+        "retrievedISO": "2026-12-10T01:02:48.883Z",
+        "endTs": "0:10:53"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
     {
       "dateISO": "2026-10-07",
       "text": "The testifier said workforce housing depends on safe access, reliable infrastructure and long-term affordability.",

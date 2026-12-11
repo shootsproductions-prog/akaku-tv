@@ -1,7 +1,7 @@
 {
   "slug": "ten-year-shoreline-survey-conditions-on-coastal-permits",
   "title": "Ten-year shoreline survey conditions on coastal permits",
-  "summary": "On November 10, commissioners added conditions on a shoreline permit: a state-certified shoreline survey every 10 years, a vegetation plan with a University of Hawaiʻi coastal dune specialist within 12 months, and removal of any structure part within 20 feet of the shoreline within 180 days. Earlier, in August, they required the 10-year survey (first due August 31, 2036), a sea level rise mitigation plan, and let the planning department require surveys more often.",
+  "summary": "Conditions on a shoreline permit keep getting firmer. On December 10, one condition would make owners remove structures within 20 feet of the certified shoreline within 180 days, unless lawfully allowed. Commissioners also required a state-certified shoreline survey every 10 years, with the first due November 30, 2036, and a vegetation plan prepared with a University of Hawaiʻi coastal dune specialist within 12 months of the permit.",
   "topics": [
     "environment",
     "land-use",
@@ -10,11 +10,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-08-11",
-  "lastSeenISO": "2026-11-10",
+  "lastSeenISO": "2026-12-10",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 1,
     "upcomingEvent": {
       "dateISO": "2036-08-31",
       "what": "first state-certified shoreline survey due",
@@ -28,6 +28,11 @@
   },
   "asOfISO": "2026-12-11",
   "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Maui Planning Commission",
       "group": "board",
@@ -43,6 +48,19 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-10",
+      "text": "One condition would make owners remove structures within 20 feet of the certified shoreline within 180 days, unless lawfully allowed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "TBFZ1JaCM0c",
+        "ts": "0:20:39",
+        "retrievedISO": "2026-12-11T03:01:52.632Z",
+        "endTs": "0:21:25"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-11-10",
       "text": "Another requires removing any part of a structure within 20 feet of the shoreline within 180 days.",

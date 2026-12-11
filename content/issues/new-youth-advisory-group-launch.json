@@ -9,15 +9,22 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-07-20",
-  "lastSeenISO": "2026-10-19",
+  "lastSeenISO": "2026-12-01",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 2,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 3,
+    "mentionsLast30d": 1,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-11",
   "boards": [
+    {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
+      ]
+    },
     {
       "name": "Maui Council on Children & Youth",
       "group": "board",
@@ -41,6 +48,19 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-01",
+      "text": "She said the commission's new youth advisory group held its first meeting in October.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "TzDTuvSqftg",
+        "ts": "0:05:13",
+        "retrievedISO": "2026-12-10T01:24:08.761Z",
+        "endTs": "0:05:45"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
     {
       "dateISO": "2026-10-19",
       "text": "Youth have signed up from Molokaʻi, Hāna, Baldwin High and Wailuku.",

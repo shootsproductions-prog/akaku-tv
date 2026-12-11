@@ -9,26 +9,26 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2025-09-02",
-  "lastSeenISO": "2026-11-30",
+  "lastSeenISO": "2026-12-09",
   "signals": {
-    "meetingsLast30d": 1,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 3,
+    "meetingsLast30d": 4,
+    "meetingsLast90d": 4,
+    "mentionsLast30d": 8,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-11",
   "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Water and Infrastructure Committee",
       "group": "council",
       "short": [
         "WAI"
       ]
-    },
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
     }
   ],
   "bills": [
@@ -38,6 +38,136 @@
     "Bill 2025 (2025)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-09",
+      "text": "The proposed Bill 183 amendment will be considered when the council takes up Bill 183 later in the agenda.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "WGmNyLovSEI",
+        "ts": "5:12:26",
+        "retrievedISO": "2026-12-11T04:42:24.935Z",
+        "endTs": "5:13:11"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "A lighting scientist asked the council to reject Bill 183 over blue light concerns.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "eAQujZqfmIs",
+        "ts": "1:22:19",
+        "retrievedISO": "2026-12-10T04:03:01.735Z",
+        "endTs": "1:23:08"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "She asked the council to vote against the proposed change and protect Maui wildlife.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MLI4KYBy2DU",
+        "ts": "0:38:18",
+        "retrievedISO": "2026-12-10T03:41:10.590Z",
+        "endTs": "0:38:48"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "She said light with high blue light content can misorient nesting females.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MLI4KYBy2DU",
+        "ts": "0:36:26",
+        "retrievedISO": "2026-12-10T03:41:10.590Z",
+        "endTs": "0:36:56"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "A testifier asked the council to keep the current outdoor lighting rules in Chapter 20.25 of the Maui County Code and focus on enforcement.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "MLI4KYBy2DU",
+        "ts": "0:35:13",
+        "retrievedISO": "2026-12-10T03:41:10.590Z",
+        "endTs": "0:35:59"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-11-30",
+      "text": "The chair deferred the lighting bills with no objections.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "W-CL-lwmDug",
+        "ts": "2:53:13",
+        "retrievedISO": "2026-12-10T02:02:50.757Z",
+        "endTs": "2:54:03"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2026-11-30",
+      "text": "Another speaker said the bill would use Kelvin, a color temperature number printed on light boxes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "W-CL-lwmDug",
+        "ts": "1:59:26",
+        "retrievedISO": "2026-12-10T02:02:50.757Z",
+        "endTs": "1:59:58"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2026-11-30",
+      "text": "A volunteer said turtle hatchlings 10 feet from the ocean turned toward condo lights.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "W-CL-lwmDug",
+        "ts": "1:33:46",
+        "retrievedISO": "2026-12-10T02:02:50.757Z",
+        "endTs": "1:34:16"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2026-11-30",
+      "text": "A Hawaiʻi Wildlife Fund speaker said the changes would allow more blue light, not less.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "W-CL-lwmDug",
+        "ts": "1:29:11",
+        "retrievedISO": "2026-12-10T02:02:50.757Z",
+        "endTs": "1:30:40"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2026-11-30",
+      "text": "Bill 183 would amend the county's outdoor lighting law.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "W-CL-lwmDug",
+        "ts": "1:20:03",
+        "retrievedISO": "2026-12-10T02:02:50.757Z",
+        "endTs": "1:21:15"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
     {
       "dateISO": "2026-11-30",
       "text": "A Hawaiʻi Wildlife Fund sea turtle coordinator asked the committee not to amend the ordinance.",

@@ -13,7 +13,7 @@
   "signals": {
     "meetingsLast30d": 1,
     "meetingsLast90d": 2,
-    "mentionsLast30d": 1,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-11",
@@ -45,6 +45,32 @@
         "ts": "0:10:44",
         "retrievedISO": "2026-12-02T02:21:16.800Z",
         "endTs": "0:11:14"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "Bill 118 would repeal the part of the County Code that sets up the Commission on Children and Youth.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "TzDTuvSqftg",
+        "ts": "0:08:10",
+        "retrievedISO": "2026-12-10T01:24:08.761Z",
+        "endTs": "0:08:40"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    },
+    {
+      "dateISO": "2026-12-01",
+      "text": "The chair of the Commission on Children and Youth testified about Bill 118, speaking as an individual.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "TzDTuvSqftg",
+        "ts": "0:03:40",
+        "retrievedISO": "2026-12-10T01:24:08.761Z",
+        "endTs": "0:04:22"
       },
       "body": "County Council Government Relations, Ethics, and Transparency Committee"
     },

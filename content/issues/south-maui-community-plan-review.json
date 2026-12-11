@@ -13,7 +13,7 @@
   "signals": {
     "meetingsLast30d": 1,
     "meetingsLast90d": 11,
-    "mentionsLast30d": 1,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-11",
@@ -59,6 +59,19 @@
         "ts": "0:07:58",
         "retrievedISO": "2026-12-03T00:42:06.212Z",
         "endTs": "0:08:28"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "The chair shared a memo of possible South Maui plan changes from the committee's review.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "i7cxORBaJcc",
+        "ts": "0:07:13",
+        "retrievedISO": "2026-12-10T01:02:48.883Z",
+        "endTs": "0:07:51"
       },
       "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
     },

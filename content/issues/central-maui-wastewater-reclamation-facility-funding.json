@@ -1,7 +1,7 @@
 {
   "slug": "central-maui-wastewater-reclamation-facility-funding",
   "title": "Central Maui wastewater reclamation facility funding",
-  "summary": "On Dec. 2, a speaker said sewer rates won't rise directly because of the new Central Maui wastewater plant in Waikapū, and Bill 180 would add a $10.5 million state grant for it. The Maui Planning Commission backed the county's land use requests for the 14.9-acre site on Nov. 10, sending them to the County Council. The plant is projected to start operating in late 2029 or later, ahead of a school needing service in July 2031.",
+  "summary": "On Dec. 2, a committee took up Bill 180, which would add a $10.5 million state grant for the Central Maui wastewater plant in Waikapū, to pay for construction management and engineering. The plant is estimated at roughly $400 million, and costs have risen, leaving a funding gap. Construction is expected to start in fall 2027 and finish around March 2031, in time for a tied school's summer 2031 need.",
   "topics": [
     "land-use",
     "housing"
@@ -13,7 +13,7 @@
   "signals": {
     "meetingsLast30d": 2,
     "meetingsLast90d": 4,
-    "mentionsLast30d": 3,
+    "mentionsLast30d": 4,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-11",
@@ -71,6 +71,45 @@
     },
     {
       "dateISO": "2026-12-02",
+      "text": "The director said a school tied to the project needs sewer service by summer of '31.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aTEDtLUAZWk",
+        "ts": "0:43:25",
+        "retrievedISO": "2026-12-10T01:22:47.174Z",
+        "endTs": "0:43:55"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "Construction is expected to start in fall of '27 and finish around March of '31.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aTEDtLUAZWk",
+        "ts": "0:43:00",
+        "retrievedISO": "2026-12-10T01:22:47.174Z",
+        "endTs": "0:43:32"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "The chair said the Department of Education is anxious to get the plant done because a school is tied to it.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aTEDtLUAZWk",
+        "ts": "0:42:32",
+        "retrievedISO": "2026-12-10T01:22:47.174Z",
+        "endTs": "0:43:02"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
       "text": "This year the county allocated $75 million from the GET surcharge.",
       "basis": "said-at-meeting",
       "source": {
@@ -79,6 +118,71 @@
         "ts": "0:40:49",
         "retrievedISO": "2026-12-02T20:22:06.898Z",
         "endTs": "0:41:19"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "The plant's total cost is estimated at roughly $400 million.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aTEDtLUAZWk",
+        "ts": "0:38:00",
+        "retrievedISO": "2026-12-10T01:22:47.174Z",
+        "endTs": "0:38:30"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "The department expects to reuse 100% of the plant's R1 water.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aTEDtLUAZWk",
+        "ts": "0:36:09",
+        "retrievedISO": "2026-12-10T01:22:47.174Z",
+        "endTs": "0:36:46"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "Costs have risen substantially, and a funding gap remains, the director said.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aTEDtLUAZWk",
+        "ts": "0:33:08",
+        "retrievedISO": "2026-12-10T01:22:47.174Z",
+        "endTs": "0:33:38"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "The grant will pay for construction management and engineering services.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aTEDtLUAZWk",
+        "ts": "0:31:27",
+        "retrievedISO": "2026-12-10T01:22:47.174Z",
+        "endTs": "0:31:59"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "Bill 180 would add a $10.5 million state grant to the Central Maui wastewater plant in Waikapū.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aTEDtLUAZWk",
+        "ts": "0:28:54",
+        "retrievedISO": "2026-12-10T01:22:47.174Z",
+        "endTs": "0:29:32"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },

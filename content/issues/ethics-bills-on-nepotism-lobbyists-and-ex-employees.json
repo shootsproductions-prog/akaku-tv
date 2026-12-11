@@ -8,11 +8,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-03-17",
-  "lastSeenISO": "2026-11-17",
+  "lastSeenISO": "2026-12-09",
   "signals": {
-    "meetingsLast30d": 2,
-    "meetingsLast90d": 5,
-    "mentionsLast30d": 5,
+    "meetingsLast30d": 4,
+    "meetingsLast90d": 7,
+    "mentionsLast30d": 10,
     "upcomingEvent": {
       "dateISO": "2027-01-31",
       "what": "First report due",
@@ -27,16 +27,16 @@
   "asOfISO": "2026-12-11",
   "boards": [
     {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
+    {
       "name": "Government Relations, Ethics, and Transparency Committee",
       "group": "council",
       "short": [
         "GREAT"
       ]
-    },
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
     },
     {
       "name": "Maui Board of Ethics",
@@ -50,6 +50,71 @@
     "Bill 100 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-09",
+      "text": "Amendment to Bill 99 CD1, Section 4 effective date: The council amended Section 4 of Bill 99 to change its effective date.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "WGmNyLovSEI",
+        "ts": "5:56:11",
+        "retrievedISO": "2026-12-11T04:42:24.935Z",
+        "endTs": "5:57:10"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "The chair of the Maui Board of Ethics warned that a grandfathering amendment could undermine Bill 99, the anti-nepotism bill.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "WGmNyLovSEI",
+        "ts": "3:18:46",
+        "retrievedISO": "2026-12-11T04:42:24.935Z",
+        "endTs": "3:19:43"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "The director supported an amendment moving the effective date to July 1, 2027.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "eAQujZqfmIs",
+        "ts": "1:04:23",
+        "retrievedISO": "2026-12-10T04:03:01.735Z",
+        "endTs": "1:04:53"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "The director said Maui County is one of two Hawaiʻi jurisdictions without a countywide anti-nepotism (no favoring relatives) policy.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "eAQujZqfmIs",
+        "ts": "1:03:01",
+        "retrievedISO": "2026-12-10T04:03:01.735Z",
+        "endTs": "1:03:31"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "The Board of Ethics executive director supported Bill 99.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "eAQujZqfmIs",
+        "ts": "1:02:44",
+        "retrievedISO": "2026-12-10T04:03:01.735Z",
+        "endTs": "1:03:14"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-11-17",
       "text": "A motion to make the rules apply to officers, including council members, was moved and seconded.",
