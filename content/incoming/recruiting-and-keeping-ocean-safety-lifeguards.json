@@ -1,0 +1,134 @@
+{
+  "slug": "recruiting-and-keeping-ocean-safety-lifeguards",
+  "title": "Recruiting and keeping ocean safety lifeguards",
+  "summary": "As of October 2026, only three of 45 people who passed the ocean safety test also passed the agility test. A testifier in November 2025 asked for higher wages for ocean safety officers. In 2023 the fire chief said Hāna's scarce rentals make it hard to keep lifeguards there, and the department would offer a rental payment rather than build homes.",
+  "topics": [
+    "public-safety",
+    "housing"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2023-05-10",
+  "lastSeenISO": "2026-10-15",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-10",
+  "timeline": [
+    {
+      "dateISO": "2026-10-15",
+      "text": "Of 45 people who passed the ocean safety test, only three passed the agility test.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6fIOWfH2zPA",
+        "ts": "0:19:01",
+        "endTs": "0:19:31",
+        "retrievedISO": "2026-11-04T07:35:07.900Z"
+      },
+      "body": "Fire Commission"
+    },
+    {
+      "dateISO": "2025-11-17",
+      "text": "Another testifier asked for higher wages for ocean safety officers.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "GJlrmT5L61U",
+        "ts": "0:23:33",
+        "endTs": "0:24:03",
+        "retrievedISO": "2026-10-21T11:01:54.432Z"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2023-05-10",
+      "text": "The fire chief said that without housing in Hāna, the department cannot keep lifeguards there.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "hY2xXM7UYlc",
+        "ts": "1:53:38",
+        "endTs": "1:54:08",
+        "retrievedISO": "2026-10-23T00:09:17.745Z"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-05-10",
+      "text": "He said another option is lifeguards driving to Hāna each day for their 10-hour shift.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "hY2xXM7UYlc",
+        "ts": "1:53:09",
+        "endTs": "1:53:45",
+        "retrievedISO": "2026-10-23T00:09:17.745Z"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-05-10",
+      "text": "He said the department would not build houses but would give a payment to help lifeguards rent a home.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "hY2xXM7UYlc",
+        "ts": "1:53:00",
+        "endTs": "1:53:30",
+        "retrievedISO": "2026-10-23T00:09:17.745Z"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-05-10",
+      "text": "The fire chief said the rental market in Hāna is very lean.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "hY2xXM7UYlc",
+        "ts": "1:52:54",
+        "endTs": "1:53:24",
+        "retrievedISO": "2026-10-23T00:09:17.745Z"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2023-05-10",
+      "text": "The fire chief said a lack of rental housing in Hāna makes it hard to place lifeguards there.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "hY2xXM7UYlc",
+        "ts": "1:52:43",
+        "endTs": "1:53:15",
+        "retrievedISO": "2026-10-23T00:09:17.745Z"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Fire Commission",
+      "group": "board",
+      "short": []
+    },
+    {
+      "name": "Water Authority, Social Services, and Parks Committee",
+      "group": "council",
+      "short": [
+        "WASSP"
+      ]
+    },
+    {
+      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
+      "group": "council",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
