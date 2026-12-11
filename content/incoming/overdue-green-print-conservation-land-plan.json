@@ -1,0 +1,120 @@
+{
+  "slug": "overdue-green-print-conservation-land-plan",
+  "title": "Overdue Green Print conservation land plan",
+  "summary": "A new deadline of December 31, 2027 has been proposed for the Greenprint, a conservation plan that guides buying open-space land. The plan was due to the Council on December 31, 2024, and the administration said in March 2025 that it had not been delivered. That date was set in 2023, after the earlier deadline passed, when the criteria for choosing land to buy had not yet been set.",
+  "topics": [
+    "environment",
+    "land-use"
+  ],
+  "status": "quiet",
+  "pinned": false,
+  "firstSeenISO": "2023-03-20",
+  "lastSeenISO": "2025-03-20",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 0,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-11",
+  "timeline": [
+    {
+      "dateISO": "2025-03-20",
+      "text": "The administration representative said a Greenprint plan due to the Council on December 31st of 2024 has not been delivered.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "i-GmDMOCIY8",
+        "ts": "1:15:00",
+        "endTs": "1:15:45",
+        "retrievedISO": "2026-10-21T10:21:59.763Z"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2023-03-20",
+      "text": "Motion to recommend passage of Bill 197 to extend the adoption date of the Green Print to December 31st, 2024: The committee voted to recommend passage of Bill 197, extending the green print adoption date to December 31, 2024.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "a6i3ROdHFFA",
+        "ts": "1:26:08",
+        "endTs": "1:27:05",
+        "retrievedISO": "2026-10-18T02:44:23.591Z"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2023-03-20",
+      "text": "A resource person said the criteria for choosing which land to buy had not been set yet.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "a6i3ROdHFFA",
+        "ts": "1:18:37",
+        "endTs": "1:19:13",
+        "retrievedISO": "2026-10-18T02:44:23.591Z"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2023-03-20",
+      "text": "A council member said a green print would not change zoning.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "a6i3ROdHFFA",
+        "ts": "1:15:47",
+        "endTs": "1:16:17",
+        "retrievedISO": "2026-10-18T02:44:23.591Z"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2023-03-20",
+      "text": "The deadline to give the council a Green Print Conservation Plan, a guide for buying open-space land, passed at the end of last year.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "a6i3ROdHFFA",
+        "ts": "0:41:53",
+        "endTs": "0:42:29",
+        "retrievedISO": "2026-10-18T02:44:23.591Z"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2023-03-20",
+      "text": "The committee had two items: Bill 197 on the County's green print, and water distribution for the homeless.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "a6i3ROdHFFA",
+        "ts": "0:07:08",
+        "endTs": "0:07:48",
+        "retrievedISO": "2026-10-18T02:44:23.591Z"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
+      "group": "council",
+      "short": [
+        "ADEPT"
+      ]
+    },
+    {
+      "name": "Water Authority, Social Services, and Parks Committee",
+      "group": "council",
+      "short": [
+        "WASSP"
+      ]
+    }
+  ],
+  "bills": [
+    "Bill 197 (2023)"
+  ],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}

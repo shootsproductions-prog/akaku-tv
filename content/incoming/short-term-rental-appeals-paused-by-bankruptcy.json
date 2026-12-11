@@ -1,0 +1,92 @@
+{
+  "slug": "short-term-rental-appeals-paused-by-bankruptcy",
+  "title": "Short-term rental appeals paused by bankruptcy",
+  "summary": "The short-term rental appeals were put on hold by unanimous consent on October 22, and April 8, 2027, was set as their date. A County lawyer said the properties are in a bankruptcy case, and a court-ordered pause blocks any court action or administrative hearing on them unless it is lifted. The County hopes to review in six months whether the bankruptcy is done or the pause is lifted.",
+  "topics": [
+    "housing",
+    "land-use"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2026-10-22",
+  "lastSeenISO": "2026-10-22",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 0,
+    "upcomingEvent": {
+      "dateISO": "2027-04-08",
+      "what": "date picked for these appeals",
+      "source": {
+        "type": "meeting",
+        "videoId": "PNpcD-RC7lc",
+        "ts": "0:05:01",
+        "retrievedISO": "2026-11-04T07:35:04.729Z"
+      }
+    }
+  },
+  "asOfISO": "2026-12-11",
+  "timeline": [
+    {
+      "dateISO": "2026-10-22",
+      "text": "April 8, 2027, was picked as a date for these appeals.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PNpcD-RC7lc",
+        "ts": "0:05:01",
+        "endTs": "0:05:36",
+        "retrievedISO": "2026-11-04T07:35:04.729Z"
+      },
+      "body": "Board of Variance Appeals"
+    },
+    {
+      "dateISO": "2026-10-22",
+      "text": "By unanimous consent, the appeals were put on hold.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PNpcD-RC7lc",
+        "ts": "0:04:19",
+        "endTs": "0:04:49",
+        "retrievedISO": "2026-11-04T07:35:04.729Z"
+      },
+      "body": "Board of Variance Appeals"
+    },
+    {
+      "dateISO": "2026-10-22",
+      "text": "The County lawyer said they hope to review in six months whether the bankruptcy is done or the pause is lifted.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PNpcD-RC7lc",
+        "ts": "0:04:05",
+        "endTs": "0:04:35",
+        "retrievedISO": "2026-11-04T07:35:04.729Z"
+      },
+      "body": "Board of Variance Appeals"
+    },
+    {
+      "dateISO": "2026-10-22",
+      "text": "A County lawyer said the properties are in a bankruptcy case, and a court-ordered pause blocks hearings on them unless it is lifted.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PNpcD-RC7lc",
+        "ts": "0:03:51",
+        "endTs": "0:04:21",
+        "retrievedISO": "2026-11-04T07:35:04.729Z"
+      },
+      "body": "Board of Variance Appeals"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Board of Variance Appeals",
+      "group": "board",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
