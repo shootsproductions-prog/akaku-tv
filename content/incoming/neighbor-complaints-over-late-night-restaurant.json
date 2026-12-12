@@ -1,0 +1,69 @@
+{
+  "slug": "neighbor-complaints-over-late-night-restaurant",
+  "title": "Neighbor complaints over late-night restaurant",
+  "summary": "Liquor department staff are doing late-night inspections at a restaurant after complaints and will keep doing them, and the owner said the business now closes at 1 a.m. instead of 2 a.m. The department offered to meet with the restaurant and the people who complained.",
+  "topics": [
+    "public-safety"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2026-11-12",
+  "lastSeenISO": "2026-11-12",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-12",
+  "timeline": [
+    {
+      "dateISO": "2026-11-12",
+      "text": "The department offered to meet with the restaurant and the people who complained.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-_32YWWsXRA",
+        "ts": "3:18:26",
+        "endTs": "3:19:04",
+        "retrievedISO": "2026-11-17T07:30:07.868Z"
+      },
+      "body": "Liquor Control Commission"
+    },
+    {
+      "dateISO": "2026-11-12",
+      "text": "A restaurant owner said the business now closes at 1 a.m. instead of 2 a.m.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-_32YWWsXRA",
+        "ts": "3:13:59",
+        "endTs": "3:14:29",
+        "retrievedISO": "2026-11-17T07:30:07.868Z"
+      },
+      "body": "Liquor Control Commission"
+    },
+    {
+      "dateISO": "2026-11-12",
+      "text": "Department staff are doing late-night inspections at the restaurant and will keep doing them.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-_32YWWsXRA",
+        "ts": "3:09:58",
+        "endTs": "3:10:28",
+        "retrievedISO": "2026-11-17T07:30:07.868Z"
+      },
+      "body": "Liquor Control Commission"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Liquor Control Commission",
+      "group": "board",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}

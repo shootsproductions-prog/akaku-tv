@@ -1,0 +1,70 @@
+{
+  "slug": "revised-liquor-sales-report-forms",
+  "title": "Revised liquor sales report forms",
+  "summary": "The department said on December 8 that it is pulling back the gross liquor report forms to rework them using public feedback. In November, the commission had put off the proposed forms until its December meeting, and the department said it was open to another look with outside input. The revision would grow the report from two pages to six.",
+  "topics": [
+    "economy",
+    "government"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2026-11-12",
+  "lastSeenISO": "2026-12-08",
+  "signals": {
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 1,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-12",
+  "timeline": [
+    {
+      "dateISO": "2026-12-08",
+      "text": "The department said it is pulling back the gross liquor report forms to rework them using public feedback.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "TiXTFhlnFHQ",
+        "ts": "1:46:00",
+        "endTs": "1:46:33",
+        "retrievedISO": "2026-12-12T07:35:02.881Z"
+      },
+      "body": "Liquor Control Commission"
+    },
+    {
+      "dateISO": "2026-11-12",
+      "text": "Revised gross liquor sales report forms: Commissioners agreed to put off the revised liquor sales report forms to the December meeting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-_32YWWsXRA",
+        "ts": "2:11:14",
+        "endTs": "2:12:12",
+        "retrievedISO": "2026-11-17T07:30:07.868Z"
+      },
+      "body": "Liquor Control Commission"
+    },
+    {
+      "dateISO": "2026-11-12",
+      "text": "The department said it is open to taking another look at the sales report forms with outside input.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-_32YWWsXRA",
+        "ts": "2:08:08",
+        "endTs": "2:09:06",
+        "retrievedISO": "2026-11-17T07:30:07.868Z"
+      },
+      "body": "Liquor Control Commission"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Liquor Control Commission",
+      "group": "board",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
