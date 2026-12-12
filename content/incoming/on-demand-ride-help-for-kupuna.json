@@ -1,0 +1,109 @@
+{
+  "slug": "on-demand-ride-help-for-kupuna",
+  "title": "On-demand ride help for kūpuna",
+  "summary": "Staff have suggested a member could talk about a ride voucher program at the next meeting. Earlier, staff said they were exploring an on-demand ride-sharing pilot using federal wildfire emergency funds that come through the Older Americans Act. The aim is to make transportation more accessible and communities more age-friendly.",
+  "topics": [
+    "transportation",
+    "health"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2024-12-10",
+  "lastSeenISO": "2026-11-10",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-11",
+  "timeline": [
+    {
+      "dateISO": "2026-11-10",
+      "text": "Staff suggested a member could talk about a ride voucher program at the next meeting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "u7UZ1_uGDcE",
+        "ts": "0:46:39",
+        "endTs": "0:47:09",
+        "retrievedISO": "2026-11-14T07:30:04.283Z"
+      },
+      "body": "Maui County Council"
+    },
+    {
+      "dateISO": "2024-12-10",
+      "text": "Staff said the wildfire emergency funding can be used to explore transportation.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tIlhGGGNiiQ",
+        "ts": "0:44:51",
+        "endTs": "0:45:21",
+        "retrievedISO": "2026-10-15T06:35:14.494Z"
+      },
+      "body": "Maui County Council"
+    },
+    {
+      "dateISO": "2024-12-10",
+      "text": "The funding comes from the federal government through the Older Americans Act.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tIlhGGGNiiQ",
+        "ts": "0:44:38",
+        "endTs": "0:45:08",
+        "retrievedISO": "2026-10-15T06:35:14.494Z"
+      },
+      "body": "Maui County Council"
+    },
+    {
+      "dateISO": "2024-12-10",
+      "text": "The pilot would offer on-demand ride sharing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tIlhGGGNiiQ",
+        "ts": "0:44:27",
+        "endTs": "0:44:57",
+        "retrievedISO": "2026-10-15T06:35:14.494Z"
+      },
+      "body": "Maui County Council"
+    },
+    {
+      "dateISO": "2024-12-10",
+      "text": "Staff are exploring an on-demand ride pilot using federal emergency funds tied to the wildfires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tIlhGGGNiiQ",
+        "ts": "0:44:26",
+        "endTs": "0:45:18",
+        "retrievedISO": "2026-10-15T06:35:14.494Z"
+      },
+      "body": "Maui County Council"
+    },
+    {
+      "dateISO": "2024-12-10",
+      "text": "Staff said the goal is to make transportation more accessible and communities more age-friendly.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tIlhGGGNiiQ",
+        "ts": "0:44:11",
+        "endTs": "0:44:41",
+        "retrievedISO": "2026-10-15T06:35:14.494Z"
+      },
+      "body": "Maui County Council"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
