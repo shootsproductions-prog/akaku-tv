@@ -17,6 +17,16 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-11",
+  "boards": [
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2023-04-19",
@@ -26,8 +36,8 @@
         "type": "meeting",
         "videoId": "RrN6AVHDe2M",
         "ts": "3:31:13",
-        "endTs": "3:31:43",
-        "retrievedISO": "2026-10-23T02:07:14.894Z"
+        "retrievedISO": "2026-10-23T02:07:14.894Z",
+        "endTs": "3:31:43"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },
@@ -39,8 +49,8 @@
         "type": "meeting",
         "videoId": "RrN6AVHDe2M",
         "ts": "3:30:37",
-        "endTs": "3:31:07",
-        "retrievedISO": "2026-10-23T02:07:14.894Z"
+        "retrievedISO": "2026-10-23T02:07:14.894Z",
+        "endTs": "3:31:07"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },
@@ -52,8 +62,8 @@
         "type": "meeting",
         "videoId": "GEG65Bh2NFQ",
         "ts": "0:24:37",
-        "endTs": "0:25:07",
-        "retrievedISO": "2026-10-23T02:42:00.615Z"
+        "retrievedISO": "2026-10-23T02:42:00.615Z",
+        "endTs": "0:25:07"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },
@@ -65,21 +75,14 @@
         "type": "meeting",
         "videoId": "GEG65Bh2NFQ",
         "ts": "0:24:19",
-        "endTs": "0:25:03",
-        "retrievedISO": "2026-10-23T02:42:00.615Z"
+        "retrievedISO": "2026-10-23T02:42:00.615Z",
+        "endTs": "0:25:03"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
-  "boards": [
-    {
-      "name": "Budget, Finance, and Economic Development Committee",
-      "group": "council",
-      "short": [
-        "BFED"
-      ]
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

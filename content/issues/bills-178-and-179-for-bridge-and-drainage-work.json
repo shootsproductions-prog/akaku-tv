@@ -17,6 +17,17 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-11",
+  "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    }
+  ],
+  "bills": [
+    "Bill 178 (2026)",
+    "Bill 179 (2026)"
+  ],
   "timeline": [
     {
       "dateISO": "2026-12-09",
@@ -26,8 +37,8 @@
         "type": "meeting",
         "videoId": "WGmNyLovSEI",
         "ts": "3:33:18",
-        "endTs": "3:34:10",
-        "retrievedISO": "2026-12-11T04:42:24.935Z"
+        "retrievedISO": "2026-12-11T04:42:24.935Z",
+        "endTs": "3:34:10"
       },
       "body": "County Council Meeting"
     },
@@ -39,22 +50,14 @@
         "type": "meeting",
         "videoId": "xltpleEW67I",
         "ts": "0:11:39",
-        "endTs": "0:13:06",
-        "retrievedISO": "2026-11-26T20:29:09.881Z"
+        "retrievedISO": "2026-11-26T20:29:09.881Z",
+        "endTs": "0:13:06"
       },
       "body": "County Council Meeting"
     }
   ],
-  "boards": [
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
-    }
-  ],
-  "bills": [
-    "Bill 178 (2026)",
-    "Bill 179 (2026)"
+  "sourceTypes": [
+    "meeting"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

@@ -17,6 +17,14 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-11",
+  "boards": [
+    {
+      "name": "Maui Arborist Committee",
+      "group": "council",
+      "short": []
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2026-12-09",
@@ -26,8 +34,8 @@
         "type": "meeting",
         "videoId": "RN_S91gTDLg",
         "ts": "1:00:12",
-        "endTs": "1:00:42",
-        "retrievedISO": "2026-12-11T07:30:07.257Z"
+        "retrievedISO": "2026-12-11T07:30:07.257Z",
+        "endTs": "1:00:42"
       },
       "body": "Maui Arborist Committee"
     },
@@ -39,8 +47,8 @@
         "type": "meeting",
         "videoId": "RN_S91gTDLg",
         "ts": "0:58:52",
-        "endTs": "0:59:22",
-        "retrievedISO": "2026-12-11T07:30:07.257Z"
+        "retrievedISO": "2026-12-11T07:30:07.257Z",
+        "endTs": "0:59:22"
       },
       "body": "Maui Arborist Committee"
     },
@@ -52,8 +60,8 @@
         "type": "meeting",
         "videoId": "RN_S91gTDLg",
         "ts": "0:56:09",
-        "endTs": "0:57:12",
-        "retrievedISO": "2026-12-11T07:30:07.257Z"
+        "retrievedISO": "2026-12-11T07:30:07.257Z",
+        "endTs": "0:57:12"
       },
       "body": "Maui Arborist Committee"
     },
@@ -65,8 +73,8 @@
         "type": "meeting",
         "videoId": "RN_S91gTDLg",
         "ts": "0:15:45",
-        "endTs": "0:16:15",
-        "retrievedISO": "2026-12-11T07:30:07.257Z"
+        "retrievedISO": "2026-12-11T07:30:07.257Z",
+        "endTs": "0:16:15"
       },
       "body": "Maui Arborist Committee"
     },
@@ -78,8 +86,8 @@
         "type": "meeting",
         "videoId": "RN_S91gTDLg",
         "ts": "0:08:41",
-        "endTs": "0:09:11",
-        "retrievedISO": "2026-12-11T07:30:07.257Z"
+        "retrievedISO": "2026-12-11T07:30:07.257Z",
+        "endTs": "0:09:11"
       },
       "body": "Maui Arborist Committee"
     },
@@ -91,19 +99,14 @@
         "type": "meeting",
         "videoId": "RN_S91gTDLg",
         "ts": "0:06:51",
-        "endTs": "0:07:21",
-        "retrievedISO": "2026-12-11T07:30:07.257Z"
+        "retrievedISO": "2026-12-11T07:30:07.257Z",
+        "endTs": "0:07:21"
       },
       "body": "Maui Arborist Committee"
     }
   ],
-  "boards": [
-    {
-      "name": "Maui Arborist Committee",
-      "group": "council",
-      "short": []
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

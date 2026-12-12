@@ -17,6 +17,14 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-11",
+  "boards": [
+    {
+      "name": "Board of Ethics",
+      "group": "board",
+      "short": []
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2024-10-09",
@@ -26,19 +34,14 @@
         "type": "meeting",
         "videoId": "KRFrO34hjlo",
         "ts": "0:25:34",
-        "endTs": "0:26:25",
-        "retrievedISO": "2026-11-04T07:35:18.780Z"
+        "retrievedISO": "2026-11-04T07:35:18.780Z",
+        "endTs": "0:26:25"
       },
       "body": "Board of Ethics"
     }
   ],
-  "boards": [
-    {
-      "name": "Board of Ethics",
-      "group": "board",
-      "short": []
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

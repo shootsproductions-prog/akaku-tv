@@ -17,6 +17,14 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-11",
+  "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2026-11-10",
@@ -26,8 +34,8 @@
         "type": "meeting",
         "videoId": "u7UZ1_uGDcE",
         "ts": "0:40:16",
-        "endTs": "0:40:46",
-        "retrievedISO": "2026-11-14T07:30:04.283Z"
+        "retrievedISO": "2026-11-14T07:30:04.283Z",
+        "endTs": "0:40:46"
       },
       "body": "Maui County Council"
     },
@@ -39,8 +47,8 @@
         "type": "meeting",
         "videoId": "u7UZ1_uGDcE",
         "ts": "0:21:15",
-        "endTs": "0:21:55",
-        "retrievedISO": "2026-11-14T07:30:04.283Z"
+        "retrievedISO": "2026-11-14T07:30:04.283Z",
+        "endTs": "0:21:55"
       },
       "body": "Maui County Council"
     },
@@ -52,8 +60,8 @@
         "type": "meeting",
         "videoId": "u7UZ1_uGDcE",
         "ts": "0:19:32",
-        "endTs": "0:20:02",
-        "retrievedISO": "2026-11-14T07:30:04.283Z"
+        "retrievedISO": "2026-11-14T07:30:04.283Z",
+        "endTs": "0:20:02"
       },
       "body": "Maui County Council"
     },
@@ -65,8 +73,8 @@
         "type": "meeting",
         "videoId": "u7UZ1_uGDcE",
         "ts": "0:19:22",
-        "endTs": "0:19:52",
-        "retrievedISO": "2026-11-14T07:30:04.283Z"
+        "retrievedISO": "2026-11-14T07:30:04.283Z",
+        "endTs": "0:19:52"
       },
       "body": "Maui County Council"
     },
@@ -78,8 +86,8 @@
         "type": "meeting",
         "videoId": "u7UZ1_uGDcE",
         "ts": "0:18:32",
-        "endTs": "0:19:02",
-        "retrievedISO": "2026-11-14T07:30:04.283Z"
+        "retrievedISO": "2026-11-14T07:30:04.283Z",
+        "endTs": "0:19:02"
       },
       "body": "Maui County Council"
     },
@@ -91,19 +99,14 @@
         "type": "meeting",
         "videoId": "u7UZ1_uGDcE",
         "ts": "0:14:57",
-        "endTs": "0:15:36",
-        "retrievedISO": "2026-11-14T07:30:04.283Z"
+        "retrievedISO": "2026-11-14T07:30:04.283Z",
+        "endTs": "0:15:36"
       },
       "body": "Maui County Council"
     }
   ],
-  "boards": [
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

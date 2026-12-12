@@ -17,21 +17,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-11",
-  "timeline": [
-    {
-      "dateISO": "2026-10-09",
-      "text": "The grant goes to the Department of Agriculture from the state's Chronic Disease Prevention Health Promotion Division.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "mmnN74BJwhw",
-        "ts": "0:48:58",
-        "endTs": "0:49:28",
-        "retrievedISO": "2026-10-16T10:06:23.221Z"
-      },
-      "body": "County Council Meeting"
-    }
-  ],
   "boards": [
     {
       "name": "Maui County Council",
@@ -41,6 +26,24 @@
   ],
   "bills": [
     "Bill 137 (2026)"
+  ],
+  "timeline": [
+    {
+      "dateISO": "2026-10-09",
+      "text": "The grant goes to the Department of Agriculture from the state's Chronic Disease Prevention Health Promotion Division.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "mmnN74BJwhw",
+        "ts": "0:48:58",
+        "retrievedISO": "2026-10-16T10:06:23.221Z",
+        "endTs": "0:49:28"
+      },
+      "body": "County Council Meeting"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

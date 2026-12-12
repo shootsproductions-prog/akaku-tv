@@ -17,6 +17,14 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-11",
+  "boards": [
+    {
+      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
+      "group": "council",
+      "short": []
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2023-03-22",
@@ -26,8 +34,8 @@
         "type": "meeting",
         "videoId": "_SAnvh5mk-4",
         "ts": "2:38:05",
-        "endTs": "2:38:35",
-        "retrievedISO": "2026-10-23T03:46:34.580Z"
+        "retrievedISO": "2026-10-23T03:46:34.580Z",
+        "endTs": "2:38:35"
       },
       "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
     },
@@ -39,8 +47,8 @@
         "type": "meeting",
         "videoId": "_SAnvh5mk-4",
         "ts": "2:08:09",
-        "endTs": "2:08:39",
-        "retrievedISO": "2026-10-23T03:46:34.580Z"
+        "retrievedISO": "2026-10-23T03:46:34.580Z",
+        "endTs": "2:08:39"
       },
       "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
     },
@@ -52,8 +60,8 @@
         "type": "meeting",
         "videoId": "_SAnvh5mk-4",
         "ts": "2:00:50",
-        "endTs": "2:01:30",
-        "retrievedISO": "2026-10-23T03:46:34.580Z"
+        "retrievedISO": "2026-10-23T03:46:34.580Z",
+        "endTs": "2:01:30"
       },
       "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
     },
@@ -65,8 +73,8 @@
         "type": "meeting",
         "videoId": "_SAnvh5mk-4",
         "ts": "1:44:21",
-        "endTs": "1:45:04",
-        "retrievedISO": "2026-10-23T03:46:34.580Z"
+        "retrievedISO": "2026-10-23T03:46:34.580Z",
+        "endTs": "1:45:04"
       },
       "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
     },
@@ -78,8 +86,8 @@
         "type": "meeting",
         "videoId": "_SAnvh5mk-4",
         "ts": "1:30:10",
-        "endTs": "1:30:41",
-        "retrievedISO": "2026-10-23T03:46:34.580Z"
+        "retrievedISO": "2026-10-23T03:46:34.580Z",
+        "endTs": "1:30:41"
       },
       "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
     },
@@ -91,8 +99,8 @@
         "type": "meeting",
         "videoId": "_SAnvh5mk-4",
         "ts": "1:16:54",
-        "endTs": "1:18:24",
-        "retrievedISO": "2026-10-23T03:46:34.580Z"
+        "retrievedISO": "2026-10-23T03:46:34.580Z",
+        "endTs": "1:18:24"
       },
       "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
     },
@@ -104,8 +112,8 @@
         "type": "meeting",
         "videoId": "_SAnvh5mk-4",
         "ts": "0:36:17",
-        "endTs": "0:36:48",
-        "retrievedISO": "2026-10-23T03:46:34.580Z"
+        "retrievedISO": "2026-10-23T03:46:34.580Z",
+        "endTs": "0:36:48"
       },
       "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
     },
@@ -117,19 +125,14 @@
         "type": "meeting",
         "videoId": "_SAnvh5mk-4",
         "ts": "0:06:23",
-        "endTs": "0:06:59",
-        "retrievedISO": "2026-10-23T03:46:34.580Z"
+        "retrievedISO": "2026-10-23T03:46:34.580Z",
+        "endTs": "0:06:59"
       },
       "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
     }
   ],
-  "boards": [
-    {
-      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
-      "group": "council",
-      "short": []
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

@@ -17,86 +17,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-11",
-  "timeline": [
-    {
-      "dateISO": "2023-04-21",
-      "text": "$375,000 condition on agriculture promotion and technology grants: Members set aside $375,000 of the agriculture promotion and technology grant fund.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "qHDhAYsjjmE",
-        "ts": "3:17:49",
-        "endTs": "3:18:34",
-        "retrievedISO": "2026-10-23T01:48:23.500Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    },
-    {
-      "dateISO": "2023-04-14",
-      "text": "A council member said she will find past meeting minutes so members can see how the farmers union funding changed and fix it.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "QCVfOhyotkc",
-        "ts": "1:54:09",
-        "endTs": "1:54:45",
-        "retrievedISO": "2026-10-23T02:26:01.974Z"
-      },
-      "body": "County Council Public Hearing"
-    },
-    {
-      "dateISO": "2023-04-14",
-      "text": "The farmers union leader said the $375,000 now in the budget is not set aside for the training program.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "QCVfOhyotkc",
-        "ts": "1:49:10",
-        "endTs": "1:49:40",
-        "retrievedISO": "2026-10-23T02:26:01.974Z"
-      },
-      "body": "County Council Public Hearing"
-    },
-    {
-      "dateISO": "2023-04-14",
-      "text": "The farm group said it is asking for $375,000.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "QCVfOhyotkc",
-        "ts": "1:00:50",
-        "endTs": "1:01:20",
-        "retrievedISO": "2026-10-23T02:26:01.974Z"
-      },
-      "body": "County Council Public Hearing"
-    },
-    {
-      "dateISO": "2023-04-14",
-      "text": "The program director said the training program has over 150 graduates.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "QCVfOhyotkc",
-        "ts": "0:57:40",
-        "endTs": "0:58:10",
-        "retrievedISO": "2026-10-23T02:26:01.974Z"
-      },
-      "body": "County Council Public Hearing"
-    },
-    {
-      "dateISO": "2023-04-14",
-      "text": "A farm group asked the Council to keep funding its training program for new farmers.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "QCVfOhyotkc",
-        "ts": "0:57:24",
-        "endTs": "0:57:54",
-        "retrievedISO": "2026-10-23T02:26:01.974Z"
-      },
-      "body": "County Council Public Hearing"
-    }
-  ],
   "boards": [
     {
       "name": "Budget, Finance, and Economic Development Committee",
@@ -112,5 +32,88 @@
     }
   ],
   "bills": [],
+  "timeline": [
+    {
+      "dateISO": "2023-04-21",
+      "text": "$375,000 condition on agriculture promotion and technology grants: Members set aside $375,000 of the agriculture promotion and technology grant fund.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "qHDhAYsjjmE",
+        "ts": "3:17:49",
+        "retrievedISO": "2026-10-23T01:48:23.500Z",
+        "endTs": "3:18:34"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-04-14",
+      "text": "A council member said she will find past meeting minutes so members can see how the farmers union funding changed and fix it.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "QCVfOhyotkc",
+        "ts": "1:54:09",
+        "retrievedISO": "2026-10-23T02:26:01.974Z",
+        "endTs": "1:54:45"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2023-04-14",
+      "text": "The farmers union leader said the $375,000 now in the budget is not set aside for the training program.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "QCVfOhyotkc",
+        "ts": "1:49:10",
+        "retrievedISO": "2026-10-23T02:26:01.974Z",
+        "endTs": "1:49:40"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2023-04-14",
+      "text": "The farm group said it is asking for $375,000.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "QCVfOhyotkc",
+        "ts": "1:00:50",
+        "retrievedISO": "2026-10-23T02:26:01.974Z",
+        "endTs": "1:01:20"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2023-04-14",
+      "text": "The program director said the training program has over 150 graduates.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "QCVfOhyotkc",
+        "ts": "0:57:40",
+        "retrievedISO": "2026-10-23T02:26:01.974Z",
+        "endTs": "0:58:10"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2023-04-14",
+      "text": "A farm group asked the Council to keep funding its training program for new farmers.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "QCVfOhyotkc",
+        "ts": "0:57:24",
+        "retrievedISO": "2026-10-23T02:26:01.974Z",
+        "endTs": "0:57:54"
+      },
+      "body": "County Council Public Hearing"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
+  ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }
