@@ -14,7 +14,16 @@
     "meetingsLast30d": 4,
     "meetingsLast90d": 4,
     "mentionsLast30d": 8,
-    "upcomingEvent": null
+    "upcomingEvent": {
+      "dateISO": "2028-12-31",
+      "what": "Members voted five to three to keep only the compliance-date change, now December 31, 2028.",
+      "source": {
+        "type": "meeting",
+        "videoId": "CwG7qwFR6KM",
+        "ts": "2:50:58",
+        "retrievedISO": "2026-12-11T04:04:04.902Z"
+      }
+    }
   },
   "asOfISO": "2026-12-11",
   "boards": [
