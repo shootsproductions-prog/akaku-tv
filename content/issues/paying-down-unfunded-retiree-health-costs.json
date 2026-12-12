@@ -1,14 +1,14 @@
 {
   "slug": "paying-down-unfunded-retiree-health-costs",
   "title": "Paying down unfunded retiree health costs",
-  "summary": "The state health benefits trust fund said Maui County's retiree health benefit is 72.2% funded. The county auditor said paying down unpaid retiree benefit costs earns about 7%, compared with about 1% in other funds.",
+  "summary": "As of March 2026, Maui County's retiree health fund is 93.7% funded and is expected to be fully funded by fiscal year 2028. That is up from 87.8% a year earlier and 72.2% in March 2023, and the full-funding target has moved up from 2031, the projection given in 2024. In 2025, members cut $5 million for future retiree costs, and the auditor has noted that paying down these costs earns about 7%.",
   "topics": [
     "government"
   ],
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2023-03-07",
-  "lastSeenISO": "2023-04-03",
+  "lastSeenISO": "2026-03-17",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -27,6 +27,58 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-03-17",
+      "text": "She said the County's retiree health fund is 93.7% funded and should be fully funded by fiscal year 2028.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "iZ7jFPrRZLM",
+        "ts": "0:37:07",
+        "retrievedISO": "2026-10-17T06:22:07.401Z",
+        "endTs": "0:37:37"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-04-27",
+      "text": "Members cut $1 million in firefighter hazard pay and $5 million for post-employment obligations (future retiree costs).",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "0ysJ7tXaGrA",
+        "ts": "0:49:53",
+        "retrievedISO": "2026-10-22T00:42:37.646Z",
+        "endTs": "0:50:32"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2025-03-18",
+      "text": "He said Maui County's retiree health account is 87.8% funded.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3nHm_DhwEXg",
+        "ts": "0:47:45",
+        "retrievedISO": "2026-10-21T14:06:31.980Z",
+        "endTs": "0:48:15"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-03-05",
+      "text": "The health fund leader said the County is projected to fully fund retiree health costs in 2031.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "b_vOxQNivqQ",
+        "ts": "0:44:23",
+        "retrievedISO": "2026-10-22T12:11:52.484Z",
+        "endTs": "0:44:53"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
     {
       "dateISO": "2023-04-03",
       "text": "The county auditor said paying down unpaid retiree benefit costs earns about 7%, compared with about 1% in other funds.",

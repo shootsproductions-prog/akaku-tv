@@ -1,7 +1,7 @@
 {
   "slug": "bill-27-reimbursing-county-grantees-for-early-work",
   "title": "Bill 27 reimbursing county grantees for early work",
-  "summary": "Bill 27 would let grantees be paid back for work done before a grant agreement is final, after officials said grantees cannot be repaid for purchases made before contracts are signed and one unsigned grant put 40 jobs at risk. The budget chair deferred Bill 27 so legal staff could review it further.",
+  "summary": "The council passed Bill 27 on second and final reading on August 22, 2023. The bill lets the county repay grantees for costs incurred before a grant agreement is finalized. Members had voted six to three on August 4 to skip committee review and take it up directly.",
   "topics": [
     "government",
     "economy"
@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2023-03-23",
-  "lastSeenISO": "2023-04-19",
+  "lastSeenISO": "2023-08-22",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -18,6 +18,11 @@
   },
   "asOfISO": "2026-12-11",
   "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Budget, Finance, and Economic Development Committee",
       "group": "council",
@@ -37,6 +42,84 @@
     "Bill 27 (2023)"
   ],
   "timeline": [
+    {
+      "dateISO": "2023-08-22",
+      "text": "Bill 27, FD1 on second and final reading: The council passed Bill 27, on reimbursement of county grantees, on second and final reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "oxlMxpurT7g",
+        "ts": "0:51:06",
+        "retrievedISO": "2026-10-18T16:45:48.495Z",
+        "endTs": "0:51:39"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-08-04",
+      "text": "Waiver of Rule 5e to discharge Bill 27 from committee: The Council removed Bill 27 from the budget committee so it could act on it.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V9uZ8P0O9W8",
+        "ts": "4:28:53",
+        "retrievedISO": "2026-10-22T20:43:56.274Z",
+        "endTs": "4:29:57"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-08-04",
+      "text": "A County official said grantees could keep working before a contract is signed, but would be repaid only after.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V9uZ8P0O9W8",
+        "ts": "3:45:50",
+        "retrievedISO": "2026-10-22T20:43:56.274Z",
+        "endTs": "3:46:26"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-08-04",
+      "text": "Members voted six to three to skip committee review and take up Bill 27 directly.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "V9uZ8P0O9W8",
+        "ts": "3:29:43",
+        "retrievedISO": "2026-10-22T20:43:56.274Z",
+        "endTs": "3:31:03"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-08-01",
+      "text": "The council chair said the bill comes up Friday.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "8E7nJhKL1lI",
+        "ts": "1:24:57",
+        "retrievedISO": "2026-10-22T21:05:24.425Z",
+        "endTs": "1:25:27"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2023-08-01",
+      "text": "The director asked members to pass Bill 27, which would let the county repay grantees for costs from before a grant is finalized.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "8E7nJhKL1lI",
+        "ts": "1:24:39",
+        "retrievedISO": "2026-10-22T21:05:24.425Z",
+        "endTs": "1:25:11"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
     {
       "dateISO": "2023-04-19",
       "text": "Bill 27, reimbursement of county grantees: The chair deferred Bill 27 so legal staff can review it further.",

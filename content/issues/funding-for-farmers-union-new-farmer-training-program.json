@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2023-04-14",
-  "lastSeenISO": "2023-04-21",
+  "lastSeenISO": "2026-04-13",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -33,6 +33,19 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-04-13",
+      "text": "A farmer thanked the council for supporting the Hawaiʻi Farmers Union farm apprentice mentorship program.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "WnYd3YxEigE",
+        "ts": "1:29:46",
+        "retrievedISO": "2026-10-17T03:46:13.706Z",
+        "endTs": "1:30:16"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
     {
       "dateISO": "2023-04-21",
       "text": "$375,000 condition on agriculture promotion and technology grants: Members set aside $375,000 of the agriculture promotion and technology grant fund.",
@@ -82,6 +95,19 @@
         "ts": "1:00:50",
         "retrievedISO": "2026-10-23T02:26:01.974Z",
         "endTs": "1:01:20"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2023-04-14",
+      "text": "The program director said training new farmers is essential to a food-secure Maui County.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "QCVfOhyotkc",
+        "ts": "0:58:20",
+        "retrievedISO": "2026-10-23T02:26:01.974Z",
+        "endTs": "0:58:50"
       },
       "body": "County Council Public Hearing"
     },
