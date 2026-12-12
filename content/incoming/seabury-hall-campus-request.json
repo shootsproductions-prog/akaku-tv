@@ -1,0 +1,57 @@
+{
+  "slug": "seabury-hall-campus-request",
+  "title": "Seabury Hall campus request",
+  "summary": "Seabury Hall plans to move its offices into the head of school house for safety, and a campus map was shown to the council. The request goes to the Maui Planning Commission before council committees hear it.",
+  "topics": [
+    "land-use",
+    "education"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2026-09-29",
+  "lastSeenISO": "2026-09-29",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-12",
+  "timeline": [
+    {
+      "dateISO": "2026-09-29",
+      "text": "The Seabury Hall request goes to the Maui Planning Commission before council committees hear it.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "lg4miTbnuz0",
+        "ts": "3:15:25",
+        "endTs": "3:16:15",
+        "retrievedISO": "2026-10-23T00:06:40.815Z"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-09-29",
+      "text": "Seabury Hall plans to move its offices into the head of school house for safety.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "CWTHDPLTwS0",
+        "ts": "0:44:21",
+        "endTs": "0:45:15",
+        "retrievedISO": "2026-10-16T04:23:58.786Z"
+      },
+      "body": "County Council Meeting"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
