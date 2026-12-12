@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:50:18.823Z",
+  "updatedAt": "2026-12-12T08:26:11.488Z",
   "count": 449,
   "issues": [
     {
@@ -145117,7 +145117,7 @@
     {
       "slug": "revised-liquor-sales-report-forms",
       "title": "Revised liquor sales report forms",
-      "summary": "Commissioners agreed on November 12 to put off the revised gross liquor sales report forms until their December meeting. The department said it is open to taking another look at the forms with outside input.",
+      "summary": "The department said on December 8 that it is pulling back the gross liquor report forms to rework them using public feedback. In November, the commission had put off the proposed forms until its December meeting, and the department said it was open to another look with outside input. The revision would grow the report from two pages to six.",
       "topics": [
         "economy",
         "government"
@@ -145125,11 +145125,11 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-11-12",
-      "lastSeenISO": "2026-11-12",
+      "lastSeenISO": "2026-12-08",
       "signals": {
-        "meetingsLast30d": 1,
-        "meetingsLast90d": 1,
-        "mentionsLast30d": 2,
+        "meetingsLast30d": 2,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 3,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-11",
@@ -145142,6 +145142,19 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-12-08",
+          "text": "The department said it is pulling back the gross liquor report forms to rework them using public feedback.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TiXTFhlnFHQ",
+            "ts": "1:46:00",
+            "retrievedISO": "2026-12-12T07:35:02.881Z",
+            "endTs": "1:46:33"
+          },
+          "body": "Liquor Control Commission"
+        },
         {
           "dateISO": "2026-11-12",
           "text": "Revised gross liquor sales report forms: Commissioners agreed to put off the revised liquor sales report forms to the December meeting.",
