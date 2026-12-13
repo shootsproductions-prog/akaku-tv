@@ -8,26 +8,26 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2024-02-22",
-  "lastSeenISO": "2026-12-03",
+  "lastSeenISO": "2026-12-10",
   "signals": {
-    "meetingsLast30d": 2,
-    "meetingsLast90d": 3,
-    "mentionsLast30d": 4,
+    "meetingsLast30d": 3,
+    "meetingsLast90d": 4,
+    "mentionsLast30d": 6,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-13",
   "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
       "group": "council",
       "short": [
         "ADEPT"
       ]
-    },
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
     },
     {
       "name": "Department of Transportation",
@@ -51,6 +51,32 @@
     "Bill 152 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-10",
+      "text": "The ferry bill passed first reading with eight ayes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "CwG7qwFR6KM",
+        "ts": "1:22:27",
+        "retrievedISO": "2026-12-11T04:04:04.902Z",
+        "endTs": "1:22:57"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-10",
+      "text": "A ferry bill amendment lets county employees and uniformed first responders ride free.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "CwG7qwFR6KM",
+        "ts": "1:16:26",
+        "retrievedISO": "2026-12-11T04:04:04.902Z",
+        "endTs": "1:16:56"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-12-03",
       "text": "A council member said no existing operator came forward to serve a Molokaʻi route when the County asked.",

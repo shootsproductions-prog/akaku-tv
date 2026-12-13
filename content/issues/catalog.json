@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:40:31.764Z",
+  "updatedAt": "2026-12-13T19:26:10.884Z",
   "count": 449,
   "issues": [
     {
@@ -1142,26 +1142,26 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2024-02-22",
-      "lastSeenISO": "2026-12-03",
+      "lastSeenISO": "2026-12-10",
       "signals": {
-        "meetingsLast30d": 2,
-        "meetingsLast90d": 3,
-        "mentionsLast30d": 4,
+        "meetingsLast30d": 3,
+        "meetingsLast90d": 4,
+        "mentionsLast30d": 6,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-13",
       "boards": [
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
         {
           "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
           "group": "council",
           "short": [
             "ADEPT"
           ]
-        },
-        {
-          "name": "Maui County Council",
-          "group": "council",
-          "short": []
         },
         {
           "name": "Department of Transportation",
@@ -1185,6 +1185,32 @@
         "Bill 152 (2026)"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-10",
+          "text": "The ferry bill passed first reading with eight ayes.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "CwG7qwFR6KM",
+            "ts": "1:22:27",
+            "retrievedISO": "2026-12-11T04:04:04.902Z",
+            "endTs": "1:22:57"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "A ferry bill amendment lets county employees and uniformed first responders ride free.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "CwG7qwFR6KM",
+            "ts": "1:16:26",
+            "retrievedISO": "2026-12-11T04:04:04.902Z",
+            "endTs": "1:16:56"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-12-03",
           "text": "A council member said no existing operator came forward to serve a Molokaʻi route when the County asked.",
@@ -39719,11 +39745,11 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2025-06-09",
-      "lastSeenISO": "2026-12-09",
+      "lastSeenISO": "2026-12-10",
       "signals": {
-        "meetingsLast30d": 7,
-        "meetingsLast90d": 12,
-        "mentionsLast30d": 19,
+        "meetingsLast30d": 8,
+        "meetingsLast90d": 13,
+        "mentionsLast30d": 22,
         "upcomingEvent": {
           "dateISO": "2028-12-31",
           "what": "Bill 9 ends vacation rentals in West Maui apartment districts",
@@ -39786,6 +39812,71 @@
         "Resolution 26-194"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-10",
+          "text": "One member said she would vote no because the Maui Planning Commission did not support these properties.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Tc9BwrBFbBY",
+            "ts": "0:57:10",
+            "retrievedISO": "2026-12-11T03:04:10.953Z",
+            "endTs": "0:57:42"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "Planning staff said they could not find a variance allowing vacation rental use at Mahina Surf.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Tc9BwrBFbBY",
+            "ts": "0:45:36",
+            "retrievedISO": "2026-12-11T03:04:10.953Z",
+            "endTs": "0:46:40"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "The mover said the property is unlikely to become attainable housing if its vacation rental use is phased out.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Tc9BwrBFbBY",
+            "ts": "0:36:35",
+            "retrievedISO": "2026-12-11T03:04:10.953Z",
+            "endTs": "0:37:05"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "The committee chair said some sole-owner properties may not become attainable housing even after vacation rental uses are phased out.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Tc9BwrBFbBY",
+            "ts": "0:33:55",
+            "retrievedISO": "2026-12-11T03:04:10.953Z",
+            "endTs": "0:34:25"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "The council is moving bills to rezone some South and West Maui apartment properties to hotel districts so vacation rentals can continue.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Tc9BwrBFbBY",
+            "ts": "0:31:32",
+            "retrievedISO": "2026-12-11T03:04:10.953Z",
+            "endTs": "0:32:03"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-12-09",
           "text": "Proposed amendments to the apartment-to-hotel rezoning bills were postponed to be taken up with Committee Report 26-85.",
@@ -50530,18 +50621,18 @@
     {
       "slug": "industrial-growth-boundary-change-in-bill-139",
       "title": "Industrial growth boundary change in Bill 139",
-      "summary": "The County Council held a public hearing on Bill 139, CD1, an industrial land change in North Kīhei, on December 8, then adjourned it when no one else signed up to speak. Testifiers opposed the bill, asking what light industrial means, where the 85 acres are, and what the environmental and water effects would be. Notices went to about 90 nearby people, and none came or wrote in.",
+      "summary": "Bill 139 passed first reading on December 10 with no noes. It would add 85.57 acres in North Kīhei to the urban growth boundary for recycling and light industrial uses. At a December 8 public hearing, few people testified; some opposed it and asked for a map and better notice.",
       "topics": [
         "land-use"
       ],
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2024-09-27",
-      "lastSeenISO": "2026-12-08",
+      "lastSeenISO": "2026-12-10",
       "signals": {
-        "meetingsLast30d": 1,
-        "meetingsLast90d": 3,
-        "mentionsLast30d": 3,
+        "meetingsLast30d": 2,
+        "meetingsLast90d": 4,
+        "mentionsLast30d": 5,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-13",
@@ -50564,6 +50655,32 @@
         "Bill 139 (2026)"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-10",
+          "text": "It passed first reading with zero noes.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "CwG7qwFR6KM",
+            "ts": "1:14:28",
+            "retrievedISO": "2026-12-11T04:04:04.902Z",
+            "endTs": "1:14:58"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "Bill 139 would add 85.57 acres in North Kīhei to the urban growth boundary.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "CwG7qwFR6KM",
+            "ts": "1:07:43",
+            "retrievedISO": "2026-12-11T04:04:04.902Z",
+            "endTs": "1:08:18"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-12-08",
           "text": "He asked what light industrial means and what it would mean for the environment and water.",
@@ -57919,11 +58036,11 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2025-02-18",
-      "lastSeenISO": "2026-08-11",
+      "lastSeenISO": "2026-12-10",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 0,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 3,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-13",
@@ -57947,6 +58064,45 @@
         "Resolution 26-128"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-10",
+          "text": "It was suggested that members talk with the attorney before second reading instead of holding a closed session today.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "CwG7qwFR6KM",
+            "ts": "2:06:42",
+            "retrievedISO": "2026-12-11T04:04:04.902Z",
+            "endTs": "2:07:12"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "The attorney said he would return next year to update the council on the lawsuit.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "CwG7qwFR6KM",
+            "ts": "1:57:03",
+            "retrievedISO": "2026-12-11T04:04:04.902Z",
+            "endTs": "1:57:33"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "An attorney for the county said a lighting lawsuit is set for trial in March.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "CwG7qwFR6KM",
+            "ts": "1:55:56",
+            "retrievedISO": "2026-12-11T04:04:04.902Z",
+            "endTs": "1:56:26"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-08-11",
           "text": "The settlement terms were discussed in executive session (a closed-door discussion).",
@@ -146997,7 +147153,7 @@
     {
       "slug": "outdoor-lighting-rules-and-seabird-protection",
       "title": "Outdoor lighting rules and seabird protection",
-      "summary": "On December 9, the council was set to take up Bill 183, which would amend Maui County's outdoor lighting law, along with a proposed amendment, and a lighting scientist urged rejection over blue light harm to nesting turtles. On November 30, the committee heard that the bill sets a 3,000 Kelvin blue light limit, while Hawaiʻi Wildlife Fund speakers said it would allow more blue light. Bill 109, an earlier lighting bill, passed second reading in October 2025.",
+      "summary": "On December 10, the council pulled Bill 183, on outdoor lighting, out of committee and voted five to three to keep only a change moving the compliance date to December 31, 2028. Wildlife advocates and a lighting scientist had urged the council to reject the bill over blue light concerns. The current rules in Chapter 20.25 had a July 1, 2026 compliance deadline.",
       "topics": [
         "environment",
         "public-safety"
@@ -147005,11 +147161,11 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2025-09-02",
-      "lastSeenISO": "2026-12-09",
+      "lastSeenISO": "2026-12-10",
       "signals": {
         "meetingsLast30d": 4,
         "meetingsLast90d": 4,
-        "mentionsLast30d": 8,
+        "mentionsLast30d": 10,
         "upcomingEvent": {
           "dateISO": "2028-12-31",
           "what": "Members voted five to three to keep only the compliance-date change, now December 31, 2028.",
@@ -147038,12 +147194,37 @@
       ],
       "bills": [
         "Bill 109 (2025)",
-        "Bill 109 (2026)",
         "Bill 182 (2026)",
         "Bill 183 (2026)",
         "Bill 2025 (2025)"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-10",
+          "text": "Members voted five to three to keep only the compliance-date change, now December 31, 2028.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "CwG7qwFR6KM",
+            "ts": "2:50:58",
+            "retrievedISO": "2026-12-11T04:04:04.902Z",
+            "endTs": "2:52:34"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "The council pulled the outdoor lighting bill, Bill 183, out of committee.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "CwG7qwFR6KM",
+            "ts": "1:43:11",
+            "retrievedISO": "2026-12-11T04:04:04.902Z",
+            "endTs": "1:44:18"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-12-09",
           "text": "The proposed Bill 183 amendment will be considered when the council takes up Bill 183 later in the agenda.",

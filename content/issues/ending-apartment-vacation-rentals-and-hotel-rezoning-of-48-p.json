@@ -9,11 +9,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2025-06-09",
-  "lastSeenISO": "2026-12-09",
+  "lastSeenISO": "2026-12-10",
   "signals": {
-    "meetingsLast30d": 7,
-    "meetingsLast90d": 12,
-    "mentionsLast30d": 19,
+    "meetingsLast30d": 8,
+    "meetingsLast90d": 13,
+    "mentionsLast30d": 22,
     "upcomingEvent": {
       "dateISO": "2028-12-31",
       "what": "Bill 9 ends vacation rentals in West Maui apartment districts",
@@ -76,6 +76,71 @@
     "Resolution 26-194"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-10",
+      "text": "One member said she would vote no because the Maui Planning Commission did not support these properties.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Tc9BwrBFbBY",
+        "ts": "0:57:10",
+        "retrievedISO": "2026-12-11T03:04:10.953Z",
+        "endTs": "0:57:42"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-10",
+      "text": "Planning staff said they could not find a variance allowing vacation rental use at Mahina Surf.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Tc9BwrBFbBY",
+        "ts": "0:45:36",
+        "retrievedISO": "2026-12-11T03:04:10.953Z",
+        "endTs": "0:46:40"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-10",
+      "text": "The mover said the property is unlikely to become attainable housing if its vacation rental use is phased out.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Tc9BwrBFbBY",
+        "ts": "0:36:35",
+        "retrievedISO": "2026-12-11T03:04:10.953Z",
+        "endTs": "0:37:05"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-10",
+      "text": "The committee chair said some sole-owner properties may not become attainable housing even after vacation rental uses are phased out.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Tc9BwrBFbBY",
+        "ts": "0:33:55",
+        "retrievedISO": "2026-12-11T03:04:10.953Z",
+        "endTs": "0:34:25"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-10",
+      "text": "The council is moving bills to rezone some South and West Maui apartment properties to hotel districts so vacation rentals can continue.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Tc9BwrBFbBY",
+        "ts": "0:31:32",
+        "retrievedISO": "2026-12-11T03:04:10.953Z",
+        "endTs": "0:32:03"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-12-09",
       "text": "Proposed amendments to the apartment-to-hotel rezoning bills were postponed to be taken up with Committee Report 26-85.",
