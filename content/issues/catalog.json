@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:26:15.457Z",
+  "updatedAt": "2026-12-13T12:40:31.764Z",
   "count": 449,
   "issues": [
     {
@@ -53559,7 +53559,16 @@
         "meetingsLast30d": 0,
         "meetingsLast90d": 1,
         "mentionsLast30d": 0,
-        "upcomingEvent": null
+        "upcomingEvent": {
+          "dateISO": "2030-12-31",
+          "what": "A bill would pause new private swimming pools in the West Maui Community Plan Area until December 31, 2030.",
+          "source": {
+            "type": "meeting",
+            "videoId": "3S90aI2m3-k",
+            "ts": "0:08:56",
+            "retrievedISO": "2026-10-19T11:21:58.937Z"
+          }
+        }
       },
       "asOfISO": "2026-12-13",
       "boards": [
@@ -56307,7 +56316,16 @@
         "meetingsLast30d": 1,
         "meetingsLast90d": 4,
         "mentionsLast30d": 1,
-        "upcomingEvent": null
+        "upcomingEvent": {
+          "dateISO": "2027-07-27",
+          "what": "another presentation planned by the chair",
+          "source": {
+            "type": "meeting",
+            "videoId": "BbyOo3hFFbE",
+            "ts": "1:56:06",
+            "retrievedISO": "2026-10-16T17:42:17.592Z"
+          }
+        }
       },
       "asOfISO": "2026-12-13",
       "boards": [
@@ -85277,7 +85295,16 @@
         "meetingsLast30d": 1,
         "meetingsLast90d": 1,
         "mentionsLast30d": 3,
-        "upcomingEvent": null
+        "upcomingEvent": {
+          "dateISO": "2027-01-02",
+          "what": "Council Chair term starting; bill goes to the Chair",
+          "source": {
+            "type": "meeting",
+            "videoId": "Xzp0QHwQgug",
+            "ts": "0:24:54",
+            "retrievedISO": "2026-12-03T00:42:06.212Z"
+          }
+        }
       },
       "asOfISO": "2026-12-13",
       "boards": [

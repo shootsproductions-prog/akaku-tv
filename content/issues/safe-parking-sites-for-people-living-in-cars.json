@@ -14,7 +14,16 @@
     "meetingsLast30d": 1,
     "meetingsLast90d": 4,
     "mentionsLast30d": 1,
-    "upcomingEvent": null
+    "upcomingEvent": {
+      "dateISO": "2027-07-27",
+      "what": "another presentation planned by the chair",
+      "source": {
+        "type": "meeting",
+        "videoId": "BbyOo3hFFbE",
+        "ts": "1:56:06",
+        "retrievedISO": "2026-10-16T17:42:17.592Z"
+      }
+    }
   },
   "asOfISO": "2026-12-13",
   "boards": [
