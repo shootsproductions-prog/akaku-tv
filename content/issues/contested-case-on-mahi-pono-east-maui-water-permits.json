@@ -9,11 +9,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-07-17",
-  "lastSeenISO": "2026-11-06",
+  "lastSeenISO": "2026-12-04",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 3,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 4,
+    "mentionsLast30d": 2,
     "upcomingEvent": {
       "dateISO": "2026-12-18",
       "what": "The county and other parties must respond to the applicants' opening brief by December 18.",
@@ -28,6 +28,11 @@
   "asOfISO": "2026-12-14",
   "boards": [
     {
+      "name": "East Maui Water Board",
+      "group": "board",
+      "short": []
+    },
+    {
       "name": "East Maui Water Authority",
       "group": "board",
       "short": []
@@ -41,15 +46,36 @@
       "name": "East Maui Regional Community Board",
       "group": "board",
       "short": []
-    },
-    {
-      "name": "East Maui Water Board",
-      "group": "board",
-      "short": []
     }
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-04",
+      "text": "The contested case hearing is in person only, with no livestream or recording.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "lVEx1B4fmQc",
+        "ts": "1:11:12",
+        "retrievedISO": "2026-12-11T07:30:05.918Z",
+        "endTs": "1:11:47"
+      },
+      "body": "East Maui Water Board"
+    },
+    {
+      "dateISO": "2026-12-04",
+      "text": "The county and other parties must respond to the applicants' opening brief by December 18.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "lVEx1B4fmQc",
+        "ts": "1:08:56",
+        "retrievedISO": "2026-12-11T07:30:05.918Z",
+        "endTs": "1:09:30"
+      },
+      "body": "East Maui Water Board"
+    },
     {
       "dateISO": "2026-11-06",
       "text": "Staff said a set of hearings was pushed back to January.",

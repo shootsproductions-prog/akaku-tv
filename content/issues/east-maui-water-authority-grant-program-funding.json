@@ -9,15 +9,20 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-03-09",
-  "lastSeenISO": "2026-11-06",
+  "lastSeenISO": "2026-12-04",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 2,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 3,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-14",
   "boards": [
+    {
+      "name": "East Maui Water Board",
+      "group": "board",
+      "short": []
+    },
     {
       "name": "East Maui Water Authority",
       "group": "board",
@@ -25,11 +30,6 @@
     },
     {
       "name": "ʻAha Moku o Maui Hikina",
-      "group": "board",
-      "short": []
-    },
-    {
-      "name": "East Maui Water Board",
       "group": "board",
       "short": []
     },
@@ -48,6 +48,32 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-04",
+      "text": "The grant program is recommending 10 awards from this year's $150,000 budget.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "lVEx1B4fmQc",
+        "ts": "1:16:43",
+        "retrievedISO": "2026-12-11T07:30:05.918Z",
+        "endTs": "1:17:13"
+      },
+      "body": "East Maui Water Board"
+    },
+    {
+      "dateISO": "2026-12-04",
+      "text": "A grantee presented a project that uses lauhala weaving and oral history to connect people, places and water.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "lVEx1B4fmQc",
+        "ts": "0:05:09",
+        "retrievedISO": "2026-12-11T07:30:05.918Z",
+        "endTs": "0:05:39"
+      },
+      "body": "East Maui Water Board"
+    },
     {
       "dateISO": "2026-11-06",
       "text": "About $150,000 in grant money is available to award.",

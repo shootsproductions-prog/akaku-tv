@@ -9,15 +9,20 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2023-04-14",
-  "lastSeenISO": "2026-11-06",
+  "lastSeenISO": "2026-12-04",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 2,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 3,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-14",
   "boards": [
+    {
+      "name": "East Maui Water Board",
+      "group": "board",
+      "short": []
+    },
     {
       "name": "East Maui Water Authority",
       "group": "board",
@@ -55,6 +60,32 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-04",
+      "text": "A draft budget letter will be brought to the board at its January meeting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "lVEx1B4fmQc",
+        "ts": "1:05:24",
+        "retrievedISO": "2026-12-11T07:30:05.918Z",
+        "endTs": "1:05:54"
+      },
+      "body": "East Maui Water Board"
+    },
+    {
+      "dateISO": "2026-12-04",
+      "text": "The board approved its fiscal year 2028 budget request with two amendments.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "lVEx1B4fmQc",
+        "ts": "1:04:49",
+        "retrievedISO": "2026-12-11T07:30:05.918Z",
+        "endTs": "1:06:16"
+      },
+      "body": "East Maui Water Board"
+    },
     {
       "dateISO": "2026-11-06",
       "text": "The board took a roll-call vote on a motion to approve the budget.",
