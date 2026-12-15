@@ -1,7 +1,7 @@
 {
   "slug": "county-worker-vacancies-and-hr-consultant-review",
   "title": "County worker vacancies and HR consultant review",
-  "summary": "On October 8, a commissioner said urgent work lies ahead on vacancies, recruitment, retention and HR reform, after the acting director said turnover is higher than usual and the county does not do enough exit interviews. A consultant's review of recruitment, hiring, classification and reorganization is under way. In July the county had 962 open positions, but departments had sent only 335 requests to fill them.",
+  "summary": "On December 2, the Align HR consultant team said it has worked with over 100 people across county departments and sent about 95 pages of draft rule changes. It aims to finish rule changes by the end of January, update policies by the end of April, and pilot new processes in 2027. The county had 962 open positions in July, and the team will share a draft at the commission's next meeting.",
   "topics": [
     "government",
     "economy"
@@ -9,11 +9,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2023-03-23",
-  "lastSeenISO": "2026-10-08",
+  "lastSeenISO": "2026-12-02",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 2,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 3,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-14",
@@ -43,6 +43,114 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-02",
+      "text": "The team said it would have a draft to share at the commission's next meeting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "jQNPoM315p0",
+        "ts": "0:40:44",
+        "retrievedISO": "2026-12-13T07:30:10.286Z",
+        "endTs": "0:41:14"
+      }
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "A monthly leadership meeting would replace a series of step-by-step approvals.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "jQNPoM315p0",
+        "ts": "0:35:37",
+        "retrievedISO": "2026-12-13T07:30:10.286Z",
+        "endTs": "0:36:25"
+      }
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "Reorganizations would be sorted into standard and complex tiers.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "jQNPoM315p0",
+        "ts": "0:34:52",
+        "retrievedISO": "2026-12-13T07:30:10.286Z",
+        "endTs": "0:35:22"
+      }
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "New processes are planned to be piloted in 2027.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "jQNPoM315p0",
+        "ts": "0:31:31",
+        "retrievedISO": "2026-12-13T07:30:10.286Z",
+        "endTs": "0:32:01"
+      }
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "Policy and procedure updates are aimed for the end of April.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "jQNPoM315p0",
+        "ts": "0:30:31",
+        "retrievedISO": "2026-12-13T07:30:10.286Z",
+        "endTs": "0:31:01"
+      }
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "It aims to finish the rule changes by the end of January.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "jQNPoM315p0",
+        "ts": "0:29:49",
+        "retrievedISO": "2026-12-13T07:30:10.286Z",
+        "endTs": "0:30:19"
+      }
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "It has sent about 95 pages of draft rule changes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "jQNPoM315p0",
+        "ts": "0:29:35",
+        "retrievedISO": "2026-12-13T07:30:10.286Z",
+        "endTs": "0:30:05"
+      }
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "The team said it has worked with over 100 people across all county departments.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "jQNPoM315p0",
+        "ts": "0:15:30",
+        "retrievedISO": "2026-12-13T07:30:10.286Z",
+        "endTs": "0:16:00"
+      }
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "A consultant team gave an update on the Align HR project.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "jQNPoM315p0",
+        "ts": "0:09:18",
+        "retrievedISO": "2026-12-13T07:30:10.286Z",
+        "endTs": "0:09:48"
+      }
+    },
     {
       "dateISO": "2026-10-08",
       "text": "A commissioner said urgent work lies ahead on vacancies, recruitment, retention and HR reform.",

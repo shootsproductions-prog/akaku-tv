@@ -1,18 +1,18 @@
 {
   "slug": "search-for-new-department-of-personnel-services-director",
   "title": "Search for new Department of Personnel Services director",
-  "summary": "On October 8, the Civil Service Commission unanimously voted to appoint its top-ranked finalist, who scored 378 of 450 points, as the new Department of Personnel Services (DPS) director. The offer stands pending a post-offer background check, which DPS does not currently run; legal counsel will work with the interim director to set one up. A commissioner will lead drafting letters to the three finalists, the mayor's office and the council, and interim leaders will serve until the appointment is final.",
+  "summary": "On December 2, the new Director of Personnel Services was introduced to the commission, and staff asked for a motion giving her a return right to her old job; a motion was made on that request. On October 8, the commission unanimously appointed the top-ranked finalist, who scored 378 of 450, with the offer pending a post-offer background check. Candidates were interviewed September 30.",
   "topics": [
     "government"
   ],
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-04-14",
-  "lastSeenISO": "2026-10-08",
+  "lastSeenISO": "2026-12-02",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 3,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 4,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-14",
@@ -32,6 +32,30 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-02",
+      "text": "Staff asked for a motion giving the director a return right to her old job.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "jQNPoM315p0",
+        "ts": "0:05:37",
+        "retrievedISO": "2026-12-13T07:30:10.286Z",
+        "endTs": "0:06:13"
+      }
+    },
+    {
+      "dateISO": "2026-12-02",
+      "text": "The new Director of Personnel Services was introduced to the commission.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "jQNPoM315p0",
+        "ts": "0:03:47",
+        "retrievedISO": "2026-12-13T07:30:10.286Z",
+        "endTs": "0:04:17"
+      }
+    },
     {
       "dateISO": "2026-10-08",
       "text": "The acting commission secretary will continue until the new director selects a private secretary.",

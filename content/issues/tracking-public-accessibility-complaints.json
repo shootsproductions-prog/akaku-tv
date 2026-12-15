@@ -1,7 +1,7 @@
 {
   "slug": "tracking-public-accessibility-complaints",
   "title": "Tracking public accessibility complaints",
-  "summary": "On November 12, the commission moved the item on tracking public accessibility concerns to next month's agenda. In August, a commissioner volunteered to work on a way to track public accessibility complaints and report back. In July, the commission voted 5-0 to explore a list of accessibility problems reported by the public, and county officials are to send a response letter, with no date given.",
+  "summary": "On Dec. 10 the commission voted to keep developing its own tracker of public accessibility concerns, after the vice chair said the county's ADA coordinator has moved to a new job. A commissioner suggested starting with a simple list of concerns raised over the past year. The effort began in July, when the commission voted 5-0 to explore such a list, and a commissioner volunteered in August to work on it.",
   "topics": [
     "health",
     "government"
@@ -9,11 +9,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-07-09",
-  "lastSeenISO": "2026-11-12",
+  "lastSeenISO": "2026-12-10",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-14",
@@ -26,6 +26,42 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-10",
+      "text": "The commission voted to keep developing the tracker.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "KMjigAF9AVQ",
+        "ts": "0:27:06",
+        "retrievedISO": "2026-12-12T07:35:06.749Z",
+        "endTs": "0:27:50"
+      }
+    },
+    {
+      "dateISO": "2026-12-10",
+      "text": "A commissioner suggested starting with a simple list of concerns raised over the last year.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "KMjigAF9AVQ",
+        "ts": "0:21:41",
+        "retrievedISO": "2026-12-12T07:35:06.749Z",
+        "endTs": "0:22:12"
+      }
+    },
+    {
+      "dateISO": "2026-12-10",
+      "text": "The vice chair said the county's ADA coordinator has moved to a new job, so the commission could start its own tracker of accessibility concerns.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "KMjigAF9AVQ",
+        "ts": "0:20:29",
+        "retrievedISO": "2026-12-12T07:35:06.749Z",
+        "endTs": "0:21:13"
+      }
+    },
     {
       "dateISO": "2026-11-12",
       "text": "Tracking public accessibility concerns: The commission moved the item on tracking public accessibility concerns to next month's agenda.",

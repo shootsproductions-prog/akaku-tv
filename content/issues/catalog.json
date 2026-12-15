@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:26:16.990Z",
+  "updatedAt": "2026-12-15T07:36:30.506Z",
   "count": 449,
   "issues": [
     {
@@ -8461,11 +8461,11 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-09-10",
-      "lastSeenISO": "2026-09-10",
+      "lastSeenISO": "2026-12-10",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 0,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 3,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-14",
@@ -8478,6 +8478,66 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-12-10",
+          "text": "The commission voted to table, or set aside, the item until after the first of the year.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KMjigAF9AVQ",
+            "ts": "0:18:30",
+            "retrievedISO": "2026-12-12T07:35:06.749Z",
+            "endTs": "0:19:18"
+          }
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "A commissioner suggested that after the first of the year the commission look at drafting something to the County Council about the building issue.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KMjigAF9AVQ",
+            "ts": "0:17:06",
+            "retrievedISO": "2026-12-12T07:35:06.749Z",
+            "endTs": "0:17:36"
+          }
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "A commissioner said the mayor had said he would have something ready by February 27, but it did not happen, so the commission wrote a May 20 follow-up letter.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KMjigAF9AVQ",
+            "ts": "0:15:05",
+            "retrievedISO": "2026-12-12T07:35:06.749Z",
+            "endTs": "0:15:39"
+          }
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "A commissioner said the issue has gone on since 2025 and suggested inviting someone to address it.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KMjigAF9AVQ",
+            "ts": "0:06:32",
+            "retrievedISO": "2026-12-12T07:35:06.749Z",
+            "endTs": "0:07:05"
+          }
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "Commissioners discussed accessibility concerns at the Maui County Building at 200 High Street in Wailuku.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KMjigAF9AVQ",
+            "ts": "0:05:28",
+            "retrievedISO": "2026-12-12T07:35:06.749Z",
+            "endTs": "0:05:58"
+          }
+        },
         {
           "dateISO": "2026-09-10",
           "text": "A commissioner said the county's ClickFix system has no category just for ADA (disability access) concerns.",
@@ -21869,7 +21929,7 @@
     {
       "slug": "tracking-public-accessibility-complaints",
       "title": "Tracking public accessibility complaints",
-      "summary": "On November 12, the commission moved the item on tracking public accessibility concerns to next month's agenda. In August, a commissioner volunteered to work on a way to track public accessibility complaints and report back. In July, the commission voted 5-0 to explore a list of accessibility problems reported by the public, and county officials are to send a response letter, with no date given.",
+      "summary": "On Dec. 10 the commission voted to keep developing its own tracker of public accessibility concerns, after the vice chair said the county's ADA coordinator has moved to a new job. A commissioner suggested starting with a simple list of concerns raised over the past year. The effort began in July, when the commission voted 5-0 to explore such a list, and a commissioner volunteered in August to work on it.",
       "topics": [
         "health",
         "government"
@@ -21877,11 +21937,11 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-07-09",
-      "lastSeenISO": "2026-11-12",
+      "lastSeenISO": "2026-12-10",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 1,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 3,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-14",
@@ -21894,6 +21954,42 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-12-10",
+          "text": "The commission voted to keep developing the tracker.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KMjigAF9AVQ",
+            "ts": "0:27:06",
+            "retrievedISO": "2026-12-12T07:35:06.749Z",
+            "endTs": "0:27:50"
+          }
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "A commissioner suggested starting with a simple list of concerns raised over the last year.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KMjigAF9AVQ",
+            "ts": "0:21:41",
+            "retrievedISO": "2026-12-12T07:35:06.749Z",
+            "endTs": "0:22:12"
+          }
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "The vice chair said the county's ADA coordinator has moved to a new job, so the commission could start its own tracker of accessibility concerns.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KMjigAF9AVQ",
+            "ts": "0:20:29",
+            "retrievedISO": "2026-12-12T07:35:06.749Z",
+            "endTs": "0:21:13"
+          }
+        },
         {
           "dateISO": "2026-11-12",
           "text": "Tracking public accessibility concerns: The commission moved the item on tracking public accessibility concerns to next month's agenda.",
@@ -37388,7 +37484,7 @@
     {
       "slug": "county-buying-private-west-maui-water-systems",
       "title": "County buying private West Maui water systems",
-      "summary": "As of Sept. 30, the Council has approved buying three West Maui water systems, and a member said this will increase public control. The County delivers 23 percent of the area's water and private companies 77 percent, and the County is still checking details on other systems, aiming for about 90 percent public control. The August purchase of private assets for up to $6 million passed 8–1, with the chair opposed.",
+      "summary": "On Dec. 14, a committee heard a discussion-only update on the county buying a private company's non-potable irrigation system in West Maui for $1.5 million, and no vote was taken in committee. The item goes to the full council, and some source agreements are not finished. Earlier, the council passed a purchase of up to $6 million for other water systems 8-1, and closing is projected by April.",
       "topics": [
         "water",
         "disaster-recovery"
@@ -58411,18 +58507,18 @@
     {
       "slug": "search-for-new-department-of-personnel-services-director",
       "title": "Search for new Department of Personnel Services director",
-      "summary": "On October 8, the Civil Service Commission unanimously voted to appoint its top-ranked finalist, who scored 378 of 450 points, as the new Department of Personnel Services (DPS) director. The offer stands pending a post-offer background check, which DPS does not currently run; legal counsel will work with the interim director to set one up. A commissioner will lead drafting letters to the three finalists, the mayor's office and the council, and interim leaders will serve until the appointment is final.",
+      "summary": "On December 2, the new Director of Personnel Services was introduced to the commission, and staff asked for a motion giving her a return right to her old job; a motion was made on that request. On October 8, the commission unanimously appointed the top-ranked finalist, who scored 378 of 450, with the offer pending a post-offer background check. Candidates were interviewed September 30.",
       "topics": [
         "government"
       ],
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-04-14",
-      "lastSeenISO": "2026-10-08",
+      "lastSeenISO": "2026-12-02",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 3,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 4,
+        "mentionsLast30d": 2,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-14",
@@ -58442,6 +58538,30 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-12-02",
+          "text": "Staff asked for a motion giving the director a return right to her old job.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "jQNPoM315p0",
+            "ts": "0:05:37",
+            "retrievedISO": "2026-12-13T07:30:10.286Z",
+            "endTs": "0:06:13"
+          }
+        },
+        {
+          "dateISO": "2026-12-02",
+          "text": "The new Director of Personnel Services was introduced to the commission.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "jQNPoM315p0",
+            "ts": "0:03:47",
+            "retrievedISO": "2026-12-13T07:30:10.286Z",
+            "endTs": "0:04:17"
+          }
+        },
         {
           "dateISO": "2026-10-08",
           "text": "The acting commission secretary will continue until the new director selects a private secretary.",
@@ -79728,7 +79848,7 @@
     {
       "slug": "county-worker-vacancies-and-hr-consultant-review",
       "title": "County worker vacancies and HR consultant review",
-      "summary": "On October 8, a commissioner said urgent work lies ahead on vacancies, recruitment, retention and HR reform, after the acting director said turnover is higher than usual and the county does not do enough exit interviews. A consultant's review of recruitment, hiring, classification and reorganization is under way. In July the county had 962 open positions, but departments had sent only 335 requests to fill them.",
+      "summary": "On December 2, the Align HR consultant team said it has worked with over 100 people across county departments and sent about 95 pages of draft rule changes. It aims to finish rule changes by the end of January, update policies by the end of April, and pilot new processes in 2027. The county had 962 open positions in July, and the team will share a draft at the commission's next meeting.",
       "topics": [
         "government",
         "economy"
@@ -79736,11 +79856,11 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2023-03-23",
-      "lastSeenISO": "2026-10-08",
+      "lastSeenISO": "2026-12-02",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 2,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 3,
+        "mentionsLast30d": 3,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-14",
@@ -79770,6 +79890,114 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-12-02",
+          "text": "The team said it would have a draft to share at the commission's next meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "jQNPoM315p0",
+            "ts": "0:40:44",
+            "retrievedISO": "2026-12-13T07:30:10.286Z",
+            "endTs": "0:41:14"
+          }
+        },
+        {
+          "dateISO": "2026-12-02",
+          "text": "A monthly leadership meeting would replace a series of step-by-step approvals.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "jQNPoM315p0",
+            "ts": "0:35:37",
+            "retrievedISO": "2026-12-13T07:30:10.286Z",
+            "endTs": "0:36:25"
+          }
+        },
+        {
+          "dateISO": "2026-12-02",
+          "text": "Reorganizations would be sorted into standard and complex tiers.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "jQNPoM315p0",
+            "ts": "0:34:52",
+            "retrievedISO": "2026-12-13T07:30:10.286Z",
+            "endTs": "0:35:22"
+          }
+        },
+        {
+          "dateISO": "2026-12-02",
+          "text": "New processes are planned to be piloted in 2027.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "jQNPoM315p0",
+            "ts": "0:31:31",
+            "retrievedISO": "2026-12-13T07:30:10.286Z",
+            "endTs": "0:32:01"
+          }
+        },
+        {
+          "dateISO": "2026-12-02",
+          "text": "Policy and procedure updates are aimed for the end of April.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "jQNPoM315p0",
+            "ts": "0:30:31",
+            "retrievedISO": "2026-12-13T07:30:10.286Z",
+            "endTs": "0:31:01"
+          }
+        },
+        {
+          "dateISO": "2026-12-02",
+          "text": "It aims to finish the rule changes by the end of January.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "jQNPoM315p0",
+            "ts": "0:29:49",
+            "retrievedISO": "2026-12-13T07:30:10.286Z",
+            "endTs": "0:30:19"
+          }
+        },
+        {
+          "dateISO": "2026-12-02",
+          "text": "It has sent about 95 pages of draft rule changes.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "jQNPoM315p0",
+            "ts": "0:29:35",
+            "retrievedISO": "2026-12-13T07:30:10.286Z",
+            "endTs": "0:30:05"
+          }
+        },
+        {
+          "dateISO": "2026-12-02",
+          "text": "The team said it has worked with over 100 people across all county departments.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "jQNPoM315p0",
+            "ts": "0:15:30",
+            "retrievedISO": "2026-12-13T07:30:10.286Z",
+            "endTs": "0:16:00"
+          }
+        },
+        {
+          "dateISO": "2026-12-02",
+          "text": "A consultant team gave an update on the Align HR project.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "jQNPoM315p0",
+            "ts": "0:09:18",
+            "retrievedISO": "2026-12-13T07:30:10.286Z",
+            "endTs": "0:09:48"
+          }
+        },
         {
           "dateISO": "2026-10-08",
           "text": "A commissioner said urgent work lies ahead on vacancies, recruitment, retention and HR reform.",
