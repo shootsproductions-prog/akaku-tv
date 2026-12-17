@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:30:13.956Z",
+  "updatedAt": "2026-12-17T02:26:12.565Z",
   "count": 449,
   "issues": [
     {
@@ -1146,7 +1146,7 @@
       "signals": {
         "meetingsLast30d": 3,
         "meetingsLast90d": 3,
-        "mentionsLast30d": 6,
+        "mentionsLast30d": 5,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-16",
@@ -1185,19 +1185,6 @@
         "Bill 152 (2026)"
       ],
       "timeline": [
-        {
-          "dateISO": "2026-12-10",
-          "text": "The ferry bill passed first reading with eight ayes.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "CwG7qwFR6KM",
-            "ts": "1:22:27",
-            "retrievedISO": "2026-12-11T04:04:04.902Z",
-            "endTs": "1:22:57"
-          },
-          "body": "County Council Meeting"
-        },
         {
           "dateISO": "2026-12-10",
           "text": "A ferry bill amendment lets county employees and uniformed first responders ride free.",
@@ -39874,9 +39861,9 @@
       "firstSeenISO": "2025-06-09",
       "lastSeenISO": "2026-12-10",
       "signals": {
-        "meetingsLast30d": 8,
-        "meetingsLast90d": 13,
-        "mentionsLast30d": 22,
+        "meetingsLast30d": 7,
+        "meetingsLast90d": 12,
+        "mentionsLast30d": 21,
         "upcomingEvent": {
           "dateISO": "2028-12-31",
           "what": "Bill 9 ends vacation rentals in West Maui apartment districts",
@@ -50759,7 +50746,7 @@
       "signals": {
         "meetingsLast30d": 2,
         "meetingsLast90d": 4,
-        "mentionsLast30d": 5,
+        "mentionsLast30d": 4,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-16",
@@ -50782,19 +50769,6 @@
         "Bill 139 (2026)"
       ],
       "timeline": [
-        {
-          "dateISO": "2026-12-10",
-          "text": "It passed first reading with zero noes.",
-          "basis": "said-at-meeting",
-          "source": {
-            "type": "meeting",
-            "videoId": "CwG7qwFR6KM",
-            "ts": "1:14:28",
-            "retrievedISO": "2026-12-11T04:04:04.902Z",
-            "endTs": "1:14:58"
-          },
-          "body": "County Council Meeting"
-        },
         {
           "dateISO": "2026-12-10",
           "text": "Bill 139 would add 85.57 acres in North Kīhei to the urban growth boundary.",

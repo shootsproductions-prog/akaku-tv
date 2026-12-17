@@ -12,7 +12,7 @@
   "signals": {
     "meetingsLast30d": 2,
     "meetingsLast90d": 4,
-    "mentionsLast30d": 5,
+    "mentionsLast30d": 4,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-16",
@@ -35,19 +35,6 @@
     "Bill 139 (2026)"
   ],
   "timeline": [
-    {
-      "dateISO": "2026-12-10",
-      "text": "It passed first reading with zero noes.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "CwG7qwFR6KM",
-        "ts": "1:14:28",
-        "retrievedISO": "2026-12-11T04:04:04.902Z",
-        "endTs": "1:14:58"
-      },
-      "body": "County Council Meeting"
-    },
     {
       "dateISO": "2026-12-10",
       "text": "Bill 139 would add 85.57 acres in North Kīhei to the urban growth boundary.",

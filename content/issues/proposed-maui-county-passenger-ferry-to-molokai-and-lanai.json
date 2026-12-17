@@ -12,7 +12,7 @@
   "signals": {
     "meetingsLast30d": 3,
     "meetingsLast90d": 3,
-    "mentionsLast30d": 6,
+    "mentionsLast30d": 5,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-16",
@@ -51,19 +51,6 @@
     "Bill 152 (2026)"
   ],
   "timeline": [
-    {
-      "dateISO": "2026-12-10",
-      "text": "The ferry bill passed first reading with eight ayes.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "CwG7qwFR6KM",
-        "ts": "1:22:27",
-        "retrievedISO": "2026-12-11T04:04:04.902Z",
-        "endTs": "1:22:57"
-      },
-      "body": "County Council Meeting"
-    },
     {
       "dateISO": "2026-12-10",
       "text": "A ferry bill amendment lets county employees and uniformed first responders ride free.",
