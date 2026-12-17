@@ -1,23 +1,30 @@
 {
   "slug": "lanai-fifth-street-affordable-housing-project",
   "title": "Lānaʻi Fifth Street affordable housing project",
-  "summary": "In April 2026 a member said the Lānaʻi project with the Department of Hawaiian Home Lands would clear the island's housing list. In January 2026 the council approved a ground lease for the long-term affordable housing project, and the developer said a state funding application starts in February. The budget has kept $17 million for it, and Lānaʻi has not had such a project in over 30 years.",
+  "summary": "On December 16, 2026, a committee heard a presentation on affordable housing projects on county-owned land in Lānaʻi and Nāpili, and the chair said the item will be deferred. Phase one on Lānaʻi includes 46 single-family rentals and 26 senior units, on about 115 acres next to a Department of Hawaiian Home Lands (DHHL) parcel. In January 2026 the council approved a ground lease for the project.",
   "topics": [
     "housing",
     "land-use"
   ],
-  "status": "quiet",
+  "status": "active",
   "pinned": false,
   "firstSeenISO": "2023-02-17",
-  "lastSeenISO": "2026-04-22",
+  "lastSeenISO": "2026-12-16",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-16",
   "boards": [
+    {
+      "name": "Housing and Land Use Committee",
+      "group": "council",
+      "short": [
+        "HLU"
+      ]
+    },
     {
       "name": "Budget, Finance, and Economic Development Committee",
       "group": "council",
@@ -29,13 +36,6 @@
       "name": "Maui County Council",
       "group": "council",
       "short": []
-    },
-    {
-      "name": "Housing and Land Use Committee",
-      "group": "council",
-      "short": [
-        "HLU"
-      ]
     }
   ],
   "bills": [
@@ -43,6 +43,71 @@
     "Resolution 26-4"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-16",
+      "text": "The chair said the item will be deferred and asked the developer to consider coming back with residents to share their experiences.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "yeyAcoz5NGs",
+        "ts": "1:33:35",
+        "retrievedISO": "2026-12-16T22:41:34.118Z",
+        "endTs": "1:34:05"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "Phase one on Lānaʻi includes 46 single-family rentals and 26 senior units.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "yeyAcoz5NGs",
+        "ts": "0:40:20",
+        "retrievedISO": "2026-12-16T22:41:34.118Z",
+        "endTs": "0:41:48"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "The Lānaʻi county project covers about 115 acres next to a Department of Hawaiian Home Lands (DHHL) parcel.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "yeyAcoz5NGs",
+        "ts": "0:37:15",
+        "retrievedISO": "2026-12-16T22:41:34.118Z",
+        "endTs": "0:37:45"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "The developer said people leave the island because of housing.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "yeyAcoz5NGs",
+        "ts": "0:18:27",
+        "retrievedISO": "2026-12-16T22:41:34.118Z",
+        "endTs": "0:18:57"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "The committee heard a presentation on two affordable housing projects on county-owned land in Lānaʻi and Nāpili.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "yeyAcoz5NGs",
+        "ts": "0:15:38",
+        "retrievedISO": "2026-12-16T22:41:34.118Z",
+        "endTs": "0:16:08"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
     {
       "dateISO": "2026-04-22",
       "text": "A member said the Lānaʻi project with Department of Hawaiian Home Lands (DHHL) would clear the island's housing list.",

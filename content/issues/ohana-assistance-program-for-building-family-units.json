@@ -1,23 +1,39 @@
 {
   "slug": "ohana-assistance-program-for-building-family-units",
   "title": "ʻOhana assistance program for building family units",
-  "summary": "As of April 21, 2026, council members were discussing the ʻohana assistance program, whose grants can reach $100,000 per qualified Maui County resident, and whether one property can get more than one grant. The department says 40% of ADUs funded so far have two bedrooms. In December 2024, the council advanced bills to move funds to direct homeowner grants, and in early 2025 a resident asked for fixes to long delays.",
+  "summary": "On December 16, 2026, the county said it has opened a second round of ʻOhana Assistance Program grants, with $3 million set aside in fiscal year 2027 for about 30 more households. The deputy housing director asked the council to consider removing the $100,000 limit from county code. The first round started with $2 million; eight units are finished and $1.7 million is committed to 17 of 20 applicants.",
   "topics": [
     "housing",
     "disaster-recovery"
   ],
-  "status": "quiet",
+  "status": "active",
   "pinned": false,
   "firstSeenISO": "2023-04-19",
-  "lastSeenISO": "2026-04-21",
+  "lastSeenISO": "2026-12-16",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
-    "upcomingEvent": null
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 3,
+    "upcomingEvent": {
+      "dateISO": "2027-01-15",
+      "what": "A second round of applications opened December 15 and runs through January 15, 2027.",
+      "source": {
+        "type": "meeting",
+        "videoId": "Sg5IINhBFaI",
+        "ts": "0:36:07",
+        "retrievedISO": "2026-12-16T23:01:39.185Z"
+      }
+    }
   },
   "asOfISO": "2026-12-16",
   "boards": [
+    {
+      "name": "Housing and Land Use Committee",
+      "group": "council",
+      "short": [
+        "HLU"
+      ]
+    },
     {
       "name": "Budget, Finance, and Economic Development Committee",
       "group": "council",
@@ -36,13 +52,6 @@
       "short": [
         "ADEPT"
       ]
-    },
-    {
-      "name": "Housing and Land Use Committee",
-      "group": "council",
-      "short": [
-        "HLU"
-      ]
     }
   ],
   "bills": [
@@ -54,6 +63,201 @@
     "Resolution 23-131"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-16",
+      "text": "The department said it will also report unit details such as attached or detached and number of bedrooms.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Sg5IINhBFaI",
+        "ts": "1:18:06",
+        "retrievedISO": "2026-12-16T23:01:39.185Z",
+        "endTs": "1:18:36"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "The department said it will gather data on what share of building costs the grants covered.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Sg5IINhBFaI",
+        "ts": "1:12:15",
+        "retrievedISO": "2026-12-16T23:01:39.185Z",
+        "endTs": "1:12:49"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "The department hopes to have new grant agreements in place by the end of the fiscal year.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Sg5IINhBFaI",
+        "ts": "1:08:23",
+        "retrievedISO": "2026-12-16T23:01:39.185Z",
+        "endTs": "1:08:53"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "The deputy director suggested revisiting possible code changes with the council earlier next year.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Sg5IINhBFaI",
+        "ts": "1:01:10",
+        "retrievedISO": "2026-12-16T23:01:39.185Z",
+        "endTs": "1:01:45"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "Staff said the department got over 100 calls on the first day the new round was announced.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Sg5IINhBFaI",
+        "ts": "0:58:47",
+        "retrievedISO": "2026-12-16T23:01:39.185Z",
+        "endTs": "0:59:21"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "Staff said homeowners must be able to pay for the whole unit and finish within 12 months.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Sg5IINhBFaI",
+        "ts": "0:44:58",
+        "retrievedISO": "2026-12-16T23:01:39.185Z",
+        "endTs": "0:45:47"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "The deputy housing director asked the council to consider taking the $100,000 limit out of county code.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Sg5IINhBFaI",
+        "ts": "0:40:48",
+        "retrievedISO": "2026-12-16T23:01:39.185Z",
+        "endTs": "0:41:32"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "The county has opened a second round of ʻOhana Assistance Program grants to help homeowners build ʻohana units.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Sg5IINhBFaI",
+        "ts": "0:36:07",
+        "retrievedISO": "2026-12-16T23:01:39.185Z",
+        "endTs": "0:36:37"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "The county set aside $3 million in fiscal year 2027 to serve about 30 more households.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Sg5IINhBFaI",
+        "ts": "0:35:52",
+        "retrievedISO": "2026-12-16T23:01:39.185Z",
+        "endTs": "0:36:22"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "Eight ʻohana units have been finished so far.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Sg5IINhBFaI",
+        "ts": "0:34:00",
+        "retrievedISO": "2026-12-16T23:01:39.185Z",
+        "endTs": "0:34:30"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "Staff said $1.7 million is now committed to 17 of 20 applicants.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Sg5IINhBFaI",
+        "ts": "0:33:45",
+        "retrievedISO": "2026-12-16T23:01:39.185Z",
+        "endTs": "0:34:15"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "Staff said the county and an outside program administrator agreed to end their contract in December 2024.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Sg5IINhBFaI",
+        "ts": "0:28:10",
+        "retrievedISO": "2026-12-16T23:01:39.185Z",
+        "endTs": "0:28:40"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "The program started with $2 million and offered up to $100,000 per homeowner.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Sg5IINhBFaI",
+        "ts": "0:26:37",
+        "retrievedISO": "2026-12-16T23:01:39.185Z",
+        "endTs": "0:27:07"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "Staff said the program helps homeowners build ʻohana units or second farm dwellings.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Sg5IINhBFaI",
+        "ts": "0:26:17",
+        "retrievedISO": "2026-12-16T23:01:39.185Z",
+        "endTs": "0:26:47"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "The committee took items out of order to start with the ʻOhana Assistance Program.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Sg5IINhBFaI",
+        "ts": "0:16:04",
+        "retrievedISO": "2026-12-16T23:01:39.185Z",
+        "endTs": "0:16:34"
+      },
+      "body": "County Council Housing and Land Use Committee"
+    },
     {
       "dateISO": "2026-04-21",
       "text": "A council member said they could talk to the housing department about whether one property can get more than one grant under the rules.",
