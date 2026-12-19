@@ -1,18 +1,18 @@
 {
   "slug": "satellite-radar-leak-detection-for-county-water",
   "title": "Satellite radar leak detection for county water",
-  "summary": "The board's next meeting is December 17 at 1:30. The director suggested that engineering staff present on the satellite radar leak project at that meeting.",
+  "summary": "At the December 17 meeting, a department staff member said a company was hired in 2021 to find hidden pipe leaks using satellite images. At the previous meeting on November 19, the director suggested engineering staff present on the satellite radar leak detection project at the next meeting.",
   "topics": [
     "water"
   ],
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-11-19",
-  "lastSeenISO": "2026-11-19",
+  "lastSeenISO": "2026-12-17",
   "signals": {
-    "meetingsLast30d": 1,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 2,
+    "meetingsLast30d": 2,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-18",
@@ -25,6 +25,19 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-17",
+      "text": "A department staff member said a company was hired in 2021 to find hidden pipe leaks using satellite images.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wi3gajmKzKY",
+        "ts": "0:09:04",
+        "retrievedISO": "2026-12-19T07:30:10.241Z",
+        "endTs": "0:09:57"
+      },
+      "body": "Maui Board of Water Supply"
+    },
     {
       "dateISO": "2026-11-19",
       "text": "The next board meeting is December 17th at 1:30.",

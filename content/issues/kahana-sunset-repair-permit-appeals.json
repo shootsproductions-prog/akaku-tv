@@ -9,11 +9,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2024-10-22",
-  "lastSeenISO": "2026-11-24",
+  "lastSeenISO": "2026-12-08",
   "signals": {
-    "meetingsLast30d": 1,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 1,
+    "meetingsLast30d": 2,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-18",
@@ -26,6 +26,32 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-08",
+      "text": "The commission voted to hold the hearing on February 23, with the 24th as a backup.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4y-VBEFrico",
+        "ts": "1:43:28",
+        "retrievedISO": "2026-12-19T07:30:12.803Z",
+        "endTs": "1:44:24"
+      },
+      "body": "Maui Planning Commission"
+    },
+    {
+      "dateISO": "2026-12-08",
+      "text": "Two Kahana contested cases (formal hearings) came up only for scheduling.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "4y-VBEFrico",
+        "ts": "1:13:01",
+        "retrievedISO": "2026-12-19T07:30:12.803Z",
+        "endTs": "1:14:12"
+      },
+      "body": "Maui Planning Commission"
+    },
     {
       "dateISO": "2026-11-24",
       "text": "The next meeting will include a scheduling conference for the Kahana Sunset appeal.",

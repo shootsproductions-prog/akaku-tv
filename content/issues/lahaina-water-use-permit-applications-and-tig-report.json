@@ -9,11 +9,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2024-10-09",
-  "lastSeenISO": "2026-11-19",
+  "lastSeenISO": "2026-12-17",
   "signals": {
-    "meetingsLast30d": 1,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 2,
+    "meetingsLast30d": 2,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-18",
@@ -45,6 +45,19 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-17",
+      "text": "He said the applications' claimed existing water use is about two and a half times measured use.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wi3gajmKzKY",
+        "ts": "1:32:33",
+        "retrievedISO": "2026-12-19T07:30:10.241Z",
+        "endTs": "1:33:03"
+      },
+      "body": "Maui Board of Water Supply"
+    },
     {
       "dateISO": "2026-11-19",
       "text": "Motion to form a Temporary Investigative Group (TIG) with the scope read by a member: The board voted to form a TIG to review the water use permit applications and related planning steps.",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:42:20.138Z",
+  "updatedAt": "2026-12-19T08:26:14.781Z",
   "count": 449,
   "issues": [
     {
@@ -473,11 +473,11 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2024-10-09",
-      "lastSeenISO": "2026-11-19",
+      "lastSeenISO": "2026-12-17",
       "signals": {
-        "meetingsLast30d": 1,
-        "meetingsLast90d": 1,
-        "mentionsLast30d": 2,
+        "meetingsLast30d": 2,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 3,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-18",
@@ -509,6 +509,19 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-12-17",
+          "text": "He said the applications' claimed existing water use is about two and a half times measured use.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "wi3gajmKzKY",
+            "ts": "1:32:33",
+            "retrievedISO": "2026-12-19T07:30:10.241Z",
+            "endTs": "1:33:03"
+          },
+          "body": "Maui Board of Water Supply"
+        },
         {
           "dateISO": "2026-11-19",
           "text": "Motion to form a Temporary Investigative Group (TIG) with the scope read by a member: The board voted to form a TIG to review the water use permit applications and related planning steps.",
@@ -14680,11 +14693,11 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2024-10-22",
-      "lastSeenISO": "2026-11-24",
+      "lastSeenISO": "2026-12-08",
       "signals": {
-        "meetingsLast30d": 1,
-        "meetingsLast90d": 1,
-        "mentionsLast30d": 1,
+        "meetingsLast30d": 2,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 3,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-18",
@@ -14697,6 +14710,32 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-12-08",
+          "text": "The commission voted to hold the hearing on February 23, with the 24th as a backup.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "4y-VBEFrico",
+            "ts": "1:43:28",
+            "retrievedISO": "2026-12-19T07:30:12.803Z",
+            "endTs": "1:44:24"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-12-08",
+          "text": "Two Kahana contested cases (formal hearings) came up only for scheduling.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "4y-VBEFrico",
+            "ts": "1:13:01",
+            "retrievedISO": "2026-12-19T07:30:12.803Z",
+            "endTs": "1:14:12"
+          },
+          "body": "Maui Planning Commission"
+        },
         {
           "dateISO": "2026-11-24",
           "text": "The next meeting will include a scheduling conference for the Kahana Sunset appeal.",
@@ -115952,18 +115991,18 @@
     {
       "slug": "satellite-radar-leak-detection-for-county-water",
       "title": "Satellite radar leak detection for county water",
-      "summary": "The board's next meeting is December 17 at 1:30. The director suggested that engineering staff present on the satellite radar leak project at that meeting.",
+      "summary": "At the December 17 meeting, a department staff member said a company was hired in 2021 to find hidden pipe leaks using satellite images. At the previous meeting on November 19, the director suggested engineering staff present on the satellite radar leak detection project at the next meeting.",
       "topics": [
         "water"
       ],
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-11-19",
-      "lastSeenISO": "2026-11-19",
+      "lastSeenISO": "2026-12-17",
       "signals": {
-        "meetingsLast30d": 1,
-        "meetingsLast90d": 1,
-        "mentionsLast30d": 2,
+        "meetingsLast30d": 2,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 3,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-18",
@@ -115976,6 +116015,19 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-12-17",
+          "text": "A department staff member said a company was hired in 2021 to find hidden pipe leaks using satellite images.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "wi3gajmKzKY",
+            "ts": "0:09:04",
+            "retrievedISO": "2026-12-19T07:30:10.241Z",
+            "endTs": "0:09:57"
+          },
+          "body": "Maui Board of Water Supply"
+        },
         {
           "dateISO": "2026-11-19",
           "text": "The next board meeting is December 17th at 1:30.",
