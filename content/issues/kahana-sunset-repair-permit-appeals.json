@@ -14,7 +14,16 @@
     "meetingsLast30d": 2,
     "meetingsLast90d": 2,
     "mentionsLast30d": 3,
-    "upcomingEvent": null
+    "upcomingEvent": {
+      "dateISO": "2027-02-23",
+      "what": "hearing, with the 24th as a backup",
+      "source": {
+        "type": "meeting",
+        "videoId": "4y-VBEFrico",
+        "ts": "1:43:28",
+        "retrievedISO": "2026-12-19T07:30:12.803Z"
+      }
+    }
   },
   "asOfISO": "2026-12-19",
   "boards": [

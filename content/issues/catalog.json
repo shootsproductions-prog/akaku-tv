@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:26:18.221Z",
+  "updatedAt": "2026-12-19T12:38:21.106Z",
   "count": 449,
   "issues": [
     {
@@ -14698,7 +14698,16 @@
         "meetingsLast30d": 2,
         "meetingsLast90d": 2,
         "mentionsLast30d": 3,
-        "upcomingEvent": null
+        "upcomingEvent": {
+          "dateISO": "2027-02-23",
+          "what": "hearing, with the 24th as a backup",
+          "source": {
+            "type": "meeting",
+            "videoId": "4y-VBEFrico",
+            "ts": "1:43:28",
+            "retrievedISO": "2026-12-19T07:30:12.803Z"
+          }
+        }
       },
       "asOfISO": "2026-12-19",
       "boards": [
@@ -48261,11 +48270,11 @@
         "mentionsLast30d": 0,
         "upcomingEvent": {
           "dateISO": "2028-06-30",
-          "what": "Bill 103 would extend a property tax exemption for wildfire-impacted properties to June 30, 2028.",
+          "what": "New expiration date for wildfire-impacted property tax exemption",
           "source": {
             "type": "meeting",
             "videoId": "H53ZMTLu47A",
-            "ts": "0:59:28",
+            "ts": "0:59:36",
             "retrievedISO": "2026-10-16T06:48:22.352Z"
           }
         }
@@ -53768,16 +53777,7 @@
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
         "mentionsLast30d": 0,
-        "upcomingEvent": {
-          "dateISO": "2030-12-31",
-          "what": "A bill would pause new private swimming pools in the West Maui Community Plan Area until December 31, 2030.",
-          "source": {
-            "type": "meeting",
-            "videoId": "3S90aI2m3-k",
-            "ts": "0:08:56",
-            "retrievedISO": "2026-10-19T11:21:58.937Z"
-          }
-        }
+        "upcomingEvent": null
       },
       "asOfISO": "2026-12-19",
       "boards": [
@@ -60582,7 +60582,7 @@
         "mentionsLast30d": 0,
         "upcomingEvent": {
           "dateISO": "2029-09-07",
-          "what": "Waikapū housing project completion (September 7, 2029)",
+          "what": "The project now has until September 7, 2029 to be finished.",
           "source": {
             "type": "meeting",
             "videoId": "mHF14MCnPW0",
