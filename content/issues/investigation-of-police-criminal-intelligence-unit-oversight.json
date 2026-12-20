@@ -1,7 +1,7 @@
 {
   "slug": "investigation-of-police-criminal-intelligence-unit-oversight",
   "title": "Investigation of police criminal intelligence unit oversight",
-  "summary": "On Nov. 18, commissioners voted to add the chief's supervision of a lieutenant to the independent investigation, which the Honolulu law firm Littler Mendelson is conducting. The commission hopes it will be finished within six months. The probe covers the chief's oversight of the police criminal intelligence unit and his response to its issues; the chief is on paid administrative leave and the deputy chief is acting chief.",
+  "summary": "The commission's independent investigation into the police chief's oversight is on track to finish by May 2027, the chair said on Dec. 16. Littler Mendelson, a Honolulu law firm, is conducting it, and commissioners added the chief's supervision of a lieutenant to its scope. Chief John Pelletier has been on paid administrative leave since Oct. 7, with the deputy chief serving as acting chief.",
   "topics": [
     "public-safety",
     "government"
@@ -9,11 +9,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-08-19",
-  "lastSeenISO": "2026-11-18",
+  "lastSeenISO": "2026-12-16",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 3,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 4,
+    "mentionsLast30d": 1,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-19",
@@ -26,6 +26,19 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-16",
+      "text": "The chair said the investigation of the chief's oversight is on track to finish by May 2027.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cYJWnU-nNm0",
+        "ts": "3:07:44",
+        "retrievedISO": "2026-12-20T07:30:08.816Z",
+        "endTs": "3:09:00"
+      },
+      "body": "Police Commission"
+    },
     {
       "dateISO": "2026-11-18",
       "text": "Commissioners voted to add the chief's supervision of a lieutenant to that investigation.",

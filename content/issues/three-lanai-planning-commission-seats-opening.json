@@ -9,11 +9,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-05-20",
-  "lastSeenISO": "2026-08-19",
+  "lastSeenISO": "2026-12-16",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 2,
     "upcomingEvent": {
       "dateISO": "2027-03-31",
       "what": "three commission members' terms end",
@@ -35,6 +35,32 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-16",
+      "text": "Staff said they will ask for a status update on upcoming commission vacancies.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "L4L5ZbRQMNU",
+        "ts": "0:30:18",
+        "retrievedISO": "2026-12-20T07:30:07.721Z",
+        "endTs": "0:30:48"
+      },
+      "body": "Lānaʻi Planning Commission"
+    },
+    {
+      "dateISO": "2026-12-16",
+      "text": "The chair asked for an agenda item on commission vacancies when three members' terms end March 31.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "L4L5ZbRQMNU",
+        "ts": "0:30:08",
+        "retrievedISO": "2026-12-20T07:30:07.721Z",
+        "endTs": "0:30:38"
+      },
+      "body": "Lānaʻi Planning Commission"
+    },
     {
       "dateISO": "2026-08-19",
       "text": "The chair asked that three commission seats opening March 31, 2027 be listed in the director's report.",
