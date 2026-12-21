@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:26:17.254Z",
+  "updatedAt": "2026-12-21T12:34:20.277Z",
   "count": 449,
   "issues": [
     {
@@ -53816,7 +53816,16 @@
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
         "mentionsLast30d": 0,
-        "upcomingEvent": null
+        "upcomingEvent": {
+          "dateISO": "2030-12-31",
+          "what": "Pause on new private swimming pools in West Maui",
+          "source": {
+            "type": "meeting",
+            "videoId": "3S90aI2m3-k",
+            "ts": "0:08:56",
+            "retrievedISO": "2026-10-19T11:21:58.937Z"
+          }
+        }
       },
       "asOfISO": "2026-12-21",
       "boards": [
@@ -60621,7 +60630,7 @@
         "mentionsLast30d": 0,
         "upcomingEvent": {
           "dateISO": "2029-09-07",
-          "what": "The project now has until September 7, 2029 to be finished.",
+          "what": "Waikapū housing project completion (September 7, 2029)",
           "source": {
             "type": "meeting",
             "videoId": "mHF14MCnPW0",
