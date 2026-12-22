@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T07:48:30.898Z",
-  "count": 591,
+  "updatedAt": "2026-12-22T08:12:16.612Z",
+  "count": 592,
   "issues": [
     {
       "slug": "2027-mass-nominations-for-county-boards",
@@ -177676,6 +177676,141 @@
             "retrievedISO": "2026-10-07T23:03:44.974Z",
             "endTs": "0:28:55"
           }
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "protecting-ancestral-remains-during-lahaina-fire-cleanup",
+      "title": "Protecting ancestral remains during Lahaina fire cleanup",
+      "summary": "The Army Corps of Engineers has cleaned up the town, using cultural monitors. Back in late 2023, the county archaeologist said she had given FEMA a map of areas likely to hold ancestral remains, and studies there were already finding them. Archaeological monitors were set up for utility work, and archaeologists and cultural observers were to be on site during debris removal.",
+      "topics": [
+        "culture",
+        "disaster-recovery"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2023-10-18",
+      "lastSeenISO": "2026-09-30",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
+        {
+          "name": "County Council Efficiency Solutions and Circular Systems Committee",
+          "group": "council",
+          "short": []
+        },
+        {
+          "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
+          "group": "council",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-09-30",
+          "text": "The Army Corps of Engineers cleaned up the town, using cultural monitors.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ygVQPiP4ARw",
+            "ts": "0:28:27",
+            "retrievedISO": "2026-10-16T04:03:27.140Z",
+            "endTs": "0:29:11"
+          },
+          "body": "County Council Special Meeting"
+        },
+        {
+          "dateISO": "2023-11-02",
+          "text": "The county archaeologist said a monitoring plan with archaeological monitors was set up for utility work.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "oxBJSXZ3cF8",
+            "ts": "1:53:03",
+            "retrievedISO": "2026-10-22T18:46:29.750Z",
+            "endTs": "1:53:33"
+          },
+          "body": "County Council Efficiency Solutions and Circular Systems Committee"
+        },
+        {
+          "dateISO": "2023-11-02",
+          "text": "She said archaeological studies in these areas are finding ancestral remains.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "oxBJSXZ3cF8",
+            "ts": "0:50:27",
+            "retrievedISO": "2026-10-22T18:46:29.750Z",
+            "endTs": "0:50:57"
+          },
+          "body": "County Council Efficiency Solutions and Circular Systems Committee"
+        },
+        {
+          "dateISO": "2023-11-02",
+          "text": "The county archaeologist said she gave FEMA a map of areas likely to hold ancestral remains.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "oxBJSXZ3cF8",
+            "ts": "0:50:20",
+            "retrievedISO": "2026-10-22T18:46:29.750Z",
+            "endTs": "0:50:50"
+          },
+          "body": "County Council Efficiency Solutions and Circular Systems Committee"
+        },
+        {
+          "dateISO": "2023-11-02",
+          "text": "A resource person said cultural monitors are working in the town cleanup to protect historic properties.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "oxBJSXZ3cF8",
+            "ts": "0:15:36",
+            "retrievedISO": "2026-10-22T18:46:29.750Z",
+            "endTs": "0:16:06"
+          },
+          "body": "County Council Efficiency Solutions and Circular Systems Committee"
+        },
+        {
+          "dateISO": "2023-10-18",
+          "text": "The right of entry form will be changed to ask about known human remains on a property.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "FsnN7SHp1_Q",
+            "ts": "2:16:35",
+            "retrievedISO": "2026-10-22T19:30:38.498Z",
+            "endTs": "2:17:07"
+          },
+          "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2023-10-18",
+          "text": "Archaeologists and cultural observers will be on site during debris removal.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "FsnN7SHp1_Q",
+            "ts": "1:04:13",
+            "retrievedISO": "2026-10-22T19:30:38.498Z",
+            "endTs": "1:04:46"
+          },
+          "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
         }
       ],
       "sourceTypes": [
