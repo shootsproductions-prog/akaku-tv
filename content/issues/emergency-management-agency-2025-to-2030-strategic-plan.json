@@ -17,6 +17,16 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-21",
+  "boards": [
+    {
+      "name": "Disaster Recovery, International Affairs, and Planning Committee",
+      "group": "council",
+      "short": [
+        "DRIP"
+      ]
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2025-06-04",
@@ -26,8 +36,8 @@
         "type": "meeting",
         "videoId": "nFeQzCnCqw8",
         "ts": "2:08:59",
-        "endTs": "2:09:29",
-        "retrievedISO": "2026-10-21T11:44:56.336Z"
+        "retrievedISO": "2026-10-21T11:44:56.336Z",
+        "endTs": "2:09:29"
       },
       "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
     },
@@ -39,8 +49,8 @@
         "type": "meeting",
         "videoId": "nFeQzCnCqw8",
         "ts": "1:03:16",
-        "endTs": "1:03:50",
-        "retrievedISO": "2026-10-21T11:44:56.336Z"
+        "retrievedISO": "2026-10-21T11:44:56.336Z",
+        "endTs": "1:03:50"
       },
       "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
     },
@@ -52,8 +62,8 @@
         "type": "meeting",
         "videoId": "nFeQzCnCqw8",
         "ts": "0:50:19",
-        "endTs": "0:51:01",
-        "retrievedISO": "2026-10-21T11:44:56.336Z"
+        "retrievedISO": "2026-10-21T11:44:56.336Z",
+        "endTs": "0:51:01"
       },
       "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
     },
@@ -65,21 +75,14 @@
         "type": "meeting",
         "videoId": "nFeQzCnCqw8",
         "ts": "0:45:00",
-        "endTs": "0:45:39",
-        "retrievedISO": "2026-10-21T11:44:56.336Z"
+        "retrievedISO": "2026-10-21T11:44:56.336Z",
+        "endTs": "0:45:39"
       },
       "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
     }
   ],
-  "boards": [
-    {
-      "name": "Disaster Recovery, International Affairs, and Planning Committee",
-      "group": "council",
-      "short": [
-        "DRIP"
-      ]
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

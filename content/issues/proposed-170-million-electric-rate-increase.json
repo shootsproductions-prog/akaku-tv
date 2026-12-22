@@ -16,6 +16,8 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-21",
+  "boards": [],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2026-09-29",
@@ -25,8 +27,8 @@
         "type": "meeting",
         "videoId": "M_5S-cKHK18",
         "ts": "0:27:01",
-        "endTs": "0:27:31",
-        "retrievedISO": "2026-10-07T23:03:44.974Z"
+        "retrievedISO": "2026-10-07T23:03:44.974Z",
+        "endTs": "0:27:31"
       }
     },
     {
@@ -37,8 +39,8 @@
         "type": "meeting",
         "videoId": "M_5S-cKHK18",
         "ts": "0:26:08",
-        "endTs": "0:26:38",
-        "retrievedISO": "2026-10-07T23:03:44.974Z"
+        "retrievedISO": "2026-10-07T23:03:44.974Z",
+        "endTs": "0:26:38"
       }
     },
     {
@@ -49,8 +51,8 @@
         "type": "meeting",
         "videoId": "M_5S-cKHK18",
         "ts": "0:23:06",
-        "endTs": "0:23:36",
-        "retrievedISO": "2026-10-07T23:03:44.974Z"
+        "retrievedISO": "2026-10-07T23:03:44.974Z",
+        "endTs": "0:23:36"
       }
     },
     {
@@ -61,8 +63,8 @@
         "type": "meeting",
         "videoId": "M_5S-cKHK18",
         "ts": "0:22:40",
-        "endTs": "0:23:10",
-        "retrievedISO": "2026-10-07T23:03:44.974Z"
+        "retrievedISO": "2026-10-07T23:03:44.974Z",
+        "endTs": "0:23:10"
       }
     },
     {
@@ -73,8 +75,8 @@
         "type": "meeting",
         "videoId": "M_5S-cKHK18",
         "ts": "0:20:05",
-        "endTs": "0:20:51",
-        "retrievedISO": "2026-10-07T23:03:44.974Z"
+        "retrievedISO": "2026-10-07T23:03:44.974Z",
+        "endTs": "0:20:51"
       }
     },
     {
@@ -85,8 +87,8 @@
         "type": "meeting",
         "videoId": "M_5S-cKHK18",
         "ts": "0:14:08",
-        "endTs": "0:14:38",
-        "retrievedISO": "2026-10-07T23:03:44.974Z"
+        "retrievedISO": "2026-10-07T23:03:44.974Z",
+        "endTs": "0:14:38"
       }
     },
     {
@@ -97,8 +99,8 @@
         "type": "meeting",
         "videoId": "M_5S-cKHK18",
         "ts": "0:12:23",
-        "endTs": "0:13:03",
-        "retrievedISO": "2026-10-07T23:03:44.974Z"
+        "retrievedISO": "2026-10-07T23:03:44.974Z",
+        "endTs": "0:13:03"
       }
     },
     {
@@ -109,8 +111,8 @@
         "type": "meeting",
         "videoId": "M_5S-cKHK18",
         "ts": "0:10:29",
-        "endTs": "0:10:59",
-        "retrievedISO": "2026-10-07T23:03:44.974Z"
+        "retrievedISO": "2026-10-07T23:03:44.974Z",
+        "endTs": "0:10:59"
       }
     },
     {
@@ -121,8 +123,8 @@
         "type": "meeting",
         "videoId": "M_5S-cKHK18",
         "ts": "0:06:44",
-        "endTs": "0:07:14",
-        "retrievedISO": "2026-10-07T23:03:44.974Z"
+        "retrievedISO": "2026-10-07T23:03:44.974Z",
+        "endTs": "0:07:14"
       }
     },
     {
@@ -133,8 +135,8 @@
         "type": "meeting",
         "videoId": "M_5S-cKHK18",
         "ts": "0:04:12",
-        "endTs": "0:04:42",
-        "retrievedISO": "2026-10-07T23:03:44.974Z"
+        "retrievedISO": "2026-10-07T23:03:44.974Z",
+        "endTs": "0:04:42"
       }
     },
     {
@@ -145,8 +147,8 @@
         "type": "meeting",
         "videoId": "M_5S-cKHK18",
         "ts": "0:03:36",
-        "endTs": "0:04:21",
-        "retrievedISO": "2026-10-07T23:03:44.974Z"
+        "retrievedISO": "2026-10-07T23:03:44.974Z",
+        "endTs": "0:04:21"
       }
     },
     {
@@ -157,12 +159,13 @@
         "type": "meeting",
         "videoId": "M_5S-cKHK18",
         "ts": "0:03:26",
-        "endTs": "0:03:56",
-        "retrievedISO": "2026-10-07T23:03:44.974Z"
+        "retrievedISO": "2026-10-07T23:03:44.974Z",
+        "endTs": "0:03:56"
       }
     }
   ],
-  "boards": [],
-  "bills": [],
+  "sourceTypes": [
+    "meeting"
+  ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }
