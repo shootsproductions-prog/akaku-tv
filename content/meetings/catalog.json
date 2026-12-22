@@ -1,8 +1,321 @@
 {
-  "updatedAt": "2026-12-17T04:26:17.731Z",
-  "etag": "37ef8a53f3ccad2f7b685403e376164841d834eab3d9d8f78393c491f9717f63",
-  "count": 453,
+  "updatedAt": "2026-12-22T01:28:19.673Z",
+  "etag": "306b1eb08ce37b7a635ba2d7c51a20ecb01048de9935828de6e02faf197921e6",
+  "count": 471,
   "meetings": [
+    {
+      "videoId": "OivO6JV_aMg",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-17",
+      "bodyType": "board",
+      "body": "Public Works Commission",
+      "headline": "Public Works Commission",
+      "summary": "The Public Works Commission recommended renaming a Lānaʻi park for Mr. Honda and approved a pool renaming and new street names.",
+      "dur": "33 m",
+      "voteCount": 0,
+      "momentCount": 5,
+      "issues": [],
+      "updatedAt": "2026-12-22T01:28:19.673Z",
+      "sha256": "9de6417093d61cfa2b19d79bee84bea27f2b1eba116b2da6bcccd43ba0c4c92c"
+    },
+    {
+      "videoId": "cYJWnU-nNm0",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-16",
+      "bodyType": "board",
+      "body": "Maui Police Commission",
+      "headline": "Maui Police Commission",
+      "summary": "The Maui Police Commission sent a missing-person complaint to its own investigator and voted to start meetings at 9 a.m. in a hybrid format.",
+      "dur": "3 h 51 m",
+      "voteCount": 0,
+      "momentCount": 2,
+      "issues": [
+        "investigation-of-police-criminal-intelligence-unit-oversight"
+      ],
+      "updatedAt": "2026-12-22T01:28:19.673Z",
+      "sha256": "bbdbda433832d7d6033b088f2f6f91d7de33969803420caffd782d73d60caa16"
+    },
+    {
+      "videoId": "L4L5ZbRQMNU",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-16",
+      "bodyType": "board",
+      "body": "Lānaʻi Planning Commission Approves Lānaʻi House STR Renewal",
+      "headline": "Lānaʻi commission renews Lānaʻi House short-term rental permit",
+      "summary": "The Lānaʻi Planning Commission approved a five-year extension of the Lānaʻi House short-term rental permit, five in favor.",
+      "dur": "34 m",
+      "voteCount": 0,
+      "momentCount": 2,
+      "issues": [
+        "three-lanai-planning-commission-seats-opening"
+      ],
+      "updatedAt": "2026-12-22T01:28:19.673Z",
+      "sha256": "7b80cc2797cd32721102151a3fbdb11142a0990182facc6cb96788cca1a90fdb"
+    },
+    {
+      "videoId": "7JzjJ1_8RCE",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-15",
+      "bodyType": "board",
+      "body": "Committee on the Status of Women",
+      "headline": "Committee on the Status of Women",
+      "summary": "The Committee on the Status of Women approved a $20,000 fiscal year 2028 budget request and planned its Women of Excellence awards.",
+      "dur": "1 h 22 m",
+      "voteCount": 0,
+      "momentCount": 5,
+      "issues": [],
+      "updatedAt": "2026-12-22T01:28:19.673Z",
+      "sha256": "bee193eb5642e81098545c0297da88deee86d7515ffd97c116a70016c2133d55"
+    },
+    {
+      "videoId": "jTxpGx-oxEM",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-11",
+      "bodyType": "board",
+      "body": "Maui Salary Commission",
+      "headline": "Maui Salary Commission",
+      "summary": "The Salary Commission approved two sets of minutes, learned its chairman resigned, and postponed discussing salary feedback letters to next month.",
+      "dur": "20 m",
+      "voteCount": 0,
+      "momentCount": 3,
+      "issues": [],
+      "updatedAt": "2026-12-22T01:28:19.673Z",
+      "sha256": "91dec30a4bac5baec23884bea95924f331dea2f90b3dc62aa3e7abb62f6028d0"
+    },
+    {
+      "videoId": "KMjigAF9AVQ",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-10",
+      "bodyType": "board",
+      "body": "261210 BC Disabilities",
+      "headline": "261210 BC Disabilities",
+      "summary": "The disabilities commission tabled a County Building accessibility item until after the first of the year and voted to keep developing an accessibility concern tracker.",
+      "dur": "38 m",
+      "voteCount": 0,
+      "momentCount": 3,
+      "issues": [
+        "accessibility-problem-at-maui-county-building",
+        "tracking-public-accessibility-complaints"
+      ],
+      "updatedAt": "2026-12-22T01:28:19.673Z",
+      "sha256": "2258e0b8059719950eb2a53f8e73ad8e7d6bb9793530c14cb21fddbfda1f53f5"
+    },
+    {
+      "videoId": "TxCvlXPPFLM",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-10",
+      "bodyType": "board",
+      "body": "Maui Board of Variances and Appeals",
+      "headline": "Maui Board of Variances and Appeals",
+      "summary": "The board postponed four cases, and a county attorney said one appeal is very close to settling.",
+      "dur": "11 m",
+      "voteCount": 0,
+      "momentCount": 3,
+      "issues": [
+        "lanai-property-appeal-of-planning-director-decision",
+        "bed-and-breakfast-permit-closure-appeal"
+      ],
+      "updatedAt": "2026-12-22T01:28:19.673Z",
+      "sha256": "b15e8066b8dacea189573c1bdcd7d414f28a012f41f44c0441f2a0d3a275898b"
+    },
+    {
+      "videoId": "eAQujZqfmIs",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-09",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Maui County Council Meeting",
+      "summary": "The council adopted two resolutions honoring Seabury Hall volleyball and Filipino immigration, and heard testimony on Pāʻia bills and Bill 99.",
+      "dur": "2 h 07 m",
+      "voteCount": 0,
+      "momentCount": 3,
+      "issues": [
+        "paia-40-acre-housing-project-rezoning",
+        "ethics-bills-on-nepotism-lobbyists-and-ex-employees",
+        "outdoor-lighting-rules-and-seabird-protection"
+      ],
+      "updatedAt": "2026-12-22T01:28:19.673Z",
+      "sha256": "945b805cb3964fbee4b6e15cefe7314d211dbd83db2086f55105d4ede7b41007"
+    },
+    {
+      "videoId": "N2JOt48d16g",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-09",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Council votes on zoning bills for Pāʻia housing project",
+      "summary": "The council voted on two bills for the EC Pāʻia Town Project, about 170 homes, and approved a Lahaina waterline easement.",
+      "dur": "2 h 39 m",
+      "voteCount": 4,
+      "momentCount": 4,
+      "issues": [
+        "paia-40-acre-housing-project-rezoning"
+      ],
+      "updatedAt": "2026-12-22T01:28:19.673Z",
+      "sha256": "0ef8d02fc599ba2d67357eb4d4f42610b7af668c3fa91c33e0b014bfc8486542"
+    },
+    {
+      "videoId": "RN_S91gTDLg",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-09",
+      "bodyType": "board",
+      "body": "Maui Arborist Committee",
+      "headline": "Arborist Committee hears draft community forest plan",
+      "summary": "Presenters asked the Arborist Committee for feedback on a draft community forest plan that sets a 35% tree canopy goal.",
+      "dur": "1 h 09 m",
+      "voteCount": 0,
+      "momentCount": 6,
+      "issues": [
+        "lahaina-banyan-tree-recovery",
+        "kula-burn-scar-fencing-and-native-replanting",
+        "exceptional-tree-list-update-after-the-fire",
+        "draft-community-forest-management-plan"
+      ],
+      "updatedAt": "2026-12-22T01:28:19.673Z",
+      "sha256": "add99db7a8d827615beaf39655b6d7ae7919e6953fd06658073e550610397f92"
+    },
+    {
+      "videoId": "-YSrRgh6UCY",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-08",
+      "bodyType": "council",
+      "body": "Maui County Council County Council",
+      "headline": "Council holds public hearing on Bill 139 CD1, hears testimony and adjourns",
+      "summary": "Testifiers raised concerns about hearing notification, asked where the 85 acres are, and asked what light industrial use would mean for the environment and water. The hearing was adjourned when no one else had signed up to testify.",
+      "dur": "44 m",
+      "voteCount": 0,
+      "momentCount": 2,
+      "issues": [
+        "industrial-growth-boundary-change-in-bill-139"
+      ],
+      "updatedAt": "2026-12-22T01:28:19.673Z",
+      "sha256": "a984e3d2e9676456f543b043da2561d326a41b21a0583a75ee53ae0713905638"
+    },
+    {
+      "videoId": "FGQPfNQiI5U",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-08",
+      "bodyType": "council",
+      "body": "Maui County Council on Aging",
+      "headline": "Senior fair draws crowd; kūpuna services budget increase sought",
+      "summary": "Council on Aging heard the senior fair drew an estimated 800 to 900 people and staff sought 3 million for kūpuna services.",
+      "dur": "1 h 01 m",
+      "voteCount": 0,
+      "momentCount": 6,
+      "issues": [
+        "kupuna-locally-grown-produce-pilot",
+        "kupuna-service-funding-and-office-on-aging-vacancies",
+        "on-demand-ride-help-for-kupuna"
+      ],
+      "updatedAt": "2026-12-22T01:28:19.673Z",
+      "sha256": "5434d9d111bd13de8622f00b713fb66c32aee46c4d8b238d9c2ea3737b0526c7"
+    },
+    {
+      "videoId": "TiXTFhlnFHQ",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-08",
+      "bodyType": "board",
+      "body": "Maui Liquor Control Commission Defers FY2028 Budget to Special Meeting",
+      "headline": "Maui Liquor Control Commission Defers FY2028 Budget to Special Meeting",
+      "summary": "The Liquor Control Commission accepted four liquor license applications and set a December 30 special meeting for the department to answer budget questions.",
+      "dur": "2 h 47 m",
+      "voteCount": 0,
+      "momentCount": 4,
+      "issues": [
+        "revised-liquor-sales-report-forms"
+      ],
+      "updatedAt": "2026-12-22T01:28:19.673Z",
+      "sha256": "1ad31a04923dfdd5d67eefaebeae481e7420d1aff09e834e0c4b1ed927027792"
+    },
+    {
+      "videoId": "lVEx1B4fmQc",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-04",
+      "bodyType": "board",
+      "body": "East Maui Water Board",
+      "headline": "Board approves budget request, hears East Maui water hearing update",
+      "summary": "The board approved its fiscal year 2028 budget request and heard a company took more East Maui water than its cap in October.",
+      "dur": "2 h 00 m",
+      "voteCount": 0,
+      "momentCount": 4,
+      "issues": [
+        "contested-case-on-mahi-pono-east-maui-water-permits",
+        "east-maui-water-authority-grant-program-funding",
+        "east-maui-water-board-budget-and-staffing-requests"
+      ],
+      "updatedAt": "2026-12-22T01:28:19.673Z",
+      "sha256": "943f71cd1dbb9d6c4dc962efd079701d3c4615b796a8036fa629286290cf694b"
+    },
+    {
+      "videoId": "98f4owTRc5k",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-03",
+      "bodyType": "council",
+      "body": "Maui County Council Agriculture, Diversification, Environment, & Public Transportation Committee",
+      "headline": "Maui County Council Agriculture, Diversification, Environment, & Public Transportation Committee",
+      "summary": "One of those items is a resolution about food systems and food security in the Countywide Policy Plan.",
+      "dur": "1 h 27 m",
+      "voteCount": 0,
+      "momentCount": 5,
+      "issues": [
+        "proposed-maui-county-passenger-ferry-to-molokai-and-lanai"
+      ],
+      "updatedAt": "2026-12-22T01:28:19.673Z",
+      "sha256": "b5df7d7a61979cb9e162b617f24eed5bf01d6f7cb4c4997d6a0554f838153778"
+    },
+    {
+      "videoId": "FpeM12Czzdo",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-02",
+      "bodyType": "board",
+      "body": "261102 BC INB",
+      "headline": "Nomination board sends candidates to several county boards",
+      "summary": "The Independent Nomination Board voted 5 to 0 to accept recommendations and sent candidates to several boards for the appointing authority to consider.",
+      "dur": "13 m",
+      "voteCount": 0,
+      "momentCount": 3,
+      "issues": [
+        "filling-an-urban-design-review-board-seat-after-resignation"
+      ],
+      "updatedAt": "2026-12-22T01:28:19.673Z",
+      "sha256": "7e7265743ab512f4ba9dd93beb5faae5f9698175e95f10981495488383c04a88"
+    },
+    {
+      "videoId": "i7cxORBaJcc",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-02",
+      "bodyType": "council",
+      "body": "Maui County Council Disaster Recovery, International Affairs, and Planning Committee",
+      "headline": "Planning committee reviews bills to send to next council term",
+      "summary": "The committee heard testimony on the South Maui Community Plan and other bills to be sent to the 2027–2029 council term.",
+      "dur": "24 m",
+      "voteCount": 0,
+      "momentCount": 4,
+      "issues": [
+        "south-maui-community-plan-review",
+        "wailea-golf-course-redevelopment-of-about-900-homes"
+      ],
+      "updatedAt": "2026-12-22T01:28:19.673Z",
+      "sha256": "c882b4383b15494510bf963b1e7ea584c1d267a7bde5935425bcbd450659eb4d"
+    },
+    {
+      "videoId": "jQNPoM315p0",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-02",
+      "bodyType": "board",
+      "body": "261202 BC CSC",
+      "headline": "Civil Service Commission hears HR rules update, reviews director's return rights",
+      "summary": "The commission approved its November minutes, considered return rights for a new director, and heard a consultant update on rewriting county HR rules.",
+      "dur": "1 h 03 m",
+      "voteCount": 0,
+      "momentCount": 4,
+      "issues": [
+        "search-for-new-department-of-personnel-services-director",
+        "county-worker-vacancies-and-hr-consultant-review"
+      ],
+      "updatedAt": "2026-12-22T01:28:19.673Z",
+      "sha256": "dd93733d5859ec7cdac4c96e21705a93f704348b54069d8ad2bebe7241762e96"
+    },
     {
       "videoId": "wjQD2OzGHTk",
       "status": "reviewed",
