@@ -1,0 +1,43 @@
+{
+  "slug": "liquor-departments-overdue-annual-report",
+  "title": "Liquor department's overdue annual report",
+  "summary": "As of December 8, 2026, the department said it will respond to the commission and a testifier about the missing annual reports.",
+  "topics": [
+    "government"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2026-12-08",
+  "lastSeenISO": "2026-12-08",
+  "signals": {
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 1,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-22",
+  "timeline": [
+    {
+      "dateISO": "2026-12-08",
+      "text": "The department said it will respond to the commission and a testifier about the missing annual reports.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "TiXTFhlnFHQ",
+        "ts": "2:30:43",
+        "endTs": "2:31:15",
+        "retrievedISO": "2026-12-12T07:35:02.881Z"
+      },
+      "body": "Liquor Control Commission"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Liquor Control Commission",
+      "group": "board",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}

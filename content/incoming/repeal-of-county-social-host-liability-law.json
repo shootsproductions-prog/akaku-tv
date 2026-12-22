@@ -1,0 +1,137 @@
+{
+  "slug": "repeal-of-county-social-host-liability-law",
+  "title": "Repeal of county social host liability law",
+  "summary": "Where it stands: No meeting has mentioned it since February 18, 2026. On February 18, 2026, the council voted 8–0 on Bill 17, which repeals the county's social host liability law. The police chief asked for the repeal and said the law has never been used. At a January 28 hearing, one testifier said his group opposed repealing it.",
+  "topics": [
+    "public-safety",
+    "government"
+  ],
+  "status": "resolved",
+  "pinned": false,
+  "firstSeenISO": "2026-01-23",
+  "lastSeenISO": "2026-02-18",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 0,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-22",
+  "timeline": [
+    {
+      "dateISO": "2026-02-18",
+      "text": "The council voted 8–0 to repeal the county's social host liability law.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "_2SYMR1Yusk",
+        "ts": "3:20:32",
+        "endTs": "3:21:39",
+        "retrievedISO": "2026-10-17T08:44:34.487Z"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-02-06",
+      "text": "Bill 17 would repeal the county's social host liability law, a change the police chief requested.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HSRuDsy799k",
+        "ts": "2:43:49",
+        "endTs": "2:44:31",
+        "retrievedISO": "2026-10-17T09:43:58.708Z"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-01-28",
+      "text": "Social host liability item: The chair deferred the social host liability item.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "5HpVDDA5fc0",
+        "ts": "1:22:14",
+        "endTs": "1:22:44",
+        "retrievedISO": "2026-10-17T10:02:14.027Z"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2026-01-28",
+      "text": "Motion to enter executive session on the social host liability item: The committee voted to go into executive session on the social host liability item.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "5HpVDDA5fc0",
+        "ts": "1:17:23",
+        "endTs": "1:17:53",
+        "retrievedISO": "2026-10-17T10:02:14.027Z"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2026-01-28",
+      "text": "A testifier said his group opposes repealing the law.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "5HpVDDA5fc0",
+        "ts": "0:52:04",
+        "endTs": "0:52:34",
+        "retrievedISO": "2026-10-17T10:02:14.027Z"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2026-01-28",
+      "text": "The police chief asked to repeal the social host liability law, saying it has never been used.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "5HpVDDA5fc0",
+        "ts": "0:47:30",
+        "endTs": "0:49:10",
+        "retrievedISO": "2026-10-17T10:02:14.027Z"
+      },
+      "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2026-01-23",
+      "text": "The council held Bill 17, which would repeal the social host ordinance, until its next meeting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "412KeqKzyWA",
+        "ts": "4:40:48",
+        "endTs": "4:41:44",
+        "retrievedISO": "2026-12-22T06:03:48.151Z"
+      },
+      "body": "County Council Meeting"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
+    {
+      "name": "Disaster Recovery, International Affairs, and Planning Committee",
+      "group": "council",
+      "short": [
+        "DRIP"
+      ]
+    }
+  ],
+  "bills": [
+    "Bill 17 (2026)"
+  ],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes.",
+  "ending": {
+    "as": "stalled",
+    "label": "Stalled, no action",
+    "dateISO": "2026-02-18",
+    "outcome": "No meeting has mentioned it since February 18, 2026."
+  }
+}
