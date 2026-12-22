@@ -1,0 +1,77 @@
+{
+  "slug": "site-study-for-a-kihei-fire-station",
+  "title": "Site study for a Kīhei fire station",
+  "summary": "A study of sites for a new Kīhei fire station has gone to the County Council, the fire chief said on October 15, 2026. It looked at five sites, and the top two are private properties. The study follows the council's April 2023 approval of $150,000, by nine ayes, to look at a new South Maui fire station site.",
+  "topics": [
+    "public-safety",
+    "land-use"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2023-04-24",
+  "lastSeenISO": "2026-10-15",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-21",
+  "timeline": [
+    {
+      "dateISO": "2026-10-15",
+      "text": "The study looked at five sites, and the top two are private properties.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6fIOWfH2zPA",
+        "ts": "0:15:16",
+        "endTs": "0:16:55",
+        "retrievedISO": "2026-11-04T07:35:07.900Z"
+      },
+      "body": "Fire Commission"
+    },
+    {
+      "dateISO": "2026-10-15",
+      "text": "The fire chief said the Kīhei fire station site study went to the County Council.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6fIOWfH2zPA",
+        "ts": "0:11:19",
+        "endTs": "0:11:49",
+        "retrievedISO": "2026-11-04T07:35:07.900Z"
+      },
+      "body": "Fire Commission"
+    },
+    {
+      "dateISO": "2023-04-24",
+      "text": "Members approved $150,000, nine ayes, to look at a new South Maui fire station site.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "T6O6NzdbG6c",
+        "ts": "4:44:15",
+        "endTs": "4:45:00",
+        "retrievedISO": "2026-12-22T07:06:45.507Z"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Fire Commission",
+      "group": "board",
+      "short": []
+    },
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
