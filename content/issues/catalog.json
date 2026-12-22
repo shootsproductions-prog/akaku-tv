@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T04:10:27.947Z",
+  "updatedAt": "2026-12-22T04:26:35.330Z",
   "count": 586,
   "issues": [
     {
@@ -7709,15 +7709,20 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2023-11-02",
-      "lastSeenISO": "2026-08-30",
+      "lastSeenISO": "2026-12-17",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 0,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 2,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-21",
       "boards": [
+        {
+          "name": "Kōmike Aloha ʻĀina",
+          "group": "council",
+          "short": []
+        },
         {
           "name": "Cultural Resource Commission Reviews Mokuʻula Restoration Plan",
           "group": "board",
@@ -7738,6 +7743,32 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-12-17",
+          "text": "The resource person said decisions made in one place will affect the hydrology (water flow) and the restoration's goals.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "bw-oaguvIMY",
+            "ts": "0:46:37",
+            "retrievedISO": "2026-12-18T02:01:49.326Z",
+            "endTs": "0:47:07"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
+        },
+        {
+          "dateISO": "2026-12-17",
+          "text": "A department speaker said the department will return to share the master plan once it is done.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "bw-oaguvIMY",
+            "ts": "0:43:11",
+            "retrievedISO": "2026-12-18T02:01:49.326Z",
+            "endTs": "0:43:42"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
+        },
         {
           "dateISO": "2026-08-30",
           "text": "Maui Now published an update on Mayor Bissen's and the Department of ʻŌiwi Resources' plans to restore Mokuʻula and Loko o Mokuhinia after ancestral waterways resurfaced following the 2023 wildfires.",
@@ -7998,8 +8029,8 @@
         }
       ],
       "sourceTypes": [
-        "other",
-        "meeting"
+        "meeting",
+        "other"
       ],
       "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
     },
@@ -13925,7 +13956,7 @@
     {
       "slug": "johnson-controls-energy-savings-contract-phase-3",
       "title": "Johnson Controls energy savings contract Phase 3",
-      "summary": "On July 7, 2026, the council voted 9–0 to finance Phase 3 of the Johnson Controls energy savings contract, up to $9,021,259 plus interest, after a committee recommended the resolution as amended. The amendment lets the final financed amount come in lower. The financing is a tax-exempt lease purchase with TD Equipment Finance Inc. at 4.49 percent.",
+      "summary": "On Dec. 15, 2026, the chair deferred the item after an audit found year-one verified savings beat the contract's guarantee by about 4.7 percent. Combined with one-time construction savings, they totaled over $2.2 million, and the auditor expects over $14 million net after all costs. The County will own the equipment after 20 years.",
       "topics": [
         "government",
         "environment"
@@ -13933,26 +13964,26 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2023-03-07",
-      "lastSeenISO": "2026-07-07",
+      "lastSeenISO": "2026-12-15",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 0,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 3,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-21",
       "boards": [
-        {
-          "name": "Maui County Council",
-          "group": "council",
-          "short": []
-        },
         {
           "name": "Budget, Finance, and Economic Development Committee",
           "group": "council",
           "short": [
             "BFED"
           ]
+        },
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
         },
         {
           "name": "Government Relations, Ethics, and Transparency Committee",
@@ -13967,6 +13998,149 @@
         "Resolution 23-34"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-15",
+          "text": "The chair deferred (put off) the item.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tkWF4TAToaE",
+            "ts": "1:05:20",
+            "retrievedISO": "2026-12-16T20:01:42.472Z",
+            "endTs": "1:05:50"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-12-15",
+          "text": "The chair said she hopes the next budget chair will dig into the JCI contract.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tkWF4TAToaE",
+            "ts": "1:04:50",
+            "retrievedISO": "2026-12-16T20:01:42.472Z",
+            "endTs": "1:05:20"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-12-15",
+          "text": "The budget director said she believes payments on the phase now underway start next fiscal year.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tkWF4TAToaE",
+            "ts": "1:03:46",
+            "retrievedISO": "2026-12-16T20:01:42.472Z",
+            "endTs": "1:04:16"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-12-15",
+          "text": "The auditor said it is up to the County to decide whether to use the second year of the audit contract.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tkWF4TAToaE",
+            "ts": "0:46:13",
+            "retrievedISO": "2026-12-16T20:01:42.472Z",
+            "endTs": "0:46:43"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-12-15",
+          "text": "The budget director said she believes the audit cost just under $30,000.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tkWF4TAToaE",
+            "ts": "0:44:39",
+            "retrievedISO": "2026-12-16T20:01:42.472Z",
+            "endTs": "0:45:09"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-12-15",
+          "text": "The budget director offered to get a shower tower maintenance review schedule from the parks director.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tkWF4TAToaE",
+            "ts": "0:43:13",
+            "retrievedISO": "2026-12-16T20:01:42.472Z",
+            "endTs": "0:43:43"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-12-15",
+          "text": "At the end of 20 years, the County will own the equipment.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tkWF4TAToaE",
+            "ts": "0:36:40",
+            "retrievedISO": "2026-12-16T20:01:42.472Z",
+            "endTs": "0:37:10"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-12-15",
+          "text": "The auditor said the program is expected to net over $14 million in savings after all costs.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tkWF4TAToaE",
+            "ts": "0:33:25",
+            "retrievedISO": "2026-12-16T20:01:42.472Z",
+            "endTs": "0:33:55"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-12-15",
+          "text": "With one-time construction savings, combined savings totaled over $2.2 million.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tkWF4TAToaE",
+            "ts": "0:15:23",
+            "retrievedISO": "2026-12-16T20:01:42.472Z",
+            "endTs": "0:15:53"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-12-15",
+          "text": "The audit found year-one verified savings beat the contract's guarantee by about 4.7 percent.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tkWF4TAToaE",
+            "ts": "0:15:06",
+            "retrievedISO": "2026-12-16T20:01:42.472Z",
+            "endTs": "0:15:36"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-12-15",
+          "text": "The chief of staff said the contract began in September 2022 to cut County energy and water use.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tkWF4TAToaE",
+            "ts": "0:13:51",
+            "retrievedISO": "2026-12-16T20:01:42.472Z",
+            "endTs": "0:14:21"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
         {
           "dateISO": "2026-07-07",
           "text": "Members voted 9–0 to finance Phase 3 of an energy savings contract, up to $9,021,259 plus interest.",
@@ -28124,6 +28298,19 @@
       "timeline": [
         {
           "dateISO": "2026-12-09",
+          "text": "The developer's attorney said 60 of the project's 170 units would be workforce or gap housing.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "EzVqjNP6DQ0",
+            "ts": "7:03:15",
+            "retrievedISO": "2026-12-19T01:23:04.597Z",
+            "endTs": "7:03:48"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-09",
           "text": "The project's attorney said the rezoning might come up for second reading on the 23rd.",
           "basis": "said-at-meeting",
           "source": {
@@ -37523,7 +37710,7 @@
     {
       "slug": "county-buying-private-west-maui-water-systems",
       "title": "County buying private West Maui water systems",
-      "summary": "On September 30, a council member said the Council recently approved buying three West Maui water systems, and the County is still checking details on other systems, aiming for about 90 percent public control. The August 25 purchase of private water system assets for up to $6 million passed 8–1, with funding already in the account. The Public Utilities Commission must approve the sale, and closing is projected by April next year.",
+      "summary": "On Dec. 14, a committee heard a discussion-only update on the county buying a private company's non-potable irrigation system in West Maui for $1.5 million, and no vote was taken in committee. The item goes to the full council, and some source agreements are not finished. Earlier, the council passed a purchase of up to $6 million for other water systems 8-1, and closing is projected by April.",
       "topics": [
         "water",
         "disaster-recovery"
@@ -37531,15 +37718,22 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2023-11-02",
-      "lastSeenISO": "2026-09-30",
+      "lastSeenISO": "2026-12-14",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 1,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 3,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-21",
       "boards": [
+        {
+          "name": "Water and Infrastructure Committee",
+          "group": "council",
+          "short": [
+            "WAI"
+          ]
+        },
         {
           "name": "Maui County Council",
           "group": "council",
@@ -37560,13 +37754,6 @@
           ]
         },
         {
-          "name": "Water and Infrastructure Committee",
-          "group": "council",
-          "short": [
-            "WAI"
-          ]
-        },
-        {
           "name": "Government Relations, Ethics, and Transparency Committee",
           "group": "council",
           "short": [
@@ -37579,6 +37766,201 @@
         "Bill 106 (2024)"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-14",
+          "text": "The committee voted 8 to 0 to go into executive session, with one member excused.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "cbwApAXEsm8",
+            "ts": "0:52:28",
+            "retrievedISO": "2026-12-15T03:41:59.992Z",
+            "endTs": "0:52:58"
+          },
+          "body": "County Council Water and Infrastructure Committee"
+        },
+        {
+          "dateISO": "2026-12-14",
+          "text": "The deputy water director agreed to send the committee a written summary of his update.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "cbwApAXEsm8",
+            "ts": "0:44:01",
+            "retrievedISO": "2026-12-15T03:41:59.992Z",
+            "endTs": "0:44:31"
+          },
+          "body": "County Council Water and Infrastructure Committee"
+        },
+        {
+          "dateISO": "2026-12-14",
+          "text": "He said the administration would hold off if most of the council wanted that.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "cbwApAXEsm8",
+            "ts": "0:43:41",
+            "retrievedISO": "2026-12-15T03:41:59.992Z",
+            "endTs": "0:44:11"
+          },
+          "body": "County Council Water and Infrastructure Committee"
+        },
+        {
+          "dateISO": "2026-12-14",
+          "text": "The vice chair asked why this is being taken up now instead of waiting for the new council.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "cbwApAXEsm8",
+            "ts": "0:41:11",
+            "retrievedISO": "2026-12-15T03:41:59.992Z",
+            "endTs": "0:41:41"
+          },
+          "body": "County Council Water and Infrastructure Committee"
+        },
+        {
+          "dateISO": "2026-12-14",
+          "text": "Another testifier called a partnership with Kamehameha Schools long overdue.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "cbwApAXEsm8",
+            "ts": "0:33:00",
+            "retrievedISO": "2026-12-15T03:41:59.992Z",
+            "endTs": "0:33:30"
+          },
+          "body": "County Council Water and Infrastructure Committee"
+        },
+        {
+          "dateISO": "2026-12-14",
+          "text": "A testifier said county ownership would put the system in a better position for public financing, such as state and federal infrastructure funds.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "cbwApAXEsm8",
+            "ts": "0:27:13",
+            "retrievedISO": "2026-12-15T03:41:59.992Z",
+            "endTs": "0:27:43"
+          },
+          "body": "County Council Water and Infrastructure Committee"
+        },
+        {
+          "dateISO": "2026-12-14",
+          "text": "A state representative for West Maui testified in strong support of the county buying the system.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "cbwApAXEsm8",
+            "ts": "0:26:09",
+            "retrievedISO": "2026-12-15T03:41:59.992Z",
+            "endTs": "0:26:52"
+          },
+          "body": "County Council Water and Infrastructure Committee"
+        },
+        {
+          "dateISO": "2026-12-14",
+          "text": "The chair said no vote would be taken in committee and the item will be heard by the council.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "cbwApAXEsm8",
+            "ts": "0:25:20",
+            "retrievedISO": "2026-12-15T03:41:59.992Z",
+            "endTs": "0:25:50"
+          },
+          "body": "County Council Water and Infrastructure Committee"
+        },
+        {
+          "dateISO": "2026-12-14",
+          "text": "A testifier said the state water commission is revising the stream flow standard for a stream that is part of the deal.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "cbwApAXEsm8",
+            "ts": "0:20:12",
+            "retrievedISO": "2026-12-15T03:41:59.992Z",
+            "endTs": "0:20:42"
+          },
+          "body": "County Council Water and Infrastructure Committee"
+        },
+        {
+          "dateISO": "2026-12-14",
+          "text": "One testifier said the deal is tied to questions the State Commission on Water Resource Management is still deciding.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "cbwApAXEsm8",
+            "ts": "0:17:19",
+            "retrievedISO": "2026-12-15T03:41:59.992Z",
+            "endTs": "0:17:54"
+          },
+          "body": "County Council Water and Infrastructure Committee"
+        },
+        {
+          "dateISO": "2026-12-14",
+          "text": "He said some source agreements are not finished and would be discussed in executive session, a closed-door discussion.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "cbwApAXEsm8",
+            "ts": "0:14:07",
+            "retrievedISO": "2026-12-15T03:41:59.992Z",
+            "endTs": "0:14:37"
+          },
+          "body": "County Council Water and Infrastructure Committee"
+        },
+        {
+          "dateISO": "2026-12-14",
+          "text": "The county's portion of the system has about 416 active water service connections.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "cbwApAXEsm8",
+            "ts": "0:13:00",
+            "retrievedISO": "2026-12-15T03:41:59.992Z",
+            "endTs": "0:13:30"
+          },
+          "body": "County Council Water and Infrastructure Committee"
+        },
+        {
+          "dateISO": "2026-12-14",
+          "text": "He said the total purchase price is $1.5 million.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "cbwApAXEsm8",
+            "ts": "0:12:19",
+            "retrievedISO": "2026-12-15T03:41:59.992Z",
+            "endTs": "0:12:49"
+          },
+          "body": "County Council Water and Infrastructure Committee"
+        },
+        {
+          "dateISO": "2026-12-14",
+          "text": "The deputy water director said it is a non-potable irrigation system, meaning the water is not for drinking.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "cbwApAXEsm8",
+            "ts": "0:11:11",
+            "retrievedISO": "2026-12-15T03:41:59.992Z",
+            "endTs": "0:11:58"
+          },
+          "body": "County Council Water and Infrastructure Committee"
+        },
+        {
+          "dateISO": "2026-12-14",
+          "text": "The one item, Y113, is about the county buying water system assets in West Maui from a private company.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "cbwApAXEsm8",
+            "ts": "0:08:17",
+            "retrievedISO": "2026-12-15T03:41:59.992Z",
+            "endTs": "0:08:47"
+          },
+          "body": "County Council Water and Infrastructure Committee"
+        },
         {
           "dateISO": "2026-09-30",
           "text": "The member said the County is still in the due diligence (fact-checking) phase for buying other systems.",
@@ -39924,11 +40306,11 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2025-06-09",
-      "lastSeenISO": "2026-12-10",
+      "lastSeenISO": "2026-12-17",
       "signals": {
-        "meetingsLast30d": 4,
-        "meetingsLast90d": 11,
-        "mentionsLast30d": 12,
+        "meetingsLast30d": 5,
+        "meetingsLast90d": 12,
+        "mentionsLast30d": 15,
         "upcomingEvent": {
           "dateISO": "2028-12-31",
           "what": "Bill 9 ends vacation rentals in West Maui apartment districts",
@@ -39992,6 +40374,84 @@
         "Resolution 26-194"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-17",
+          "text": "Another owner said her building was essentially built as a motel with a front desk.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "z7Q9Gw9XEDM",
+            "ts": "0:25:40",
+            "retrievedISO": "2026-12-18T04:01:39.329Z",
+            "endTs": "0:26:10"
+          },
+          "body": "County Council County Council"
+        },
+        {
+          "dateISO": "2026-12-17",
+          "text": "The Council took public testimony on bills to rezone certain South Maui and West Maui properties from apartment districts to hotel districts.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "z7Q9Gw9XEDM",
+            "ts": "0:24:34",
+            "retrievedISO": "2026-12-18T04:01:39.329Z",
+            "endTs": "0:25:07"
+          },
+          "body": "County Council County Council"
+        },
+        {
+          "dateISO": "2026-12-17",
+          "text": "Another testifier supported upzoning, or zoning that allows more intense use, for properties already functioning like hotels and timeshares.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "z7Q9Gw9XEDM",
+            "ts": "0:18:43",
+            "retrievedISO": "2026-12-18T04:01:39.329Z",
+            "endTs": "0:19:13"
+          },
+          "body": "County Council County Council"
+        },
+        {
+          "dateISO": "2026-12-17",
+          "text": "One owner said financing her one-bedroom unit would cost someone $6,000 a month.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "z7Q9Gw9XEDM",
+            "ts": "0:15:55",
+            "retrievedISO": "2026-12-18T04:01:39.329Z",
+            "endTs": "0:16:25"
+          },
+          "body": "County Council County Council"
+        },
+        {
+          "dateISO": "2026-12-17",
+          "text": "One owner said she heard she would have to rent out her unit six months a year if she lived there six months.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "z7Q9Gw9XEDM",
+            "ts": "0:15:13",
+            "retrievedISO": "2026-12-18T04:01:39.329Z",
+            "endTs": "0:15:43"
+          },
+          "body": "County Council County Council"
+        },
+        {
+          "dateISO": "2026-12-17",
+          "text": "The first testifier, speaking on Bill 176, thanked the council for its work.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "z7Q9Gw9XEDM",
+            "ts": "0:11:36",
+            "retrievedISO": "2026-12-18T04:01:39.329Z",
+            "endTs": "0:12:40"
+          },
+          "body": "County Council County Council"
+        },
         {
           "dateISO": "2026-12-10",
           "text": "One member said she would vote no because the Maui Planning Commission did not support these properties.",
@@ -47058,7 +47518,7 @@
       "signals": {
         "meetingsLast30d": 2,
         "meetingsLast90d": 7,
-        "mentionsLast30d": 5,
+        "mentionsLast30d": 6,
         "upcomingEvent": {
           "dateISO": "2027-01-31",
           "what": "First report due",
@@ -47096,6 +47556,19 @@
         "Bill 100 (2026)"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-09",
+          "text": "Members voted eight to zero to move Bill 99's start date to July 1, 2027.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "EzVqjNP6DQ0",
+            "ts": "7:40:33",
+            "retrievedISO": "2026-12-19T01:23:04.597Z",
+            "endTs": "7:41:26"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-12-09",
           "text": "Amendment to Bill 99 CD1, Section 4 effective date: The council amended Section 4 of Bill 99 to change its effective date.",
@@ -84313,7 +84786,7 @@
     {
       "slug": "ohana-assistance-program-for-building-family-units",
       "title": "ʻOhana assistance program for building family units",
-      "summary": "On December 16, 2026, the county said it has opened a second round of ʻOhana Assistance Program grants, with $3 million set aside in fiscal year 2027 for about 30 more households. The deputy housing director asked the council to consider removing the $100,000 limit from county code. The first round started with $2 million; eight units are finished and $1.7 million is committed to 17 of 20 applicants.",
+      "summary": "On December 16, 2026, the housing department told the committee a second round of ʻOhana Assistance Program applications is open through January 15, 2027, backed by $3 million to serve about 30 more households. The first round committed $1.7 million to 17 of 20 applicants, and eight units are finished. The deputy director asked the council to consider removing the $100,000 grant limit from county code.",
       "topics": [
         "housing",
         "disaster-recovery"
@@ -84416,6 +84889,19 @@
         },
         {
           "dateISO": "2026-12-16",
+          "text": "The Council Chair cautioned members against making wholesale changes to the program.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "2hK2CJTBGQU",
+            "ts": "1:07:42",
+            "retrievedISO": "2026-12-19T00:02:22.204Z",
+            "endTs": "1:08:42"
+          },
+          "body": "County Council Housing and Land Use Committee"
+        },
+        {
+          "dateISO": "2026-12-16",
           "text": "The deputy director suggested revisiting possible code changes with the council earlier next year.",
           "basis": "said-at-meeting",
           "source": {
@@ -84424,6 +84910,19 @@
             "ts": "1:01:10",
             "retrievedISO": "2026-12-16T23:01:39.185Z",
             "endTs": "1:01:45"
+          },
+          "body": "County Council Housing and Land Use Committee"
+        },
+        {
+          "dateISO": "2026-12-16",
+          "text": "A housing official said the department will pull the applicant data members asked for.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "2hK2CJTBGQU",
+            "ts": "0:59:10",
+            "retrievedISO": "2026-12-19T00:02:22.204Z",
+            "endTs": "0:59:40"
           },
           "body": "County Council Housing and Land Use Committee"
         },
@@ -84450,6 +84949,19 @@
             "ts": "0:44:58",
             "retrievedISO": "2026-12-16T23:01:39.185Z",
             "endTs": "0:45:47"
+          },
+          "body": "County Council Housing and Land Use Committee"
+        },
+        {
+          "dateISO": "2026-12-16",
+          "text": "The deputy housing director said eight units have been built so far.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "2hK2CJTBGQU",
+            "ts": "0:42:13",
+            "retrievedISO": "2026-12-19T00:02:22.204Z",
+            "endTs": "0:42:43"
           },
           "body": "County Council Housing and Land Use Committee"
         },
@@ -84559,6 +85071,19 @@
         },
         {
           "dateISO": "2026-12-16",
+          "text": "The Council Chair said the program is one way to add housing with a small county investment.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "2hK2CJTBGQU",
+            "ts": "0:25:40",
+            "retrievedISO": "2026-12-19T00:02:22.204Z",
+            "endTs": "0:26:10"
+          },
+          "body": "County Council Housing and Land Use Committee"
+        },
+        {
+          "dateISO": "2026-12-16",
           "text": "The committee took items out of order to start with the ʻOhana Assistance Program.",
           "basis": "said-at-meeting",
           "source": {
@@ -84567,6 +85092,19 @@
             "ts": "0:16:04",
             "retrievedISO": "2026-12-16T23:01:39.185Z",
             "endTs": "0:16:34"
+          },
+          "body": "County Council Housing and Land Use Committee"
+        },
+        {
+          "dateISO": "2026-12-16",
+          "text": "The ʻOhana Assistance Program offers homeowners up to $100,000 to build an accessory dwelling unit (a second home on their lot).",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "2hK2CJTBGQU",
+            "ts": "0:13:12",
+            "retrievedISO": "2026-12-19T00:02:22.204Z",
+            "endTs": "0:13:50"
           },
           "body": "County Council Housing and Land Use Committee"
         },
@@ -152898,7 +153436,7 @@
     {
       "slug": "bill-64-raising-lawyers-settlement-authority",
       "title": "Bill 64 raising lawyers' settlement authority",
-      "summary": "Bill 64 was recommended for passage on first reading and now moves to the full council. It would let the county's lawyers settle claims of up to $25,000 without Council approval, up from the current $7,500.",
+      "summary": "In May 2024, a committee took up Bill 64, which would let the county's lawyers settle claims of up to $25,000 without Council approval, up from $7,500. The chair said the bill would move on to the full council. Our record of meetings doesn’t yet show what happened next.",
       "topics": [
         "government"
       ],
@@ -153478,7 +154016,7 @@
     {
       "slug": "bill-94-budget-cut-for-wildfire-revenue-losses",
       "title": "Bill 94 budget cut for wildfire revenue losses",
-      "summary": "At the latest meeting, the administration and the committee disagreed over $51 million tied to a bill the mayor asked the council to drop. The budget director counts it as carryover savings, the chair says it remains with the committee, and the committee's attorney said filing the bill would free it up. Bill 94 would have cut the fiscal year 24 budget by $31,231,254 over wildfire revenue losses.",
+      "summary": "On January 9, 2024, the mayor's administration asked the council to file Bill 94, which would have cut the fiscal year 2024 budget by $31,231,254 over wildfire revenue losses. The acting managing director said the change was mainly due to higher carryover savings than expected. Our record of meetings doesn’t yet show what happened next.",
       "topics": [
         "government",
         "disaster-recovery",
@@ -153750,7 +154288,7 @@
     {
       "slug": "bill-opening-housing-developers-books-to-county-auditor",
       "title": "Bill opening housing developers' books to county auditor",
-      "summary": "The bill faces a second and final vote on December 1. On November 28, the county auditor said it gives his office access to developer records but no say in how funds are given out, so it acts after problems arise. The sponsor said she would hold off if the county uses the money for its own infrastructure, and a deputy managing director said the county plans to use GET money for county projects, not private grants.",
+      "summary": "On November 28, 2023, the county auditor said a bill would give his office access to housing developers' records but no say in how funds are given out, so it acts after problems arise. The bill was then set for a second and final vote on December 1, 2023. Our record of meetings doesn’t yet show what happened next.",
       "topics": [
         "housing",
         "government"
@@ -154765,7 +155303,7 @@
     {
       "slug": "cost-of-private-security-in-the-lahaina-burn-zone",
       "title": "Cost of private security in the Lahaina burn zone",
-      "summary": "A new 30-day request for proposals for burn zone security is being posted, after a member said the current contract ran up $2.5 million in expenses in its first 13 days. The contractor charges the county $110 per guard per hour, and 13 checkpoints run with 63 personnel a day. Security is needed because the National Guard pulled out.",
+      "summary": "In February 2024, a council member said the private security contract for the Lahaina burn zone ran up $2.5 million in expenses in its first 13 days, and that a new 30-day request for proposals would be posted. The contractor charged the county $110 per guard per hour. Our record of meetings doesn’t yet show what happened next.",
       "topics": [
         "public-safety",
         "disaster-recovery",
@@ -156141,7 +156679,7 @@
     {
       "slug": "county-funding-and-permits-for-the-maui-county-fair",
       "title": "County funding and permits for the Maui County Fair",
-      "summary": "The Maui County Fair is set for October 2 to 5 at the War Memorial Complex, and the administration will ask the council on August 12 to allow a fair permit longer than five days in a row. A ferry is arranged for Lānaʻi residents, one for Molokaʻi is still being worked out, and admission stays $10 for adults and $5 for children. Bill 7 moves $1.5 million in leftover General Fund savings to Festivals of Aloha Inc. for the fair.",
+      "summary": "In August 2025, a council committee heard plans for the Maui County Fair, set for October 2 to 5, 2025 at the War Memorial Complex, with admission at $10 for adults and $5 for children. The administration planned to ask the council on August 12 to allow a fair permit longer than five days in a row. Bill 7 moved $1.5 million in leftover General Fund savings to Festivals of Aloha Inc. for the fair. Our record of meetings doesn’t yet show what happened next.",
       "topics": [
         "culture",
         "economy",
@@ -156539,7 +157077,7 @@
     {
       "slug": "county-takeover-of-wailuku-subdivision-roads",
       "title": "County takeover of Wailuku subdivision roads",
-      "summary": "Resolution 25-86, which would have the County accept roads in several subdivisions in Wailuku, was deferred by the committee on May 12 with no objections. If the council later adopts it, deeds are signed and the roads join Public Works' repair and maintenance list. Upgrades are not budgeted, and the community association would keep doing landscaping under an agreement with the County.",
+      "summary": "On May 12, 2025, a council committee deferred Resolution 25-86, under which the County would accept roads in several Wailuku subdivisions. Public Works supported it, though upgrades for the roads were not budgeted. The full council was set to consider it on May 16, 2025. Our record of meetings doesn’t yet show what happened next.",
       "topics": [
         "transportation",
         "government"
@@ -156769,7 +157307,7 @@
     {
       "slug": "developing-a-local-hemp-industry-and-hempcrete-homes",
       "title": "Developing a local hemp industry and hempcrete homes",
-      "summary": "A council committee heard on June 20 that locally grown hemp could help build homes after last August's wildfires, and deferred the hemp item without objection. A task force consultant urged County incentives for processors and a hemp hub for shared equipment. Officials will follow up: counsel will say in writing whether farmers can run processing machines on agricultural land, and the economic development director will report on County hemp support.",
+      "summary": "On June 20, 2024, a council committee heard that locally grown hemp could help build homes after the August 2023 wildfires, and deferred the item without objection. A consultant urged County incentives for processors and a hemp hub for shared equipment. The chair asked for a written answer on whether farmers can run hemp processing machines on agricultural land. Our record of meetings doesn’t yet show what happened next.",
       "topics": [
         "economy",
         "land-use",
@@ -158064,7 +158602,7 @@
     {
       "slug": "fair-housing-study-cost-sharing-bill",
       "title": "Fair housing study cost-sharing bill",
-      "summary": "The housing director asked the council to pass Bill 15 so the mayor can sign an agreement sharing the cost of a fair housing study required by HUD, with the county's share at $33,363. The director said not signing would make the county ineligible for HUD funding, and the committee deferred the item.",
+      "summary": "On February 7, 2024, the housing director asked for action on Bill 15, which would let the mayor sign an agreement to share the cost of a fair housing study required by HUD, with the county's share at $33,363. The director said not signing would make the county ineligible for HUD funding. The committee deferred the item. Our record of meetings doesn’t yet show what happened next.",
       "topics": [
         "housing",
         "government"
@@ -158267,7 +158805,7 @@
     {
       "slug": "filling-the-open-kahului-council-seat",
       "title": "Filling the open Kahuluʻi council seat",
-      "summary": "The council could not fill the vacant Kahului seat by its November 25 deadline, so under Charter Section 3-4 the Mayor will now decide. The seat opened when its council member died on October 26, 2025. On November 20 the council interviewed three nominees, and the late member had asked that the first nominee succeed her.",
+      "summary": "The Kahului council seat opened when its member died on October 26, 2025. On November 20, 2025, the council interviewed three nominees and deferred the resolutions. The council could not fill the seat by its November 25 deadline, so under the County Charter the choice went to the Mayor.",
       "topics": [
         "government",
         "elections"
@@ -159251,7 +159789,7 @@
     {
       "slug": "hiring-a-firm-to-manage-wildfire-recovery",
       "title": "Hiring a firm to manage wildfire recovery",
-      "summary": "Interviews with the top firms bidding for recovery management services are expected within the next few weeks. An official said 70 to 80% of recovery management spending likely won't be repaid by FEMA. The request for proposals was due to close in mid-November.",
+      "summary": "On November 28, 2023, an official said interviews with the top firms bidding to manage wildfire recovery were expected within weeks, and that most of the management cost, 70 to 80 percent, likely would not be repaid by FEMA. Our record of meetings doesn’t yet show what happened next.",
       "topics": [
         "disaster-recovery",
         "government"
@@ -160635,7 +161173,7 @@
     {
       "slug": "kihei-road-remnant-lot-near-jewish-congregation",
       "title": "Kīhei road remnant lot near Jewish congregation",
-      "summary": "A council committee voted 6–0 on October 6, 2025 to recommend adopting, as amended, a resolution on a street remnant lot in Kīhei; the item now goes to the full council. The resolution lets the County accept any State of Hawaiʻi interest in the lot by quitclaim deed and ends its status as a County public highway. A later transfer to the Jewish Congregation of Maui Inc., which borders the lot, is intended but is not part of this action.",
+      "summary": "On October 6, 2025, a council committee voted 6–0 to recommend adopting, as amended, a resolution letting the County accept any State interest in a street remnant lot in Kīhei. A later transfer to the Jewish Congregation of Maui Inc., which borders the lot, is intended but was not part of that action. Our record of meetings doesn’t yet show what happened next.",
       "topics": [
         "land-use"
       ],
@@ -163555,7 +164093,7 @@
     {
       "slug": "ohukai-road-light-industrial-rezoning-in-kihei",
       "title": "Ohukai Road light industrial rezoning in Kīhei",
-      "summary": "A bill to rezone 14.626 acres on Ohukai Road in Kīhei for a light industrial park passed first reading, with eight ayes and one member excused. The council added a condition requiring community outreach before any multifamily housing is built there, and a ban on condominium property regimes failed, four to five. A developer described an 80-unit workforce housing project backed by a $10.65 million county grant, with construction possible 8 to 12 months after grant money can be drawn.",
+      "summary": "On November 26, 2024, a bill to rezone 14.626 acres on Ohukai Road in Kīhei for a light industrial park passed first reading, with eight ayes and one member excused. The council added a condition requiring community outreach before any multifamily housing is built there. A ban on condominium property regimes failed, four to five. Our record of meetings doesn’t yet show what happened next.",
       "topics": [
         "land-use",
         "housing"
@@ -164073,7 +164611,7 @@
     {
       "slug": "planning-commission-revote-on-shoreline-setback-rules",
       "title": "Planning Commission revote on shoreline setback rules",
-      "summary": "The Maui Planning Commission is revoting on new shoreline setback rules after a clerical error. The minimum shoreline setback has risen from 20 to 40 feet, according to the state coastal program manager. The state coastal program is finalizing a regional shoreline report that will be made public, and the committee heard presentations on a long-term response to sea level rise.",
+      "summary": "In August 2023, a council committee heard that the Maui Planning Commission was voting again on new shoreline setback rules after a clerical error. The state coastal program manager said the minimum shoreline setback had risen from 20 to 40 feet. Our record of meetings doesn’t yet show what happened next.",
       "topics": [
         "land-use",
         "environment"
@@ -165135,7 +165673,7 @@
     {
       "slug": "power-supply-program-for-people-on-medical-devices",
       "title": "Power supply program for people on medical devices",
-      "summary": "On April 22, 2026, the council passed, with nine ayes, a power supply program for people who rely on medical devices. A member had proposed $150,000 for it. A white paper on the special medical needs power supply program was also before the council ahead of first reading.",
+      "summary": "On April 22, 2026, during budget talks, a member proposed $150,000 for a power supply program for people who rely on medical devices, and it passed with nine ayes.",
       "topics": [
         "health",
         "public-safety"
@@ -166092,7 +166630,7 @@
     {
       "slug": "repeal-of-county-social-host-liability-law",
       "title": "Repeal of county social host liability law",
-      "summary": "Where it stands: No meeting has mentioned it since February 18, 2026. On February 18, the council voted 8–0 to repeal the county's social host liability law. Bill 17 proposed the repeal at the police chief's request; he said the law has never been used. At a January 28 hearing, one testifier said his group opposed repealing it.",
+      "summary": "Where it stands: No meeting has mentioned it since February 18, 2026. On February 18, 2026, the council voted 8–0 on Bill 17, which repeals the county's social host liability law. The police chief asked for the repeal and said the law has never been used. At a January 28 hearing, one testifier said his group opposed repealing it.",
       "topics": [
         "public-safety",
         "government"
@@ -166526,7 +167064,7 @@
     {
       "slug": "settlement-of-2017-death-in-county-custody-claim",
       "title": "Settlement of 2017 death in county custody claim",
-      "summary": "On March 30, a council committee voted to recommend adopting Resolution 23-83, which would settle a claim that county negligence led to a man's death in custody in 2017. The resolution now goes to the full council. A county lawyer said the coroner's report was inconclusive in the county's view.",
+      "summary": "On March 30, 2023, a council committee voted to recommend adopting Resolution 23-83, which would settle a claim that county negligence led to a man's death in custody in 2017. A county lawyer said the coroner's report was inconclusive in the county's view. Our record of meetings doesn’t yet show what happened next.",
       "topics": [
         "public-safety",
         "government"
@@ -167056,7 +167594,7 @@
     {
       "slug": "spirit-of-aloha-religious-land-use-lawsuit-settlement",
       "title": "Spirit of Aloha religious land use lawsuit settlement",
-      "summary": "A council committee on July 11, 2023 approved Resolution 23-149, which would settle the Spirit of Aloha lawsuit against the county, by six ayes, one no and two excused. The item now goes to the full council. The case involves claims of religious discrimination in land use, and the plaintiffs have claimed $2.7 million in attorney's fees.",
+      "summary": "On July 11, 2023, a council committee approved Resolution 23-149, which would settle the Spirit of Aloha lawsuit against the county, by six ayes, one no and two excused. The case involves claims of religious discrimination in land use, and the plaintiffs claimed $2.7 million in attorney's fees. The item then went to the full council. Our record of meetings doesn’t yet show what happened next.",
       "topics": [
         "government",
         "land-use"
@@ -167185,7 +167723,7 @@
     {
       "slug": "state-water-commission-deputy-removed-after-the-fires",
       "title": "State water commission deputy removed after the fires",
-      "summary": "Resolution 23-216 now urges the governor to reinstate the first deputy of the state Commission on Water Resource Management. It says the governor and the land board chairperson redeployed the deputy on August 16, 2023. A Molokaʻi testifier said every island has water problems, making the commission important to everyone.",
+      "summary": "In October 2023, Resolution 23-216 urged the governor to reinstate the first deputy of the state Commission on Water Resource Management. It said the governor and the land board chairperson redeployed the deputy on August 16, 2023, days after the fires. Our record of meetings doesn’t yet show what happened next.",
       "topics": [
         "water",
         "government"
@@ -167403,7 +167941,7 @@
     {
       "slug": "sustainable-molokai-climate-plan-grant-extension-dispute",
       "title": "Sustainable Molokaʻi climate plan grant extension dispute",
-      "summary": "The council reviewed the Sustainable Molokaʻi grant for a climate change and sea level rise plan on August 19, and the chair said it will be presented again Thursday with all the details. Bill 95, a budget amendment for the grant, is expected to have final reading on August 26. The grant is $500,000, with $300,000 paid, and the Finance Department rejected a payment request in March 2025.",
+      "summary": "On August 19, 2025, the council reviewed the Sustainable Molokaʻi grant for a climate change and sea level rise plan. The grant is $500,000, with $300,000 paid, and the Finance Department rejected a payment request in March 2025. Bill 95, a budget amendment for the grant, was expected to have final reading on August 26, 2025. Our record of meetings doesn’t yet show what happened next.",
       "topics": [
         "government",
         "environment"
@@ -167550,7 +168088,7 @@
     {
       "slug": "temporary-street-market-for-lahaina-businesses",
       "title": "Temporary street market for Lahaina businesses",
-      "summary": "The committee deferred the item on economic diversification for disaster resilience without objection. The County is planning a temporary street market where Lahaina businesses can set back up while Lahaina town is rebuilt, and they would not pay rent there. The site is still being narrowed down, and each structure costs $500,000 to purchase, ship and build.",
+      "summary": "On June 6, 2024, a council committee heard about a planned temporary street market where Lahaina businesses could set back up without paying rent while the town is rebuilt. Each structure would cost $500,000 to purchase, ship and build. The committee deferred the item without objection. Our record of meetings doesn’t yet show what happened next.",
       "topics": [
         "economy",
         "disaster-recovery"
@@ -168172,7 +168710,7 @@
     {
       "slug": "weed-killer-found-in-haleakala-national-park-water",
       "title": "Weed killer found in Haleakalā National Park water",
-      "summary": "State health officials reported low levels of the weed killer 2,4-D in the Haleakalā National Park water system, and the state Department of Health is handling the issue, with the federal EPA not involved. A November 16, 2022 sample had 0.39 parts per billion, far under the federal limit of 70, and officials said the water is safe to drink. The park's water is now on quarterly sampling, and a testifier asked whether lab reports will be made public.",
+      "summary": "In August 2023, state health officials told a council committee that low levels of the weed killer 2,4-D were found in the Haleakalā National Park water system in 2022: 0.26 parts per billion in September and 0.39 in November, well under the federal limit of 70. They said the water was safe to drink, and the system was put on a quarterly sampling plan.",
       "topics": [
         "water",
         "health",
@@ -170988,7 +171526,7 @@
     {
       "slug": "front-street-project-shoreline-setback-variance",
       "title": "Front Street project shoreline setback variance",
-      "summary": "At the latest meeting, a board member called the second project's submittal incomplete, saying the drawings did not show the building outside the 40-foot shoreline setback and put the setback line in the middle of the main house. The project asks for a variance to build closer to the ocean, which the Maui Planning Commission could vote down or change. The project team said it is not a rebuild, since that part of the lot was undeveloped before.",
+      "summary": "On October 6, 2026, a design review board member called a Front Street project's submittal incomplete, saying the drawings did not show the building outside the 40-foot shoreline setback. The project asks for a variance to build closer to the ocean, which the Maui Planning Commission could vote down or change. The project team said it is not a rebuild, since that part of the lot was undeveloped before.",
       "topics": [
         "land-use",
         "disaster-recovery",
@@ -171099,7 +171637,7 @@
     {
       "slug": "lanai-water-management-area-designation",
       "title": "Lānaʻi water management area designation",
-      "summary": "The Commission on Water Resource Management plans a meeting about making Lānaʻi a water management area, which a testifier said is set for December 16th and which is currently scheduled on Zoom. The chair said he would like a water workshop for commissioners. He said a designation would put Lānaʻi's water under the commission, not the Lānaʻi water company, and that the commission was supposed to visit Lānaʻi every October.",
+      "summary": "At a November 22, 2024 Lānaʻi Planning Commission meeting, a testifier said the state Commission on Water Resource Management planned a December 16 meeting on making Lānaʻi a water management area. The chair said a designation would put Lānaʻi's water under the state commission, not the Lānaʻi water company, and that he would like a water workshop for commissioners. Our record of meetings doesn’t yet show what happened next.",
       "topics": [
         "water",
         "government"
@@ -171561,7 +172099,7 @@
     {
       "slug": "maui-mpo-travel-demand-model-update",
       "title": "Maui MPO travel demand model update",
-      "summary": "The executive director said on October 6, 2026, that the kickoff for a travel demand model update contract is set for tomorrow. No other developments or background facts were provided.",
+      "summary": "On October 6, 2026, the executive director said the contract to update the Maui MPO travel demand model was about to begin, with a kickoff set for the next day. On July 1, 2026, the update had been expected within 3 to 6 months.",
       "topics": [
         "transportation"
       ],
@@ -172795,7 +173333,7 @@
     {
       "slug": "resort-expansion-contested-case-at-planning-commission",
       "title": "Resort expansion contested case at Planning Commission",
-      "summary": "On December 11, the Maui Planning Commission voted unanimously that a new member may take part in the upcoming meeting on the resort case, after a lawyer for other parties raised concern about his seat on a community association board. He said he has never been paid by the association and sat out the November 26 meeting out of caution. That day the commission added conditions on carbon footprint offsets, storm water and letting the beach move inland while protecting burials.",
+      "summary": "On December 11, 2024, the Maui Planning Commission voted unanimously that a new member may take part in the upcoming meeting on the resort case, after a lawyer for other parties raised concern about his seat on a community association board. He said he has never been paid by the association and sat out the November 26 meeting out of caution. That day the commission added conditions on carbon footprint offsets, storm water and letting the beach move inland while protecting burials.",
       "topics": [
         "land-use",
         "environment"

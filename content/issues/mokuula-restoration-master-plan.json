@@ -9,15 +9,20 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2023-11-02",
-  "lastSeenISO": "2026-08-30",
+  "lastSeenISO": "2026-12-17",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-21",
   "boards": [
+    {
+      "name": "Kōmike Aloha ʻĀina",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Cultural Resource Commission Reviews Mokuʻula Restoration Plan",
       "group": "board",
@@ -38,6 +43,32 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-17",
+      "text": "The resource person said decisions made in one place will affect the hydrology (water flow) and the restoration's goals.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "bw-oaguvIMY",
+        "ts": "0:46:37",
+        "retrievedISO": "2026-12-18T02:01:49.326Z",
+        "endTs": "0:47:07"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
+    {
+      "dateISO": "2026-12-17",
+      "text": "A department speaker said the department will return to share the master plan once it is done.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "bw-oaguvIMY",
+        "ts": "0:43:11",
+        "retrievedISO": "2026-12-18T02:01:49.326Z",
+        "endTs": "0:43:42"
+      },
+      "body": "County Council Kōmike Aloha ʻĀina"
+    },
     {
       "dateISO": "2026-08-30",
       "text": "Maui Now published an update on Mayor Bissen's and the Department of ʻŌiwi Resources' plans to restore Mokuʻula and Loko o Mokuhinia after ancestral waterways resurfaced following the 2023 wildfires.",
@@ -298,8 +329,8 @@
     }
   ],
   "sourceTypes": [
-    "other",
-    "meeting"
+    "meeting",
+    "other"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

@@ -1,7 +1,7 @@
 {
   "slug": "johnson-controls-energy-savings-contract-phase-3",
   "title": "Johnson Controls energy savings contract Phase 3",
-  "summary": "On July 7, 2026, the council voted 9–0 to finance Phase 3 of the Johnson Controls energy savings contract, up to $9,021,259 plus interest, after a committee recommended the resolution as amended. The amendment lets the final financed amount come in lower. The financing is a tax-exempt lease purchase with TD Equipment Finance Inc. at 4.49 percent.",
+  "summary": "On Dec. 15, 2026, the chair deferred the item after an audit found year-one verified savings beat the contract's guarantee by about 4.7 percent. Combined with one-time construction savings, they totaled over $2.2 million, and the auditor expects over $14 million net after all costs. The County will own the equipment after 20 years.",
   "topics": [
     "government",
     "environment"
@@ -9,26 +9,26 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2023-03-07",
-  "lastSeenISO": "2026-07-07",
+  "lastSeenISO": "2026-12-15",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-21",
   "boards": [
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
-    },
     {
       "name": "Budget, Finance, and Economic Development Committee",
       "group": "council",
       "short": [
         "BFED"
       ]
+    },
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
     },
     {
       "name": "Government Relations, Ethics, and Transparency Committee",
@@ -43,6 +43,149 @@
     "Resolution 23-34"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-15",
+      "text": "The chair deferred (put off) the item.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tkWF4TAToaE",
+        "ts": "1:05:20",
+        "retrievedISO": "2026-12-16T20:01:42.472Z",
+        "endTs": "1:05:50"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-15",
+      "text": "The chair said she hopes the next budget chair will dig into the JCI contract.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tkWF4TAToaE",
+        "ts": "1:04:50",
+        "retrievedISO": "2026-12-16T20:01:42.472Z",
+        "endTs": "1:05:20"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-15",
+      "text": "The budget director said she believes payments on the phase now underway start next fiscal year.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tkWF4TAToaE",
+        "ts": "1:03:46",
+        "retrievedISO": "2026-12-16T20:01:42.472Z",
+        "endTs": "1:04:16"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-15",
+      "text": "The auditor said it is up to the County to decide whether to use the second year of the audit contract.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tkWF4TAToaE",
+        "ts": "0:46:13",
+        "retrievedISO": "2026-12-16T20:01:42.472Z",
+        "endTs": "0:46:43"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-15",
+      "text": "The budget director said she believes the audit cost just under $30,000.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tkWF4TAToaE",
+        "ts": "0:44:39",
+        "retrievedISO": "2026-12-16T20:01:42.472Z",
+        "endTs": "0:45:09"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-15",
+      "text": "The budget director offered to get a shower tower maintenance review schedule from the parks director.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tkWF4TAToaE",
+        "ts": "0:43:13",
+        "retrievedISO": "2026-12-16T20:01:42.472Z",
+        "endTs": "0:43:43"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-15",
+      "text": "At the end of 20 years, the County will own the equipment.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tkWF4TAToaE",
+        "ts": "0:36:40",
+        "retrievedISO": "2026-12-16T20:01:42.472Z",
+        "endTs": "0:37:10"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-15",
+      "text": "The auditor said the program is expected to net over $14 million in savings after all costs.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tkWF4TAToaE",
+        "ts": "0:33:25",
+        "retrievedISO": "2026-12-16T20:01:42.472Z",
+        "endTs": "0:33:55"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-15",
+      "text": "With one-time construction savings, combined savings totaled over $2.2 million.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tkWF4TAToaE",
+        "ts": "0:15:23",
+        "retrievedISO": "2026-12-16T20:01:42.472Z",
+        "endTs": "0:15:53"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-15",
+      "text": "The audit found year-one verified savings beat the contract's guarantee by about 4.7 percent.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tkWF4TAToaE",
+        "ts": "0:15:06",
+        "retrievedISO": "2026-12-16T20:01:42.472Z",
+        "endTs": "0:15:36"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2026-12-15",
+      "text": "The chief of staff said the contract began in September 2022 to cut County energy and water use.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "tkWF4TAToaE",
+        "ts": "0:13:51",
+        "retrievedISO": "2026-12-16T20:01:42.472Z",
+        "endTs": "0:14:21"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
     {
       "dateISO": "2026-07-07",
       "text": "Members voted 9–0 to finance Phase 3 of an energy savings contract, up to $9,021,259 plus interest.",

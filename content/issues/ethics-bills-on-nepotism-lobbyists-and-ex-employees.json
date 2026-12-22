@@ -12,7 +12,7 @@
   "signals": {
     "meetingsLast30d": 2,
     "meetingsLast90d": 7,
-    "mentionsLast30d": 5,
+    "mentionsLast30d": 6,
     "upcomingEvent": {
       "dateISO": "2027-01-31",
       "what": "First report due",
@@ -50,6 +50,19 @@
     "Bill 100 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-09",
+      "text": "Members voted eight to zero to move Bill 99's start date to July 1, 2027.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "EzVqjNP6DQ0",
+        "ts": "7:40:33",
+        "retrievedISO": "2026-12-19T01:23:04.597Z",
+        "endTs": "7:41:26"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-12-09",
       "text": "Amendment to Bill 99 CD1, Section 4 effective date: The council amended Section 4 of Bill 99 to change its effective date.",

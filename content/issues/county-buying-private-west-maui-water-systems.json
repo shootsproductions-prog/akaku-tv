@@ -1,7 +1,7 @@
 {
   "slug": "county-buying-private-west-maui-water-systems",
   "title": "County buying private West Maui water systems",
-  "summary": "On September 30, a council member said the Council recently approved buying three West Maui water systems, and the County is still checking details on other systems, aiming for about 90 percent public control. The August 25 purchase of private water system assets for up to $6 million passed 8–1, with funding already in the account. The Public Utilities Commission must approve the sale, and closing is projected by April next year.",
+  "summary": "On Dec. 14, a committee heard a discussion-only update on the county buying a private company's non-potable irrigation system in West Maui for $1.5 million, and no vote was taken in committee. The item goes to the full council, and some source agreements are not finished. Earlier, the council passed a purchase of up to $6 million for other water systems 8-1, and closing is projected by April.",
   "topics": [
     "water",
     "disaster-recovery"
@@ -9,15 +9,22 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2023-11-02",
-  "lastSeenISO": "2026-09-30",
+  "lastSeenISO": "2026-12-14",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-21",
   "boards": [
+    {
+      "name": "Water and Infrastructure Committee",
+      "group": "council",
+      "short": [
+        "WAI"
+      ]
+    },
     {
       "name": "Maui County Council",
       "group": "council",
@@ -38,13 +45,6 @@
       ]
     },
     {
-      "name": "Water and Infrastructure Committee",
-      "group": "council",
-      "short": [
-        "WAI"
-      ]
-    },
-    {
       "name": "Government Relations, Ethics, and Transparency Committee",
       "group": "council",
       "short": [
@@ -57,6 +57,201 @@
     "Bill 106 (2024)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-14",
+      "text": "The committee voted 8 to 0 to go into executive session, with one member excused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cbwApAXEsm8",
+        "ts": "0:52:28",
+        "retrievedISO": "2026-12-15T03:41:59.992Z",
+        "endTs": "0:52:58"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2026-12-14",
+      "text": "The deputy water director agreed to send the committee a written summary of his update.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cbwApAXEsm8",
+        "ts": "0:44:01",
+        "retrievedISO": "2026-12-15T03:41:59.992Z",
+        "endTs": "0:44:31"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2026-12-14",
+      "text": "He said the administration would hold off if most of the council wanted that.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cbwApAXEsm8",
+        "ts": "0:43:41",
+        "retrievedISO": "2026-12-15T03:41:59.992Z",
+        "endTs": "0:44:11"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2026-12-14",
+      "text": "The vice chair asked why this is being taken up now instead of waiting for the new council.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cbwApAXEsm8",
+        "ts": "0:41:11",
+        "retrievedISO": "2026-12-15T03:41:59.992Z",
+        "endTs": "0:41:41"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2026-12-14",
+      "text": "Another testifier called a partnership with Kamehameha Schools long overdue.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cbwApAXEsm8",
+        "ts": "0:33:00",
+        "retrievedISO": "2026-12-15T03:41:59.992Z",
+        "endTs": "0:33:30"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2026-12-14",
+      "text": "A testifier said county ownership would put the system in a better position for public financing, such as state and federal infrastructure funds.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cbwApAXEsm8",
+        "ts": "0:27:13",
+        "retrievedISO": "2026-12-15T03:41:59.992Z",
+        "endTs": "0:27:43"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2026-12-14",
+      "text": "A state representative for West Maui testified in strong support of the county buying the system.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cbwApAXEsm8",
+        "ts": "0:26:09",
+        "retrievedISO": "2026-12-15T03:41:59.992Z",
+        "endTs": "0:26:52"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2026-12-14",
+      "text": "The chair said no vote would be taken in committee and the item will be heard by the council.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cbwApAXEsm8",
+        "ts": "0:25:20",
+        "retrievedISO": "2026-12-15T03:41:59.992Z",
+        "endTs": "0:25:50"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2026-12-14",
+      "text": "A testifier said the state water commission is revising the stream flow standard for a stream that is part of the deal.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cbwApAXEsm8",
+        "ts": "0:20:12",
+        "retrievedISO": "2026-12-15T03:41:59.992Z",
+        "endTs": "0:20:42"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2026-12-14",
+      "text": "One testifier said the deal is tied to questions the State Commission on Water Resource Management is still deciding.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cbwApAXEsm8",
+        "ts": "0:17:19",
+        "retrievedISO": "2026-12-15T03:41:59.992Z",
+        "endTs": "0:17:54"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2026-12-14",
+      "text": "He said some source agreements are not finished and would be discussed in executive session, a closed-door discussion.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cbwApAXEsm8",
+        "ts": "0:14:07",
+        "retrievedISO": "2026-12-15T03:41:59.992Z",
+        "endTs": "0:14:37"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2026-12-14",
+      "text": "The county's portion of the system has about 416 active water service connections.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cbwApAXEsm8",
+        "ts": "0:13:00",
+        "retrievedISO": "2026-12-15T03:41:59.992Z",
+        "endTs": "0:13:30"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2026-12-14",
+      "text": "He said the total purchase price is $1.5 million.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cbwApAXEsm8",
+        "ts": "0:12:19",
+        "retrievedISO": "2026-12-15T03:41:59.992Z",
+        "endTs": "0:12:49"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2026-12-14",
+      "text": "The deputy water director said it is a non-potable irrigation system, meaning the water is not for drinking.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cbwApAXEsm8",
+        "ts": "0:11:11",
+        "retrievedISO": "2026-12-15T03:41:59.992Z",
+        "endTs": "0:11:58"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
+    {
+      "dateISO": "2026-12-14",
+      "text": "The one item, Y113, is about the county buying water system assets in West Maui from a private company.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "cbwApAXEsm8",
+        "ts": "0:08:17",
+        "retrievedISO": "2026-12-15T03:41:59.992Z",
+        "endTs": "0:08:47"
+      },
+      "body": "County Council Water and Infrastructure Committee"
+    },
     {
       "dateISO": "2026-09-30",
       "text": "The member said the County is still in the due diligence (fact-checking) phase for buying other systems.",

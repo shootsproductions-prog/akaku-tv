@@ -9,11 +9,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2025-06-09",
-  "lastSeenISO": "2026-12-10",
+  "lastSeenISO": "2026-12-17",
   "signals": {
-    "meetingsLast30d": 4,
-    "meetingsLast90d": 11,
-    "mentionsLast30d": 12,
+    "meetingsLast30d": 5,
+    "meetingsLast90d": 12,
+    "mentionsLast30d": 15,
     "upcomingEvent": {
       "dateISO": "2028-12-31",
       "what": "Bill 9 ends vacation rentals in West Maui apartment districts",
@@ -77,6 +77,84 @@
     "Resolution 26-194"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-17",
+      "text": "Another owner said her building was essentially built as a motel with a front desk.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "z7Q9Gw9XEDM",
+        "ts": "0:25:40",
+        "retrievedISO": "2026-12-18T04:01:39.329Z",
+        "endTs": "0:26:10"
+      },
+      "body": "County Council County Council"
+    },
+    {
+      "dateISO": "2026-12-17",
+      "text": "The Council took public testimony on bills to rezone certain South Maui and West Maui properties from apartment districts to hotel districts.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "z7Q9Gw9XEDM",
+        "ts": "0:24:34",
+        "retrievedISO": "2026-12-18T04:01:39.329Z",
+        "endTs": "0:25:07"
+      },
+      "body": "County Council County Council"
+    },
+    {
+      "dateISO": "2026-12-17",
+      "text": "Another testifier supported upzoning, or zoning that allows more intense use, for properties already functioning like hotels and timeshares.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "z7Q9Gw9XEDM",
+        "ts": "0:18:43",
+        "retrievedISO": "2026-12-18T04:01:39.329Z",
+        "endTs": "0:19:13"
+      },
+      "body": "County Council County Council"
+    },
+    {
+      "dateISO": "2026-12-17",
+      "text": "One owner said financing her one-bedroom unit would cost someone $6,000 a month.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "z7Q9Gw9XEDM",
+        "ts": "0:15:55",
+        "retrievedISO": "2026-12-18T04:01:39.329Z",
+        "endTs": "0:16:25"
+      },
+      "body": "County Council County Council"
+    },
+    {
+      "dateISO": "2026-12-17",
+      "text": "One owner said she heard she would have to rent out her unit six months a year if she lived there six months.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "z7Q9Gw9XEDM",
+        "ts": "0:15:13",
+        "retrievedISO": "2026-12-18T04:01:39.329Z",
+        "endTs": "0:15:43"
+      },
+      "body": "County Council County Council"
+    },
+    {
+      "dateISO": "2026-12-17",
+      "text": "The first testifier, speaking on Bill 176, thanked the council for its work.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "z7Q9Gw9XEDM",
+        "ts": "0:11:36",
+        "retrievedISO": "2026-12-18T04:01:39.329Z",
+        "endTs": "0:12:40"
+      },
+      "body": "County Council County Council"
+    },
     {
       "dateISO": "2026-12-10",
       "text": "One member said she would vote no because the Maui Planning Commission did not support these properties.",
