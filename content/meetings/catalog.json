@@ -1,8 +1,25 @@
 {
-  "updatedAt": "2026-12-22T07:38:29.150Z",
-  "etag": "db8d9e5972d7393ef2940a89d14c32be557e2a3e4beb88426c53d0a7bda71bde",
-  "count": 1140,
+  "updatedAt": "2026-12-22T08:26:21.637Z",
+  "etag": "a947180c803ffb4d4509af23f8d5ea838a78e920f9dc5e82f7b2f1da470946e7",
+  "count": 1142,
   "meetings": [
+    {
+      "videoId": "bw-oaguvIMY",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-17",
+      "bodyType": "council",
+      "body": "Maui County Council Kōmike Aloha ʻĀina",
+      "headline": "Committee hears update on street names, kapu areas and budget plans, defers item",
+      "summary": "A County department updated the committee on its challenges, restoring earlier street names, kapu (restricted) areas and budget plans. The committee deferred the item without objection.",
+      "dur": "60 m",
+      "voteCount": 1,
+      "momentCount": 4,
+      "issues": [
+        "mokuula-restoration-master-plan"
+      ],
+      "updatedAt": "2026-12-22T08:26:21.637Z",
+      "sha256": "41e3a01b9dd34cd32d56d1369c1e063d07455f636e90d4a76c25bafe5154f51d"
+    },
     {
       "videoId": "OivO6JV_aMg",
       "status": "reviewed",
@@ -55,6 +72,21 @@
       ],
       "updatedAt": "2026-12-22T05:44:23.267Z",
       "sha256": "0a1ad72ebd7434e3437ad8f936d662743b88bdfd38e021505e1f251d9c1441df"
+    },
+    {
+      "videoId": "WXaMM3L-UuI",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-17",
+      "bodyType": "council",
+      "body": "Maui County Council Kōmike Aloha ʻĀina",
+      "headline": "Committee hears Royal Complex restoration update and water concerns",
+      "summary": "A County department updated the committee on its work to restore the Royal Complex area, and testifiers raised water concerns.",
+      "dur": "2 h 14 m",
+      "voteCount": 1,
+      "momentCount": 3,
+      "issues": [],
+      "updatedAt": "2026-12-22T08:26:21.637Z",
+      "sha256": "216f54b824a4067ccdf7985b0623b6c4c4840f67bf35e76184b04298a4f3b727"
     },
     {
       "videoId": "z7Q9Gw9XEDM",
@@ -2977,10 +3009,11 @@
       "momentCount": 4,
       "issues": [
         "county-buying-private-west-maui-water-systems",
-        "fukuyama-sister-city-delegation-and-follow-up"
+        "fukuyama-sister-city-delegation-and-follow-up",
+        "protecting-ancestral-remains-during-lahaina-fire-cleanup"
       ],
-      "updatedAt": "2026-11-28T01:16:17.505Z",
-      "sha256": "b17eb2559702c9c87d1fd12fe0f0d66fbd5c8441744fb2c4a526fd6a85907cba"
+      "updatedAt": "2026-12-22T08:26:21.637Z",
+      "sha256": "881fdc2086784675fd1f9cdaad48dec8fa2639e91498a08d3f77e1115a83f50c"
     },
     {
       "videoId": "CWTHDPLTwS0",
@@ -17854,10 +17887,11 @@
       "momentCount": 4,
       "issues": [
         "mokuula-restoration-master-plan",
-        "changes-to-the-hawaiian-cultural-restoration-revolving-fund"
+        "changes-to-the-hawaiian-cultural-restoration-revolving-fund",
+        "protecting-ancestral-remains-during-lahaina-fire-cleanup"
       ],
-      "updatedAt": "2026-12-22T04:26:35.474Z",
-      "sha256": "098e1c9cf2508a726a9eb91105558e32afa00eb57f4a1278551f18360f3ff9f1"
+      "updatedAt": "2026-12-22T08:26:21.637Z",
+      "sha256": "9696f6ae9eafdab9820c8a7b8e3cc1a2542b054264a43c74637abd1d178757f1"
     },
     {
       "videoId": "_t0v_gRfsO0",
@@ -17888,9 +17922,11 @@
       "dur": "2 h 47 m",
       "voteCount": 0,
       "momentCount": 5,
-      "issues": [],
-      "updatedAt": "2026-12-22T04:12:42.356Z",
-      "sha256": "cd682d59e1e65a544bf34bdffa5898ba17a3d7ae4b7fb3a69a64c684206d0d2e"
+      "issues": [
+        "protecting-ancestral-remains-during-lahaina-fire-cleanup"
+      ],
+      "updatedAt": "2026-12-22T08:26:21.637Z",
+      "sha256": "52c08a5eddb328553bd8f2702c03630b86f57ca02aec42d0f48a9f938e60da14"
     },
     {
       "videoId": "DeoY8_68cPY",
@@ -18016,10 +18052,11 @@
       "issues": [
         "wildfire-debris-removal-rules-in-bill-86",
         "temporary-and-permanent-lahaina-wildfire-debris-disposal-sit",
+        "protecting-ancestral-remains-during-lahaina-fire-cleanup",
         "ash-exposure-and-protective-gear-in-lahaina"
       ],
-      "updatedAt": "2026-12-22T04:10:28.044Z",
-      "sha256": "117fc56eef8cc895f335e1e1a2a5a60759cf13e7e705459fb27f8bd8a54232b1"
+      "updatedAt": "2026-12-22T08:26:21.637Z",
+      "sha256": "a0967fa553643dff31a4f8b32f60b89ce38beb6b732e7e210db39eee56dd3de1"
     },
     {
       "videoId": "kMXBYJferH8",
