@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22T04:26:35.474Z",
-  "etag": "c228057f8af9ba98d6d083a500c2bbf7d4546359e6b26b253ba2a917617cc08e",
-  "count": 1082,
+  "updatedAt": "2026-12-22T05:44:23.267Z",
+  "etag": "9a40c28d4b41b03a6fd872903b24a8241e86581e6b1a3b9767d6cbe835b6ef0f",
+  "count": 1133,
   "meetings": [
     {
       "videoId": "OivO6JV_aMg",
@@ -20,6 +20,77 @@
       ],
       "updatedAt": "2026-12-22T04:10:28.044Z",
       "sha256": "268a75f4f95f5ea20c97c5e80dfca17d35f962079c96fedb4c6311ab5f0cc0fa"
+    },
+    {
+      "videoId": "VQt3fwqszZE",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-17",
+      "bodyType": "council",
+      "body": "Maui County Council Kōmike Aloha ʻĀina",
+      "headline": "Committee hears Maui film office presentation, closes testimony and defers film item",
+      "summary": "The film commissioner said his office is in year two of a five-year plan, with two staff and a budget of about $250,000 including the festival. Testimony was closed, and the committee deferred the film item with no objections.",
+      "dur": "1 h 34 m",
+      "voteCount": 2,
+      "momentCount": 5,
+      "issues": [],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "e7af1a5b0ffabf90cbe803fe97efdbdf21a812f8e478ac1204bbd956c8ce2070"
+    },
+    {
+      "videoId": "wi3gajmKzKY",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-17",
+      "bodyType": "board",
+      "body": "Maui Board of Water Supply",
+      "headline": "Water board loses quorum, takes no action; hears leak detection and work group report",
+      "summary": "The Board of Water Supply lost quorum when a member left, so it took no action. Staff described satellite leak detection, and a work group report was discussed; the board will discuss and vote on it at its next meeting, January 21, 2027.",
+      "dur": "1 h 53 m",
+      "voteCount": 0,
+      "momentCount": 3,
+      "issues": [
+        "lahaina-water-use-permit-applications-and-tig-report",
+        "board-of-water-supply-requests-for-department-reports",
+        "satellite-radar-leak-detection-for-county-water",
+        "winding-down-water-meters-lent-to-temporary-fire-housing"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "0a1ad72ebd7434e3437ad8f936d662743b88bdfd38e021505e1f251d9c1441df"
+    },
+    {
+      "videoId": "z7Q9Gw9XEDM",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-17",
+      "bodyType": "council",
+      "body": "Maui County Council County Council",
+      "headline": "Council takes testimony on rezoning apartment-district properties to hotel districts",
+      "summary": "Testifiers addressed bills to rezone certain South Maui and West Maui properties to hotel districts. One supported upzoning properties already operating like hotels; an owner raised rental and financing costs. The hearing adjourned.",
+      "dur": "27 m",
+      "voteCount": 0,
+      "momentCount": 3,
+      "issues": [
+        "ending-apartment-vacation-rentals-and-hotel-rezoning-of-48-p"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "9ba38b152a91c71e3fad38cc5367d65baaebc967e85d859f228e8ada5ae6c359"
+    },
+    {
+      "videoId": "cYJWnU-nNm0",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-16",
+      "bodyType": "board",
+      "body": "Maui Police Commission",
+      "headline": "Police Commission recommends chief pay raise, refers complaint, sets hybrid meetings",
+      "summary": "Commissioners voted to recommend a cost-of-living raise for the police chief and deputy chief, refer a complaint to investigation, and hold 9 a.m. hybrid meetings. The chair said the investigation of the chief's oversight is on track to finish by May 2027.",
+      "dur": "3 h 51 m",
+      "voteCount": 0,
+      "momentCount": 2,
+      "issues": [
+        "investigation-of-police-criminal-intelligence-unit-oversight",
+        "salary-commission-raises-for-county-officials",
+        "police-chief-placed-on-leave-and-acting-chief-named"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "fbd3e3a387646066caaabfe1378f17b66045b858cb7bbefdf719dd5edc49c6eb"
     },
     {
       "videoId": "L4L5ZbRQMNU",
@@ -55,6 +126,23 @@
       ],
       "updatedAt": "2026-12-22T04:14:44.165Z",
       "sha256": "587d89f43396259166b146bfcf1a5aa5e7cef59c160b708c0edb3f0ce322e7f3"
+    },
+    {
+      "videoId": "xpYQ4REDA_w",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-16",
+      "bodyType": "board",
+      "body": "Independent Nomination Board",
+      "headline": "Independent Nomination Board",
+      "summary": "The Independent Nomination Board forwarded applicants for eight boards and commissions and approved its 2027 meeting calendar.",
+      "dur": "22 m",
+      "voteCount": 0,
+      "momentCount": 2,
+      "issues": [
+        "filling-liquor-control-adjudication-board-seats"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "107cebe4899bc35ca8546b298a81e1e51f98590df0ebc4117e3297edb2038485"
     },
     {
       "videoId": "yeyAcoz5NGs",
@@ -96,6 +184,23 @@
       "sha256": "81b5091ab7479654799022f4c1808d0f27b1a339ba76d6f6a3c8115df231d5ad"
     },
     {
+      "videoId": "tkWF4TAToaE",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-15",
+      "bodyType": "council",
+      "body": "Maui County Council Budget, Finance, and Economic Development Committee",
+      "headline": "Committee defers County energy contract audit after year-one savings review",
+      "summary": "Year-one verified savings beat the contract's guarantee by about 4.7 percent, and combined savings with one-time construction savings totaled over $2.2 million. The auditor expects over $14 million net savings; the chair deferred the item.",
+      "dur": "1 h 07 m",
+      "voteCount": 0,
+      "momentCount": 4,
+      "issues": [
+        "johnson-controls-energy-savings-contract-phase-3"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "57c6d43c19416f49895ca9e68a810d530cbd00fd906c79a31d1d8272d49dca79"
+    },
+    {
       "videoId": "cbwApAXEsm8",
       "status": "reviewed",
       "meetingDateISO": "2026-12-14",
@@ -126,6 +231,23 @@
       "issues": [],
       "updatedAt": "2026-12-22T04:26:35.474Z",
       "sha256": "26b2d9eba678996af7050dabe1e596fad21c8d2b1deb7c4dbc3270cc02a8a2f8"
+    },
+    {
+      "videoId": "jTxpGx-oxEM",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-11",
+      "bodyType": "board",
+      "body": "Maui Salary Commission",
+      "headline": "Salary Commission approves November minutes, postpones board feedback item to next month",
+      "summary": "The commission approved the November 13th minutes with a date correction and postponed discussion of board and commission salary feedback; only the Board of Ethics has replied. The chair aims for a final salary vote by June, and the personnel director will be invited next month.",
+      "dur": "20 m",
+      "voteCount": 0,
+      "momentCount": 3,
+      "issues": [
+        "salary-commission-raises-for-county-officials"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "8eee2cf80501bb66d97e76e1c7495238213c4817ef0dc668d0f2b3b0d6f575b5"
     },
     {
       "videoId": "CwG7qwFR6KM",
@@ -203,6 +325,25 @@
       "sha256": "e2e4b11780439ce36de45151cbd70ee407554f3b09e007f27f8b4d078f0e82e3"
     },
     {
+      "videoId": "TxCvlXPPFLM",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-10",
+      "bodyType": "board",
+      "body": "Maui Board of Variances and Appeals",
+      "headline": "Board of Variances and Appeals continues two appeals to February 11 and January 28",
+      "summary": "In one case the appellants' attorney said the area will likely be rezoned; it was continued to February 11th, with filings due January 28th. A Haʻikū bed and breakfast permit appeal, which the parties are close to settling, moves to January 28th. The next meeting is January 14th.",
+      "dur": "11 m",
+      "voteCount": 0,
+      "momentCount": 3,
+      "issues": [
+        "lanai-property-appeal-of-planning-director-decision",
+        "bed-and-breakfast-permit-closure-appeal",
+        "public-works-notice-of-violation-appeal-continued"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "c8bb8b1756a528797199e37f8189ab559ab7d7be7161940ed9980ac9eb41a527"
+    },
+    {
       "videoId": "eAQujZqfmIs",
       "status": "reviewed",
       "meetingDateISO": "2026-12-09",
@@ -220,6 +361,24 @@
       ],
       "updatedAt": "2026-12-22T01:28:19.673Z",
       "sha256": "945b805cb3964fbee4b6e15cefe7314d211dbd83db2086f55105d4ede7b41007"
+    },
+    {
+      "videoId": "EzVqjNP6DQ0",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-09",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Council passes Bills 99 and 168 on first reading, recesses with short-term rental bills next",
+      "summary": "Bill 99 passed first reading 8-0 as amended, with its effective date moved to July 1, 2027. Bill 168, which rezones the project land, passed 5-3. The Chair recessed the meeting, and short-term rental bills come up first when it resumes.",
+      "dur": "9 h 50 m",
+      "voteCount": 3,
+      "momentCount": 2,
+      "issues": [
+        "paia-40-acre-housing-project-rezoning",
+        "ethics-bills-on-nepotism-lobbyists-and-ex-employees"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "d2686a29e7ec02dcbefcaca21793e63d7b222005044fc9dd59b44b8d8321c5b9"
     },
     {
       "videoId": "MLI4KYBy2DU",
@@ -314,6 +473,25 @@
       "sha256": "a984e3d2e9676456f543b043da2561d326a41b21a0583a75ee53ae0713905638"
     },
     {
+      "videoId": "4y-VBEFrico",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-08",
+      "bodyType": "board",
+      "body": "Maui Planning Commission Approves Hawaiian Cement Quarry Relocation",
+      "headline": "Planning Commission amends quarry permit condition, grants Hāna nonprofit's request, sets mediation",
+      "summary": "Hawaiian Cement asked to move its quarry to a new 125-acre site, and the commission changed a condition so permit transfers go to it. It granted a nonprofit's petition to intervene on a Hāna project and set a March 31, 2027 mediation deadline.",
+      "dur": "2 h 52 m",
+      "voteCount": 0,
+      "momentCount": 4,
+      "issues": [
+        "kahana-sunset-repair-permit-appeals",
+        "hawaiian-cement-quarry-permit-before-planning-commission",
+        "nonprofit-joins-permit-case-for-hana-residential-project"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "c12b66b69154ee6988ef70872372be4e3d548fccc0a28fbd9f16507fd6cfba84"
+    },
+    {
       "videoId": "FGQPfNQiI5U",
       "status": "reviewed",
       "meetingDateISO": "2026-12-08",
@@ -394,6 +572,41 @@
       "sha256": "48818881b46a8d879b833e4f297030df26d1fb67e186de86fce7a718231d50f5"
     },
     {
+      "videoId": "98f4owTRc5k",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-03",
+      "bodyType": "council",
+      "body": "Maui County Council Agriculture, Diversification, Environment, & Public Transportation Committee",
+      "headline": "Committee discusses Bill 152 county ferry system; full council to take it up Dec. 9",
+      "summary": "The committee discussed Bill 152 (2026), which would set up a county ferry system, with no vote taken. Staff estimated about $5 million in costs, with fares aiming to cover about $3 million. The bill goes to the full council on December 9th.",
+      "dur": "1 h 27 m",
+      "voteCount": 0,
+      "momentCount": 5,
+      "issues": [
+        "proposed-maui-county-passenger-ferry-to-molokai-and-lanai"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "09feeb3f002eade805261ec9d6ab44c16a35f9fc7b1ef3de22012d68d39c41fd"
+    },
+    {
+      "videoId": "KPHq_pZ3I2I",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-03",
+      "bodyType": "board",
+      "body": "261203 BC LCAB",
+      "headline": "Board sets fines in several cases and postpones one after a member steps aside",
+      "summary": "The board postponed case 2026-22 until enough members can hear it, and set fines in other cases, including $2,000 and $1,000 with nothing suspended in 2026-25. Staff will provide a more refined, complete list of cases.",
+      "dur": "2 h 19 m",
+      "voteCount": 0,
+      "momentCount": 3,
+      "issues": [
+        "liquor-board-questions-delays-in-bringing-cases-forward",
+        "liquor-adjudication-case-2026-22-on-hold-for-quorum"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "a59d07bf888da5376e36f02bf8da5ecd03a53959b42dfc7dd1984036c78b26a5"
+    },
+    {
       "videoId": "ZsBkLWu0OKw",
       "status": "reviewed",
       "meetingDateISO": "2026-12-03",
@@ -410,6 +623,25 @@
       ],
       "updatedAt": "2026-12-22T04:10:28.044Z",
       "sha256": "00e233c3a128d5015925f47f40813cafa326f2753db34646b13bdeb627783916"
+    },
+    {
+      "videoId": "8K41cAl3HGk",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-02",
+      "bodyType": "council",
+      "body": "Maui County Council Budget, Finance, and Economic Development Committee",
+      "headline": "Chair defers bills; committee discusses $10.5 million Waikapū wastewater plant grant",
+      "summary": "The chair deferred the bills, so no action was taken. Members heard Bill 180 would add a $10.5 million state grant for the Central Maui wastewater plant in Waikapū, estimated at about $400 million, with the funding gap to be discussed with the budget and managing directors.",
+      "dur": "50 m",
+      "voteCount": 0,
+      "momentCount": 5,
+      "issues": [
+        "central-maui-wastewater-reclamation-facility-funding",
+        "half-percent-general-excise-tax-surcharge",
+        "gulch-and-stream-sediment-removal-for-flood-control"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "c3f992b4545b7dbdeba8fc989a4bb06690bec77566dfcc06129a76c502ac5d0e"
     },
     {
       "videoId": "aTEDtLUAZWk",
@@ -465,6 +697,25 @@
       "sha256": "c882b4383b15494510bf963b1e7ea584c1d267a7bde5935425bcbd450659eb4d"
     },
     {
+      "videoId": "jQNPoM315p0",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-02",
+      "bodyType": "board",
+      "body": "261202 BC CSC",
+      "headline": "Civil Service Commission hears Align HR update, meets new personnel director",
+      "summary": "A consultant team outlined the Align HR project, with rule changes aimed for the end of January and policy updates for the end of April, and a draft to share at the next meeting. A late Salary Commission letter could not be acted on because it was not on the agenda.",
+      "dur": "1 h 03 m",
+      "voteCount": 0,
+      "momentCount": 4,
+      "issues": [
+        "search-for-new-department-of-personnel-services-director",
+        "county-worker-vacancies-and-hr-consultant-review",
+        "salary-commission-raises-for-county-officials"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "d54f3f9dd4dcd434f44aedc521c77e90a820770c115510ec60b6092998b925f5"
+    },
+    {
       "videoId": "Xzp0QHwQgug",
       "status": "reviewed",
       "meetingDateISO": "2026-12-02",
@@ -484,6 +735,25 @@
       "sha256": "2886efb41d50a8ed21a2e22840270dc2adf04624883316d75c50b1eaa948293c"
     },
     {
+      "videoId": "5rwdIf-CYfc",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-01",
+      "bodyType": "council",
+      "body": "Maui County Council Government Relations, Ethics, and Transparency Committee",
+      "headline": "Committee hears County lawsuit update, votes for executive session with lawyers",
+      "summary": "A County attorney said trial is set for the end of October 2027 and discovery closes August 19, 2027. The committee also took up referral items, including Bill 118, which would repeal the County code chapter on the Commission on Children and Youth.",
+      "dur": "34 m",
+      "voteCount": 2,
+      "momentCount": 3,
+      "issues": [
+        "new-youth-advisory-group-launch",
+        "future-of-the-commission-on-children-and-youth",
+        "lawsuit-against-the-county-headed-to-2027-trial"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "f28d1bc3479447b5b6a9798475bc03fbaaddca5ff65b6dad29b74dc1fbafe025"
+    },
+    {
       "videoId": "dAhB9ZWpfjw",
       "status": "reviewed",
       "meetingDateISO": "2026-12-01",
@@ -499,6 +769,23 @@
       ],
       "updatedAt": "2026-12-22T04:26:35.474Z",
       "sha256": "f147682d7aebbbea79a4d10737894fad7d9affe99181cb8b716e3d3056d3981d"
+    },
+    {
+      "videoId": "Lk-H1uzcoM4",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-01",
+      "bodyType": "council",
+      "body": "Maui County Council Housing and Land Use Committee",
+      "headline": "Committee takes public testimony on Resolution 26-194 and a second item",
+      "summary": "Testifiers spoke for and against Resolution 26-194, and one asked why $1 million was the cutoff. The chair closed spoken testimony on both items, said written testimony will still be accepted, and said a resolution has to go to the Planning Commission.",
+      "dur": "1 h 32 m",
+      "voteCount": 1,
+      "momentCount": 2,
+      "issues": [
+        "ending-apartment-vacation-rentals-and-hotel-rezoning-of-48-p"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "6821cd73c43dbcd466366cd34b1391495898efc92ba8f0c3cd5344f5d8c73d1b"
     },
     {
       "videoId": "PZctBAG-Knk",
@@ -675,6 +962,24 @@
       "sha256": "56330474a3e50efdf434d5b98e6c184ff74f75c9a1da3a981aff02df211766ad"
     },
     {
+      "videoId": "W-CL-lwmDug",
+      "status": "reviewed",
+      "meetingDateISO": "2026-11-30",
+      "bodyType": "council",
+      "body": "Maui County Council Water and Infrastructure Committee",
+      "headline": "Committee adopts amended herbicide waiver resolution, defers outdoor lighting bills",
+      "summary": "Public Works asked for a two-year waiver to use certain herbicides on county property. The amended version removes a Lānaʻi highway, and the resolution to reject the waiver was filed. Pending bills were referred to the term starting January 2, 2027.",
+      "dur": "2 h 56 m",
+      "voteCount": 4,
+      "momentCount": 3,
+      "issues": [
+        "herbicide-waiver-for-road-safety-spots-deferred",
+        "outdoor-lighting-rules-and-seabird-protection"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "ee5a041f8fe025ca7dc0948ef23eae8a1be75f6aac2b5a561800dda3001bea1e"
+    },
+    {
       "videoId": "yJccAzwJsUA",
       "status": "reviewed",
       "meetingDateISO": "2026-11-30",
@@ -721,6 +1026,29 @@
       "issues": [],
       "updatedAt": "2026-12-22T01:56:21.286Z",
       "sha256": "f040019cfd0c7e17cbde4511e8b0739d8a9de7042b6ea2788f8755f81a9fc416"
+    },
+    {
+      "videoId": "xltpleEW67I",
+      "status": "reviewed",
+      "meetingDateISO": "2026-11-25",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Council passes Lahaina church rezoning, Pāʻia mill bills and school wastewater bill 9-0 (afternoon)",
+      "summary": "The Council passed Bills 94, 109, 115 and 116 on 9-0 votes and advanced Bills 178 and 179 on first reading. It also took up Bill 180, a $10.5 million state grant for the Waikapū wastewater facility, and Bill 152, a county ferry system.",
+      "dur": "1 h 08 m",
+      "voteCount": 0,
+      "momentCount": 4,
+      "issues": [
+        "proposed-maui-county-passenger-ferry-to-molokai-and-lanai",
+        "central-maui-wastewater-reclamation-facility-funding",
+        "paia-sugar-mill-light-industrial-rezoning",
+        "fire-station-bills-tied-to-methodist-church-rezoning",
+        "temporary-wastewater-service-for-new-waikapu-school",
+        "bills-178-and-179-for-bridge-and-drainage-work",
+        "market-rate-home-sales-tied-to-212-low-income-rentals"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "bd628b7fe4875674510287440d0e7ee889438cb80f2c2757462e3c6b217c5270"
     },
     {
       "videoId": "t7x8fpEal5U",
@@ -930,6 +1258,23 @@
       "sha256": "c9b77099b3aa1ca1f6df1519cc045b65eaca6877fc8efcd456bbbef026b41b8c"
     },
     {
+      "videoId": "-GvmJCIgnnk",
+      "status": "reviewed",
+      "meetingDateISO": "2026-11-18",
+      "bodyType": "council",
+      "body": "Maui County Council Housing and Land Use Committee",
+      "headline": "Committee discusses Bill 168 housing project, gap group homes and water supply",
+      "summary": "The project would have about 170 homes, including at least 34 workforce rentals and at least 26 gap group homes. The developer's team will confirm its daily water need after lunch; if the council adopts the bills, the project goes to the Land Use Commission.",
+      "dur": "1 h 23 m",
+      "voteCount": 0,
+      "momentCount": 4,
+      "issues": [
+        "paia-40-acre-housing-project-rezoning"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "ea56edbf2785cb49d0d412aa1d8f0719c02f628fa710a3ffcf7bb4a83750e9fc"
+    },
+    {
       "videoId": "BvxrzvFDX9g",
       "status": "reviewed",
       "meetingDateISO": "2026-11-18",
@@ -1032,6 +1377,23 @@
       ],
       "updatedAt": "2026-12-22T04:06:27.173Z",
       "sha256": "fc620df4137c0e0085776ace046811d20aed98c40c29543670497a839454a54c"
+    },
+    {
+      "videoId": "b0QxtwQUGSA",
+      "status": "reviewed",
+      "meetingDateISO": "2026-11-17",
+      "bodyType": "board",
+      "body": "261117 BC MPO PolicyBoard",
+      "headline": "MPO Policy Board adopts state bridge and pavement targets, notes Safe Streets grant",
+      "summary": "The board voted to adopt the state's bridge and pavement performance targets, and the executive director said the Maui MPO won a Safe Streets for All grant. A 14-day public review period for TIP Revision 7 and a December 8-10 site visit were also discussed.",
+      "dur": "51 m",
+      "voteCount": 0,
+      "momentCount": 2,
+      "issues": [
+        "state-transportation-asset-plan-and-highway-targets"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "eb4f0fac583661ed94db84bb6b8a08fe4b9ea979467faacc9a48744f35d90f2c"
     },
     {
       "videoId": "bScdMp2z2cs",
@@ -1196,6 +1558,24 @@
       "sha256": "00cc2aa91822536f85d1dd7e6a000fce813d4c77a26dd36e9466bb8baa17b26c"
     },
     {
+      "videoId": "J0_MAjPmJgI",
+      "status": "reviewed",
+      "meetingDateISO": "2026-11-16",
+      "bodyType": "council",
+      "body": "Maui County Council Water and Infrastructure Committee",
+      "headline": "Committee defers eminent domain and land purchase items, discusses Bill 121",
+      "summary": "The committee deferred an eminent domain resolution without objection and a land purchase using open space funds. On Bill 121, which would set electric vehicle parking rules for new buildings, a department speaker raised concerns about the fast charger exception.",
+      "dur": "46 m",
+      "voteCount": 0,
+      "momentCount": 4,
+      "issues": [
+        "liloa-drive-extension-in-kihei",
+        "eminent-domain-for-north-south-collector-road-in-kihei"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "0d1ec1961f9f22ec6489776a72303809838ea931f6a448f8e2eadbb70e58cbf3"
+    },
+    {
       "videoId": "K2OAm3D9j4w",
       "status": "reviewed",
       "meetingDateISO": "2026-11-16",
@@ -1231,6 +1611,23 @@
       "sha256": "be2c996ba0679b3b200f768030a6b020e2f885e26d77a74afa7c6e8e2c7c9a76"
     },
     {
+      "videoId": "pcL-dL9mHCI",
+      "status": "reviewed",
+      "meetingDateISO": "2026-11-16",
+      "bodyType": "council",
+      "body": "Maui County Council Water and Infrastructure Committee",
+      "headline": "Committee amends Bill 121 on EV charging, sends it to full council",
+      "summary": "The committee voted 9–0 to let buildings swap up to seven Level 2 chargers for one fast charger, and passed charger-ready cuts for affordable housing 8–1 and 7–2. Bill 121 now moves to the full council.",
+      "dur": "44 m",
+      "voteCount": 1,
+      "momentCount": 3,
+      "issues": [
+        "ev-charging-stall-requirements-for-parking-lots"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "545a6f65cf9a78552f50f62df75dfd6e51efc3a55934fb9e397a9ae05d43a585"
+    },
+    {
       "videoId": "SXGwh5yv_Wc",
       "status": "reviewed",
       "meetingDateISO": "2026-11-16",
@@ -1246,6 +1643,26 @@
       ],
       "updatedAt": "2026-12-22T04:16:27.327Z",
       "sha256": "8a882c0ca292d2100be27bdfb2d285938e044931c54f19221d5252b21b304316"
+    },
+    {
+      "videoId": "8bvG9FJJWkk",
+      "status": "reviewed",
+      "meetingDateISO": "2026-11-13",
+      "bodyType": "council",
+      "body": "Maui County Council",
+      "headline": "Council passes kūpuna condo purchases, tables Kīhei property resolutions",
+      "summary": "Two condos will be rented to kūpuna displaced by the Maui wildfires, passing 9 to 0. Resolutions 26-187 and 26-188 were tabled to November 25, 2026, and Bills 153, 158 and 159 passed first reading 9 to 0.",
+      "dur": "5 h 18 m",
+      "voteCount": 5,
+      "momentCount": 3,
+      "issues": [
+        "bill-to-track-emergency-donations-deferred",
+        "30-million-bonds-for-molokai-land-purchases",
+        "county-condo-purchases-for-fire-displaced-kupuna",
+        "aloha-house-funding-gap-and-license-renewal"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "6f196033889a850e19f7290a58307744052e6157988b62cc5f0fff73e6369a09"
     },
     {
       "videoId": "gfs2Zc1WllU",
@@ -1271,6 +1688,73 @@
       "sha256": "cae350e7453bbb2d9c9239ca4c50d6c990a44e5700020d267ea6a6bf3dfb8db8"
     },
     {
+      "videoId": "HnDSv9rUuiU",
+      "status": "reviewed",
+      "meetingDateISO": "2026-11-13",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Council files land district communication, postpones fee waiver amendment",
+      "summary": "The council filed a communication on moving a 6.097-acre parcel portion to a public and quasi-public district and postponed County Communication 2630 until Bill 130-2026 is taken up. Bills to buy land for community facilities were also discussed.",
+      "dur": "1 h 05 m",
+      "voteCount": 2,
+      "momentCount": 2,
+      "issues": [
+        "haiku-fire-station-awaits-county-council-approval",
+        "bill-to-track-emergency-donations-deferred",
+        "workforce-housing-fee-waivers-and-repayment-bill",
+        "30-million-bonds-for-molokai-land-purchases"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "8227f816d5390fac91ea4501e00ffd919d6eba151db85c693e4f207e9831bd88"
+    },
+    {
+      "videoId": "LGYDuSUepAY",
+      "status": "reviewed",
+      "meetingDateISO": "2026-11-13",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Council passes lobbyist, fire station and Pāʻia mill bills on first reading",
+      "summary": "Bill 100 on lobbyist rules, the Pāʻia sugar mill bills and Bill 116 passed first reading nine to zero. The fire station bills passed with six ayes, two noes and one recusal. The Council approved the corporation counsel appointment nine to zero.",
+      "dur": "1 h 47 m",
+      "voteCount": 0,
+      "momentCount": 5,
+      "issues": [
+        "maui-research-and-technology-park-land-designation",
+        "ethics-bills-on-nepotism-lobbyists-and-ex-employees",
+        "paia-sugar-mill-light-industrial-rezoning",
+        "industrial-growth-boundary-change-in-bill-139",
+        "prosecuting-attorney-appointment-for-the-next-term",
+        "fire-station-bills-tied-to-methodist-church-rezoning",
+        "temporary-wastewater-service-for-new-waikapu-school",
+        "corporation-counsel-appointment-for-the-next-term"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "d9630e9af3888a0d8d38aadb7b12bfde1bdedaa26ac5ceb509cbfae04bb66f84"
+    },
+    {
+      "videoId": "LtVXzMPscLw",
+      "status": "reviewed",
+      "meetingDateISO": "2026-11-13",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Council takes testimony on ethics bill, wildfire kūpuna housing and Upcountry wells",
+      "summary": "Speakers addressed Bill 55 on ethics case time limits, buying two condo units for kūpuna displaced by the wildfires, Bill 157 housing funds and Bill 97. The council closed public testimony and accepted written testimony.",
+      "dur": "1 h 55 m",
+      "voteCount": 1,
+      "momentCount": 3,
+      "issues": [
+        "haiku-fire-station-awaits-county-council-approval",
+        "three-dhhl-wells-on-hawaiian-home-lands",
+        "ethics-bills-on-nepotism-lobbyists-and-ex-employees",
+        "county-condo-purchases-for-fire-displaced-kupuna",
+        "boys-and-girls-clubs-clubhouse-on-molokai",
+        "bill-157-experimental-housing-projects-on-county-land",
+        "corporation-counsel-appointment-for-the-next-term"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "0e549602941c04cc9183f2a874fda7eef04a130f6dfbd2c6c489fe80ac24dc07"
+    },
+    {
       "videoId": "oFA_Qv8Ovow",
       "status": "reviewed",
       "meetingDateISO": "2026-11-13",
@@ -1286,6 +1770,26 @@
       ],
       "updatedAt": "2026-12-22T04:10:28.044Z",
       "sha256": "9f800ee050ec6cea0f28139db62725146b95658e5837c065a8f98e1d53c20c23"
+    },
+    {
+      "videoId": "SEq1bSB7ooc",
+      "status": "reviewed",
+      "meetingDateISO": "2026-11-13",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Council tables County ferry bill, passes two bills on first reading",
+      "summary": "Members tabled Bill 152, which would set up a County ferry system, with no objections, and tabled Resolutions 26-187 and 26-188 until the November 25th meeting, 9–0. Bills 153 and 155 passed first reading 9–0.",
+      "dur": "53 m",
+      "voteCount": 1,
+      "momentCount": 3,
+      "issues": [
+        "proposed-maui-county-passenger-ferry-to-molokai-and-lanai",
+        "prosecuting-attorney-appointment-for-the-next-term",
+        "county-condo-purchases-for-fire-displaced-kupuna",
+        "bill-157-experimental-housing-projects-on-county-land"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "f8bee22a26f9f0b49059181da39e926eeba53d98a16106a54318efdaa6f17cf7"
     },
     {
       "videoId": "-_32YWWsXRA",
@@ -1975,6 +2479,27 @@
       "sha256": "d387cc510b3b870e65194f2f2dc72f2a4b0ee3969d109998ba4d96cdb51c2782"
     },
     {
+      "videoId": "eE6ByjrRAdE",
+      "status": "reviewed",
+      "meetingDateISO": "2026-10-19",
+      "bodyType": "board",
+      "body": "Maui Council on Children & Youth",
+      "headline": "Youth commission approves September minutes, plans grantee list and survey outreach",
+      "summary": "The commission approved its September 21, 2026 minutes with five ayes. The vice chair will add purpose and intended outcomes for the 17 grantees, and commissioners will report on where they handed out the family survey at the next meeting in November.",
+      "dur": "1 h 02 m",
+      "voteCount": 0,
+      "momentCount": 3,
+      "issues": [
+        "children-and-youth-commission-family-survey-findings",
+        "new-youth-advisory-group-launch",
+        "youth-commission-press-release-on-child-abuse-reporting",
+        "youth-commission-fiscal-2028-budget-request",
+        "youth-commission-list-of-county-funded-youth-programs"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "852f55579a518da0a1570c92ce4f58fd7f1061dae1d4b2a54f14f79b34b288cf"
+    },
+    {
       "videoId": "FylynoI1kKk",
       "status": "reviewed",
       "meetingDateISO": "2026-10-19",
@@ -2347,6 +2872,21 @@
       ],
       "updatedAt": "2026-11-28T01:16:17.505Z",
       "sha256": "9d3d3fda1992fd8816fab1b64460bf625fe768cbf158f7430a11a865d90a79ca"
+    },
+    {
+      "videoId": "M_5S-cKHK18",
+      "status": "reviewed",
+      "meetingDateISO": "2026-10-02",
+      "bodyType": "board",
+      "body": "PUC Public Hearing",
+      "headline": "PUC Public Hearing",
+      "summary": "About $29.3 million, or 6.4%, would go to Maui Electric.",
+      "dur": "29 m",
+      "voteCount": 0,
+      "momentCount": 5,
+      "issues": [],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "abf80a5a8d5eb808e13dd347096aadb3b9b85a55feca92cf7be3d08867c59578"
     },
     {
       "videoId": "TVUUhoCXIvQ",
@@ -3893,6 +4433,23 @@
       "sha256": "9f5a0f89afd76d89fc88763de09622faf8575c732b6279d443b7d5f1f025dbac"
     },
     {
+      "videoId": "Yufg5sEmpnc",
+      "status": "reviewed",
+      "meetingDateISO": "2026-08-23",
+      "bodyType": "board",
+      "body": "East Maui Water",
+      "headline": "East Maui Water",
+      "summary": "A presenter questioned a private company's claim to own the East Maui irrigation system, citing old licenses that said the system reverts to the government.",
+      "dur": "25 m",
+      "voteCount": 0,
+      "momentCount": 4,
+      "issues": [
+        "east-maui-ditch-system-ownership-and-county-takeover-bid"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "63e3e91634049c0bc9bcc2973b141cc55459e261583194afe8da9c7ed12b0f31"
+    },
+    {
       "videoId": "9vFQege7xis",
       "status": "reviewed",
       "meetingDateISO": "2026-08-20",
@@ -4236,6 +4793,36 @@
       ],
       "updatedAt": "2026-11-28T01:16:17.505Z",
       "sha256": "4ba83f82d1f9f4d00c05659a8a4cfb5af2f2787b02ed768b8ac6c14b1ee8efca"
+    },
+    {
+      "videoId": "8bkByrOTHqs",
+      "status": "reviewed",
+      "meetingDateISO": "2026-08-08",
+      "bodyType": "board",
+      "body": "Island Grocery Depot Fined $2,000 for Selling Liquor to Minor",
+      "headline": "Island Grocery Depot Fined $2,000 for Selling Liquor to Minor",
+      "summary": "Island Grocery Depot pleaded guilty to selling liquor to a minor decoy, and the board fined it $1,000 on each of two counts.",
+      "dur": "17 m",
+      "voteCount": 0,
+      "momentCount": 5,
+      "issues": [],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "1b81d33b74d6f4db5644334687736e2da67b796630ff736b5d5c9096507f513f"
+    },
+    {
+      "videoId": "e-RpYc_Bv_I",
+      "status": "reviewed",
+      "meetingDateISO": "2026-08-08",
+      "bodyType": "board",
+      "body": "Flatbread Company Fined $4,000 for Serving Minor in Pāʻia",
+      "headline": "Flatbread Company Fined $4,000 for Serving Minor in Pāʻia",
+      "summary": "Flatbread Company pleaded no contest to serving a minor, and the board fined it $2,000 on each of two counts.",
+      "dur": "28 m",
+      "voteCount": 0,
+      "momentCount": 4,
+      "issues": [],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "f137a52fb28c307ad2de7c28bea6b7ee17e2e05b7c0a0bc227fcdced504ae269"
     },
     {
       "videoId": "0XMHdbglvJw",
@@ -4967,6 +5554,24 @@
       ],
       "updatedAt": "2026-11-28T01:16:17.505Z",
       "sha256": "9c9e624bfa6eaf06955cc25d4e237c4bdddfa253712e8f76a476719d81a663be"
+    },
+    {
+      "videoId": "3ySjp_nHkPA",
+      "status": "reviewed",
+      "meetingDateISO": "2026-07-13",
+      "bodyType": "board",
+      "body": "Coconut Rhinoceros Beetle on Maui",
+      "headline": "Coconut Rhinoceros Beetle on Maui",
+      "summary": "The County of Maui held a town hall on the coconut rhinoceros beetle, also called CRB.",
+      "dur": "1 h 32 m",
+      "voteCount": 0,
+      "momentCount": 2,
+      "issues": [
+        "county-food-and-nutrition-security-plan-law",
+        "coconut-rhinoceros-beetle-detections-on-maui"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "25ff4c37fc1b927ef185e24f29f079a981d8f3d33209e5b08281cf57a07cd4a1"
     },
     {
       "videoId": "DN-bXIWkS7E",
@@ -6950,6 +7555,23 @@
       "sha256": "70c79caa5ea7921733a4e85593c962d54d0c3ff0fa9c4850876fddf4d4f78963"
     },
     {
+      "videoId": "GBu8f9LI-ig",
+      "status": "reviewed",
+      "meetingDateISO": "2026-03-20",
+      "bodyType": "council",
+      "body": "Maui County Council Emergency Meeting",
+      "headline": "Council approves $12 million draft of Bill 53 for March 2026 storm costs",
+      "summary": "The new draft, down from $15 million in the original, was approved with eight ayes and no noes and draws on the emergency fund. The managing director said early department damage reports top $16 million and the administration expects to seek more funding.",
+      "dur": "46 m",
+      "voteCount": 1,
+      "momentCount": 4,
+      "issues": [
+        "emergency-fund-money-for-march-2026-storm-damage"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "27445bf3f83c0e76089fd34b39b89206946bfd7d0c5765556ffae72b1278d8f3"
+    },
+    {
       "videoId": "1Vf_a0HLbyQ",
       "status": "reviewed",
       "meetingDateISO": "2026-03-19",
@@ -7646,6 +8268,23 @@
       "sha256": "e053553f85d99a8459c1732c24c96e06d2b0c69d9aaf3d92c9216094694674b7"
     },
     {
+      "videoId": "21XS3x8mANc",
+      "status": "reviewed",
+      "meetingDateISO": "2026-01-29",
+      "bodyType": "council",
+      "body": "Maui County Council Kōmike Aloha ʻĀina",
+      "headline": "Committee hears testimony on transition of area governance to Maui County",
+      "summary": "No votes were taken. Testifiers for homestead groups opposed the change or urged a pause, and a council member asked the administration for short- and long-term cost estimates. The chair promised another meeting on the transition.",
+      "dur": "2 h 48 m",
+      "voteCount": 1,
+      "momentCount": 4,
+      "issues": [
+        "kalaupapa-transition-to-maui-county-under-act-171"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "8fb14cc74163abfd53ef599a848446c356b93079a52c88d222692ef1642bad57"
+    },
+    {
       "videoId": "5HpVDDA5fc0",
       "status": "reviewed",
       "meetingDateISO": "2026-01-28",
@@ -8085,6 +8724,25 @@
       ],
       "updatedAt": "2026-12-22T04:16:27.327Z",
       "sha256": "89291543c895c9f4c9258e0e394c035078d4c4a09c1a792475740298134b2ea8"
+    },
+    {
+      "videoId": "80aNhBlxlkg",
+      "status": "reviewed",
+      "meetingDateISO": "2025-11-20",
+      "bodyType": "council",
+      "body": "Maui County Council Special Meeting",
+      "headline": "Council interviews three nominees for open Kahului seat",
+      "summary": "The council heard testimony and questioned three nominees for the open Kahului residency seat, then deferred the resolutions and recessed.",
+      "dur": "4 h 20 m",
+      "voteCount": 0,
+      "momentCount": 4,
+      "issues": [
+        "east-maui-ditch-system-ownership-and-county-takeover-bid",
+        "ending-apartment-vacation-rentals-and-hotel-rezoning-of-48-p",
+        "filling-the-open-kahului-council-seat"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "8b1e2fb55f4ce390f56c562bb9c21bd46ddca293d5c0fb207dfe5736603f3f8d"
     },
     {
       "videoId": "GJlrmT5L61U",
@@ -8573,6 +9231,24 @@
       ],
       "updatedAt": "2026-12-08T00:36:19.005Z",
       "sha256": "27ee5d9c94c0277ca3a2cd91c400e9bf0753077ff72bcf5232f29b43c375ac07"
+    },
+    {
+      "videoId": "QrTjyR63-Zk",
+      "status": "reviewed",
+      "meetingDateISO": "2025-09-30",
+      "bodyType": "council",
+      "body": "Maui County Council Budget, Finance, and Economic Development Committee",
+      "headline": "Committee recommends Wailuku building purchase for prosecutor's office on 7 ayes",
+      "summary": "The committee voted seven ayes to recommend the bills and resolution to buy 24 North Church Street in Wailuku for $9.5 million, with $10 million in bond funds. The chair wants a committee report prepared. Members also discussed a reservoir and agriculture park.",
+      "dur": "2 h 06 m",
+      "voteCount": 0,
+      "momentCount": 2,
+      "issues": [
+        "kula-ag-park-expansion-and-new-farm-reservoir",
+        "buying-24-north-church-street-for-the-prosecutor"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "606e7902fef86b4c810c7587a660137fe8e857da4fdee6b588074cce87fe2bde"
     },
     {
       "videoId": "LMGCENWciNY",
@@ -9952,6 +10628,29 @@
       "sha256": "16661d00735ad33cd7dec1c8e7d7f364a212fe8269960b1db4d11a1b8ad83c93"
     },
     {
+      "videoId": "dAMGoAVmfu0",
+      "status": "reviewed",
+      "meetingDateISO": "2025-05-02",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Council passes kūpuna housing lease, refers water rates bill to committee",
+      "summary": "Bill 59 would use $500,000 in insurance money to plan the Komohana Hale rebuild, and Housing says it can hire a planning consultant once funding passes second reading. Bill 56, on native species habitat water rates, went to the Water and Infrastructure Committee.",
+      "dur": "4 h 58 m",
+      "voteCount": 0,
+      "momentCount": 4,
+      "issues": [
+        "county-buying-private-west-maui-water-systems",
+        "council-approval-of-kupuna-housing-leases-in-bill-116",
+        "voluntary-deed-restriction-program-for-homeowners",
+        "discounted-preservation-water-rate-for-habitat-restoration",
+        "rebuilding-komohana-hale-apartments",
+        "central-maui-base-yard-purchase-and-relocation",
+        "bill-on-hud-emergency-housing-vouchers-deferred"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "b6c9708798716f9c8cb874623d991e1f009464bcafa76e0f19b287d77f50bfc7"
+    },
+    {
       "videoId": "0ex7ZF0zGF4",
       "status": "reviewed",
       "meetingDateISO": "2025-04-28",
@@ -9969,6 +10668,29 @@
       ],
       "updatedAt": "2026-12-22T04:12:42.356Z",
       "sha256": "9d68b326f02ef2cc583c8753fa05d7ecc75bf8ebbb823327a83b5c64408f84c8"
+    },
+    {
+      "videoId": "0ysJ7tXaGrA",
+      "status": "reviewed",
+      "meetingDateISO": "2025-04-27",
+      "bodyType": "council",
+      "body": "Maui County Council Budget, Finance, and Economic Development Committee",
+      "headline": "Committee approves amended property tax rates, cuts emergency fund in FY2026 budget work",
+      "summary": "The committee cut the emergency fund by $5 million and approved amended real property tax rates with nine ayes. It recessed until April 28 at 11 a.m., and the budget's first reading is set for May 16.",
+      "dur": "3 h 29 m",
+      "voteCount": 3,
+      "momentCount": 3,
+      "issues": [
+        "board-of-ethics-full-time-staff",
+        "setting-yearly-property-tax-rates",
+        "state-housing-emergency-proclamation-after-the-fires",
+        "lanai-fifth-street-affordable-housing-project",
+        "bill-54-community-workforce-agreements-on-county-projects",
+        "covid-19-hazard-pay-settlement-for-county-workers",
+        "paying-down-unfunded-retiree-health-costs"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "847adddc3058f7865fef09d99f5ae110bfb3d974a5e9609a2db1a3b7e3fff6fc"
     },
     {
       "videoId": "0KHDYvxivrs",
@@ -10702,6 +11424,23 @@
       "sha256": "977f680b4b599e350f336039111c2dfc87be1cb359e3fc473499ca6d0d160eab"
     },
     {
+      "videoId": "42UdodjLTMs",
+      "status": "reviewed",
+      "meetingDateISO": "2025-03-19",
+      "bodyType": "council",
+      "body": "Maui County Council Disaster Recovery, International Affairs, and Planning Committee",
+      "headline": "Committee recommends Lahaina land purchase resolution, defers Bills 103 and 104",
+      "summary": "The committee voted 8-0, with one member excused, to recommend a revised resolution to buy about 24,018 square feet in Lahaina for up to $1.7 million. Bills 103 and 104 were deferred; the chair plans a missing middle housing presentation and to take both up together.",
+      "dur": "2 h 54 m",
+      "voteCount": 2,
+      "momentCount": 2,
+      "issues": [
+        "1-7-million-lahaina-parcel-for-evacuation-route"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "cb80a829d46ee262b55a7bfe1dfbf3d2c6d0ddd88e93fa8da6f587c2fb16a466"
+    },
+    {
       "videoId": "3nHm_DhwEXg",
       "status": "reviewed",
       "meetingDateISO": "2025-03-18",
@@ -11309,6 +12048,24 @@
       ],
       "updatedAt": "2026-12-22T04:12:42.356Z",
       "sha256": "b8d82cff17fa7bed44ca0eac0712b2e396d74b3d8914b45f3d6809af2be6825e"
+    },
+    {
+      "videoId": "cXTN53m9qYU",
+      "status": "reviewed",
+      "meetingDateISO": "2024-12-19",
+      "bodyType": "council",
+      "body": "Maui County Council Water and Infrastructure Committee",
+      "headline": "Committee discusses road project funding, costs and affordable housing exchange",
+      "summary": "The county was selected for a $25 million RAISE grant, and a first phase is estimated at $50 million to $55 million. The director confirmed the developer did not have to pay toward the road in exchange for 200 more affordable units.",
+      "dur": "2 h 08 m",
+      "voteCount": 0,
+      "momentCount": 0,
+      "issues": [
+        "liloa-drive-extension-in-kihei",
+        "eminent-domain-for-north-south-collector-road-in-kihei"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "371fe3c27a6ab426a7e46598f6b6f9f456bc85fb1c5d7969b6841cadbd93d910"
     },
     {
       "videoId": "gtTTfMaxnt0",
@@ -13864,6 +14621,23 @@
       "sha256": "b282a7b2dbb8e2d102b00d7c332675097216bb9cdb76aa7221a1474e409c8e65"
     },
     {
+      "videoId": "s4yp8JStTbw",
+      "status": "reviewed",
+      "meetingDateISO": "2024-07-25",
+      "bodyType": "council",
+      "body": "Maui County Council Agriculture, Diversification, Environment, and Public Transportation Committee",
+      "headline": "Committee recommends first reading for composting and small-scale farming bills",
+      "summary": "The committee voted five to zero, with two members excused, to recommend Bill 100 on agricultural-district composting on first reading. It also recommended Bill 17 on small-scale farming, which the Planning Department supports as written.",
+      "dur": "1 h 08 m",
+      "voteCount": 2,
+      "momentCount": 2,
+      "issues": [
+        "composting-as-a-permitted-use-on-farm-land"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "2b9d200986946581332786fe8aa0a6f405f9a052eaa50ad44d1e6a6424db0086"
+    },
+    {
       "videoId": "zCMNCcRGh5M",
       "status": "reviewed",
       "meetingDateISO": "2024-07-25",
@@ -14636,6 +15410,28 @@
       "sha256": "802a9df0bb3c8cfcab445d625097b51b61ad99763195757a120fbf29a0f2373d"
     },
     {
+      "videoId": "iVCd1b52dKU",
+      "status": "reviewed",
+      "meetingDateISO": "2024-04-24",
+      "bodyType": "council",
+      "body": "Maui County Council Budget, Finance, and Economic Development Committee",
+      "headline": "Budget committee makes PALS free, cuts mayor's office funds, defers affordable housing fund",
+      "summary": "On the proposed fiscal year 2025 budget, members voted nine ayes to make PALS free, cut $1 million from mayor's office professional services, and rejected a $200,000 bowling alley study. Housing fund decisions wait on state action; the committee returns tomorrow at 9 o'clock.",
+      "dur": "7 h 21 m",
+      "voteCount": 10,
+      "momentCount": 4,
+      "issues": [
+        "shortage-of-911-dispatchers",
+        "county-grants-to-keep-the-expeditions-ferry-running",
+        "202-unit-workforce-project-switching-to-rentals",
+        "how-affordable-housing-fund-projects-are-chosen",
+        "meo-temporary-jobs-program-for-displaced-workers",
+        "housing-help-for-police-officers"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "6eba175250ae3f0f5262a6c05a8c3ab5c67c8fb11519100f8efcfa47640d4ae6"
+    },
+    {
       "videoId": "-DhMLpfi3h8",
       "status": "reviewed",
       "meetingDateISO": "2024-04-23",
@@ -14998,6 +15794,29 @@
       ],
       "updatedAt": "2026-12-22T04:06:27.173Z",
       "sha256": "ac752572dfbb1812330951109df81ded29e3a54150d98a7961b6d1f6583020fa"
+    },
+    {
+      "videoId": "-EynYQ7kf6c",
+      "status": "reviewed",
+      "meetingDateISO": "2024-04-05",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Council approves kūpuna condo purchases, sends upcountry water agreement back to committee",
+      "summary": "The Council approved buying condo units in Lahaina, Wailuku and Kīhei for kūpuna displaced by the wildfire and urged the mayor to create a housing coordinator. The water agreement returns to committee May 16th and to the Council June 7th. Bill 66 would add five properties to Army Corps debris removal.",
+      "dur": "3 h 32 m",
+      "voteCount": 0,
+      "momentCount": 5,
+      "issues": [
+        "upcountry-water-delivery-deal-with-free-market-ventures",
+        "central-maui-landfill-land-taking-by-eminent-domain",
+        "upcountry-water-meter-waiting-list",
+        "bill-42-farm-and-farm-labor-dwelling-definitions",
+        "county-condo-purchases-for-fire-displaced-kupuna",
+        "west-maui-roads-and-infrastructure-master-plan",
+        "call-for-a-county-housing-coordinator"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "174e4711503d04dc15b4625bfa431594aa8526197402c3025998773546be63aa"
     },
     {
       "videoId": "E7A5T29QXxc",
@@ -15525,6 +16344,21 @@
       "sha256": "ea69d98bb8681a46987b681f631e1de4e1cf9d3c206f166c1ee70eb9f6025f65"
     },
     {
+      "videoId": "KpijaXKU3so",
+      "status": "reviewed",
+      "meetingDateISO": "2024-03-06",
+      "bodyType": "council",
+      "body": "Maui County Council Disaster, Resilience, International Affairs, and Planning Committee",
+      "headline": "Committee hears update on Hawaiʻi's status under international law, defers item",
+      "summary": "The head of the Royal Commission of Inquiry argued that Hawaiʻi is still an independent country under a U.S. occupation that began in 1893, and also spoke about the relief effort. The chair deferred the item, holding it for a later meeting.",
+      "dur": "2 h 45 m",
+      "voteCount": 2,
+      "momentCount": 4,
+      "issues": [],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "59252dc5b046b37da436c51d45d8e4f7efd1769e3cd0038c834680322073292b"
+    },
+    {
       "videoId": "mzGnMPntISU",
       "status": "reviewed",
       "meetingDateISO": "2024-03-06",
@@ -16000,6 +16834,29 @@
       "sha256": "d82e78981ae879878ca4bf58053e40d0153fb0087ad5ab425ee1fd21d17729a3"
     },
     {
+      "videoId": "RlUyM3bTTA4",
+      "status": "reviewed",
+      "meetingDateISO": "2024-01-26",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Council passes Bills 126 and 127, Bill 11 on first reading; skate park waiver fails",
+      "summary": "The council moved the flood insurance program to the Department of Public Works and approved a 65-year state lease for the Maui Bus hub. A motion to skip committee review of the Lānaʻi skate park bills failed 2-7; the vice chair plans to schedule them next.",
+      "dur": "2 h 58 m",
+      "voteCount": 0,
+      "momentCount": 3,
+      "issues": [
+        "farm-water-drought-exemption-and-farm-rate-bills",
+        "ohana-assistance-program-for-building-family-units",
+        "countys-8-million-homeowner-assistance-fund-rollout",
+        "central-maui-transit-hub-construction-and-security",
+        "lanai-skate-park-and-youth-center-funding",
+        "county-grants-to-keep-the-expeditions-ferry-running",
+        "fair-housing-study-cost-sharing-bill"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "1a4995e53a7896502ba46199ecad685947cb3fdff8091595fd833a3b536e0692"
+    },
+    {
       "videoId": "ivIP5gkuM8c",
       "status": "reviewed",
       "meetingDateISO": "2024-01-25",
@@ -16324,6 +17181,24 @@
       "sha256": "f365558352f7981f606585697aa7b6f1dfb228ba0a172c4dca565a098d5652b9"
     },
     {
+      "videoId": "XZNqHLiHv8E",
+      "status": "reviewed",
+      "meetingDateISO": "2023-12-22",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Council passes Bill 125, limits Bill 120 debris site access to temporary use",
+      "summary": "The council voted 9-0 to pass Bill 125 on wildfire grant agreements and approved an amendment limiting Bill 120 land access to temporary use. Federal funds for housing purchases for displaced kūpuna must be spent by January 19.",
+      "dur": "3 h 44 m",
+      "voteCount": 0,
+      "momentCount": 4,
+      "issues": [
+        "temporary-and-permanent-lahaina-wildfire-debris-disposal-sit",
+        "county-condo-purchases-for-fire-displaced-kupuna"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "1f6103dac781e41ce37904289e02064fd651d5ebb9ec039a2a8dd4f2ab0a50f0"
+    },
+    {
       "videoId": "yu60ouC9n3Q",
       "status": "reviewed",
       "meetingDateISO": "2023-12-14",
@@ -16460,6 +17335,21 @@
       ],
       "updatedAt": "2026-12-22T04:16:27.327Z",
       "sha256": "6c0d84c988395b073774e556d2d0637f046990f8e8a9820a212e382ec7db14f8"
+    },
+    {
+      "videoId": "2r7EhR3HxmE",
+      "status": "reviewed",
+      "meetingDateISO": "2023-12-05",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Council acts same day on Bill 131 wildfire rental tax exemption, amends it",
+      "summary": "The council voted 6-0 to skip committee review and act that day on Bill 131, which would cut property taxes to zero for owners who lease for one year to a person displaced by the wildfires. An amendment setting a January 31, 2024 date passed with six ayes and three excused.",
+      "dur": "4 h 05 m",
+      "voteCount": 1,
+      "momentCount": 2,
+      "issues": [],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "e45e97f1efd4465624683ddc54892512c599a3834c45323b37ab99680b6c4a9d"
     },
     {
       "videoId": "cQ6vWkfwKaM",
@@ -17028,6 +17918,24 @@
       ],
       "updatedAt": "2026-12-22T04:12:42.356Z",
       "sha256": "374c3f618e02f9d4ed17a5de159b2d6d29149fe779ed6cdc1c2c8a5b10a93d7a"
+    },
+    {
+      "videoId": "4-cSkbhYrpE",
+      "status": "reviewed",
+      "meetingDateISO": "2023-10-16",
+      "bodyType": "council",
+      "body": "Maui County Council Water Authority, Social Services, and Parks Committee",
+      "headline": "Committee discusses bid protest and fire-area protective gear, defers resolution",
+      "summary": "The Department of Health declined to attend, citing a bid protest, and a competing company's representative said reports its bid cuts advanced life support were false. The committee heard about protective gear for areas burned in August 2023 and deferred a resolution with no objections.",
+      "dur": "3 h 27 m",
+      "voteCount": 0,
+      "momentCount": 4,
+      "issues": [
+        "state-ambulance-and-air-medevac-contract-rebid",
+        "ash-exposure-and-protective-gear-in-lahaina"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "d3ae4e6cf371962bdc98f7515e6290d179b6b6964ff63b30e46fbf36f6845024"
     },
     {
       "videoId": "Y1OzHYD-9vU",
@@ -18006,6 +18914,24 @@
       "sha256": "34dfdb3ee5c90d88952512aa37c0e13b705a936c99263b6a898998e545c8f2c0"
     },
     {
+      "videoId": "FYv2UpG9_0g",
+      "status": "reviewed",
+      "meetingDateISO": "2023-07-07",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Council amends Bill 49 surcharge, passes farm water bills, approves housing loan",
+      "summary": "The Council voted 8-1 to require the Bill 49 surcharge to end no later than December 31, 2030. It passed three farm water bills 9-0 on second and final reading and approved restructuring a $4,665,660 grant for a 96-unit rental project as a loan.",
+      "dur": "2 h 22 m",
+      "voteCount": 0,
+      "momentCount": 5,
+      "issues": [
+        "half-percent-general-excise-tax-surcharge",
+        "farm-water-drought-exemption-and-farm-rate-bills"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "6684cec187828fa612e4ba4085ed5fa6d526207eaba4d53a688f84190697fbf0"
+    },
+    {
       "videoId": "OEm8XYRQzsU",
       "status": "reviewed",
       "meetingDateISO": "2023-07-06",
@@ -18560,6 +19486,23 @@
       "issues": [],
       "updatedAt": "2026-12-22T04:06:27.173Z",
       "sha256": "b01b8da53ac8351b6044f6ad3e5c23f01905fa8b75f420ee142eaaa6f662acc7"
+    },
+    {
+      "videoId": "nDkTEdTzLe8",
+      "status": "reviewed",
+      "meetingDateISO": "2023-06-06",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Council passes landfill and police facility funding bills on first reading",
+      "summary": "Bills 56, 57 and 58 fund landfill expansion. Bills 60 and 61 would add $800,000 for police facility projects on Lānaʻi and in Wailuku. The chair asked members to consider budget changes before the budget's final reading.",
+      "dur": "1 h 24 m",
+      "voteCount": 3,
+      "momentCount": 4,
+      "issues": [
+        "countys-8-million-homeowner-assistance-fund-rollout"
+      ],
+      "updatedAt": "2026-12-22T05:44:23.267Z",
+      "sha256": "9b53e4389834ababc474b5d961803d88397e2a58016cb702b76cb98c1cc42c85"
     },
     {
       "videoId": "5_ynBZeCMY0",
