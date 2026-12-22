@@ -4,15 +4,13 @@
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes.",
   "generatedAt": "2026-12-22T06:50:48.988Z",
   "meetingDateISO": "2023-12-01",
-  "source": {
-    "youtubeUrl": "https://youtu.be/Gjk2THB3A40"
-  },
   "headline": "Maui County Council Meeting",
   "topics": [
     "Water",
     "Housing",
     "Disaster Recovery"
   ],
+  "bodyType": "council",
   "meeting": {
     "id": "Gjk2THB3A40",
     "mon": "Dec",
@@ -140,5 +138,7 @@
       ]
     }
   ],
-  "bodyType": "council"
+  "source": {
+    "youtubeUrl": "https://youtu.be/Gjk2THB3A40"
+  }
 }
