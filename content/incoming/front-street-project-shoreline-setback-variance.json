@@ -1,0 +1,71 @@
+{
+  "slug": "front-street-project-shoreline-setback-variance",
+  "title": "Front Street project shoreline setback variance",
+  "summary": "On October 6, 2026, a design review board member called a Front Street project's submittal incomplete, saying the drawings did not show the building outside the 40-foot shoreline setback. The project asks for a variance to build closer to the ocean, which the Maui Planning Commission could vote down or change. The project team said it is not a rebuild, since that part of the lot was undeveloped before.",
+  "topics": [
+    "land-use",
+    "disaster-recovery",
+    "environment"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2026-10-06",
+  "lastSeenISO": "2026-10-06",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-21",
+  "timeline": [
+    {
+      "dateISO": "2026-10-06",
+      "text": "A board member said the drawings show the 40-foot shoreline setback line landing in the middle of the main house.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ea2l7ovZtF8",
+        "ts": "1:23:23",
+        "endTs": "1:23:53",
+        "retrievedISO": "2026-10-09T06:35:10.693Z"
+      }
+    },
+    {
+      "dateISO": "2026-10-06",
+      "text": "The planner said the setback variance is a discretionary permit the Maui Planning Commission could vote down or change.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ea2l7ovZtF8",
+        "ts": "1:21:28",
+        "endTs": "1:21:59",
+        "retrievedISO": "2026-10-09T06:35:10.693Z"
+      }
+    },
+    {
+      "dateISO": "2026-10-06",
+      "text": "The second project also asks for a shoreline setback variance, which is permission to build closer to the ocean than rules allow.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ea2l7ovZtF8",
+        "ts": "0:44:47",
+        "endTs": "0:45:17",
+        "retrievedISO": "2026-10-09T06:35:10.693Z"
+      }
+    }
+  ],
+  "boards": [],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes.",
+  "takePart": {
+    "nextMeeting": {
+      "dateISO": "2026-12-23",
+      "time": "9:00 AM",
+      "body": "County Council Meeting",
+      "item": "Recommending ADOPTION of Resolution 26-130, CD1, to refer to the Maui Planning Commission a proposed bill to amend the Kihei-Makena Community Plan and West Maui Community Plan and a proposed bill to change the zoning for the following properties to allow Transient Vacation Rental uses to continue:a.",
+      "testimonyUrl": "https://mauicounty.portal.civicclerk.com/"
+    }
+  }
+}
