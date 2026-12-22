@@ -1,13 +1,13 @@
 {
   "slug": "police-department-helicopter",
   "title": "Police department helicopter",
-  "summary": "The police chief said in August 2025 that the police helicopter helped fight fires three times in the past week. In January 2025 the council passed Bill 4 on first reading, adding $450,000 for helicopter operations, after voting 9 to 0 in October 2024 to move $350,000 for a helicopter hoist. The department plans to seek bids by RFP, and the helicopter could arrive a year to a year and a half after a contract is awarded.",
+  "summary": "On Aug. 5, 2025, the police chief said the police helicopter helped fight fires three times in the past week. In January 2025, the council passed Bill 4 (2025) on first reading, adding $450,000 for helicopter operations. In October 2024, it voted 9 to 0 to move $350,000 in the police budget for a helicopter hoist.",
   "topics": [
     "public-safety"
   ],
   "status": "quiet",
   "pinned": false,
-  "firstSeenISO": "2024-05-29",
+  "firstSeenISO": "2024-05-21",
   "lastSeenISO": "2025-08-05",
   "signals": {
     "meetingsLast30d": 0,
@@ -189,6 +189,19 @@
         "endTs": "0:06:26"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
+    },
+    {
+      "dateISO": "2024-05-21",
+      "text": "A council member proposed shifting $500,000 within the police budget to seek helicopter contract bids.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "r3xqnPYUaUM",
+        "ts": "3:38:49",
+        "retrievedISO": "2026-12-22T06:35:36.197Z",
+        "endTs": "3:39:37"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

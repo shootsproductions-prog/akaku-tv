@@ -1,7 +1,7 @@
 {
   "slug": "wildfire-debris-removal-rules-in-bill-86",
   "title": "Wildfire debris removal rules in Bill 86",
-  "summary": "Recovery staff hope to present an alternative debris removal program in early January. The Council passed Bill 86 on final reading on October 12, letting owners choose the free government cleanup or an alternative program, whose requirements the council may adopt by resolution. Owners who skip the government program must pay licensed contractors, and no building permit can be issued until cleanup of a parcel is certified.",
+  "summary": "On May 21, 2024, the council adopted Resolution 24-91 nine to zero, setting alternative program standards for owners who did not sign up for the government debris removal program. Bill 86 (2023) passed second and final reading on October 12, 2023, letting owners choose the government program or an alternative. Owners in the burn zone cannot get a building permit until cleanup of their parcel is certified.",
   "topics": [
     "disaster-recovery",
     "environment"
@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2023-09-15",
-  "lastSeenISO": "2023-12-13",
+  "lastSeenISO": "2024-05-21",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -19,12 +19,12 @@
   "asOfISO": "2026-12-21",
   "boards": [
     {
-      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
+      "name": "Maui County Council",
       "group": "council",
       "short": []
     },
     {
-      "name": "Maui County Council",
+      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
       "group": "council",
       "short": []
     },
@@ -37,9 +37,36 @@
     }
   ],
   "bills": [
-    "Bill 86 (2023)"
+    "Bill 86 (2023)",
+    "Resolution 24-91"
   ],
   "timeline": [
+    {
+      "dateISO": "2024-05-21",
+      "text": "Resolution 24-91, alternative program standards for Maui wildfire debris removal (main motion as amended): The council adopted the amended resolution nine to zero.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "r3xqnPYUaUM",
+        "ts": "2:32:01",
+        "retrievedISO": "2026-12-22T06:35:36.197Z",
+        "endTs": "2:33:30"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-05-21",
+      "text": "A council member said the resolution sets standards for owners who did not sign up for the government debris removal program.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "r3xqnPYUaUM",
+        "ts": "2:27:54",
+        "retrievedISO": "2026-12-22T06:35:36.197Z",
+        "endTs": "2:28:41"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2023-12-13",
       "text": "Owners in the burn zone cannot be issued a building permit until cleanup of their parcel is certified.",

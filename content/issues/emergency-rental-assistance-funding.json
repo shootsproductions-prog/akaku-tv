@@ -1,14 +1,14 @@
 {
   "slug": "emergency-rental-assistance-funding",
   "title": "Emergency rental assistance funding",
-  "summary": "The rental assistance bill adding $322,248 in federal Emergency Rental Assistance money to the Department of Housing and Human Concerns budget passed first reading 9–0 on November 20, 2023. The program has helped 1,015 households, averaging $7,325 each, and wildfire-affected or displaced renters can use it. The county plans to reopen its online portal, and another $5 million awaits a signed contract.",
+  "summary": "On Dec. 1, 2023, the council voted nine to zero on second and final reading for Bill 97, adding a $322,248 federal Emergency Rental Assistance grant to the Department of Housing and Human Concerns budget. The money can help renters affected or displaced by the wildfires, and the program has until June 30, 2025 to use it. Renters must earn 80% or less of area median income, and help is capped at 18 months.",
   "topics": [
     "housing"
   ],
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2023-01-27",
-  "lastSeenISO": "2023-11-20",
+  "lastSeenISO": "2023-12-01",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -31,9 +31,23 @@
     }
   ],
   "bills": [
+    "Bill 97 (2023)",
     "Bill 207 (2023)"
   ],
   "timeline": [
+    {
+      "dateISO": "2023-12-01",
+      "text": "Bill 97 CD1, second and final reading (emergency rental assistance grant): The council voted nine to zero for Bill 97, adding a $322,248 rental assistance grant to the budget.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Gjk2THB3A40",
+        "ts": "4:16:08",
+        "retrievedISO": "2026-12-22T06:50:48.975Z",
+        "endTs": "4:17:51"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2023-11-20",
       "text": "The rental assistance bill passed first reading 9–0.",

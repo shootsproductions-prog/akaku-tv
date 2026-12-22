@@ -1,7 +1,7 @@
 {
   "slug": "limits-on-new-swimming-pools-in-west-maui",
   "title": "Limits on new swimming pools in West Maui",
-  "summary": "At the latest meeting, a resident suggested new West Maui pools could mainly use captured rainwater instead of drinking water. Bill 161 (2025) would pause new private pools in the West Maui Community Plan Area until December 31, 2030, citing water shortages, and the committee sent it to first reading on a 7-0 vote. Pools destroyed in the August 2023 wildfires could be rebuilt.",
+  "summary": "The council passed Bill 161, CD1 (2025) on second and final reading on January 23, 2026, placing interim limits on new private swimming pools in the West Maui Community Plan area through December 31, 2030. Rebuilding pools destroyed in the August 2023 wildfires is exempt. Most recently, a resident suggested new West Maui pools could mainly use captured rainwater rather than drinking water.",
   "topics": [
     "water",
     "disaster-recovery"
@@ -14,16 +14,7 @@
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
     "mentionsLast30d": 0,
-    "upcomingEvent": {
-      "dateISO": "2030-12-31",
-      "what": "Pause on new private swimming pools in West Maui",
-      "source": {
-        "type": "meeting",
-        "videoId": "3S90aI2m3-k",
-        "ts": "0:08:56",
-        "retrievedISO": "2026-10-19T11:21:58.937Z"
-      }
-    }
+    "upcomingEvent": null
   },
   "asOfISO": "2026-12-21",
   "boards": [
@@ -55,7 +46,8 @@
     }
   ],
   "bills": [
-    "Bill 161 (2025)"
+    "Bill 161 (2025)",
+    "Bill 161 (2026)"
   ],
   "timeline": [
     {
@@ -70,6 +62,19 @@
         "endTs": "0:05:19"
       },
       "body": "Board of Water Supply"
+    },
+    {
+      "dateISO": "2026-01-23",
+      "text": "Bill 161 places interim limits on new private swimming pools in the West Maui Community Plan area.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "412KeqKzyWA",
+        "ts": "4:49:43",
+        "retrievedISO": "2026-12-22T06:03:48.151Z",
+        "endTs": "4:50:13"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2026-01-07",
@@ -213,6 +218,32 @@
         "endTs": "0:07:19"
       },
       "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-05-16",
+      "text": "The sponsor said repair and maintenance of existing pools would be exempt.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "T_sfvbv-Udo",
+        "ts": "5:49:56",
+        "retrievedISO": "2026-12-22T06:29:44.079Z",
+        "endTs": "5:50:26"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-05-16",
+      "text": "A testifier said a pool limit would show what impact it makes on West Maui's water supply.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "T_sfvbv-Udo",
+        "ts": "1:57:38",
+        "retrievedISO": "2026-12-22T06:29:44.079Z",
+        "endTs": "1:58:10"
+      },
+      "body": "County Council Meeting"
     },
     {
       "dateISO": "2025-04-14",

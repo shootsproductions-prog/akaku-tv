@@ -1,7 +1,7 @@
 {
   "slug": "wellhead-protection-overlay-for-county-drinking-water-wells",
   "title": "Wellhead protection overlay for county drinking water wells",
-  "summary": "Where it stands: No meeting has mentioned it since November 15, 2023. On November 15, 2023, the committee voted six ayes to recommend that the full Council pass the amended wellhead protection bill. An amendment to exclude chemical pest management near wells failed. The bill creates an overlay district that limits new high-risk land uses near county drinking water wells and requires a Water Supply permit for some other uses.",
+  "summary": "Where it stands: No meeting has mentioned it since November 15, 2023. On December 1, 2023, the council passed the groundwater protection bill, which creates a wellhead protection overlay district, on first reading, following its committee's recommendation. It would limit new high-risk land uses near county drinking water wells and require a Water Supply permit for some other uses. Groundwater supplies 70% of drinking water, and the State Department of Health's Safe Drinking Water Branch supports the bill.",
   "topics": [
     "water",
     "land-use",
@@ -10,7 +10,7 @@
   "status": "resolved",
   "pinned": false,
   "firstSeenISO": "2023-04-11",
-  "lastSeenISO": "2023-11-15",
+  "lastSeenISO": "2023-12-01",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -20,20 +20,72 @@
   "asOfISO": "2026-12-21",
   "boards": [
     {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
+    {
       "name": "Housing and Land Use Committee",
       "group": "council",
       "short": [
         "HLU"
       ]
-    },
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
     }
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2023-12-01",
+      "text": "A council member said the State Department of Health's Safe Drinking Water Branch supported the bill.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Gjk2THB3A40",
+        "ts": "1:50:17",
+        "retrievedISO": "2026-12-22T06:50:48.975Z",
+        "endTs": "1:50:47"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-12-01",
+      "text": "The council voted for the committee's recommendation to pass the groundwater protection bill on first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Gjk2THB3A40",
+        "ts": "1:50:00",
+        "retrievedISO": "2026-12-22T06:50:48.975Z",
+        "endTs": "1:51:13"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-12-01",
+      "text": "A council member reported the Department of Water Supply said the bill would protect groundwater, which is 70% of the drinking water supply.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Gjk2THB3A40",
+        "ts": "1:49:57",
+        "retrievedISO": "2026-12-22T06:50:48.975Z",
+        "endTs": "1:50:27"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2023-12-01",
+      "text": "A council member said the matter had been before council committees since 2015.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Gjk2THB3A40",
+        "ts": "1:49:08",
+        "retrievedISO": "2026-12-22T06:50:48.975Z",
+        "endTs": "1:49:38"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2023-11-15",
       "text": "The wellhead protection bill moves to the full Council with the committee's recommendation to approve it.",

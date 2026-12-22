@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T07:26:18.834Z",
+  "updatedAt": "2026-12-22T07:46:40.427Z",
   "count": 591,
   "issues": [
     {
@@ -12843,7 +12843,7 @@
       "status": "quiet",
       "pinned": false,
       "firstSeenISO": "2024-12-17",
-      "lastSeenISO": "2024-12-17",
+      "lastSeenISO": "2025-09-26",
       "signals": {
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
@@ -12853,13 +12853,72 @@
       "asOfISO": "2026-12-21",
       "boards": [
         {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
+        {
           "name": "Hana Advisory Committee to the Maui Planning Commission",
           "group": "council",
           "short": []
         }
       ],
-      "bills": [],
+      "bills": [
+        "Bill 120 (2025)"
+      ],
       "timeline": [
+        {
+          "dateISO": "2025-09-26",
+          "text": "A council member said the project is time sensitive because federal funding is pending.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ufM6Xi2soeg",
+            "ts": "2:22:56",
+            "retrievedISO": "2026-12-22T06:24:14.996Z",
+            "endTs": "2:23:26"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-09-26",
+          "text": "A council member said Hāna Health plans six workforce housing units to attract and keep healthcare workers.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ufM6Xi2soeg",
+            "ts": "2:22:40",
+            "retrievedISO": "2026-12-22T06:24:14.996Z",
+            "endTs": "2:23:11"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-09-26",
+          "text": "The land use change covers a 9.5-acre portion of a parcel in Hāna.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ufM6Xi2soeg",
+            "ts": "2:22:25",
+            "retrievedISO": "2026-12-22T06:24:14.996Z",
+            "endTs": "2:22:55"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-09-26",
+          "text": "Bill 120: The council passed Bill 120, a land use change for a Hāna Health project, on second and final reading.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ufM6Xi2soeg",
+            "ts": "2:22:01",
+            "retrievedISO": "2026-12-22T06:24:14.996Z",
+            "endTs": "2:23:32"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2024-12-17",
           "text": "The motion passed with five votes in favor.",
@@ -39726,7 +39785,7 @@
     {
       "slug": "disinfecting-wastewater-that-reaches-the-ocean",
       "title": "Disinfecting wastewater that reaches the ocean",
-      "summary": "On October 19, testifiers asked members to advance $1.8 million for design of UV disinfection and urged against adding flow to the existing Kahului plant until it disinfects effectively; earlier, another testifier asked for $4 million for South Maui UV. Testifiers say Kahului stopped all disinfection in 2018. The Kīhei UV upgrade was at 5% design in March, and the department said water sent to injection wells need not be R1 quality.",
+      "summary": "At the latest meeting on Oct. 19, a testifier asked members to advance $1.8 million for design of UV disinfection and urged against adding flow to the Kahului plant until it disinfects effectively; the plant stopped disinfection in 2018. Earlier, another testifier asked for $4 million for UV disinfection in South Maui, where the Kīhei UV upgrade was at 5% design in March.",
       "topics": [
         "water",
         "environment",
@@ -39946,6 +40005,19 @@
             "ts": "5:10:51",
             "retrievedISO": "2026-10-22T17:08:51.463Z",
             "endTs": "5:11:25"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2023-12-15",
+          "text": "A testifier said wastewater disinfection protects people and marine life in near-shore waters.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "n-lV0Iljg1Y",
+            "ts": "3:16:46",
+            "retrievedISO": "2026-12-22T06:44:36.601Z",
+            "endTs": "3:17:16"
           },
           "body": "County Council Meeting"
         },
@@ -40298,7 +40370,7 @@
     {
       "slug": "ending-apartment-vacation-rentals-and-hotel-rezoning-of-48-p",
       "title": "Ending apartment vacation rentals and hotel rezoning of 48 properties",
-      "summary": "On Dec. 17, the Council took public testimony on bills, including Bill 176, to rezone certain South Maui and West Maui properties operating like hotels from apartment to hotel districts. Testifiers supported the change for properties already functioning as hotels and timeshares. The Maui Planning Commission recommended denial of a related resolution on Nov. 24, and the council has been moving the bills so vacation rentals can continue despite Bill 9.",
+      "summary": "On Dec. 17 the Council took public testimony on bills, including Bill 176, to rezone certain South Maui and West Maui properties operating like hotels from apartment to hotel districts. Supporters backed upzoning properties already functioning as hotels or timeshares. The Maui Planning Commission recommended denial of a related resolution on Nov. 24, and a committee member said she would vote no because of that.",
       "topics": [
         "housing",
         "land-use"
@@ -44924,6 +44996,19 @@
           "body": "County Council Housing and Land Use Committee"
         },
         {
+          "dateISO": "2025-12-19",
+          "text": "The council tabled (set aside) the hotel zoning resolution until January 7.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "3kFWco0N0Qo",
+            "ts": "4:05:10",
+            "retrievedISO": "2026-12-22T06:08:44.848Z",
+            "endTs": "4:05:43"
+          },
+          "body": "County Council Meeting"
+        },
+        {
           "dateISO": "2025-12-15",
           "text": "A council member said they believe the Council will continue with the Temporary Investigative Group (TIG)'s recommendations.",
           "basis": "said-at-meeting",
@@ -48754,7 +48839,7 @@
     {
       "slug": "extending-property-tax-relief-for-wildfire-hit-properties",
       "title": "Extending property tax relief for wildfire-hit properties",
-      "summary": "Bill 103 is the latest measure on wildfire property tax relief. On August 25, 2026, it changes the budget tied to the expiry date for wildfire-impacted properties. It would move the exemption's end date from December 31, 2026, to June 30, 2028, to line up with Ordinance 5913, the budget director said.",
+      "summary": "Bill 103 would extend the real property tax exemption for wildfire-impacted properties from December 31, 2026, to June 30, 2028. The budget director said it updates the end date to line up with Ordinance 5913. Earlier, the council took up Bill 171, which would extend wildfire property tax relief to June 30, 2028 and drew testimony on slow rebuilding.",
       "topics": [
         "disaster-recovery",
         "economy"
@@ -48767,16 +48852,7 @@
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
         "mentionsLast30d": 0,
-        "upcomingEvent": {
-          "dateISO": "2028-06-30",
-          "what": "New expiration date for wildfire-impacted property tax exemption",
-          "source": {
-            "type": "meeting",
-            "videoId": "H53ZMTLu47A",
-            "ts": "0:59:36",
-            "retrievedISO": "2026-10-16T06:48:22.352Z"
-          }
-        }
+        "upcomingEvent": null
       },
       "asOfISO": "2026-12-21",
       "boards": [
@@ -48814,7 +48890,8 @@
         "Bill 144 (2025)",
         "Bill 144 (2026)",
         "Bill 147 (2024)",
-        "Bill 171 (2025)"
+        "Bill 171 (2025)",
+        "Bill 171 (2026)"
       ],
       "timeline": [
         {
@@ -48946,6 +49023,32 @@
             "endTs": "1:09:24"
           },
           "body": "County Council Special Committee on Real Property Tax Reform"
+        },
+        {
+          "dateISO": "2025-12-19",
+          "text": "The vice chair said businesses in West Maui asked for Bill 171.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "3kFWco0N0Qo",
+            "ts": "3:04:41",
+            "retrievedISO": "2026-12-22T06:08:44.848Z",
+            "endTs": "3:05:11"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-12-19",
+          "text": "Bill 171 extends real property tax relief for the Maui wildfires.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "3kFWco0N0Qo",
+            "ts": "3:03:43",
+            "retrievedISO": "2026-12-22T06:08:44.848Z",
+            "endTs": "3:04:13"
+          },
+          "body": "County Council Meeting"
         },
         {
           "dateISO": "2025-12-05",
@@ -49481,6 +49584,19 @@
           "body": "County Council Special Meeting Meeting"
         },
         {
+          "dateISO": "2024-05-21",
+          "text": "A council member said extending a wildfire long-term rental exemption deadline would cut property tax revenue by about $650,000.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "r3xqnPYUaUM",
+            "ts": "5:10:06",
+            "retrievedISO": "2026-12-22T06:35:36.197Z",
+            "endTs": "5:10:49"
+          },
+          "body": "County Council Meeting"
+        },
+        {
           "dateISO": "2024-05-03",
           "text": "A similar bill on exemptions for wildfire-hit properties, Bill 76, will be posted with budget bills for the May 21st council meeting.",
           "basis": "said-at-meeting",
@@ -49635,6 +49751,19 @@
             "endTs": "2:10:27"
           },
           "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2023-12-01",
+          "text": "The vice chair said the bill keeps property valuations down and keeps owners from losing exemptions because of the fires.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Gjk2THB3A40",
+            "ts": "1:44:48",
+            "retrievedISO": "2026-12-22T06:50:48.975Z",
+            "endTs": "1:45:20"
+          },
+          "body": "County Council Meeting"
         },
         {
           "dateISO": "2023-11-21",
@@ -54276,7 +54405,7 @@
     {
       "slug": "limits-on-new-swimming-pools-in-west-maui",
       "title": "Limits on new swimming pools in West Maui",
-      "summary": "At the latest meeting, a resident suggested new West Maui pools could mainly use captured rainwater instead of drinking water. Bill 161 (2025) would pause new private pools in the West Maui Community Plan Area until December 31, 2030, citing water shortages, and the committee sent it to first reading on a 7-0 vote. Pools destroyed in the August 2023 wildfires could be rebuilt.",
+      "summary": "The council passed Bill 161, CD1 (2025) on second and final reading on January 23, 2026, placing interim limits on new private swimming pools in the West Maui Community Plan area through December 31, 2030. Rebuilding pools destroyed in the August 2023 wildfires is exempt. Most recently, a resident suggested new West Maui pools could mainly use captured rainwater rather than drinking water.",
       "topics": [
         "water",
         "disaster-recovery"
@@ -54289,16 +54418,7 @@
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
         "mentionsLast30d": 0,
-        "upcomingEvent": {
-          "dateISO": "2030-12-31",
-          "what": "Pause on new private swimming pools in West Maui",
-          "source": {
-            "type": "meeting",
-            "videoId": "3S90aI2m3-k",
-            "ts": "0:08:56",
-            "retrievedISO": "2026-10-19T11:21:58.937Z"
-          }
-        }
+        "upcomingEvent": null
       },
       "asOfISO": "2026-12-21",
       "boards": [
@@ -54330,7 +54450,8 @@
         }
       ],
       "bills": [
-        "Bill 161 (2025)"
+        "Bill 161 (2025)",
+        "Bill 161 (2026)"
       ],
       "timeline": [
         {
@@ -54345,6 +54466,19 @@
             "endTs": "0:05:19"
           },
           "body": "Board of Water Supply"
+        },
+        {
+          "dateISO": "2026-01-23",
+          "text": "Bill 161 places interim limits on new private swimming pools in the West Maui Community Plan area.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "412KeqKzyWA",
+            "ts": "4:49:43",
+            "retrievedISO": "2026-12-22T06:03:48.151Z",
+            "endTs": "4:50:13"
+          },
+          "body": "County Council Meeting"
         },
         {
           "dateISO": "2026-01-07",
@@ -54488,6 +54622,32 @@
             "endTs": "0:07:19"
           },
           "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-05-16",
+          "text": "The sponsor said repair and maintenance of existing pools would be exempt.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_sfvbv-Udo",
+            "ts": "5:49:56",
+            "retrievedISO": "2026-12-22T06:29:44.079Z",
+            "endTs": "5:50:26"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-05-16",
+          "text": "A testifier said a pool limit would show what impact it makes on West Maui's water supply.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_sfvbv-Udo",
+            "ts": "1:57:38",
+            "retrievedISO": "2026-12-22T06:29:44.079Z",
+            "endTs": "1:58:10"
+          },
+          "body": "County Council Meeting"
         },
         {
           "dateISO": "2025-04-14",
@@ -66022,7 +66182,7 @@
     {
       "slug": "county-funding-for-lahaina-community-land-trust",
       "title": "County funding for Lahaina Community Land Trust",
-      "summary": "On April 21, a council member proposed a new $6 million grant to the Lahaina Community Land Trust to help wildfire survivors with a rebuilding money gap. She said the trust raised over $9.5 million using the County's first $6 million. Earlier, the council approved $5 million from the Open Space Fund (Bill 4) and a managed retreat allocation, and the trust says it bought 20% of post-fire Lahaina parcel sales.",
+      "summary": "On April 21, a council member proposed a new $6 million grant to the Lahaina Community Land Trust to help wildfire survivors with rebuilding gaps, noting the trust raised over $9.5 million using the County's first $6 million. Earlier, the council passed Bill 4, adding $5 million, on second and final reading in January. In March, no reimbursement requests had yet been made against that grant.",
       "topics": [
         "housing",
         "disaster-recovery"
@@ -74532,7 +74692,7 @@
     {
       "slug": "special-committee-on-property-tax-reform",
       "title": "Special committee on property tax reform",
-      "summary": "On April 24, a member said changing property tax tiers for non-owner-occupied homes would raise $5,668,013 without changing rates. The Special Committee on Real Property Tax Reform, whose term was ending, passed eight of 16 items and on March 23 the chair recommended sending the unpassed bills to the BFED committee, which can take up or file each one. Bill 170, CD1 would create a Circuit Breaker tax credit of up to $10,000.",
+      "summary": "At an April 24 meeting, a member said changing property tax tiers for non-owner-occupied homes would raise $5,668,013 without changing rates. On March 23, the special committee on real property tax reform, whose term ends that week, passed eight of 16 items and the chair recommended sending the unpassed bills to the BFED committee, which can take up or file each. Finance staff noted a new circuit breaker limit this year.",
       "topics": [
         "economy",
         "government",
@@ -74576,7 +74736,9 @@
         "Bill 114 (2025)",
         "Bill 168 (2026)",
         "Bill 170 (2025)",
-        "Bill 170 (2026)"
+        "Bill 170 (2026)",
+        "Resolution 25-228",
+        "Resolution 26-8"
       ],
       "timeline": [
         {
@@ -74825,6 +74987,32 @@
             "endTs": "0:04:34"
           },
           "body": "County Council Special Committee on Real Property Tax Reform"
+        },
+        {
+          "dateISO": "2026-01-23",
+          "text": "Resolution 26-8: The council added its newest member to the special committee on real property tax reform, nine to zero.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "412KeqKzyWA",
+            "ts": "1:41:05",
+            "retrievedISO": "2026-12-22T06:03:48.151Z",
+            "endTs": "1:42:10"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-12-19",
+          "text": "Resolution 25-228: The council voted 8-0 to extend the term of its special committee on real property tax reform.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "3kFWco0N0Qo",
+            "ts": "1:46:42",
+            "retrievedISO": "2026-12-22T06:08:44.848Z",
+            "endTs": "1:47:39"
+          },
+          "body": "County Council Meeting"
         },
         {
           "dateISO": "2025-12-09",
@@ -75615,7 +75803,7 @@
     {
       "slug": "temporary-and-permanent-lahaina-wildfire-debris-disposal-sit",
       "title": "Temporary and permanent Lahaina wildfire debris disposal sites",
-      "summary": "On April 16, 2026, the department said fees paid by the Army Corps covered the cost of hauling fire debris to the landfill, and it will get the exact hauling cost for the council. A council member had asked whether the move to the new landfill stayed within budget. Hauling began June 16, 2025, to the permanent site in Central Maui, after the Army Corps cleared all 1,390 residential properties.",
+      "summary": "At an April 2026 meeting, a council member asked whether moving fire debris to the new landfill stayed within budget. The department said fees paid by the Army Corps covered the hauling cost and promised the exact figure. Hauling to the permanent site began June 16, 2025, which was expected to cost just under $20 million, with the County moving $8 million to cover a construction shortfall.",
       "topics": [
         "disaster-recovery",
         "environment"
@@ -76298,6 +76486,19 @@
           "body": "County Council Water and Infrastructure Committee"
         },
         {
+          "dateISO": "2024-05-21",
+          "text": "The wildfire disposal site funding amendment passed nine to zero.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "r3xqnPYUaUM",
+            "ts": "6:02:37",
+            "retrievedISO": "2026-12-22T06:35:36.197Z",
+            "endTs": "6:03:07"
+          },
+          "body": "County Council Meeting"
+        },
+        {
           "dateISO": "2024-03-22",
           "text": "A testifier said disposal truck traffic adds to backups on the one lane in and out of Lahaina.",
           "basis": "said-at-meeting",
@@ -76896,6 +77097,58 @@
           "body": "County Council Meeting"
         },
         {
+          "dateISO": "2023-12-15",
+          "text": "The vice chair said building the disposal site is estimated to cost $28 million.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "n-lV0Iljg1Y",
+            "ts": "3:43:47",
+            "retrievedISO": "2026-12-22T06:44:36.601Z",
+            "endTs": "3:44:17"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2023-12-15",
+          "text": "The director said shipping the debris off island would cost about $4 billion.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "n-lV0Iljg1Y",
+            "ts": "2:35:41",
+            "retrievedISO": "2026-12-22T06:44:36.601Z",
+            "endTs": "2:36:12"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2023-12-15",
+          "text": "The environmental management director said the debris is estimated at 400,000 cubic yards.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "n-lV0Iljg1Y",
+            "ts": "2:31:43",
+            "retrievedISO": "2026-12-22T06:44:36.601Z",
+            "endTs": "2:32:13"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2023-12-15",
+          "text": "A county official said a community meeting on the debris site is set for next Monday.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "n-lV0Iljg1Y",
+            "ts": "0:45:00",
+            "retrievedISO": "2026-12-22T06:44:36.601Z",
+            "endTs": "0:45:30"
+          },
+          "body": "County Council Meeting"
+        },
+        {
           "dateISO": "2023-11-28",
           "text": "The environmental management director said total funding for the debris disposal site is about $65 million.",
           "basis": "said-at-meeting",
@@ -77281,7 +77534,7 @@
     {
       "slug": "discounted-preservation-water-rate-for-habitat-restoration",
       "title": "Discounted preservation water rate for habitat restoration",
-      "summary": "On Sept. 5, the committee voted to use the administration's revised Bill 99, which sets a \"preservation rate\" for native species habitat, and approved a change to match the agricultural rates, with eight ayes. The rate was first proposed at $4.98 per 1,000 gallons, against an $8.34 general rate and about $7 delivery cost. The water director said a lower rate would barely affect revenue.",
+      "summary": "Bill 99, the budget bill that sets the new water rate for native species habitat preservation and restoration, is advancing. In September a committee backed the administration's revised version, now called the \"preservation rate,\" and voted to match it to the agricultural rates, down from the $4.98 first proposed. Bill 56, which allows the discount, passed second and final reading 9-0 on August 12.",
       "topics": [
         "water",
         "environment"
@@ -77289,7 +77542,7 @@
       "status": "quiet",
       "pinned": false,
       "firstSeenISO": "2025-05-02",
-      "lastSeenISO": "2025-09-05",
+      "lastSeenISO": "2025-09-26",
       "signals": {
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
@@ -77299,16 +77552,16 @@
       "asOfISO": "2026-12-21",
       "boards": [
         {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
+        {
           "name": "Budget, Finance, and Economic Development Committee",
           "group": "council",
           "short": [
             "BFED"
           ]
-        },
-        {
-          "name": "Maui County Council",
-          "group": "council",
-          "short": []
         },
         {
           "name": "Water and Infrastructure Committee",
@@ -77323,6 +77576,19 @@
         "Bill 99 (2025)"
       ],
       "timeline": [
+        {
+          "dateISO": "2025-09-26",
+          "text": "A council member said a native plant nursery with 500 koa saplings could benefit from the new water rate.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ufM6Xi2soeg",
+            "ts": "1:16:39",
+            "retrievedISO": "2026-12-22T06:24:14.996Z",
+            "endTs": "1:17:12"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2025-09-05",
           "text": "The committee approved that change by a show of hands, with eight ayes.",
@@ -79495,7 +79761,7 @@
     {
       "slug": "board-of-ethics-full-time-staff",
       "title": "Board of Ethics full-time staff",
-      "summary": "The ethics office gave 180 formal advisory opinions in its first year, its director said on September 10. A full-time investigator was due to start August 17, though the budget director had said the half-time post needed to be full-time. Voters amended the charter so the Board of Ethics could hire staff from July 1, 2025.",
+      "summary": "On September 10, 2026, the ethics director said the office gave 180 formal advisory opinions in its first year. A full-time investigator was due to start August 17, though the budget director said in August the half-time investigator post needs to be full-time. Voters amended the County charter in 2024 so the Board of Ethics could hire its own staff starting July 1, 2025.",
       "topics": [
         "government"
       ],
@@ -79548,6 +79814,7 @@
       ],
       "bills": [
         "Bill 18 (2025)",
+        "Bill 129 (2025)",
         "Resolution 24-95",
         "Resolution 25-169",
         "Resolution 25-170"
@@ -79616,6 +79883,19 @@
             "endTs": "0:06:16"
           },
           "body": "Maui Board of Ethics"
+        },
+        {
+          "dateISO": "2025-09-26",
+          "text": "Bill 129: The council passed Bill 129, letting Board of Ethics staff positions be part-time, on first reading.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ufM6Xi2soeg",
+            "ts": "2:11:55",
+            "retrievedISO": "2026-12-22T06:24:14.996Z",
+            "endTs": "2:13:11"
+          },
+          "body": "County Council Meeting"
         },
         {
           "dateISO": "2025-09-08",
@@ -84123,7 +84403,7 @@
     {
       "slug": "county-food-and-nutrition-security-plan-law",
       "title": "County Food and Nutrition Security Plan law",
-      "summary": "The County Council has adopted the Food and Nutrition Security Plan, and the Department of Agriculture director said it comes with no money, so costs come out of the department's budget. Bill 98 creating the plan in the County Code passed final reading 8-0 on September 4, with Maui County Farm Bureau support. The plan has 131 actions, and an online dashboard will track its progress.",
+      "summary": "Bill 98, creating a Food and Nutrition Security Plan in the County Code, passed final reading 8-0 on September 4, and the Department of Agriculture director said in November that the plan has been adopted. The plan comes with no money, so costs come from the department's budget. It has four goals, including better water infrastructure to support food production, and progress is tracked on an online dashboard.",
       "topics": [
         "food-security"
       ],
@@ -86546,16 +86826,7 @@
         "meetingsLast30d": 1,
         "meetingsLast90d": 1,
         "mentionsLast30d": 3,
-        "upcomingEvent": {
-          "dateISO": "2027-01-02",
-          "what": "Bill goes to Council Chair for term starting",
-          "source": {
-            "type": "meeting",
-            "videoId": "Xzp0QHwQgug",
-            "ts": "0:24:54",
-            "retrievedISO": "2026-12-03T00:42:06.212Z"
-          }
-        }
+        "upcomingEvent": null
       },
       "asOfISO": "2026-12-21",
       "boards": [
@@ -87387,7 +87658,7 @@
     {
       "slug": "coconut-rhinoceros-beetle-detections-on-maui",
       "title": "Coconut rhinoceros beetle detections on Maui",
-      "summary": "On April 1, an invasive species program found a dead coconut rhinoceros beetle in one of its traps. The chair said that if the budget cannot cover an increase for invasive species, the program can return to the administration later. In 2024 the director recalled about $650,000 for beetle control.",
+      "summary": "The County of Maui held a town hall on the coconut rhinoceros beetle (CRB) on July 9, 2026, where a state agriculture official said wiping out CRB remains the goal for Maui County. The latest find was one dead beetle in a trap at Home Depot on Monday. In November 2023, 17 live larvae were found in a dead coconut stump in Kīhei, and CRB has damaged banana, sugar cane, kalo and pineapple plants.",
       "topics": [
         "environment",
         "food-security"
@@ -87995,7 +88266,7 @@
     {
       "slug": "new-countywide-water-conservation-ordinance",
       "title": "New countywide water conservation ordinance",
-      "summary": "The water conservation ordinance took effect March 1, committee staff said in September. A landscape architect said in August that irrigation plans will meet its limit of watering three times a week. The ordinance came from Bill 158, which the committee voted 7–0 in December 2025 to pass on first reading.",
+      "summary": "Bill 158, the water conservation ordinance, passed second and final reading on January 23, 2026 with eight ayes, and committee staff say it took effect March 1. It replaces Chapter 14.06A with a new Chapter 14.06B and limits water use during declared shortages. It requires leak repairs within 30 days and pool covers on vacant or unused pools, and it limits watering to three times a week.",
       "topics": [
         "water"
       ],
@@ -88079,6 +88350,19 @@
             "endTs": "1:15:57"
           },
           "body": "Urban Design Review Board"
+        },
+        {
+          "dateISO": "2026-01-23",
+          "text": "Bill 158 sets water conservation rules and limits water use during declared water shortages.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "412KeqKzyWA",
+            "ts": "4:48:04",
+            "retrievedISO": "2026-12-22T06:03:48.151Z",
+            "endTs": "4:48:34"
+          },
+          "body": "County Council Meeting"
         },
         {
           "dateISO": "2026-01-07",
@@ -97046,7 +97330,7 @@
     {
       "slug": "bill-160-statewide-freshwater-initiative-agreement",
       "title": "Bill 160 statewide freshwater initiative agreement",
-      "summary": "The council passed Bill 160 on first reading on December 5, with seven ayes. The bill lets the mayor enter an agreement with government agencies on Oʻahu, Kauaʻi and Hawaiʻi Island for a freshwater initiative. The water committee had recommended passage on November 17, and a County lawyer said the agreement places no funding duties on the County.",
+      "summary": "The council passed Bill 160, CD1, on second and final reading on Dec. 19, 8-0. It lets the mayor enter a freshwater initiative agreement with government agencies on Oʻahu, Kauaʻi and Hawaiʻi Island. A County lawyer said the agreement places no funding duties on the County, and a council member said it strengthens long-term water security.",
       "topics": [
         "water",
         "government"
@@ -97054,7 +97338,7 @@
       "status": "quiet",
       "pinned": false,
       "firstSeenISO": "2025-10-24",
-      "lastSeenISO": "2025-12-05",
+      "lastSeenISO": "2025-12-19",
       "signals": {
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
@@ -97077,9 +97361,23 @@
         }
       ],
       "bills": [
-        "Bill 160 (2025)"
+        "Bill 160 (2025)",
+        "Bill 2025 (2025)"
       ],
       "timeline": [
+        {
+          "dateISO": "2025-12-19",
+          "text": "Bill 160, CD1, 2025: The council passed Bill 160, a freshwater initiative agreement, on second and final reading, 8-0.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "3kFWco0N0Qo",
+            "ts": "3:02:17",
+            "retrievedISO": "2026-12-22T06:08:44.848Z",
+            "endTs": "3:03:27"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2025-12-05",
           "text": "The council passed Bill 160, on a freshwater initiative, on first reading with seven ayes.",
@@ -102641,14 +102939,14 @@
     {
       "slug": "fire-station-bills-tied-to-methodist-church-rezoning",
       "title": "Fire station bills tied to Methodist church rezoning",
-      "summary": "The Council passed Bill 94 on November 25, rezoning about 3.26 acres in Lahaina for Lahaina United Methodist Church. The church, its school and other buildings burned in the August 2023 wildfires, and the change from R2 Residential to P1 Public/Quasi-Public will help it rebuild. A committee earlier voted nine to zero to recommend the bill, with the acreage corrected to match the deed and the zoning conditions removed.",
+      "summary": "The Council passed Bill 94 on November 25, rezoning about 3.26 acres in Lahaina for Lahaina United Methodist Church. The church, its school and other buildings were destroyed in the August 2023 wildfires, and the zoning change will help it rebuild. The committee had removed the zoning conditions and rounded the acreage from 3.255 to 3.26 acres.",
       "topics": [
         "disaster-recovery",
         "land-use"
       ],
       "status": "active",
       "pinned": false,
-      "firstSeenISO": "2026-07-01",
+      "firstSeenISO": "2025-09-26",
       "lastSeenISO": "2026-11-25",
       "signals": {
         "meetingsLast30d": 1,
@@ -103012,6 +103310,45 @@
             "endTs": "0:07:12"
           },
           "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-09-26",
+          "text": "A council member said the resolution is a referral to the Planning Commission to get the process started.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ufM6Xi2soeg",
+            "ts": "1:59:43",
+            "retrievedISO": "2026-12-22T06:24:14.996Z",
+            "endTs": "2:00:13"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-09-26",
+          "text": "A council member said the request is time sensitive, citing the church's recovery funding.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ufM6Xi2soeg",
+            "ts": "1:57:20",
+            "retrievedISO": "2026-12-22T06:24:14.996Z",
+            "endTs": "1:57:50"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-09-26",
+          "text": "A council member said the church building and several other structures on its 3.255-acre property were destroyed in the August 2023 wildfires.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ufM6Xi2soeg",
+            "ts": "1:56:58",
+            "retrievedISO": "2026-12-22T06:24:14.996Z",
+            "endTs": "1:57:28"
+          },
+          "body": "County Council Meeting"
         }
       ],
       "sourceTypes": [
@@ -104462,13 +104799,13 @@
     {
       "slug": "police-department-helicopter",
       "title": "Police department helicopter",
-      "summary": "The police chief said in August 2025 that the police helicopter helped fight fires three times in the past week. In January 2025 the council passed Bill 4 on first reading, adding $450,000 for helicopter operations, after voting 9 to 0 in October 2024 to move $350,000 for a helicopter hoist. The department plans to seek bids by RFP, and the helicopter could arrive a year to a year and a half after a contract is awarded.",
+      "summary": "On Aug. 5, 2025, the police chief said the police helicopter helped fight fires three times in the past week. In January 2025, the council passed Bill 4 (2025) on first reading, adding $450,000 for helicopter operations. In October 2024, it voted 9 to 0 to move $350,000 in the police budget for a helicopter hoist.",
       "topics": [
         "public-safety"
       ],
       "status": "quiet",
       "pinned": false,
-      "firstSeenISO": "2024-05-29",
+      "firstSeenISO": "2024-05-21",
       "lastSeenISO": "2025-08-05",
       "signals": {
         "meetingsLast30d": 0,
@@ -104650,6 +104987,19 @@
             "endTs": "0:06:26"
           },
           "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2024-05-21",
+          "text": "A council member proposed shifting $500,000 within the police budget to seek helicopter contract bids.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "r3xqnPYUaUM",
+            "ts": "3:38:49",
+            "retrievedISO": "2026-12-22T06:35:36.197Z",
+            "endTs": "3:39:37"
+          },
+          "body": "County Council Meeting"
         }
       ],
       "sourceTypes": [
@@ -108229,7 +108579,7 @@
     {
       "slug": "recovery-help-for-lahaina-commercial-property-owners",
       "title": "Recovery help for Lahaina commercial property owners",
-      "summary": "At the latest meeting, a testifier said Lahaina town remains largely unbuilt since the August 2023 fires and that it is time to rebuild downtown so people have jobs. In August, a property owner said he plans an 18,000-square-foot building for businesses that lost their places, and that the parcel, part heavy industrial and part agricultural, needs a change for parking. Hundreds of businesses still need places to reopen, and no commercial property has been rebuilt and occupied.",
+      "summary": "Testimony on September 29, 2026 said Lahaina town remains largely unbuilt since the August 2023 fires, and that people need jobs and downtown should be rebuilt. In August, a property owner said he plans an 18,000-square-foot building for businesses that lost their places, and that the parcel's heavy industrial and agricultural zoning change is needed for parking. Earlier testimony said no commercial property had been rebuilt and occupied.",
       "topics": [
         "disaster-recovery",
         "economy"
@@ -108321,6 +108671,19 @@
             "ts": "0:32:50",
             "retrievedISO": "2026-10-16T15:11:48.128Z",
             "endTs": "0:33:20"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-12-19",
+          "text": "A testifier said that more than two years after the wildfires, no commercial property had been rebuilt and occupied.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "3kFWco0N0Qo",
+            "ts": "1:25:34",
+            "retrievedISO": "2026-12-22T06:08:44.848Z",
+            "endTs": "1:26:09"
           },
           "body": "County Council Meeting"
         },
@@ -109028,7 +109391,7 @@
     {
       "slug": "factory-built-housing-rules-for-lahaina-rebuild",
       "title": "Factory-built housing rules for Lahaina rebuild",
-      "summary": "On February 6, 2026, the council took up Bill 15, which sets rules for factory-built housing in the Lahaina burn zone, and amended it. One amendment requires approved factories to be in Hawaiʻi, and another uses county inspectors instead of third-party inspectors. The sponsor said survivors might have to order up to 200 of the same home from an off-island factory, and a testifier said some families won't rebuild unless costs drop and timelines speed up.",
+      "summary": "On Feb. 6, amendments to Bill 15, which sets rules for factory-built housing in the Lahaina burn zone, would require approved factories to be in Hawaiʻi and use county inspectors instead of third-party inspectors. The sponsor said survivors might have to order up to 200 identical homes from an off-island factory. Earlier, members raised concerns about inspection and liability for homes built elsewhere.",
       "topics": [
         "housing",
         "disaster-recovery"
@@ -109138,6 +109501,45 @@
             "ts": "1:08:04",
             "retrievedISO": "2026-10-17T09:43:58.708Z",
             "endTs": "1:08:34"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-01-23",
+          "text": "The vice chair said she was concerned about inspection and liability for homes built elsewhere.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "412KeqKzyWA",
+            "ts": "3:21:37",
+            "retrievedISO": "2026-12-22T06:03:48.151Z",
+            "endTs": "3:22:08"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-01-23",
+          "text": "A council member said hundreds of factory-built units have already been brought to Lahaina.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "412KeqKzyWA",
+            "ts": "3:09:15",
+            "retrievedISO": "2026-12-22T06:03:48.151Z",
+            "endTs": "3:09:50"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-01-23",
+          "text": "Bill 15 sets rules for factory-built housing in the Lahaina burn zone.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "412KeqKzyWA",
+            "ts": "3:07:14",
+            "retrievedISO": "2026-12-22T06:03:48.151Z",
+            "endTs": "3:07:50"
           },
           "body": "County Council Meeting"
         },
@@ -113242,7 +113644,7 @@
     {
       "slug": "county-hazard-mitigation-plan-update-and-federal-grants",
       "title": "County hazard mitigation plan update and federal grants",
-      "summary": "On November 7, 2025, the council adopted the updated County of Maui Hazard Mitigation Plan, eight ayes to zero, and the emergency management administrator committed to producing a final corrected version. Adoption before November 19 was needed to keep federal mitigation grant eligibility, and the plan unlocks that funding for five years. The update removed some hazards, including extreme heat and cold.",
+      "summary": "On November 7, 2025, the council adopted the 2025 update to the County of Maui Hazard Mitigation Plan (Resolution 25-174), eight ayes to zero. The emergency management administrator committed to producing a final corrected version. Adoption before November 19 was needed to keep federal hazard mitigation grant eligibility, and the approved plan unlocks that funding for five years.",
       "topics": [
         "disaster-recovery",
         "public-safety"
@@ -113555,6 +113957,19 @@
             "endTs": "0:07:02"
           },
           "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-09-26",
+          "text": "Resolution 25-174: The council referred the 2025 update to the County Hazard Mitigation Plan to committee.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ufM6Xi2soeg",
+            "ts": "1:46:46",
+            "retrievedISO": "2026-12-22T06:24:14.996Z",
+            "endTs": "1:47:19"
+          },
+          "body": "County Council Meeting"
         },
         {
           "dateISO": "2025-02-18",
@@ -117606,13 +118021,13 @@
     {
       "slug": "bill-14-priority-order-for-workforce-home-buyers",
       "title": "Bill 14 priority order for workforce home buyers",
-      "summary": "Bill 14 passed second and final reading on March 20, after the council voted 9-0 on March 6 to advance it. The bill clarifies who gets priority to buy workforce housing units. It also restores rules for documents verifying sales, which Ordinance 5875 left out by mistake.",
+      "summary": "Bill 14, which clarifies who gets priority to buy workforce housing units, passed second and final reading on March 20, after the council advanced it 9-0 on March 6. It follows Ordinance 5875 (formerly Bill 40), which made the county second in line to buy units after the resident waitlist runs out. Bill 14 also restores rules on sales verification documents that were left out of that ordinance by mistake.",
       "topics": [
         "housing"
       ],
       "status": "quiet",
       "pinned": false,
-      "firstSeenISO": "2026-02-11",
+      "firstSeenISO": "2026-01-23",
       "lastSeenISO": "2026-03-20",
       "signals": {
         "meetingsLast30d": 0,
@@ -117743,6 +118158,19 @@
             "endTs": "0:03:24"
           },
           "body": "County Council Housing and Land Use Committee"
+        },
+        {
+          "dateISO": "2026-01-23",
+          "text": "Bill 14 (2026): The council sent Bill 14, on selection priority for workforce housing ownership units, to the Housing and Land Use Committee.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "412KeqKzyWA",
+            "ts": "3:06:24",
+            "retrievedISO": "2026-12-22T06:03:48.151Z",
+            "endTs": "3:06:58"
+          },
+          "body": "County Council Meeting"
         }
       ],
       "sourceTypes": [
@@ -118588,14 +119016,14 @@
     {
       "slug": "emergency-fund-spending-and-balance",
       "title": "Emergency fund spending and balance",
-      "summary": "On Oct. 20, the committee deferred the emergency fund item after reviewing spending since recent disasters. About $78 million remains in the fund, and the Council has authorized $42 million since March. An administrator agreed to work with departments on an itemized list of spending, which members requested, and no more requests are expected now.",
+      "summary": "On October 20, 2026, the committee deferred the emergency fund item after reviewing spending following recent disasters. Since March the Council has authorized $42 million, and about $78 million remains. Members asked for an itemized breakdown of spending, and a County administrator agreed to gather one with departments.",
       "topics": [
         "government",
         "disaster-recovery"
       ],
       "status": "active",
       "pinned": false,
-      "firstSeenISO": "2024-04-01",
+      "firstSeenISO": "2023-04-20",
       "lastSeenISO": "2026-10-20",
       "signals": {
         "meetingsLast30d": 0,
@@ -118814,6 +119242,19 @@
             "endTs": "0:52:10"
           },
           "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2023-04-20",
+          "text": "Staff said the emergency fund would reach about $88 million if the council approves the mayor's $40.2 million deposit.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "-yMaueplpUU",
+            "ts": "3:15:09",
+            "retrievedISO": "2026-10-23T01:51:05.885Z",
+            "endTs": "3:15:39"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
         }
       ],
       "sourceTypes": [
@@ -118824,14 +119265,14 @@
     {
       "slug": "emergency-rental-assistance-funding",
       "title": "Emergency rental assistance funding",
-      "summary": "The rental assistance bill adding $322,248 in federal Emergency Rental Assistance money to the Department of Housing and Human Concerns budget passed first reading 9–0 on November 20, 2023. The program has helped 1,015 households, averaging $7,325 each, and wildfire-affected or displaced renters can use it. The county plans to reopen its online portal, and another $5 million awaits a signed contract.",
+      "summary": "On Dec. 1, 2023, the council voted nine to zero on second and final reading for Bill 97, adding a $322,248 federal Emergency Rental Assistance grant to the Department of Housing and Human Concerns budget. The money can help renters affected or displaced by the wildfires, and the program has until June 30, 2025 to use it. Renters must earn 80% or less of area median income, and help is capped at 18 months.",
       "topics": [
         "housing"
       ],
       "status": "quiet",
       "pinned": false,
       "firstSeenISO": "2023-01-27",
-      "lastSeenISO": "2023-11-20",
+      "lastSeenISO": "2023-12-01",
       "signals": {
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
@@ -118854,9 +119295,23 @@
         }
       ],
       "bills": [
+        "Bill 97 (2023)",
         "Bill 207 (2023)"
       ],
       "timeline": [
+        {
+          "dateISO": "2023-12-01",
+          "text": "Bill 97 CD1, second and final reading (emergency rental assistance grant): The council voted nine to zero for Bill 97, adding a $322,248 rental assistance grant to the budget.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Gjk2THB3A40",
+            "ts": "4:16:08",
+            "retrievedISO": "2026-12-22T06:50:48.975Z",
+            "endTs": "4:17:51"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2023-11-20",
           "text": "The rental assistance bill passed first reading 9–0.",
@@ -119087,7 +119542,7 @@
     {
       "slug": "emergency-water-charges-and-fee-waivers-after-disasters",
       "title": "Emergency water charges and fee waivers after disasters",
-      "summary": "As of March 2024, the water director said high water charges for homes in the burn zone are handled case by case. Bill 108 would let the Department of Water Supply add an emergency water charge and a temporary irrigation charge, and waive costs for disaster-damaged properties, which the department cannot now do at its own discretion. The bill was deferred in November 2023 and slated for the December 1 council agenda.",
+      "summary": "In March 2024, the water director said high water charges for homes in the burn zone are handled case by case. The Council passed Bill 108 on second and final reading on December 15, 2023. It adds an emergency water charge and a temporary irrigation charge, and lets the Department of Water Supply waive costs for disaster-damaged properties.",
       "topics": [
         "water",
         "disaster-recovery"
@@ -119110,6 +119565,11 @@
           "short": [
             "WAI"
           ]
+        },
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
         },
         {
           "name": "Budget, Finance, and Economic Development Committee",
@@ -119136,6 +119596,19 @@
             "endTs": "0:30:59"
           },
           "body": "County Council Water and Infrastructure Committee"
+        },
+        {
+          "dateISO": "2023-12-15",
+          "text": "Bill 108: The Council passed Bill 108, adding emergency water charges, on second and final reading.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "n-lV0Iljg1Y",
+            "ts": "5:18:13",
+            "retrievedISO": "2026-12-22T06:44:36.601Z",
+            "endTs": "5:19:57"
+          },
+          "body": "County Council Meeting"
         },
         {
           "dateISO": "2023-11-17",
@@ -119315,7 +119788,7 @@
     {
       "slug": "federal-discharge-permit-for-lahaina-wastewater-injection-we",
       "title": "Federal discharge permit for Lahaina wastewater injection wells",
-      "summary": "At the latest meeting, testifiers objected to the County's use of tax dollars on lawyers in a state Department of Health permit case. One said the County is seeking to remove fecal bacteria limits and monitoring, and warned of a statewide precedent. In June 2025 the committee backed hiring outside counsel, up to $250,000, for the Lahaina Wastewater Facility's federal discharge permit, which the County called too strict.",
+      "summary": "At the November 12, 2026 meeting, a testifier said the County is arguing in a Department of Health contested case to remove fecal bacteria limits and monitoring from the Lahaina Wastewater Facility permit, and warned this could weaken similar permits statewide. He objected to spending tax dollars on lawyers and asked to meet the mayor. In December 2025 the council voted 8-0 to hire special counsel for the permit.",
       "topics": [
         "water",
         "environment"
@@ -119414,6 +119887,19 @@
             "endTs": "0:12:31"
           },
           "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2025-12-19",
+          "text": "A council member said a hearing on the Lahaina Wastewater Facility permit is set for May 18, 2026.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "3kFWco0N0Qo",
+            "ts": "2:34:04",
+            "retrievedISO": "2026-12-22T06:08:44.848Z",
+            "endTs": "2:34:44"
+          },
+          "body": "County Council Meeting"
         },
         {
           "dateISO": "2025-06-30",
@@ -133788,7 +134274,7 @@
     {
       "slug": "funding-and-staffing-a-new-office-of-recovery",
       "title": "Funding and staffing a new Office of Recovery",
-      "summary": "The proposed budget now asks for more Office of Recovery staff, and the managing director said the planning and development team is moving into the Office of Recovery program to help with ongoing recovery. The council had recommended Bill 121 on first reading in November 2023 to fund the office, after filing two earlier bills. By December 2023, funding and positions, including a recovery manager, were moving through the council.",
+      "summary": "The proposed budget asks for more Office of Recovery staff, and the managing director said the planning and development team would move into the Office of Recovery program to help with ongoing recovery. Earlier, the Council passed Bill 121 on first reading, eight to zero, adding eight Office of Recovery positions. Second reading was expected in January.",
       "topics": [
         "disaster-recovery",
         "government"
@@ -135367,7 +135853,7 @@
     {
       "slug": "lanai-skate-park-and-youth-center-funding",
       "title": "Lānaʻi skate park and youth center funding",
-      "summary": "The Lānaʻi skate park grand opening is set for March 29. Earlier bids came in over budget, so Parks rebid the project with new funding in early 2024. A resident said then that there is no legal place to skate on the island.",
+      "summary": "The Lānaʻi skate park grand opening is set for March 29. Parks said in February 2024 that earlier bids came in over budget, so it would rebid the project with new funding. A resident testified then that there is no legal place to skate on the island.",
       "topics": [
         "culture"
       ],
@@ -135482,6 +135968,19 @@
             "ts": "2:32:41",
             "retrievedISO": "2026-10-22T14:05:23.556Z",
             "endTs": "2:33:27"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2023-04-28",
+          "text": "The council gave those and other budget-related bills final approval, with one member excused.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "5uv7tLah75o",
+            "ts": "2:26:53",
+            "retrievedISO": "2026-10-23T01:05:57.465Z",
+            "endTs": "2:27:23"
           },
           "body": "County Council Meeting"
         },
@@ -138785,7 +139284,7 @@
     {
       "slug": "wildfire-debris-removal-rules-in-bill-86",
       "title": "Wildfire debris removal rules in Bill 86",
-      "summary": "Recovery staff hope to present an alternative debris removal program in early January. The Council passed Bill 86 on final reading on October 12, letting owners choose the free government cleanup or an alternative program, whose requirements the council may adopt by resolution. Owners who skip the government program must pay licensed contractors, and no building permit can be issued until cleanup of a parcel is certified.",
+      "summary": "On May 21, 2024, the council adopted Resolution 24-91 nine to zero, setting alternative program standards for owners who did not sign up for the government debris removal program. Bill 86 (2023) passed second and final reading on October 12, 2023, letting owners choose the government program or an alternative. Owners in the burn zone cannot get a building permit until cleanup of their parcel is certified.",
       "topics": [
         "disaster-recovery",
         "environment"
@@ -138793,7 +139292,7 @@
       "status": "quiet",
       "pinned": false,
       "firstSeenISO": "2023-09-15",
-      "lastSeenISO": "2023-12-13",
+      "lastSeenISO": "2024-05-21",
       "signals": {
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
@@ -138803,12 +139302,12 @@
       "asOfISO": "2026-12-21",
       "boards": [
         {
-          "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
+          "name": "Maui County Council",
           "group": "council",
           "short": []
         },
         {
-          "name": "Maui County Council",
+          "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
           "group": "council",
           "short": []
         },
@@ -138821,9 +139320,36 @@
         }
       ],
       "bills": [
-        "Bill 86 (2023)"
+        "Bill 86 (2023)",
+        "Resolution 24-91"
       ],
       "timeline": [
+        {
+          "dateISO": "2024-05-21",
+          "text": "Resolution 24-91, alternative program standards for Maui wildfire debris removal (main motion as amended): The council adopted the amended resolution nine to zero.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "r3xqnPYUaUM",
+            "ts": "2:32:01",
+            "retrievedISO": "2026-12-22T06:35:36.197Z",
+            "endTs": "2:33:30"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2024-05-21",
+          "text": "A council member said the resolution sets standards for owners who did not sign up for the government debris removal program.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "r3xqnPYUaUM",
+            "ts": "2:27:54",
+            "retrievedISO": "2026-12-22T06:35:36.197Z",
+            "endTs": "2:28:41"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2023-12-13",
           "text": "Owners in the burn zone cannot be issued a building permit until cleanup of their parcel is certified.",
@@ -145856,7 +146382,7 @@
     {
       "slug": "rebuilding-komohana-hale-apartments",
       "title": "Rebuilding Komohana Hale apartments",
-      "summary": "A contractor has been chosen for a site assessment and early design that will shape a future design-build request for proposals to rebuild Komohana Hale Apartments. The rebuild is set to provide 40 affordable rental units, double the 20 units the project had before the Lahaina wildfires. Bill 3 would budget $2 million of the county's $4.5 million in insurance money to start the work.",
+      "summary": "As of March 18, 2026, a contractor has been chosen for a site assessment and early design to shape a future design-build request for proposals. The rebuild of Komohana Hale Apartments in Lahaina is set to support 40 affordable rental units, up from the original 20. Bill 3, on first reading in January, would budget $2 million in insurance money to start the work.",
       "topics": [
         "housing",
         "disaster-recovery"
@@ -145988,6 +146514,71 @@
             "endTs": "1:42:28"
           },
           "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-05-16",
+          "text": "Bill 59 passed on second and final reading with six ayes.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_sfvbv-Udo",
+            "ts": "6:11:58",
+            "retrievedISO": "2026-12-22T06:29:44.079Z",
+            "endTs": "6:12:51"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-05-16",
+          "text": "Bill 59 amends the 2025 budget for the Komohana Hale Apartments rebuild in West Maui.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_sfvbv-Udo",
+            "ts": "6:00:47",
+            "retrievedISO": "2026-12-22T06:29:44.079Z",
+            "endTs": "6:01:20"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-05-16",
+          "text": "A council member said West Maui has significant need for rental housing because about 80 percent of people there were renters.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_sfvbv-Udo",
+            "ts": "3:47:20",
+            "retrievedISO": "2026-12-22T06:29:44.079Z",
+            "endTs": "3:48:11"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-05-16",
+          "text": "A council member said the Housing Department is looking at a possible path forward for 240 affordable rental units in West Maui.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_sfvbv-Udo",
+            "ts": "3:45:17",
+            "retrievedISO": "2026-12-22T06:29:44.079Z",
+            "endTs": "3:46:07"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-05-16",
+          "text": "A testifier said Bill 59 is for 20 units of affordable housing in West Maui.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_sfvbv-Udo",
+            "ts": "1:54:05",
+            "retrievedISO": "2026-12-22T06:29:44.079Z",
+            "endTs": "1:54:38"
+          },
+          "body": "County Council Meeting"
         },
         {
           "dateISO": "2025-05-02",
@@ -148234,7 +148825,7 @@
     {
       "slug": "bill-111-resident-priority-list-for-affordable-homes",
       "title": "Bill 111 resident priority list for affordable homes",
-      "summary": "On May 29, 2026, a resident asked the board to put Bill 111, a 2021 bill she said was never enacted, into effect. She said it would create a county list of people wanting affordable housing and use a lottery favoring those who have lived on Maui longest. In 2023, testifiers backed funding for Bills 107 and 111 and opposed a proposed $2 million cut to the housing department.",
+      "summary": "At the May 29, 2026 meeting, a resident urged the board to put Bill 111, a 2021 bill not yet enacted, into effect. She said it would create a county list of people wanting affordable housing and use a lottery favoring those who have lived on Maui longest. In 2023, funding for the housing programs in Bills 107 and 111, about $2 million, was debated during budget talks.",
       "topics": [
         "housing"
       ],
@@ -148311,6 +148902,19 @@
         },
         {
           "dateISO": "2023-04-26",
+          "text": "The committee weighed how to fund the housing programs in Bills 107 and 111.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "qOVA0NmuMxA",
+            "ts": "5:11:31",
+            "retrievedISO": "2026-10-23T01:24:11.032Z",
+            "endTs": "5:12:41"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2023-04-26",
           "text": "A testifier called Bills 111 and 107 some of the most important housing policies the council has passed.",
           "basis": "said-at-meeting",
           "source": {
@@ -148345,6 +148949,19 @@
             "ts": "0:07:40",
             "retrievedISO": "2026-10-23T01:27:51.250Z",
             "endTs": "0:08:10"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2023-04-24",
+          "text": "The budget director said the $2 million in question covers both Bill 111 and Bill 107.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T6O6NzdbG6c",
+            "ts": "6:06:14",
+            "retrievedISO": "2026-12-22T07:06:45.507Z",
+            "endTs": "6:06:44"
           },
           "body": "County Council Budget, Finance, and Economic Development Committee"
         },
@@ -153384,7 +154001,7 @@
     {
       "slug": "bill-49-raising-council-staff-pay-scale",
       "title": "Bill 49 raising council staff pay scale",
-      "summary": "The chair deferred Bill 49 on April 21, 2025, until the committee takes up the other bills. At an April 16 budget committee hearing, the Council Services director said the bill would raise the pay scale in the county code by 30%. A county workers' union representative urged deferral, one member fully supports the bill, and another backs Council Services but not this increase.",
+      "summary": "On May 16, 2025, the council tabled Bill 49, the council staff pay plan, after the chair said there were not enough votes to pass it. A speaker said the council would vote on it the next time it meets. The bill would raise the county code pay scale by 30%; a union representative urged deferral, and members were split on it.",
       "topics": [
         "government",
         "economy"
@@ -153392,7 +154009,7 @@
       "status": "quiet",
       "pinned": false,
       "firstSeenISO": "2023-04-27",
-      "lastSeenISO": "2025-04-21",
+      "lastSeenISO": "2025-05-16",
       "signals": {
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
@@ -153401,6 +154018,11 @@
       },
       "asOfISO": "2026-12-21",
       "boards": [
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
         {
           "name": "Budget, Finance, and Economic Development Committee",
           "group": "council",
@@ -153413,6 +154035,32 @@
         "Bill 49 (2025)"
       ],
       "timeline": [
+        {
+          "dateISO": "2025-05-16",
+          "text": "Asked when Bill 49 will return, a speaker said the council would vote on it the next time it meets.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_sfvbv-Udo",
+            "ts": "6:13:52",
+            "retrievedISO": "2026-12-22T06:29:44.079Z",
+            "endTs": "6:14:36"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-05-16",
+          "text": "Bill 49 (council staff pay plan): The chair recommended tabling Bill 49, saying there were not enough votes to pass it, and no objection was raised.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_sfvbv-Udo",
+            "ts": "5:25:07",
+            "retrievedISO": "2026-12-22T06:29:44.079Z",
+            "endTs": "5:26:20"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2025-04-21",
           "text": "Bill 49: The chair deferred Bill 49 until the committee takes up the other bills.",
@@ -154437,7 +155085,7 @@
       "status": "quiet",
       "pinned": false,
       "firstSeenISO": "2023-11-03",
-      "lastSeenISO": "2023-11-28",
+      "lastSeenISO": "2023-12-01",
       "signals": {
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
@@ -154447,20 +155095,35 @@
       "asOfISO": "2026-12-21",
       "boards": [
         {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
+        {
           "name": "Budget, Finance, and Economic Development Committee",
           "group": "council",
           "short": [
             "BFED"
           ]
-        },
-        {
-          "name": "Maui County Council",
-          "group": "council",
-          "short": []
         }
       ],
-      "bills": [],
+      "bills": [
+        "Bill 104 (2023)"
+      ],
       "timeline": [
+        {
+          "dateISO": "2023-12-01",
+          "text": "A council member moved to amend Bill 104 so private housing developers must open records to the council before getting on-site infrastructure money.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Gjk2THB3A40",
+            "ts": "5:09:07",
+            "retrievedISO": "2026-12-22T06:50:48.975Z",
+            "endTs": "5:10:10"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2023-11-28",
           "text": "The bill's sponsor said she would hold off on the bill if the county uses the money for its own infrastructure.",
@@ -161320,7 +161983,7 @@
       ],
       "status": "quiet",
       "pinned": false,
-      "firstSeenISO": "2025-10-06",
+      "firstSeenISO": "2025-09-26",
       "lastSeenISO": "2025-10-06",
       "signals": {
         "meetingsLast30d": 0,
@@ -161336,9 +161999,16 @@
           "short": [
             "WAI"
           ]
+        },
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
         }
       ],
-      "bills": [],
+      "bills": [
+        "Resolution 25-177"
+      ],
       "timeline": [
         {
           "dateISO": "2025-10-06",
@@ -161482,6 +162152,19 @@
             "endTs": "0:04:27"
           },
           "body": "County Council Water and Infrastructure Committee"
+        },
+        {
+          "dateISO": "2025-09-26",
+          "text": "Resolution 25-177: The council referred a Kīhei remnant lot resolution to the Water and Infrastructure Committee.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ufM6Xi2soeg",
+            "ts": "1:52:57",
+            "retrievedISO": "2026-12-22T06:24:14.996Z",
+            "endTs": "1:53:43"
+          },
+          "body": "County Council Meeting"
         }
       ],
       "sourceTypes": [
@@ -164851,7 +165534,7 @@
     {
       "slug": "police-agreement-with-fbi-task-force",
       "title": "Police agreement with FBI task force",
-      "summary": "Where it stands: No meeting has mentioned it since March 6, 2026. On April 14, 2026, the police chief said department policy now bars taking part in 287G immigration enforcement. On March 6, the council voted 8-0 to file Resolution 26-56 about the FBI task force agreement, and the deputy chief asked it to file Bill 92. Police said the agreement is void because it was not executed properly, while earlier legal advice found it creates a financial obligation for the County.",
+      "summary": "Where it stands: No meeting has mentioned it since March 6, 2026. The police chief said on April 14 that department policy now bars taking part in 287G immigration enforcement. On March 6 the council voted 8-0 to file Resolution 26-56 about the FBI task force agreement, and the deputy police chief asked it to file Bill 92. Bill 92 would let Maui police join an FBI Joint Terrorism Task Force, and staff cited a legal opinion that the agreement creates a financial obligation for the County.",
       "topics": [
         "public-safety",
         "government"
@@ -165297,6 +165980,19 @@
             "endTs": "1:29:36"
           },
           "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-09-26",
+          "text": "On a roll call, the council voted six to one for a committee recommendation on Bill 92, an agreement with the FBI.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ufM6Xi2soeg",
+            "ts": "1:11:41",
+            "retrievedISO": "2026-12-22T06:24:14.996Z",
+            "endTs": "1:13:15"
+          },
+          "body": "County Council Meeting"
         },
         {
           "dateISO": "2025-09-05",
@@ -166778,7 +167474,7 @@
       ],
       "status": "resolved",
       "pinned": false,
-      "firstSeenISO": "2026-01-28",
+      "firstSeenISO": "2026-01-23",
       "lastSeenISO": "2026-02-18",
       "signals": {
         "meetingsLast30d": 0,
@@ -166882,6 +167578,19 @@
             "endTs": "0:49:10"
           },
           "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2026-01-23",
+          "text": "The council held Bill 17, which would repeal the social host ordinance, until its next meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "412KeqKzyWA",
+            "ts": "4:40:48",
+            "retrievedISO": "2026-12-22T06:03:48.151Z",
+            "endTs": "4:41:44"
+          },
+          "body": "County Council Meeting"
         }
       ],
       "sourceTypes": [
@@ -168964,7 +169673,7 @@
     {
       "slug": "wellhead-protection-overlay-for-county-drinking-water-wells",
       "title": "Wellhead protection overlay for county drinking water wells",
-      "summary": "Where it stands: No meeting has mentioned it since November 15, 2023. On November 15, 2023, the committee voted six ayes to recommend that the full Council pass the amended wellhead protection bill. An amendment to exclude chemical pest management near wells failed. The bill creates an overlay district that limits new high-risk land uses near county drinking water wells and requires a Water Supply permit for some other uses.",
+      "summary": "Where it stands: No meeting has mentioned it since November 15, 2023. On December 1, 2023, the council passed the groundwater protection bill, which creates a wellhead protection overlay district, on first reading, following its committee's recommendation. It would limit new high-risk land uses near county drinking water wells and require a Water Supply permit for some other uses. Groundwater supplies 70% of drinking water, and the State Department of Health's Safe Drinking Water Branch supports the bill.",
       "topics": [
         "water",
         "land-use",
@@ -168973,7 +169682,7 @@
       "status": "resolved",
       "pinned": false,
       "firstSeenISO": "2023-04-11",
-      "lastSeenISO": "2023-11-15",
+      "lastSeenISO": "2023-12-01",
       "signals": {
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
@@ -168983,20 +169692,72 @@
       "asOfISO": "2026-12-21",
       "boards": [
         {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
+        {
           "name": "Housing and Land Use Committee",
           "group": "council",
           "short": [
             "HLU"
           ]
-        },
-        {
-          "name": "Maui County Council",
-          "group": "council",
-          "short": []
         }
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2023-12-01",
+          "text": "A council member said the State Department of Health's Safe Drinking Water Branch supported the bill.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Gjk2THB3A40",
+            "ts": "1:50:17",
+            "retrievedISO": "2026-12-22T06:50:48.975Z",
+            "endTs": "1:50:47"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2023-12-01",
+          "text": "The council voted for the committee's recommendation to pass the groundwater protection bill on first reading.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Gjk2THB3A40",
+            "ts": "1:50:00",
+            "retrievedISO": "2026-12-22T06:50:48.975Z",
+            "endTs": "1:51:13"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2023-12-01",
+          "text": "A council member reported the Department of Water Supply said the bill would protect groundwater, which is 70% of the drinking water supply.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Gjk2THB3A40",
+            "ts": "1:49:57",
+            "retrievedISO": "2026-12-22T06:50:48.975Z",
+            "endTs": "1:50:27"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2023-12-01",
+          "text": "A council member said the matter had been before council committees since 2015.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Gjk2THB3A40",
+            "ts": "1:49:08",
+            "retrievedISO": "2026-12-22T06:50:48.975Z",
+            "endTs": "1:49:38"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2023-11-15",
           "text": "The wellhead protection bill moves to the full Council with the committee's recommendation to approve it.",
@@ -174351,14 +175112,14 @@
     {
       "slug": "site-study-for-a-kihei-fire-station",
       "title": "Site study for a Kīhei fire station",
-      "summary": "The Kīhei fire station site study has gone to the County Council. The study looked at five possible sites. The top two are private properties.",
+      "summary": "A study of sites for a new Kīhei fire station has gone to the County Council, the fire chief said on October 15, 2026. It looked at five sites, and the top two are private properties. The study follows the council's April 2023 approval of $150,000, by nine ayes, to look at a new South Maui fire station site.",
       "topics": [
         "public-safety",
         "land-use"
       ],
       "status": "active",
       "pinned": false,
-      "firstSeenISO": "2026-10-15",
+      "firstSeenISO": "2023-04-24",
       "lastSeenISO": "2026-10-15",
       "signals": {
         "meetingsLast30d": 0,
@@ -174372,6 +175133,13 @@
           "name": "Fire Commission",
           "group": "board",
           "short": []
+        },
+        {
+          "name": "Budget, Finance, and Economic Development Committee",
+          "group": "council",
+          "short": [
+            "BFED"
+          ]
         }
       ],
       "bills": [],
@@ -174401,6 +175169,19 @@
             "endTs": "0:11:49"
           },
           "body": "Fire Commission"
+        },
+        {
+          "dateISO": "2023-04-24",
+          "text": "Members approved $150,000, nine ayes, to look at a new South Maui fire station site.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T6O6NzdbG6c",
+            "ts": "4:44:15",
+            "retrievedISO": "2026-12-22T07:06:45.507Z",
+            "endTs": "4:45:00"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
         }
       ],
       "sourceTypes": [

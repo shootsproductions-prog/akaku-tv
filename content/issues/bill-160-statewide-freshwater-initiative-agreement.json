@@ -1,7 +1,7 @@
 {
   "slug": "bill-160-statewide-freshwater-initiative-agreement",
   "title": "Bill 160 statewide freshwater initiative agreement",
-  "summary": "The council passed Bill 160 on first reading on December 5, with seven ayes. The bill lets the mayor enter an agreement with government agencies on Oʻahu, Kauaʻi and Hawaiʻi Island for a freshwater initiative. The water committee had recommended passage on November 17, and a County lawyer said the agreement places no funding duties on the County.",
+  "summary": "The council passed Bill 160, CD1, on second and final reading on Dec. 19, 8-0. It lets the mayor enter a freshwater initiative agreement with government agencies on Oʻahu, Kauaʻi and Hawaiʻi Island. A County lawyer said the agreement places no funding duties on the County, and a council member said it strengthens long-term water security.",
   "topics": [
     "water",
     "government"
@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2025-10-24",
-  "lastSeenISO": "2025-12-05",
+  "lastSeenISO": "2025-12-19",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -32,9 +32,23 @@
     }
   ],
   "bills": [
-    "Bill 160 (2025)"
+    "Bill 160 (2025)",
+    "Bill 2025 (2025)"
   ],
   "timeline": [
+    {
+      "dateISO": "2025-12-19",
+      "text": "Bill 160, CD1, 2025: The council passed Bill 160, a freshwater initiative agreement, on second and final reading, 8-0.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3kFWco0N0Qo",
+        "ts": "3:02:17",
+        "retrievedISO": "2026-12-22T06:08:44.848Z",
+        "endTs": "3:03:27"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2025-12-05",
       "text": "The council passed Bill 160, on a freshwater initiative, on first reading with seven ayes.",

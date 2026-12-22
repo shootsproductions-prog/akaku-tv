@@ -1,14 +1,14 @@
 {
   "slug": "fire-station-bills-tied-to-methodist-church-rezoning",
   "title": "Fire station bills tied to Methodist church rezoning",
-  "summary": "The Council passed Bill 94 on November 25, rezoning about 3.26 acres in Lahaina for Lahaina United Methodist Church. The church, its school and other buildings burned in the August 2023 wildfires, and the change from R2 Residential to P1 Public/Quasi-Public will help it rebuild. A committee earlier voted nine to zero to recommend the bill, with the acreage corrected to match the deed and the zoning conditions removed.",
+  "summary": "The Council passed Bill 94 on November 25, rezoning about 3.26 acres in Lahaina for Lahaina United Methodist Church. The church, its school and other buildings were destroyed in the August 2023 wildfires, and the zoning change will help it rebuild. The committee had removed the zoning conditions and rounded the acreage from 3.255 to 3.26 acres.",
   "topics": [
     "disaster-recovery",
     "land-use"
   ],
   "status": "active",
   "pinned": false,
-  "firstSeenISO": "2026-07-01",
+  "firstSeenISO": "2025-09-26",
   "lastSeenISO": "2026-11-25",
   "signals": {
     "meetingsLast30d": 1,
@@ -372,6 +372,45 @@
         "endTs": "0:07:12"
       },
       "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2025-09-26",
+      "text": "A council member said the resolution is a referral to the Planning Commission to get the process started.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ufM6Xi2soeg",
+        "ts": "1:59:43",
+        "retrievedISO": "2026-12-22T06:24:14.996Z",
+        "endTs": "2:00:13"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-09-26",
+      "text": "A council member said the request is time sensitive, citing the church's recovery funding.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ufM6Xi2soeg",
+        "ts": "1:57:20",
+        "retrievedISO": "2026-12-22T06:24:14.996Z",
+        "endTs": "1:57:50"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-09-26",
+      "text": "A council member said the church building and several other structures on its 3.255-acre property were destroyed in the August 2023 wildfires.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ufM6Xi2soeg",
+        "ts": "1:56:58",
+        "retrievedISO": "2026-12-22T06:24:14.996Z",
+        "endTs": "1:57:28"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [

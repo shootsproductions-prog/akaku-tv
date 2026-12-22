@@ -8,7 +8,7 @@
   ],
   "status": "resolved",
   "pinned": false,
-  "firstSeenISO": "2026-01-28",
+  "firstSeenISO": "2026-01-23",
   "lastSeenISO": "2026-02-18",
   "signals": {
     "meetingsLast30d": 0,
@@ -112,6 +112,19 @@
         "endTs": "0:49:10"
       },
       "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2026-01-23",
+      "text": "The council held Bill 17, which would repeal the social host ordinance, until its next meeting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "412KeqKzyWA",
+        "ts": "4:40:48",
+        "retrievedISO": "2026-12-22T06:03:48.151Z",
+        "endTs": "4:41:44"
+      },
+      "body": "County Council Meeting"
     }
   ],
   "sourceTypes": [
