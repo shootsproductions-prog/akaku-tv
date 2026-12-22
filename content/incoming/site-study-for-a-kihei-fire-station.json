@@ -1,0 +1,57 @@
+{
+  "slug": "site-study-for-a-kihei-fire-station",
+  "title": "Site study for a Kīhei fire station",
+  "summary": "The Kīhei fire station site study has gone to the County Council. The study looked at five possible sites. The top two are private properties.",
+  "topics": [
+    "public-safety",
+    "land-use"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2026-10-15",
+  "lastSeenISO": "2026-10-15",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-21",
+  "timeline": [
+    {
+      "dateISO": "2026-10-15",
+      "text": "The study looked at five sites, and the top two are private properties.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6fIOWfH2zPA",
+        "ts": "0:15:16",
+        "endTs": "0:16:55",
+        "retrievedISO": "2026-11-04T07:35:07.900Z"
+      },
+      "body": "Fire Commission"
+    },
+    {
+      "dateISO": "2026-10-15",
+      "text": "The fire chief said the Kīhei fire station site study went to the County Council.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6fIOWfH2zPA",
+        "ts": "0:11:19",
+        "endTs": "0:11:49",
+        "retrievedISO": "2026-11-04T07:35:07.900Z"
+      },
+      "body": "Fire Commission"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Fire Commission",
+      "group": "board",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
