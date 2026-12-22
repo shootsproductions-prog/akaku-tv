@@ -48,7 +48,16 @@
       }
     ],
     "bodyType": "board",
-    "trackerIssues": [],
+    "trackerIssues": [
+      {
+        "slug": "state-transportation-asset-plan-and-highway-targets",
+        "title": "State transportation asset plan and highway targets"
+      },
+      {
+        "slug": "maui-mpo-travel-demand-model-update",
+        "title": "Maui MPO travel demand model update"
+      }
+    ],
     "boards": [
       {
         "name": "Maui MPO Technical Advisory Committee",

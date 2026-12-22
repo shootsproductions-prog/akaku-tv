@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T04:08:17.644Z",
-  "count": 551,
+  "updatedAt": "2026-12-22T04:10:27.947Z",
+  "count": 586,
   "issues": [
     {
       "slug": "2027-mass-nominations-for-county-boards",
@@ -169851,6 +169851,5061 @@
             "endTs": "2:24:15"
           },
           "body": "County Council Budget, Finance, and Economic Development Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "annual-evaluation-of-the-fire-chief",
+      "title": "Annual evaluation of the fire chief",
+      "summary": "On August 20, the commission adopted the fire chief's fiscal year 2026 evaluation as drafted and will send it in writing to the mayor and County Council. The evaluation is to be published in next month's meeting packet. Earlier, in July, commissioners turned in their evaluation forms, which were to be combined for a closed-door executive session discussion.",
+      "topics": [
+        "public-safety",
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-07-16",
+      "lastSeenISO": "2026-08-20",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Fire and Public Safety Commission",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Fire Commission",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-08-20",
+          "text": "The evaluation will appear in next month's meeting packet.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "XTkHNUi1mfA",
+            "ts": "1:25:28",
+            "retrievedISO": "2026-10-09T06:35:14.511Z",
+            "endTs": "1:25:59"
+          },
+          "body": "Fire and Public Safety Commission"
+        },
+        {
+          "dateISO": "2026-08-20",
+          "text": "Motion to adopt the fiscal year 2026 evaluation of the fire chief as drafted and transmit it to the mayor and county council: The commission adopted the fire chief's fiscal year 2026 evaluation as drafted, to be sent in writing to the mayor and County Council.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "XTkHNUi1mfA",
+            "ts": "1:24:25",
+            "retrievedISO": "2026-10-09T06:35:14.511Z",
+            "endTs": "1:25:35"
+          },
+          "body": "Fire and Public Safety Commission"
+        },
+        {
+          "dateISO": "2026-07-16",
+          "text": "The evaluation forms will be combined for discussion in an executive session (a closed-door discussion).",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "so1BNvpx4nc",
+            "ts": "2:20:23",
+            "retrievedISO": "2026-10-13T06:35:12.699Z",
+            "endTs": "2:20:53"
+          },
+          "body": "Fire Commission"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "board-of-ethics-complaints-and-confidentiality",
+      "title": "Board of Ethics complaints and confidentiality",
+      "summary": "On December 11, 2024, the board reported it set one closed-session matter for an informal hearing and declined review of another for lack of jurisdiction, referring it to another investigating body. In November it approved a press release explaining why its investigations are confidential, and set item 5B3 for an informal hearing. In October it moved complaint 247 to a formal hearing and set complaint 24-10 for an informal hearing.",
+      "topics": [
+        "government"
+      ],
+      "status": "quiet",
+      "pinned": false,
+      "firstSeenISO": "2024-10-09",
+      "lastSeenISO": "2024-12-11",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Board of Ethics",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2024-12-11",
+          "text": "Closed-session item 4A(ii): The chair reported the board voted to decline review of another matter for lack of jurisdiction and refer it to another investigating body.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "HRlW7Efgltc",
+            "ts": "0:33:08",
+            "retrievedISO": "2026-10-15T06:35:11.625Z",
+            "endTs": "0:33:39"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-12-11",
+          "text": "Closed-session item 4A(i): The chair reported the board voted to set one closed-session matter for an informal hearing.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "HRlW7Efgltc",
+            "ts": "0:32:59",
+            "retrievedISO": "2026-10-15T06:35:11.625Z",
+            "endTs": "0:33:29"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-11-25",
+          "text": "Motion confirming the executive session decisions: In open session, the board voted to confirm the decisions reported from the closed session.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9b7yeZiay24",
+            "ts": "0:28:52",
+            "retrievedISO": "2026-10-12T06:30:28.445Z",
+            "endTs": "0:29:36"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-11-25",
+          "text": "Item 5B3: In closed session, the board voted to set item 5B3 for an informal hearing.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9b7yeZiay24",
+            "ts": "0:28:09",
+            "retrievedISO": "2026-10-12T06:30:28.445Z",
+            "endTs": "0:28:39"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-11-25",
+          "text": "Item 5B2: In closed session, the board voted to deny the complaint in item 5B2.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9b7yeZiay24",
+            "ts": "0:28:02",
+            "retrievedISO": "2026-10-12T06:30:28.445Z",
+            "endTs": "0:28:32"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-11-25",
+          "text": "Item 5B1: In closed session, the board voted to decline to give an opinion on item 5B1.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9b7yeZiay24",
+            "ts": "0:27:50",
+            "retrievedISO": "2026-10-12T06:30:28.445Z",
+            "endTs": "0:28:20"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-11-25",
+          "text": "Consolidation of two complaint items: In closed session, the board voted to combine two agenda items into one matter.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9b7yeZiay24",
+            "ts": "0:26:31",
+            "retrievedISO": "2026-10-12T06:30:28.445Z",
+            "endTs": "0:27:08"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-11-25",
+          "text": "Item 5A1, request for reconsideration: In closed session, the board voted to deny reconsideration on item 5A1.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9b7yeZiay24",
+            "ts": "0:26:17",
+            "retrievedISO": "2026-10-12T06:30:28.445Z",
+            "endTs": "0:26:47"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-11-25",
+          "text": "Motion to approve and distribute a press release on confidentiality of board investigations: The board approved a press release explaining its confidentiality rules and asked that it be sent out.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9b7yeZiay24",
+            "ts": "0:18:42",
+            "retrievedISO": "2026-10-12T06:30:28.445Z",
+            "endTs": "0:19:12"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-11-25",
+          "text": "Staff will add two changes to the press release about finding past minutes and meeting recordings.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9b7yeZiay24",
+            "ts": "0:18:16",
+            "retrievedISO": "2026-10-12T06:30:28.445Z",
+            "endTs": "0:18:52"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-11-25",
+          "text": "A member moved to approve a press release explaining why the board keeps its investigations confidential.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9b7yeZiay24",
+            "ts": "0:14:59",
+            "retrievedISO": "2026-10-12T06:30:28.445Z",
+            "endTs": "0:15:40"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-11-25",
+          "text": "During public testimony, an attorney said he was confused about where the board stood in reviewing a complaint.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9b7yeZiay24",
+            "ts": "0:03:01",
+            "retrievedISO": "2026-10-12T06:30:28.445Z",
+            "endTs": "0:03:57"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-10-09",
+          "text": "Staff offered to put on the next agenda how to handle requests for confidential complaint details.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KRFrO34hjlo",
+            "ts": "0:32:29",
+            "retrievedISO": "2026-11-04T07:35:18.780Z",
+            "endTs": "0:32:59"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-10-09",
+          "text": "It reported a 7-0 vote to hold an informal hearing on complaint 24-10.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KRFrO34hjlo",
+            "ts": "0:17:36",
+            "retrievedISO": "2026-11-04T07:35:18.780Z",
+            "endTs": "0:18:06"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-10-09",
+          "text": "Executive session item deferred pending complaint 247: The board reported it deferred a second item until complaint 247 is resolved.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KRFrO34hjlo",
+            "ts": "0:16:57",
+            "retrievedISO": "2026-11-04T07:35:18.780Z",
+            "endTs": "0:17:37"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-10-09",
+          "text": "Item 3A1, complaint 247: The board reported it moved complaint 247 to a formal hearing.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KRFrO34hjlo",
+            "ts": "0:16:43",
+            "retrievedISO": "2026-11-04T07:35:18.780Z",
+            "endTs": "0:17:13"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-10-09",
+          "text": "The board agreed to hear that complainant at the start of executive session, a closed-door discussion.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KRFrO34hjlo",
+            "ts": "0:14:23",
+            "retrievedISO": "2026-11-04T07:35:18.780Z",
+            "endTs": "0:14:53"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-10-09",
+          "text": "The chair stopped a second testifier, a complainant, because board rules make the complaint confidential.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KRFrO34hjlo",
+            "ts": "0:11:22",
+            "retrievedISO": "2026-11-04T07:35:18.780Z",
+            "endTs": "0:11:59"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-10-09",
+          "text": "He said he sent the board a petition with 161 local signatures supporting the complaint.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KRFrO34hjlo",
+            "ts": "0:04:39",
+            "retrievedISO": "2026-11-04T07:35:18.780Z",
+            "endTs": "0:05:09"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-10-09",
+          "text": "A resident who said he directs Maui Causes testified on complaint item 24-10.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KRFrO34hjlo",
+            "ts": "0:02:47",
+            "retrievedISO": "2026-11-04T07:35:18.780Z",
+            "endTs": "0:03:26"
+          },
+          "body": "Board of Ethics"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "board-of-water-supply-requests-for-department-reports",
+      "title": "Board of Water Supply requests for department reports",
+      "summary": "A board member has asked that the status of the report releases stay on the agenda. In November, a member said they would email the secretary a list of reports to track. In October, the water director said one requested report cannot be released, one is being prepared for release, and one is unfinished.",
+      "topics": [
+        "water",
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-09-17",
+      "lastSeenISO": "2026-12-17",
+      "signals": {
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 3,
+        "mentionsLast30d": 1,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Maui Board of Water Supply",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Board of Water Supply",
+          "group": "board",
+          "short": [
+            "BWS"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-12-17",
+          "text": "A board member asked to keep the status of the report releases on the agenda.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "wi3gajmKzKY",
+            "ts": "1:51:29",
+            "retrievedISO": "2026-12-19T07:30:10.241Z",
+            "endTs": "1:51:59"
+          },
+          "body": "Maui Board of Water Supply"
+        },
+        {
+          "dateISO": "2026-11-19",
+          "text": "A member will email the secretary a list of reports to track on the next agenda.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "CbfC0FY-mww",
+            "ts": "0:54:11",
+            "retrievedISO": "2026-11-24T07:30:05.102Z",
+            "endTs": "0:54:41"
+          },
+          "body": "Maui Board of Water Supply"
+        },
+        {
+          "dateISO": "2026-10-15",
+          "text": "The water director said one requested report cannot be released, one is being prepared for release, and one is unfinished.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Qe82vmTlsAk",
+            "ts": "0:34:27",
+            "retrievedISO": "2026-11-04T07:35:02.969Z",
+            "endTs": "0:35:13"
+          },
+          "body": "Board of Water Supply"
+        },
+        {
+          "dateISO": "2026-09-17",
+          "text": "The chair said she will talk with the director about the list of requested reports and when they can be put on an agenda.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "mJyIAre9As4",
+            "ts": "0:16:14",
+            "retrievedISO": "2026-10-07T23:03:55.224Z",
+            "endTs": "0:16:50"
+          },
+          "body": "Board of Water Supply"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "committee-on-the-status-of-women-budget-request",
+      "title": "Committee on the Status of Women budget request",
+      "summary": "On December 15, 2026, the committee unanimously approved its fiscal year 2028 budget proposal with amendments. The chair proposed asking the mayor for $20,000. Last month, the vice chair and one member were assigned to prepare the budget, and the request is to be presented to the mayor in January.",
+      "topics": [
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2024-10-15",
+      "lastSeenISO": "2026-12-15",
+      "signals": {
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 2,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Committee on the Status of Women",
+          "group": "council",
+          "short": []
+        },
+        {
+          "name": "Maui Committee on the Status of Women",
+          "group": "council",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-12-15",
+          "text": "Motion to pass the 2028 budget proposal with the amendments: The committee unanimously approved the fiscal year 2028 budget proposal with amendments.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "7JzjJ1_8RCE",
+            "ts": "0:25:56",
+            "retrievedISO": "2026-12-19T07:30:11.525Z",
+            "endTs": "0:26:50"
+          },
+          "body": "Committee on the Status of Women"
+        },
+        {
+          "dateISO": "2026-12-15",
+          "text": "The chair proposed asking the mayor for $20,000 for fiscal year 2028.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "7JzjJ1_8RCE",
+            "ts": "0:13:23",
+            "retrievedISO": "2026-12-19T07:30:11.525Z",
+            "endTs": "0:15:01"
+          },
+          "body": "Committee on the Status of Women"
+        },
+        {
+          "dateISO": "2026-11-17",
+          "text": "The vice chair and one member will work on the budget and present it to the committee.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "bScdMp2z2cs",
+            "ts": "1:13:31",
+            "retrievedISO": "2026-11-24T07:30:06.263Z",
+            "endTs": "1:14:05"
+          },
+          "body": "Maui Committee on the Status of Women"
+        },
+        {
+          "dateISO": "2024-11-19",
+          "text": "Motion giving the chair authority to send the new budget to the mayor after review: Members voted to let the chair review the revised budget and send it to the mayor.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tDYjWoM1H-o",
+            "ts": "0:33:54",
+            "retrievedISO": "2026-10-15T06:35:20.761Z",
+            "endTs": "0:34:56"
+          },
+          "body": "Committee on the Status of Women"
+        },
+        {
+          "dateISO": "2024-11-19",
+          "text": "Motion to accept and approve the recommended budget for fiscal year 26: Members voted to approve the recommended budget for fiscal year 26.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tDYjWoM1H-o",
+            "ts": "0:32:32",
+            "retrievedISO": "2026-10-15T06:35:20.761Z",
+            "endTs": "0:33:13"
+          },
+          "body": "Committee on the Status of Women"
+        },
+        {
+          "dateISO": "2024-10-15",
+          "text": "Timing of the budget vote: Members agreed to vote on the budget at the next meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "hZ6L0Z6Gn0w",
+            "ts": "1:28:39",
+            "retrievedISO": "2026-11-04T07:35:10.258Z",
+            "endTs": "1:29:09"
+          },
+          "body": "Committee on the Status of Women"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "dps-fraud-screening-after-fraud-risk-assessment",
+      "title": "DPS fraud screening after fraud risk assessment",
+      "summary": "At the October 8 meeting, counsel said a recent audit found the county lacks uniform screening and background checks, and the interim director said Department of Personnel Services (DPS) does not currently run them. Legal counsel offered to work with the interim director to set up a post-offer background check, one done after a job offer. In August, a fraud risk assessment found no countywide nepotism policy, and the commission asked DPS for comments, costs and a timeline.",
+      "topics": [
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-08-05",
+      "lastSeenISO": "2026-10-08",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Civil Service Commission",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-10-08",
+          "text": "Legal counsel said she can work with the interim director to set up the background check for Department of Personnel Services (DPS).",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "fTuTemrBtCY",
+            "ts": "0:19:27",
+            "retrievedISO": "2026-10-11T05:51:21.505Z",
+            "endTs": "0:20:18"
+          },
+          "body": "Civil Service Commission"
+        },
+        {
+          "dateISO": "2026-10-08",
+          "text": "The interim director said Department of Personnel Services (DPS) does not currently run background checks.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "fTuTemrBtCY",
+            "ts": "0:19:00",
+            "retrievedISO": "2026-10-11T05:51:21.505Z",
+            "endTs": "0:19:30"
+          },
+          "body": "Civil Service Commission"
+        },
+        {
+          "dateISO": "2026-10-08",
+          "text": "Counsel said a recent audit found the county lacked uniform screening and background checks.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "fTuTemrBtCY",
+            "ts": "0:16:45",
+            "retrievedISO": "2026-10-11T05:51:21.505Z",
+            "endTs": "0:17:21"
+          },
+          "body": "Civil Service Commission"
+        },
+        {
+          "dateISO": "2026-10-08",
+          "text": "Legal counsel raised a post-offer background check, a check done after a job offer.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "fTuTemrBtCY",
+            "ts": "0:14:59",
+            "retrievedISO": "2026-10-11T05:51:21.505Z",
+            "endTs": "0:15:29"
+          },
+          "body": "Civil Service Commission"
+        },
+        {
+          "dateISO": "2026-08-05",
+          "text": "Department of Personnel Services (DPS) is to respond by the commission's September meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "nIulYAJQPvU",
+            "ts": "0:46:05",
+            "retrievedISO": "2026-10-13T06:35:08.656Z",
+            "endTs": "0:46:39"
+          },
+          "body": "Civil Service Commission"
+        },
+        {
+          "dateISO": "2026-08-05",
+          "text": "The commission voted to ask Department of Personnel Services (DPS) for comments, costs, and a timeline for expanding fraud screening.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "nIulYAJQPvU",
+            "ts": "0:44:56",
+            "retrievedISO": "2026-10-13T06:35:08.656Z",
+            "endTs": "0:45:50"
+          },
+          "body": "Civil Service Commission"
+        },
+        {
+          "dateISO": "2026-08-05",
+          "text": "The fraud risk assessment found the county has no countywide nepotism policy, meaning rules on hiring relatives.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "nIulYAJQPvU",
+            "ts": "0:34:50",
+            "retrievedISO": "2026-10-13T06:35:08.656Z",
+            "endTs": "0:35:20"
+          },
+          "body": "Civil Service Commission"
+        },
+        {
+          "dateISO": "2026-08-05",
+          "text": "A County Council committee asked the commission to comment on fraud risk findings about Department of Personnel Services (DPS), the county personnel department.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "nIulYAJQPvU",
+            "ts": "0:32:45",
+            "retrievedISO": "2026-10-13T06:35:08.656Z",
+            "endTs": "0:33:23"
+          },
+          "body": "Civil Service Commission"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "east-maui-stream-diversion-above-october-cap",
+      "title": "East Maui stream diversion above October cap",
+      "summary": "A company diverted 32.75 million gallons a day in October, above its 31.5 million gallon cap, according to a report presented December 4. In a letter, the company offered to take less water the next month. The director said the company plans to do more monitoring of its water diversions.",
+      "topics": [
+        "water",
+        "environment"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-12-04",
+      "lastSeenISO": "2026-12-04",
+      "signals": {
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 3,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "East Maui Water Board",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-12-04",
+          "text": "The director said the company plans to do more monitoring of its water diversions.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "lVEx1B4fmQc",
+            "ts": "1:25:36",
+            "retrievedISO": "2026-12-11T07:30:05.918Z",
+            "endTs": "1:26:06"
+          },
+          "body": "East Maui Water Board"
+        },
+        {
+          "dateISO": "2026-12-04",
+          "text": "The company offered in a letter to take less water the next month.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "lVEx1B4fmQc",
+            "ts": "1:25:17",
+            "retrievedISO": "2026-12-11T07:30:05.918Z",
+            "endTs": "1:25:47"
+          },
+          "body": "East Maui Water Board"
+        },
+        {
+          "dateISO": "2026-12-04",
+          "text": "A company diverted 32.75 million gallons a day in October when the cap was 31.5 million.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "lVEx1B4fmQc",
+            "ts": "1:25:01",
+            "retrievedISO": "2026-12-11T07:30:05.918Z",
+            "endTs": "1:25:32"
+          },
+          "body": "East Maui Water Board"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "east-maui-water-board-community-meetings",
+      "title": "East Maui water board community meetings",
+      "summary": "The board held its first community meeting in Kula, as the director reported on November 6. It is gathering input on water from community and stakeholder meetings, and staff will start reviewing a report compiled from the stakeholder meeting minutes. A planned Upcountry and Kula meeting had been canceled after a tropical storm in August and was to be rescheduled.",
+      "topics": [
+        "water",
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-05-15",
+      "lastSeenISO": "2026-11-06",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "East Maui Water Authority",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "East Maui Regional Community Board",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-11-06",
+          "text": "Staff will start reviewing a report compiled from the stakeholder meeting minutes.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ddYnwU1uHAk",
+            "ts": "0:45:36",
+            "retrievedISO": "2026-12-04T07:30:06.708Z",
+            "endTs": "0:46:06"
+          },
+          "body": "East Maui Water Authority"
+        },
+        {
+          "dateISO": "2026-11-06",
+          "text": "The board is gathering input on water from community and stakeholder meetings.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ddYnwU1uHAk",
+            "ts": "0:44:47",
+            "retrievedISO": "2026-12-04T07:30:06.708Z",
+            "endTs": "0:45:22"
+          },
+          "body": "East Maui Water Authority"
+        },
+        {
+          "dateISO": "2026-11-06",
+          "text": "The director said the board held its first community meeting in Kula.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ddYnwU1uHAk",
+            "ts": "0:06:11",
+            "retrievedISO": "2026-12-04T07:30:06.708Z",
+            "endTs": "0:06:41"
+          },
+          "body": "East Maui Water Authority"
+        },
+        {
+          "dateISO": "2026-08-20",
+          "text": "A planned community meeting in Upcountry and Kula was canceled after a tropical storm.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9vFQege7xis",
+            "ts": "0:00:37",
+            "retrievedISO": "2026-10-07T23:26:09.917Z",
+            "endTs": "0:01:07"
+          },
+          "body": "East Maui Regional Community Board"
+        },
+        {
+          "dateISO": "2026-05-15",
+          "text": "Staff may work with the parks department on timing for the community meetings.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "6QAT7xS4o6U",
+            "ts": "0:50:48",
+            "retrievedISO": "2026-10-09T06:35:05.182Z",
+            "endTs": "0:51:18"
+          },
+          "body": "East Maui Regional Community Board"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "east-maui-water-board-director-performance-review",
+      "title": "East Maui water board director performance review",
+      "summary": "The board approved the timeline and evaluation process for the director's annual performance review on December 4, 2026. Earlier, on May 15, board members signed the director's evaluation documents, with one signed copy of the report going to the mayor and council. The review criteria trace back to December 2024, when the board formed a group of two to five members to draft them.",
+      "topics": [
+        "water",
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2024-11-14",
+      "lastSeenISO": "2026-12-04",
+      "signals": {
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 1,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "East Maui Water Board",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "East Maui Regional Community Board",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-12-04",
+          "text": "Motion to accept the timeline and evaluation process for the director's annual performance review: The board approved the timeline and evaluation process for the director's annual performance review.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "lVEx1B4fmQc",
+            "ts": "0:59:30",
+            "retrievedISO": "2026-12-11T07:30:05.918Z",
+            "endTs": "1:00:30"
+          },
+          "body": "East Maui Water Board"
+        },
+        {
+          "dateISO": "2026-05-15",
+          "text": "One signed copy of the evaluation report goes to the mayor and council.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "6QAT7xS4o6U",
+            "ts": "0:55:31",
+            "retrievedISO": "2026-10-09T06:35:05.182Z",
+            "endTs": "0:56:01"
+          },
+          "body": "East Maui Regional Community Board"
+        },
+        {
+          "dateISO": "2024-12-12",
+          "text": "Motion to name members of the performance criteria group: The board voted on a motion naming members of the performance criteria group.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "2obBIqFggos",
+            "ts": "1:38:58",
+            "retrievedISO": "2026-10-09T06:35:06.415Z",
+            "endTs": "1:40:42"
+          },
+          "body": "East Maui Regional Community Board"
+        },
+        {
+          "dateISO": "2024-12-12",
+          "text": "The board voted to form a group of two to five members to draft review criteria for the director.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "2obBIqFggos",
+            "ts": "1:36:54",
+            "retrievedISO": "2026-10-09T06:35:06.415Z",
+            "endTs": "1:37:41"
+          },
+          "body": "East Maui Regional Community Board"
+        },
+        {
+          "dateISO": "2024-11-14",
+          "text": "Members are asked to send ideas for the director's goals to the board secretary.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "5iHkOVL1-vQ",
+            "ts": "0:46:49",
+            "retrievedISO": "2026-10-09T06:35:08.811Z",
+            "endTs": "0:47:21"
+          },
+          "body": "East Maui Regional Community Board"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "ethics-board-review-of-gift-guide-and-gift-laws",
+      "title": "Ethics board review of gift guide and gift laws",
+      "summary": "A working group's report on new gift rules was shared with the board for information only in November 2026, and the board expects to discuss and decide on it at its January meeting. In July 2026 the board dissolved its earlier gift guidelines working group and formed a new one to recommend updated gift guidelines for county departments and employees. The effort began in late 2024, when the board voted to send out its gift guide and then formed a group to review it.",
+      "topics": [
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2024-10-09",
+      "lastSeenISO": "2026-11-04",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Maui Board of Ethics",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Board of Ethics",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-11-04",
+          "text": "The board will discuss and decide on the gift rules report at its January meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "COZSeMAHJy0",
+            "ts": "0:33:20",
+            "retrievedISO": "2026-12-05T07:30:08.903Z",
+            "endTs": "0:33:50"
+          },
+          "body": "Maui Board of Ethics"
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "A working group's report on new gift rules was shared for information only.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "COZSeMAHJy0",
+            "ts": "0:32:53",
+            "retrievedISO": "2026-12-05T07:30:08.903Z",
+            "endTs": "0:33:29"
+          },
+          "body": "Maui Board of Ethics"
+        },
+        {
+          "dateISO": "2026-07-08",
+          "text": "Motion to reconstitute the PIG on gift guidelines: The board formed a new working group to recommend updated gift guidelines for county departments and employees.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "YK2UGucRt-Q",
+            "ts": "0:35:33",
+            "retrievedISO": "2026-10-13T06:35:18.488Z",
+            "endTs": "0:36:25"
+          },
+          "body": "Maui Board of Ethics"
+        },
+        {
+          "dateISO": "2026-07-08",
+          "text": "Motion to dissolve the PIG on gifts established May 14, 2025: The board dissolved the gift guidelines working group it set up in May 2025.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "YK2UGucRt-Q",
+            "ts": "0:34:26",
+            "retrievedISO": "2026-10-13T06:35:18.488Z",
+            "endTs": "0:35:05"
+          },
+          "body": "Maui Board of Ethics"
+        },
+        {
+          "dateISO": "2024-11-25",
+          "text": "Motion to form a small working group on the gift guide: The board voted to form a small working group to review its gift guide and suggest changes to gift laws.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9b7yeZiay24",
+            "ts": "0:10:48",
+            "retrievedISO": "2026-10-12T06:30:28.445Z",
+            "endTs": "0:11:42"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-11-25",
+          "text": "A member said a small working group would check if the board's gift guide is adequate and suggest improvements to the law.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9b7yeZiay24",
+            "ts": "0:10:30",
+            "retrievedISO": "2026-10-12T06:30:28.445Z",
+            "endTs": "0:11:03"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-10-09",
+          "text": "Motion to disseminate the gift guide and memo as currently written: The board voted to send out the gift guide and memo as currently written and take up other ideas at the next meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KRFrO34hjlo",
+            "ts": "0:23:55",
+            "retrievedISO": "2026-11-04T07:35:18.780Z",
+            "endTs": "0:24:39"
+          },
+          "body": "Board of Ethics"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "front-street-project-shoreline-setback-variance",
+      "title": "Front Street project shoreline setback variance",
+      "summary": "At the latest meeting, a board member called the second project's submittal incomplete, saying the drawings did not show the building outside the 40-foot shoreline setback and put the setback line in the middle of the main house. The project asks for a variance to build closer to the ocean, which the Maui Planning Commission could vote down or change. The project team said it is not a rebuild, since that part of the lot was undeveloped before.",
+      "topics": [
+        "land-use",
+        "disaster-recovery",
+        "environment"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-10-06",
+      "lastSeenISO": "2026-10-06",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-10-06",
+          "text": "A board member said the drawings show the 40-foot shoreline setback line landing in the middle of the main house.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "1:23:23",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "1:23:53"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "The planner said the setback variance is a discretionary permit the Maui Planning Commission could vote down or change.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "1:21:28",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "1:21:59"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "The second project also asks for a shoreline setback variance, which is permission to build closer to the ocean than rules allow.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "0:44:47",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "0:45:17"
+          }
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "kupuna-mental-health-presentation-planned",
+      "title": "Kūpuna mental health presentation planned",
+      "summary": "In November a Council on Aging member was working on a mental health and aging presentation, but speakers had not agreed for December. In December the discussion was set for February or March of next year.",
+      "topics": [
+        "health"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-11-10",
+      "lastSeenISO": "2026-11-10",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-11-10",
+          "text": "A member is working on a mental health and aging presentation, but speakers have not yet agreed for December.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "u7UZ1_uGDcE",
+            "ts": "0:59:50",
+            "retrievedISO": "2026-11-14T07:30:04.283Z",
+            "endTs": "1:00:21"
+          },
+          "body": "Maui County Council"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "lanai-water-management-area-designation",
+      "title": "Lānaʻi water management area designation",
+      "summary": "The Commission on Water Resource Management plans a meeting about making Lānaʻi a water management area, which a testifier said is set for December 16th and which is currently scheduled on Zoom. The chair said he would like a water workshop for commissioners. He said a designation would put Lānaʻi's water under the commission, not the Lānaʻi water company, and that the commission was supposed to visit Lānaʻi every October.",
+      "topics": [
+        "water",
+        "government"
+      ],
+      "status": "quiet",
+      "pinned": false,
+      "firstSeenISO": "2024-11-22",
+      "lastSeenISO": "2024-11-22",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Lānaʻi Planning Commission",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2024-11-22",
+          "text": "The chair said the meeting is currently scheduled as a Zoom meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "purcMuxRmiM",
+            "ts": "0:54:12",
+            "retrievedISO": "2026-10-15T06:35:17.710Z",
+            "endTs": "0:54:42"
+          },
+          "body": "Lānaʻi Planning Commission"
+        },
+        {
+          "dateISO": "2024-11-22",
+          "text": "The chair said the water commission was supposed to come to Lānaʻi every October to revisit the issue.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "purcMuxRmiM",
+            "ts": "0:53:18",
+            "retrievedISO": "2026-10-15T06:35:17.710Z",
+            "endTs": "0:53:48"
+          },
+          "body": "Lānaʻi Planning Commission"
+        },
+        {
+          "dateISO": "2024-11-22",
+          "text": "The chair said a designation would mean that commission, not the Lānaʻi water company, would manage Lānaʻi's water.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "purcMuxRmiM",
+            "ts": "0:53:00",
+            "retrievedISO": "2026-10-15T06:35:17.710Z",
+            "endTs": "0:53:30"
+          },
+          "body": "Lānaʻi Planning Commission"
+        },
+        {
+          "dateISO": "2024-11-22",
+          "text": "The Commission on Water Resource Management plans a meeting about making Lānaʻi a water management area.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "purcMuxRmiM",
+            "ts": "0:52:27",
+            "retrievedISO": "2026-10-15T06:35:17.710Z",
+            "endTs": "0:53:12"
+          },
+          "body": "Lānaʻi Planning Commission"
+        },
+        {
+          "dateISO": "2024-11-22",
+          "text": "A testifier said a water meeting for Lānaʻi is set for December 16th.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "purcMuxRmiM",
+            "ts": "0:50:36",
+            "retrievedISO": "2026-10-15T06:35:17.710Z",
+            "endTs": "0:51:06"
+          },
+          "body": "Lānaʻi Planning Commission"
+        },
+        {
+          "dateISO": "2024-11-22",
+          "text": "The chair said he would like a water workshop for commissioners.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "purcMuxRmiM",
+            "ts": "0:30:00",
+            "retrievedISO": "2026-10-15T06:35:17.710Z",
+            "endTs": "0:30:30"
+          },
+          "body": "Lānaʻi Planning Commission"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "liquor-board-questions-delays-in-bringing-cases-forward",
+      "title": "Liquor board questions delays in bringing cases forward",
+      "summary": "The board lost its quorum on December 3, so it could discuss its caseload but take no action, and the chair carried the scheduling item over to the next meeting. Members questioned gaps in the department's list of pending cases, asking how waiting a year or two to bring a case forward protects the public. The department will provide a more complete list, including cases not going before the board.",
+      "topics": [
+        "public-safety",
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-12-02",
+      "lastSeenISO": "2026-12-03",
+      "signals": {
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 3,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Liquor Board Weighs Fines in .359 BAC Over-Service Case",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-12-03",
+          "text": "The department will provide a more complete case list that includes cases not going before the board.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ZsBkLWu0OKw",
+            "ts": "2:17:58",
+            "retrievedISO": "2026-12-13T07:30:06.978Z",
+            "endTs": "2:18:31"
+          },
+          "body": "Liquor Board Weighs Fines in .359 BAC Over-Service Case"
+        },
+        {
+          "dateISO": "2026-12-03",
+          "text": "Board members questioned gaps in the department's list of pending cases.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ZsBkLWu0OKw",
+            "ts": "1:55:21",
+            "retrievedISO": "2026-12-13T07:30:06.978Z",
+            "endTs": "1:56:38"
+          },
+          "body": "Liquor Board Weighs Fines in .359 BAC Over-Service Case"
+        },
+        {
+          "dateISO": "2026-12-03",
+          "text": "Agenda item on scheduling hearings and expected caseload: The chair carried the caseload discussion over to the next meeting because the board lost its quorum.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ZsBkLWu0OKw",
+            "ts": "1:53:28",
+            "retrievedISO": "2026-12-13T07:30:06.978Z",
+            "endTs": "1:54:24"
+          },
+          "body": "Liquor Board Weighs Fines in .359 BAC Over-Service Case"
+        },
+        {
+          "dateISO": "2026-12-03",
+          "text": "The board lost its quorum, so it could discuss its caseload but take no action.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ZsBkLWu0OKw",
+            "ts": "1:53:06",
+            "retrievedISO": "2026-12-13T07:30:06.978Z",
+            "endTs": "1:53:58"
+          },
+          "body": "Liquor Board Weighs Fines in .359 BAC Over-Service Case"
+        },
+        {
+          "dateISO": "2026-12-02",
+          "text": "The chair said no decision on scheduling more hearings could be made, but members can think about days that work.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KPHq_pZ3I2I",
+            "ts": "2:18:30",
+            "retrievedISO": "2026-12-13T07:30:08.799Z",
+            "endTs": "2:19:00"
+          }
+        },
+        {
+          "dateISO": "2026-12-02",
+          "text": "The board was told a more refined, complete list of cases will be provided.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KPHq_pZ3I2I",
+            "ts": "2:07:24",
+            "retrievedISO": "2026-12-13T07:30:08.799Z",
+            "endTs": "2:07:54"
+          }
+        },
+        {
+          "dateISO": "2026-12-02",
+          "text": "A member asked why no early-2026 cases were on the case list.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "KPHq_pZ3I2I",
+            "ts": "1:54:35",
+            "retrievedISO": "2026-12-13T07:30:08.799Z",
+            "endTs": "1:55:05"
+          }
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "liquor-control-director-performance-evaluation",
+      "title": "Liquor Control director performance evaluation",
+      "summary": "On December 8, 2026, the commission accepted the compiled comments for the director's performance evaluation and chose an \"exceeds\" rating on job knowledge, a category that had been split evenly. The director had said in November he would not submit a self-evaluation because his time in the job is short. Commissioners had agreed to turn in their reviews by November 20 so the review could be put together at the December 8 meeting.",
+      "topics": [
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2024-11-13",
+      "lastSeenISO": "2026-12-08",
+      "signals": {
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 2,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Liquor Control Commission",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-12-08",
+          "text": "Item three, job knowledge rating in the director's evaluation: The commission chose an “exceeds” rating for the director on job knowledge, which had been split evenly.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TiXTFhlnFHQ",
+            "ts": "2:44:23",
+            "retrievedISO": "2026-12-12T07:35:02.881Z",
+            "endTs": "2:45:22"
+          },
+          "body": "Liquor Control Commission"
+        },
+        {
+          "dateISO": "2026-12-08",
+          "text": "Compiled comments for the director's performance evaluation: The commission accepted the compiled comments for the director's performance evaluation.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TiXTFhlnFHQ",
+            "ts": "2:41:45",
+            "retrievedISO": "2026-12-12T07:35:02.881Z",
+            "endTs": "2:43:13"
+          },
+          "body": "Liquor Control Commission"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "Commissioners will put together the director's review at the December 8 meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "-_32YWWsXRA",
+            "ts": "2:59:27",
+            "retrievedISO": "2026-11-17T07:30:07.868Z",
+            "endTs": "2:59:57"
+          },
+          "body": "Liquor Control Commission"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "Commissioners agreed to turn in their reviews of the director by November 20.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "-_32YWWsXRA",
+            "ts": "2:58:12",
+            "retrievedISO": "2026-11-17T07:30:07.868Z",
+            "endTs": "2:58:43"
+          },
+          "body": "Liquor Control Commission"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "The director said he will not submit a self-evaluation because his time in the job is short.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "-_32YWWsXRA",
+            "ts": "2:52:24",
+            "retrievedISO": "2026-11-17T07:30:07.868Z",
+            "endTs": "2:53:00"
+          },
+          "body": "Liquor Control Commission"
+        },
+        {
+          "dateISO": "2024-12-11",
+          "text": "Staff will provide an updated consolidated review with everyone's comments.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "b_aRz1x3jDA",
+            "ts": "0:27:20",
+            "retrievedISO": "2026-10-15T06:35:10.705Z",
+            "endTs": "0:27:52"
+          },
+          "body": "Liquor Control Commission"
+        },
+        {
+          "dateISO": "2024-12-11",
+          "text": "Defer finalizing the director's performance evaluation to January's agenda: The motion to defer the final director evaluation to January passed unanimously.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "b_aRz1x3jDA",
+            "ts": "0:26:58",
+            "retrievedISO": "2026-10-15T06:35:10.705Z",
+            "endTs": "0:27:32"
+          },
+          "body": "Liquor Control Commission"
+        },
+        {
+          "dateISO": "2024-12-11",
+          "text": "Commissioners can still add written input through the online survey.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "b_aRz1x3jDA",
+            "ts": "0:26:21",
+            "retrievedISO": "2026-10-15T06:35:10.705Z",
+            "endTs": "0:26:56"
+          },
+          "body": "Liquor Control Commission"
+        },
+        {
+          "dateISO": "2024-12-11",
+          "text": "Commissioners moved to put the final director evaluation on the January agenda.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "b_aRz1x3jDA",
+            "ts": "0:24:25",
+            "retrievedISO": "2026-10-15T06:35:10.705Z",
+            "endTs": "0:24:59"
+          },
+          "body": "Liquor Control Commission"
+        },
+        {
+          "dateISO": "2024-12-11",
+          "text": "Accept the director's self-evaluation: The commission accepted the director's self-evaluation.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "b_aRz1x3jDA",
+            "ts": "0:21:59",
+            "retrievedISO": "2026-10-15T06:35:10.705Z",
+            "endTs": "0:22:55"
+          },
+          "body": "Liquor Control Commission"
+        },
+        {
+          "dateISO": "2024-11-13",
+          "text": "Commissioners set December 3rd or earlier as the due date for their director reviews.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ANUL26xJBj4",
+            "ts": "1:48:24",
+            "retrievedISO": "2026-10-15T06:35:23.973Z",
+            "endTs": "1:49:22"
+          },
+          "body": "Liquor Control Commission"
+        },
+        {
+          "dateISO": "2024-11-13",
+          "text": "The vice chair will compile the commissioners' individual reviews of the director.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ANUL26xJBj4",
+            "ts": "1:40:56",
+            "retrievedISO": "2026-10-15T06:35:23.973Z",
+            "endTs": "1:41:26"
+          },
+          "body": "Liquor Control Commission"
+        },
+        {
+          "dateISO": "2024-11-13",
+          "text": "Staff will send commissioners an online survey form for their director reviews once it is checked.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ANUL26xJBj4",
+            "ts": "1:32:22",
+            "retrievedISO": "2026-10-15T06:35:23.973Z",
+            "endTs": "1:32:52"
+          },
+          "body": "Liquor Control Commission"
+        },
+        {
+          "dateISO": "2024-11-13",
+          "text": "Addendum to the director's goals report: Commissioners had no objection to the director adding a list of his wildfire recovery work to his goals report.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ANUL26xJBj4",
+            "ts": "1:23:01",
+            "retrievedISO": "2026-10-15T06:35:23.973Z",
+            "endTs": "1:23:35"
+          },
+          "body": "Liquor Control Commission"
+        },
+        {
+          "dateISO": "2024-11-13",
+          "text": "The director will provide an addendum listing his wildfire recovery work.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ANUL26xJBj4",
+            "ts": "1:22:25",
+            "retrievedISO": "2026-10-15T06:35:23.973Z",
+            "endTs": "1:23:35"
+          },
+          "body": "Liquor Control Commission"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "maui-mpo-travel-demand-model-update",
+      "title": "Maui MPO travel demand model update",
+      "summary": "The executive director said on October 6, 2026, that the kickoff for a travel demand model update contract is set for tomorrow. No other developments or background facts were provided.",
+      "topics": [
+        "transportation"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-10-06",
+      "lastSeenISO": "2026-10-06",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Maui MPO Technical Advisory Committee",
+          "group": "board",
+          "short": [
+            "MPO TAC"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-10-06",
+          "text": "The executive director said the kickoff for a travel demand model update contract is tomorrow.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "f_ubbsOcBHI",
+            "ts": "0:13:29",
+            "retrievedISO": "2026-10-07T20:19:45.348Z",
+            "endTs": "0:13:59"
+          },
+          "body": "Maui MPO Technical Advisory Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "mpo-project-ranking-changes-and-crash-maps",
+      "title": "MPO project ranking changes and crash maps",
+      "summary": "At the October 6 meeting, staff proposed giving committee members a full month to review Transportation Improvement Program items before they reach the policy board. They shared draft goals for ranking projects, including tracking roads with serious injuries and deaths, and will send the draft changes to members for feedback. Staff have raw crash data but must remove sensitive details before posting public maps, and offered to show maps to individual members.",
+      "topics": [
+        "transportation",
+        "public-safety"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-10-06",
+      "lastSeenISO": "2026-10-06",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Maui MPO Technical Advisory Committee",
+          "group": "board",
+          "short": [
+            "MPO TAC"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-10-06",
+          "text": "Staff offered to show crash maps to individual members, with notes on how the data was collected.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "f_ubbsOcBHI",
+            "ts": "0:33:06",
+            "retrievedISO": "2026-10-07T20:19:45.348Z",
+            "endTs": "0:33:38"
+          },
+          "body": "Maui MPO Technical Advisory Committee"
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "Staff said they have raw crash data but need to remove sensitive details before posting maps publicly.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "f_ubbsOcBHI",
+            "ts": "0:32:35",
+            "retrievedISO": "2026-10-07T20:19:45.348Z",
+            "endTs": "0:33:38"
+          },
+          "body": "Maui MPO Technical Advisory Committee"
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "Staff will send the draft project ranking changes to committee members for feedback.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "f_ubbsOcBHI",
+            "ts": "0:28:57",
+            "retrievedISO": "2026-10-07T20:19:45.348Z",
+            "endTs": "0:29:27"
+          },
+          "body": "Maui MPO Technical Advisory Committee"
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "Staff shared draft goals for ranking projects, including tracking roads where serious injuries and deaths happen.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "f_ubbsOcBHI",
+            "ts": "0:22:29",
+            "retrievedISO": "2026-10-07T20:19:45.348Z",
+            "endTs": "0:23:10"
+          },
+          "body": "Maui MPO Technical Advisory Committee"
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "Staff proposed giving committee members a full month to review Transportation Improvement Program items before they go to the policy board.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "f_ubbsOcBHI",
+            "ts": "0:17:46",
+            "retrievedISO": "2026-10-07T20:19:45.348Z",
+            "endTs": "0:19:00"
+          },
+          "body": "Maui MPO Technical Advisory Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "plan-for-a-new-fire-department-dispatch-center",
+      "title": "Plan for a new fire department dispatch center",
+      "summary": "The fire chief presented the department's FY28 budget request on October 15. It includes two captain positions to help build a new fire dispatch center. In September, an assistant chief said a study on a fire department dispatch center should report later this year or early next year.",
+      "topics": [
+        "public-safety"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-09-17",
+      "lastSeenISO": "2026-10-15",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Fire Commission",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Maui Fire & Public Safety Commission",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-10-15",
+          "text": "The request includes two captain positions to help build a new fire dispatch center.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "6fIOWfH2zPA",
+            "ts": "1:25:01",
+            "retrievedISO": "2026-11-04T07:35:07.900Z",
+            "endTs": "1:25:31"
+          },
+          "body": "Fire Commission"
+        },
+        {
+          "dateISO": "2026-10-15",
+          "text": "The chief presented the department's FY28 budget request.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "6fIOWfH2zPA",
+            "ts": "1:23:45",
+            "retrievedISO": "2026-11-04T07:35:07.900Z",
+            "endTs": "1:24:15"
+          },
+          "body": "Fire Commission"
+        },
+        {
+          "dateISO": "2026-09-17",
+          "text": "An assistant chief said a study on a fire department dispatch center should report later this year or early next year.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "fDPADbFyXaI",
+            "ts": "0:57:03",
+            "retrievedISO": "2026-10-07T23:03:52.575Z",
+            "endTs": "0:58:07"
+          },
+          "body": "Maui Fire & Public Safety Commission"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "police-chief-placed-on-leave-and-acting-chief-named",
+      "title": "Police chief placed on leave and acting chief named",
+      "summary": "Police Chief John Pelletier filed a lawsuit on December 4 against the mayor, six commissioners and the county over being placed on leave, the chair said on December 16. The Maui Police Commission put him on paid administrative leave in October and named the deputy chief acting chief. On November 18 it voted to start a second independent investigation, and he remains on leave.",
+      "topics": [
+        "public-safety",
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-10-07",
+      "lastSeenISO": "2026-12-16",
+      "signals": {
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 4,
+        "mentionsLast30d": 1,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Police Commission",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-12-16",
+          "text": "The chair said the police chief filed a lawsuit on December 4 against the mayor, six commissioners and the county over being placed on leave.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "cYJWnU-nNm0",
+            "ts": "3:02:05",
+            "retrievedISO": "2026-12-20T07:30:08.816Z",
+            "endTs": "3:02:35"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-11-18",
+          "text": "Chief Pelletier remains on paid administrative leave.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TJBeV86sfVM",
+            "ts": "5:06:03",
+            "retrievedISO": "2026-11-24T00:32:44.140Z",
+            "endTs": "5:06:33"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-11-18",
+          "text": "A commissioner moved to keep the chief on leave until the independent investigation is complete.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TJBeV86sfVM",
+            "ts": "5:05:09",
+            "retrievedISO": "2026-11-24T00:32:44.140Z",
+            "endTs": "5:05:46"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-11-18",
+          "text": "He said commissioners would be sued individually if the chief is not reinstated.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TJBeV86sfVM",
+            "ts": "4:41:14",
+            "retrievedISO": "2026-11-24T00:32:44.140Z",
+            "endTs": "4:41:44"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-11-18",
+          "text": "The chief's attorney said the County Charter requires a contested hearing before any discipline.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TJBeV86sfVM",
+            "ts": "4:40:59",
+            "retrievedISO": "2026-11-24T00:32:44.140Z",
+            "endTs": "4:41:29"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-11-18",
+          "text": "The chair said the chief's presence at work would hurt the investigation and department operations.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TJBeV86sfVM",
+            "ts": "4:33:34",
+            "retrievedISO": "2026-11-24T00:32:44.140Z",
+            "endTs": "4:34:19"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-11-18",
+          "text": "That motion passed with seven yes votes.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TJBeV86sfVM",
+            "ts": "4:32:05",
+            "retrievedISO": "2026-11-24T00:32:44.140Z",
+            "endTs": "4:32:35"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-11-18",
+          "text": "The chair called for a motion to start a second independent investigation into the chief.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TJBeV86sfVM",
+            "ts": "4:30:30",
+            "retrievedISO": "2026-11-24T00:32:44.140Z",
+            "endTs": "4:31:00"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-11-18",
+          "text": "Other speakers said the chief should be replaced.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TJBeV86sfVM",
+            "ts": "1:19:06",
+            "retrievedISO": "2026-11-24T00:32:44.140Z",
+            "endTs": "1:19:36"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-11-18",
+          "text": "Some speakers asked the commission to reinstate Chief John Pelletier.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TJBeV86sfVM",
+            "ts": "0:15:41",
+            "retrievedISO": "2026-11-24T00:32:44.140Z",
+            "endTs": "0:16:11"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-13",
+          "text": "The commission approved the appointment 6 to 0.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JaWeI22GkDY",
+            "ts": "0:03:05",
+            "retrievedISO": "2026-10-14T06:40:05.076Z",
+            "endTs": "0:03:35"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-13",
+          "text": "The chair said the deputy chief accepted the role of acting chief.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JaWeI22GkDY",
+            "ts": "0:02:47",
+            "retrievedISO": "2026-10-14T06:40:05.076Z",
+            "endTs": "0:03:17"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-13",
+          "text": "The deputy chief said the previous commission did not place Chief Pelletier on leave for the CIU (criminal intelligence unit) investigation.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JaWeI22GkDY",
+            "ts": "0:02:24",
+            "retrievedISO": "2026-10-14T06:40:05.076Z",
+            "endTs": "0:02:54"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-13",
+          "text": "The deputy chief asked for a fair administrative investigation.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JaWeI22GkDY",
+            "ts": "0:02:17",
+            "retrievedISO": "2026-10-14T06:40:05.076Z",
+            "endTs": "0:02:47"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-13",
+          "text": "The deputy chief will take on duties as acting chief while Chief Pelletier is on leave.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JaWeI22GkDY",
+            "ts": "0:02:10",
+            "retrievedISO": "2026-10-14T06:40:05.076Z",
+            "endTs": "0:02:40"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-13",
+          "text": "The deputy chief said they would rather the commission not place Chief Pelletier on leave.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JaWeI22GkDY",
+            "ts": "0:02:05",
+            "retrievedISO": "2026-10-14T06:40:05.076Z",
+            "endTs": "0:02:35"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-13",
+          "text": "Commissioner Cameron made the second motion.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JaWeI22GkDY",
+            "ts": "0:01:35",
+            "retrievedISO": "2026-10-14T06:40:05.076Z",
+            "endTs": "0:02:05"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-13",
+          "text": "A second motion proposed naming the deputy chief as acting chief while Chief Pelletier is on leave.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JaWeI22GkDY",
+            "ts": "0:01:22",
+            "retrievedISO": "2026-10-14T06:40:05.076Z",
+            "endTs": "0:01:52"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-13",
+          "text": "Commissioner Santiago made the motion.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JaWeI22GkDY",
+            "ts": "0:00:44",
+            "retrievedISO": "2026-10-14T06:40:05.076Z",
+            "endTs": "0:01:14"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-13",
+          "text": "A motion was made to place Chief John Pelletier on paid administrative leave, effective today, while the investigation is pending.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JaWeI22GkDY",
+            "ts": "0:00:29",
+            "retrievedISO": "2026-10-14T06:40:05.076Z",
+            "endTs": "0:00:59"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-13",
+          "text": "The commission held an executive session (a closed-door discussion) on agenda item 6A.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JaWeI22GkDY",
+            "ts": "0:00:02",
+            "retrievedISO": "2026-10-14T06:40:05.076Z",
+            "endTs": "0:00:32"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-07",
+          "text": "Motion to authorize the chair to act as spokesperson: The commission made the chair its spokesperson on this matter.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JURbN1Cr2OE",
+            "ts": "1:08:05",
+            "retrievedISO": "2026-10-13T06:35:02.100Z",
+            "endTs": "1:08:55"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-07",
+          "text": "Motion to authorize the chair to send notice letters: The commission let the chair send a letter telling the chief of the leave and telling the deputy chief he will be acting chief.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JURbN1Cr2OE",
+            "ts": "1:07:23",
+            "retrievedISO": "2026-10-13T06:35:02.100Z",
+            "endTs": "1:08:18"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-07",
+          "text": "Motion on a point person for the independent investigator: The commission directed the acting chief to name an assistant chief as the department's contact for records the independent investigator requests.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JURbN1Cr2OE",
+            "ts": "1:06:08",
+            "retrievedISO": "2026-10-13T06:35:02.100Z",
+            "endTs": "1:07:38"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-07",
+          "text": "Motion to appoint the deputy chief as acting chief: The commission made the deputy chief acting chief while the chief is on leave.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JURbN1Cr2OE",
+            "ts": "1:05:33",
+            "retrievedISO": "2026-10-13T06:35:02.100Z",
+            "endTs": "1:06:20"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-07",
+          "text": "The deputy chief said he would rather the chief not be on leave but will take on the duties.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JURbN1Cr2OE",
+            "ts": "1:04:50",
+            "retrievedISO": "2026-10-13T06:35:02.100Z",
+            "endTs": "1:05:20"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-07",
+          "text": "Motion to place the police chief on paid administrative leave: The commission placed the police chief on paid administrative leave, effective that day, while its independent investigation is pending.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JURbN1Cr2OE",
+            "ts": "1:03:12",
+            "retrievedISO": "2026-10-13T06:35:02.100Z",
+            "endTs": "1:04:17"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-07",
+          "text": "Motion to go into executive session: The commission voted to go into executive session, a closed-door discussion.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JURbN1Cr2OE",
+            "ts": "1:00:43",
+            "retrievedISO": "2026-10-13T06:35:02.100Z",
+            "endTs": "1:02:01"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-10-07",
+          "text": "The Maui Police Commission held a special meeting on October 7, 2026.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JURbN1Cr2OE",
+            "ts": "0:00:35",
+            "retrievedISO": "2026-10-13T06:35:02.100Z",
+            "endTs": "0:01:05"
+          },
+          "body": "Police Commission"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "police-commissions-own-budget-request",
+      "title": "Police Commission's own budget request",
+      "summary": "On October 7, 2026, the commission created a budget working group to prepare its own budget and review the department's budget. In November 2024, a commissioner said the commission was asking for $351,500 for its own budget, and the commission voted to let a commissioner draft the budget letter for the chair to sign. Separately, the chair tentatively set April 2025 to resume in-person meetings, without a vote.",
+      "topics": [
+        "government",
+        "public-safety"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2024-11-06",
+      "lastSeenISO": "2026-10-07",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Police Commission",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Civil Service Commission",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-10-07",
+          "text": "Motion to create the budget permitted interaction group: The commission created a budget working group to prepare the commission's budget and review the department's budget.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "JURbN1Cr2OE",
+            "ts": "0:29:18",
+            "retrievedISO": "2026-10-13T06:35:02.100Z",
+            "endTs": "0:30:31"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2024-11-20",
+          "text": "A commissioner said the commission is asking for $351,500 for its own budget.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TxzLnQKaEY0",
+            "ts": "1:18:25",
+            "retrievedISO": "2026-10-15T06:35:19.562Z",
+            "endTs": "1:18:55"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2024-11-20",
+          "text": "The commission voted to let a commissioner draft its budget letter for the chair to sign.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TxzLnQKaEY0",
+            "ts": "1:16:59",
+            "retrievedISO": "2026-10-15T06:35:19.562Z",
+            "endTs": "1:18:10"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2024-11-06",
+          "text": "Resuming in-person Civil Service Commission meetings: The chair set April 2025 as a tentative date to resume in-person meetings, without a vote.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "iEkzGiAP0Q4",
+            "ts": "0:04:10",
+            "retrievedISO": "2026-10-15T06:35:33.026Z",
+            "endTs": "0:05:10"
+          },
+          "body": "Civil Service Commission"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "public-works-notice-of-violation-appeal-continued",
+      "title": "Public Works notice of violation appeal continued",
+      "summary": "On December 10, the board continued the appeal of a Department of Public Works notice of violation to February 11, setting a scheduling conference that day. Filings are due January 28. The chair said the parties may work it out before February 11.",
+      "topics": [
+        "land-use",
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-11-12",
+      "lastSeenISO": "2026-12-10",
+      "signals": {
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 3,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Maui Board of Variances and Appeals",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Maui Board of Administrative Appeals",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-12-10",
+          "text": "Filings in that case are due January 28th.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TxCvlXPPFLM",
+            "ts": "0:07:12",
+            "retrievedISO": "2026-12-11T07:30:08.340Z",
+            "endTs": "0:07:42"
+          },
+          "body": "Maui Board of Variances and Appeals"
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "The board continued that case to February 11th.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TxCvlXPPFLM",
+            "ts": "0:06:54",
+            "retrievedISO": "2026-12-11T07:30:08.340Z",
+            "endTs": "0:07:24"
+          },
+          "body": "Maui Board of Variances and Appeals"
+        },
+        {
+          "dateISO": "2026-12-10",
+          "text": "The chair said the parties in the first scheduling case may work it out before February 11th.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "TxCvlXPPFLM",
+            "ts": "0:02:58",
+            "retrievedISO": "2026-12-11T07:30:08.340Z",
+            "endTs": "0:03:28"
+          },
+          "body": "Maui Board of Variances and Appeals"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "The board set the January 14th hearing by unanimous consent.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "x7cm4sN9c9k",
+            "ts": "0:06:48",
+            "retrievedISO": "2026-12-06T07:30:08.910Z",
+            "endTs": "0:07:18"
+          },
+          "body": "Maui Board of Administrative Appeals"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "Michael Hopper said scheduling the hearing does not waive a possible filing fee issue.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "x7cm4sN9c9k",
+            "ts": "0:05:43",
+            "retrievedISO": "2026-12-06T07:30:08.910Z",
+            "endTs": "0:06:26"
+          },
+          "body": "Maui Board of Administrative Appeals"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "The county's attorney chose a January 14th, 2027 hearing, with documents due December 31st.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "x7cm4sN9c9k",
+            "ts": "0:04:34",
+            "retrievedISO": "2026-12-06T07:30:08.910Z",
+            "endTs": "0:05:45"
+          },
+          "body": "Maui Board of Administrative Appeals"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "The first item was a scheduling conference for an appeal of a Department of Public Works notice of violation.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "x7cm4sN9c9k",
+            "ts": "0:02:17",
+            "retrievedISO": "2026-12-06T07:30:08.910Z",
+            "endTs": "0:03:09"
+          },
+          "body": "Maui Board of Administrative Appeals"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "rebuild-of-burned-1429-front-street-home-deferred",
+      "title": "Rebuild of burned 1429 Front Street home deferred",
+      "summary": "On November 4 the board approved the design to rebuild a wildfire-destroyed two-story home at the south end of Baby Beach in Lāhainā, on a roll-call vote. It must be set back from the old footprint because of shoreline rules, and the board's recommendations go to the Maui Planning Commission for an Special Management Area (SMA) major use permit, with public testimony later. A separate Front Street rebuild needing a shoreline setback variance was deferred in October until the drawings are corrected.",
+      "topics": [
+        "disaster-recovery",
+        "land-use"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-08-04",
+      "lastSeenISO": "2026-11-04",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Urban Design Review Board",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-11-04",
+          "text": "The board approved the design in a roll-call vote.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:22:51",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:23:47"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The architect said beach naupaka, a plant a board member questioned for dune protection, was removed from the landscape plan.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:19:01",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:19:59"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The planner said a recovery directive a board member asked about does not apply to this lot.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:15:52",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:16:22"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The architect said the design follows National Historic Landmark District rules, including a standing seam roof and divided-light windows.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:11:23",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:11:53"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The architect said the new house must fit in a 40 by 48 foot area set back from the street.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:10:37",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:11:07"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The previous house was closer to the ocean.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:10:23",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:10:53"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The architect said the house will sit one foot above the base flood elevation of 8 feet.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:09:36",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:10:06"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The planner said the board's recommendations will be forwarded to the Maui Planning Commission as part of the Special Management Area (SMA) permit.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:06:45",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:07:15"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The project will go before the Maui Planning Commission for an Special Management Area (SMA) major use permit with public testimony at a future date.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:05:41",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:06:12"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "A county planner said the home cannot be rebuilt in the same spot because of shoreline rules tied to projected sea level rise and coastal erosion.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:04:31",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:05:04"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The home is at the south end of Baby Beach in Lāhainā.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:04:13",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:04:43"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The board reviewed plans to rebuild a two-story single-family home destroyed in the August 8th wildfire.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:02:20",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:02:55"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "The board voted to defer, or postpone, its review until more accurate drawings are ready.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "2:01:51",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "2:02:59"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "The owner said he will make sure the drawings are redone.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "2:00:59",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "2:01:33"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "The chair said one plan sheet shows the home at 10.2 feet above sea level, but the owner described 14.2 feet.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "1:56:48",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "1:57:19"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "The owner said he was told in writing that the county sewer line would not be extended down Front Street.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "1:27:30",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "1:28:00"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "A board member said the drawings show the 40-foot shoreline setback line landing in the middle of the main house.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "1:23:23",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "1:23:53"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "The planner said the setback variance is a discretionary permit the Maui Planning Commission could vote down or change.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "1:21:28",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "1:21:59"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "Staff said a new on-site wastewater system must go in the corner where parking will be, which limits where the house can sit.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "1:10:37",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "1:11:16"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "The owner plans to raise the home above flood level plus 3.2 feet for projected sea level rise and one foot more.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "0:49:00",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "0:49:35"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "Staff said the board's design recommendations on the second item go to the Maui Planning Commission, which will take public testimony at a future date.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "0:46:39",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "0:47:10"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "The second project also asks for a shoreline setback variance, which is permission to build closer to the ocean than rules allow.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "0:44:47",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "0:45:17"
+          }
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "The board voted to approve the rebuild design.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "k9sST0HTG-0",
+            "ts": "0:49:08",
+            "retrievedISO": "2026-10-13T06:35:09.670Z",
+            "endTs": "0:50:10"
+          },
+          "body": "Urban Design Review Board"
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "The chair said the board had no comments or recommendations on the rebuild.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "k9sST0HTG-0",
+            "ts": "0:48:44",
+            "retrievedISO": "2026-10-13T06:35:09.670Z",
+            "endTs": "0:49:14"
+          },
+          "body": "Urban Design Review Board"
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "The applicant said the new home is under the 3,500 square foot maximum.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "k9sST0HTG-0",
+            "ts": "0:36:56",
+            "retrievedISO": "2026-10-13T06:35:09.670Z",
+            "endTs": "0:37:26"
+          },
+          "body": "Urban Design Review Board"
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "The applicant said the number of bedrooms and bathrooms matches the home that was lost.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "k9sST0HTG-0",
+            "ts": "0:36:51",
+            "retrievedISO": "2026-10-13T06:35:09.670Z",
+            "endTs": "0:37:21"
+          },
+          "body": "Urban Design Review Board"
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "The applicant said the ʻohana now sits above the garage to stay outside the shoreline setback.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "k9sST0HTG-0",
+            "ts": "0:36:27",
+            "retrievedISO": "2026-10-13T06:35:09.670Z",
+            "endTs": "0:36:58"
+          },
+          "body": "Urban Design Review Board"
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "Staff said the board's recommendations on the rebuild go to the Maui Planning Commission.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "k9sST0HTG-0",
+            "ts": "0:35:13",
+            "retrievedISO": "2026-10-13T06:35:09.670Z",
+            "endTs": "0:35:43"
+          },
+          "body": "Urban Design Review Board"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "resort-expansion-contested-case-at-planning-commission",
+      "title": "Resort expansion contested case at Planning Commission",
+      "summary": "On December 11, the Maui Planning Commission voted unanimously that a new member may take part in the upcoming meeting on the resort case, after a lawyer for other parties raised concern about his seat on a community association board. He said he has never been paid by the association and sat out the November 26 meeting out of caution. That day the commission added conditions on carbon footprint offsets, storm water and letting the beach move inland while protecting burials.",
+      "topics": [
+        "land-use",
+        "environment"
+      ],
+      "status": "quiet",
+      "pinned": false,
+      "firstSeenISO": "2024-11-26",
+      "lastSeenISO": "2024-12-11",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Board of Ethics",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Maui Planning Commission",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2024-12-11",
+          "text": "All five members raised their hands in favor.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "HRlW7Efgltc",
+            "ts": "0:27:56",
+            "retrievedISO": "2026-10-15T06:35:11.625Z",
+            "endTs": "0:28:27"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-12-11",
+          "text": "A motion, as amended, said he may take part in the upcoming meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "HRlW7Efgltc",
+            "ts": "0:26:55",
+            "retrievedISO": "2026-10-15T06:35:11.625Z",
+            "endTs": "0:27:34"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-12-11",
+          "text": "He said he has never been paid by the association.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "HRlW7Efgltc",
+            "ts": "0:17:01",
+            "retrievedISO": "2026-10-15T06:35:11.625Z",
+            "endTs": "0:17:31"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-12-11",
+          "text": "He said he sat out the November 26 meeting out of caution.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "HRlW7Efgltc",
+            "ts": "0:15:24",
+            "retrievedISO": "2026-10-15T06:35:11.625Z",
+            "endTs": "0:15:54"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-12-11",
+          "text": "He said a lawyer for other parties raised concern about his seat on a community association board.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "HRlW7Efgltc",
+            "ts": "0:13:54",
+            "retrievedISO": "2026-10-15T06:35:11.625Z",
+            "endTs": "0:14:26"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-12-11",
+          "text": "A new Maui Planning Commission member asked if he may take part in a case before the commission.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "HRlW7Efgltc",
+            "ts": "0:13:36",
+            "retrievedISO": "2026-10-15T06:35:11.625Z",
+            "endTs": "0:14:33"
+          },
+          "body": "Board of Ethics"
+        },
+        {
+          "dateISO": "2024-11-26",
+          "text": "The case was deferred to January 28.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "4qrvA2fgh0s",
+            "ts": "4:48:27",
+            "retrievedISO": "2026-10-12T06:30:26.201Z",
+            "endTs": "4:49:51"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2024-11-26",
+          "text": "Review of the resort case conditions will pick up with traffic and roadways.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "4qrvA2fgh0s",
+            "ts": "4:44:36",
+            "retrievedISO": "2026-10-12T06:30:26.201Z",
+            "endTs": "4:45:06"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2024-11-26",
+          "text": "They added a condition for a plan to let the beach move inland while protecting burials.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "4qrvA2fgh0s",
+            "ts": "4:37:20",
+            "retrievedISO": "2026-10-12T06:30:26.201Z",
+            "endTs": "4:38:16"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2024-11-26",
+          "text": "They voted to add new storm water language to condition 15.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "4qrvA2fgh0s",
+            "ts": "3:38:37",
+            "retrievedISO": "2026-10-12T06:30:26.201Z",
+            "endTs": "3:39:34"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2024-11-26",
+          "text": "They added a condition requiring a carbon footprint calculation and a plan to offset it.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "4qrvA2fgh0s",
+            "ts": "3:15:13",
+            "retrievedISO": "2026-10-12T06:30:26.201Z",
+            "endTs": "3:16:56"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2024-11-26",
+          "text": "The applicant said the project now includes 137 new guest rooms in two expanded wings.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "4qrvA2fgh0s",
+            "ts": "1:49:07",
+            "retrievedISO": "2026-10-12T06:30:26.201Z",
+            "endTs": "1:49:55"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2024-11-26",
+          "text": "Commissioner Ward will seek a Board of Ethics opinion before taking part.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "4qrvA2fgh0s",
+            "ts": "1:28:29",
+            "retrievedISO": "2026-10-12T06:30:26.201Z",
+            "endTs": "1:29:04"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2024-11-26",
+          "text": "In a resort contested case (a court-like hearing), the intervenors' lawyer asked Commissioner Ward to step aside.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "4qrvA2fgh0s",
+            "ts": "1:26:30",
+            "retrievedISO": "2026-10-12T06:30:26.201Z",
+            "endTs": "1:27:23"
+          },
+          "body": "Maui Planning Commission"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "safe-routes-to-school-software-and-walk-audit",
+      "title": "Safe routes to school software and walk audit",
+      "summary": "On November 12, a Waypoint representative presented an AI tool being tested for Safe Routes to School planning at two elementary schools. Users can ask it questions about maps and records in plain language, and it can take in CIP documents and could help with cost estimates. Possible projects from one school's analysis include completing a sidewalk link and adding crossing warning signs.",
+      "topics": [
+        "transportation",
+        "education"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-10-06",
+      "lastSeenISO": "2026-11-12",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Maui MPO Policy Board",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Maui MPO Technical Advisory Committee",
+          "group": "board",
+          "short": [
+            "MPO TAC"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-11-12",
+          "text": "The presenter offered to share a report on each school, and the chair asked for it.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "7LA3c4ldoHU",
+            "ts": "0:22:20",
+            "retrievedISO": "2026-12-06T07:30:06.663Z",
+            "endTs": "0:22:50"
+          },
+          "body": "Maui MPO Policy Board"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "MPO staff said the state does not have a data-based planning tool like this for safe routes.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "7LA3c4ldoHU",
+            "ts": "0:21:28",
+            "retrievedISO": "2026-12-06T07:30:06.663Z",
+            "endTs": "0:21:58"
+          },
+          "body": "Maui MPO Policy Board"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "The chair said the board will get comments from public works and planning on the tool later.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "7LA3c4ldoHU",
+            "ts": "0:20:07",
+            "retrievedISO": "2026-12-06T07:30:06.663Z",
+            "endTs": "0:20:37"
+          },
+          "body": "Maui MPO Policy Board"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "He said the tool can take in capital improvement project (CIP) documents and could help with cost estimates.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "7LA3c4ldoHU",
+            "ts": "0:18:15",
+            "retrievedISO": "2026-12-06T07:30:06.663Z",
+            "endTs": "0:18:46"
+          },
+          "body": "Maui MPO Policy Board"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "He said possible projects from one school's analysis include completing a sidewalk link and adding crossing warning signs.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "7LA3c4ldoHU",
+            "ts": "0:16:00",
+            "retrievedISO": "2026-12-06T07:30:06.663Z",
+            "endTs": "0:16:30"
+          },
+          "body": "Maui MPO Policy Board"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "In a live demo, he drew a sidewalk into the tool that was missing from its records.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "7LA3c4ldoHU",
+            "ts": "0:12:54",
+            "retrievedISO": "2026-12-06T07:30:06.663Z",
+            "endTs": "0:13:24"
+          },
+          "body": "Maui MPO Policy Board"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "He said users can ask the tool questions about maps and records in plain language.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "7LA3c4ldoHU",
+            "ts": "0:08:22",
+            "retrievedISO": "2026-12-06T07:30:06.663Z",
+            "endTs": "0:08:52"
+          },
+          "body": "Maui MPO Policy Board"
+        },
+        {
+          "dateISO": "2026-11-12",
+          "text": "A Waypoint representative presented an AI (artificial intelligence) tool being tested for Safe Routes to School planning at two elementary schools.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "7LA3c4ldoHU",
+            "ts": "0:07:09",
+            "retrievedISO": "2026-12-06T07:30:06.663Z",
+            "endTs": "0:07:41"
+          },
+          "body": "Maui MPO Policy Board"
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "Staff will co-organize a walk audit with the Department of Health later this year or early next year.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "f_ubbsOcBHI",
+            "ts": "0:14:54",
+            "retrievedISO": "2026-10-07T20:19:45.348Z",
+            "endTs": "0:15:24"
+          },
+          "body": "Maui MPO Technical Advisory Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "salary-commission-raises-for-county-officials",
+      "title": "Salary commission raises for county officials",
+      "summary": "On December 16, the commission voted to recommend a cost-of-living raise for the police chief and deputy chief, with the amount left to the salary commission. Earlier, the salary commission met June 12 and gave no raises to elected officials, directors or deputies, and this commission chose a 0% increase for its own boards' salaries. In December it asked boards and commissions for salary feedback.",
+      "topics": [
+        "government",
+        "economy"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2024-10-23",
+      "lastSeenISO": "2026-12-16",
+      "signals": {
+        "meetingsLast30d": 3,
+        "meetingsLast90d": 4,
+        "mentionsLast30d": 6,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Police Commission",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Maui Salary Commission",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Maui Salary Commission Defers Firefighter Raise Request",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Civil Service Commission",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Maui Fire Commission",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Salary Commission",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-12-16",
+          "text": "Recommendation to the county salary commission on police chief and deputy chief pay: The commission voted to recommend a cost-of-living raise for the police chief and deputy chief, with the amount set by the salary commission.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "cYJWnU-nNm0",
+            "ts": "2:32:30",
+            "retrievedISO": "2026-12-20T07:30:08.816Z",
+            "endTs": "2:33:32"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-12-11",
+          "text": "The commission sent letters to the boards and commissions under its jurisdiction asking for feedback on salaries.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "jTxpGx-oxEM",
+            "ts": "0:09:04",
+            "retrievedISO": "2026-12-12T07:35:05.578Z",
+            "endTs": "0:09:38"
+          },
+          "body": "Maui Salary Commission"
+        },
+        {
+          "dateISO": "2026-12-11",
+          "text": "The chair said the commission kept those salaries the same last year, with no increase or decrease.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "jTxpGx-oxEM",
+            "ts": "0:04:05",
+            "retrievedISO": "2026-12-12T07:35:05.578Z",
+            "endTs": "0:04:35"
+          },
+          "body": "Maui Salary Commission"
+        },
+        {
+          "dateISO": "2026-12-02",
+          "text": "Staff said the commission could hold a special meeting or act later and send testimony to the Salary Commission.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "jQNPoM315p0",
+            "ts": "1:00:43",
+            "retrievedISO": "2026-12-13T07:30:10.286Z",
+            "endTs": "1:01:22"
+          }
+        },
+        {
+          "dateISO": "2026-12-02",
+          "text": "It could not be acted on because it was not on the agenda.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "jQNPoM315p0",
+            "ts": "1:00:33",
+            "retrievedISO": "2026-12-13T07:30:10.286Z",
+            "endTs": "1:01:03"
+          }
+        },
+        {
+          "dateISO": "2026-12-02",
+          "text": "A late letter arrived from the Salary Commission about director and deputy director salaries.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "jQNPoM315p0",
+            "ts": "1:00:02",
+            "retrievedISO": "2026-12-13T07:30:10.286Z",
+            "endTs": "1:00:34"
+          }
+        },
+        {
+          "dateISO": "2026-11-13",
+          "text": "Commissioners agreed the chair should send a simple reply explaining that decision.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "oFA_Qv8Ovow",
+            "ts": "0:07:18",
+            "retrievedISO": "2026-11-26T07:30:07.603Z",
+            "endTs": "0:08:11"
+          },
+          "body": "Maui Salary Commission Defers Firefighter Raise Request"
+        },
+        {
+          "dateISO": "2026-11-13",
+          "text": "The chair said the commission chose a 0% increase across the board at its previous meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "oFA_Qv8Ovow",
+            "ts": "0:06:21",
+            "retrievedISO": "2026-11-26T07:30:07.603Z",
+            "endTs": "0:06:51"
+          },
+          "body": "Maui Salary Commission Defers Firefighter Raise Request"
+        },
+        {
+          "dateISO": "2026-07-01",
+          "text": "The salary commission met June 12 and gave no raises to elected officials, directors or deputies.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "qrQsEpbjdgA",
+            "ts": "0:28:24",
+            "retrievedISO": "2026-10-13T06:35:23.239Z",
+            "endTs": "0:29:01"
+          },
+          "body": "Civil Service Commission"
+        },
+        {
+          "dateISO": "2026-05-21",
+          "text": "A speaker said the salary commission would likely make its decisions within the next three months.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "R_MPvIqY5cU",
+            "ts": "0:22:02",
+            "retrievedISO": "2026-10-15T06:35:03.361Z",
+            "endTs": "0:22:32"
+          },
+          "body": "Maui Fire Commission"
+        },
+        {
+          "dateISO": "2026-05-21",
+          "text": "The chair said the commission got most of what it had asked the salary commission for.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "R_MPvIqY5cU",
+            "ts": "0:20:43",
+            "retrievedISO": "2026-10-15T06:35:03.361Z",
+            "endTs": "0:21:18"
+          },
+          "body": "Maui Fire Commission"
+        },
+        {
+          "dateISO": "2026-05-21",
+          "text": "The chair said the commission sent a May 8 letter supporting a 3.5% salary structure adjustment for 2026.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "R_MPvIqY5cU",
+            "ts": "0:19:51",
+            "retrievedISO": "2026-10-15T06:35:03.361Z",
+            "endTs": "0:20:32"
+          },
+          "body": "Maui Fire Commission"
+        },
+        {
+          "dateISO": "2026-05-20",
+          "text": "The chair will send a letter to the salary commission with the commission's recommendations.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "7U6qV2DXCW8",
+            "ts": "1:36:04",
+            "retrievedISO": "2026-10-14T06:40:13.308Z",
+            "endTs": "1:36:34"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-05-20",
+          "text": "The commission approved the letter with eight yeses.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "7U6qV2DXCW8",
+            "ts": "1:35:38",
+            "retrievedISO": "2026-10-14T06:40:13.308Z",
+            "endTs": "1:36:25"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-05-20",
+          "text": "The chair asked for a motion to send a letter suggesting a 5% raise for the chief.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "7U6qV2DXCW8",
+            "ts": "1:32:55",
+            "retrievedISO": "2026-10-14T06:40:13.308Z",
+            "endTs": "1:33:25"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2026-05-20",
+          "text": "The salary commission has suggested a 3.5% raise for the chief.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "7U6qV2DXCW8",
+            "ts": "1:29:32",
+            "retrievedISO": "2026-10-14T06:40:13.308Z",
+            "endTs": "1:30:02"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2025-02-14",
+          "text": "A letter may go to the council chair inviting thoughts on salary changes at the March 28 meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "rbKgVXsn0AA",
+            "ts": "1:21:06",
+            "retrievedISO": "2026-10-15T06:35:04.219Z",
+            "endTs": "1:21:36"
+          },
+          "body": "Salary Commission"
+        },
+        {
+          "dateISO": "2025-02-14",
+          "text": "A fifth letter will go to the East Maui Water Authority board, which appoints its director.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "rbKgVXsn0AA",
+            "ts": "1:10:08",
+            "retrievedISO": "2026-10-15T06:35:04.219Z",
+            "endTs": "1:10:44"
+          },
+          "body": "Salary Commission"
+        },
+        {
+          "dateISO": "2025-02-14",
+          "text": "Staff will work on sending letters asking the commissions that appoint department heads for feedback on salaries.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "rbKgVXsn0AA",
+            "ts": "1:08:40",
+            "retrievedISO": "2026-10-15T06:35:04.219Z",
+            "endTs": "1:09:10"
+          },
+          "body": "Salary Commission"
+        },
+        {
+          "dateISO": "2025-02-14",
+          "text": "Staff said the Charter requires consulting the commissions that appoint department heads before a final decision.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "rbKgVXsn0AA",
+            "ts": "1:05:53",
+            "retrievedISO": "2026-10-15T06:35:04.219Z",
+            "endTs": "1:06:45"
+          },
+          "body": "Salary Commission"
+        },
+        {
+          "dateISO": "2025-02-14",
+          "text": "The acting chair proposed holding off on salary decisions until the report is final.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "rbKgVXsn0AA",
+            "ts": "1:05:31",
+            "retrievedISO": "2026-10-15T06:35:04.219Z",
+            "endTs": "1:06:01"
+          },
+          "body": "Salary Commission"
+        },
+        {
+          "dateISO": "2025-02-14",
+          "text": "The consultant said an updated final report could be ready within two weeks.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "rbKgVXsn0AA",
+            "ts": "1:03:25",
+            "retrievedISO": "2026-10-15T06:35:04.219Z",
+            "endTs": "1:03:57"
+          },
+          "body": "Salary Commission"
+        },
+        {
+          "dateISO": "2025-02-14",
+          "text": "The consultant recommended a higher percentile, like the 65th, to help address cost of living and recovery.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "rbKgVXsn0AA",
+            "ts": "0:40:38",
+            "retrievedISO": "2026-10-15T06:35:04.219Z",
+            "endTs": "0:41:08"
+          },
+          "body": "Salary Commission"
+        },
+        {
+          "dateISO": "2025-02-14",
+          "text": "The consultant agreed that moving to a higher percentile, like the 65th, could help account for the recovery and cost of living.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "rbKgVXsn0AA",
+            "ts": "0:40:21",
+            "retrievedISO": "2026-10-15T06:35:04.219Z",
+            "endTs": "0:41:04"
+          },
+          "body": "Salary Commission"
+        },
+        {
+          "dateISO": "2025-02-14",
+          "text": "The consultant said fire recovery came up as a top theme in employee interviews, along with cost of living.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "rbKgVXsn0AA",
+            "ts": "0:39:19",
+            "retrievedISO": "2026-10-15T06:35:04.219Z",
+            "endTs": "0:39:49"
+          },
+          "body": "Salary Commission"
+        },
+        {
+          "dateISO": "2025-02-14",
+          "text": "The consultant said fire recovery was not specifically considered when setting the salary figures.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "rbKgVXsn0AA",
+            "ts": "0:39:05",
+            "retrievedISO": "2026-10-15T06:35:04.219Z",
+            "endTs": "0:39:35"
+          },
+          "body": "Salary Commission"
+        },
+        {
+          "dateISO": "2025-02-14",
+          "text": "A commissioner said recovery will take five or 10 years or more and needs qualified people leading county government.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "rbKgVXsn0AA",
+            "ts": "0:38:40",
+            "retrievedISO": "2026-10-15T06:35:04.219Z",
+            "endTs": "0:39:18"
+          },
+          "body": "Salary Commission"
+        },
+        {
+          "dateISO": "2025-02-14",
+          "text": "Option one sets pay ranges at the 50th percentile, the middle of the market.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "rbKgVXsn0AA",
+            "ts": "0:18:57",
+            "retrievedISO": "2026-10-15T06:35:04.219Z",
+            "endTs": "0:19:28"
+          },
+          "body": "Salary Commission"
+        },
+        {
+          "dateISO": "2025-02-14",
+          "text": "The consultant said 21 of 25 comparable governments responded to the salary survey.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "rbKgVXsn0AA",
+            "ts": "0:14:07",
+            "retrievedISO": "2026-10-15T06:35:04.219Z",
+            "endTs": "0:14:37"
+          },
+          "body": "Salary Commission"
+        },
+        {
+          "dateISO": "2025-02-14",
+          "text": "The commission heard a presentation of a draft County of Maui salary analysis by MGT Consulting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "rbKgVXsn0AA",
+            "ts": "0:04:42",
+            "retrievedISO": "2026-10-15T06:35:04.219Z",
+            "endTs": "0:05:12"
+          },
+          "body": "Salary Commission"
+        },
+        {
+          "dateISO": "2024-10-23",
+          "text": "Amended motion for a commissioner to draft and transmit a letter to the salary commission: The commission approved having a commissioner draft and send a letter to the salary commission about the police chief's salary.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "1hfypFiHaWQ",
+            "ts": "1:06:30",
+            "retrievedISO": "2026-10-15T06:35:36.810Z",
+            "endTs": "1:07:45"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2024-10-23",
+          "text": "The deputy corporation counsel said he will report at the next meeting on who must approve salary commission raises.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "1hfypFiHaWQ",
+            "ts": "0:57:14",
+            "retrievedISO": "2026-10-15T06:35:36.810Z",
+            "endTs": "0:57:53"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2024-10-23",
+          "text": "Commissioners said the salary commission has not acted on the commission's letter sent over a year ago.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "1hfypFiHaWQ",
+            "ts": "0:44:10",
+            "retrievedISO": "2026-10-15T06:35:36.810Z",
+            "endTs": "0:44:51"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2024-10-23",
+          "text": "A resident testified that the chief's pay should not be discussed before his evaluation report is submitted.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "1hfypFiHaWQ",
+            "ts": "0:29:13",
+            "retrievedISO": "2026-10-15T06:35:36.810Z",
+            "endTs": "0:29:57"
+          },
+          "body": "Police Commission"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "site-study-for-a-kihei-fire-station",
+      "title": "Site study for a Kīhei fire station",
+      "summary": "The Kīhei fire station site study has gone to the County Council. The study looked at five possible sites. The top two are private properties.",
+      "topics": [
+        "public-safety",
+        "land-use"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-10-15",
+      "lastSeenISO": "2026-10-15",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Fire Commission",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-10-15",
+          "text": "The study looked at five sites, and the top two are private properties.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "6fIOWfH2zPA",
+            "ts": "0:15:16",
+            "retrievedISO": "2026-11-04T07:35:07.900Z",
+            "endTs": "0:16:55"
+          },
+          "body": "Fire Commission"
+        },
+        {
+          "dateISO": "2026-10-15",
+          "text": "The fire chief said the Kīhei fire station site study went to the County Council.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "6fIOWfH2zPA",
+            "ts": "0:11:19",
+            "retrievedISO": "2026-11-04T07:35:07.900Z",
+            "endTs": "0:11:49"
+          },
+          "body": "Fire Commission"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "state-transportation-asset-plan-and-highway-targets",
+      "title": "State transportation asset plan and highway targets",
+      "summary": "On November 17, the board voted to adopt the state's bridge and pavement performance targets, after deferring the matter in October because the asset plan was not final. The proposed two-year targets call for national highway system pavement to be 25% good and 4% poor, and bridges 30% good and 4% poor. Staff expect about 20% less funding for these bridges.",
+      "topics": [
+        "transportation"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-07-01",
+      "lastSeenISO": "2026-11-17",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Maui MPO Policy Board Adopts New Logo & Finalizes Reconciliation",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Maui MPO Technical Advisory Committee",
+          "group": "board",
+          "short": [
+            "MPO TAC"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-11-17",
+          "text": "The board voted to adopt the state's bridge and pavement performance targets.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "b0QxtwQUGSA",
+            "ts": "0:09:07",
+            "retrievedISO": "2026-11-25T21:12:40.912Z",
+            "endTs": "0:09:47"
+          }
+        },
+        {
+          "dateISO": "2026-10-13",
+          "text": "The state transportation department is expected to give a short presentation next month so the board can act on the plan.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "gkthw9WAhio",
+            "ts": "0:35:13",
+            "retrievedISO": "2026-10-14T06:40:02.954Z",
+            "endTs": "0:35:48"
+          },
+          "body": "Maui MPO Policy Board Adopts New Logo & Finalizes Reconciliation"
+        },
+        {
+          "dateISO": "2026-10-13",
+          "text": "A state transportation asset plan and performance targets were deferred to next month because the plan is not final.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "gkthw9WAhio",
+            "ts": "0:34:44",
+            "retrievedISO": "2026-10-14T06:40:02.954Z",
+            "endTs": "0:36:03"
+          },
+          "body": "Maui MPO Policy Board Adopts New Logo & Finalizes Reconciliation"
+        },
+        {
+          "dateISO": "2026-07-01",
+          "text": "Staff said they will still share the final draft plan with members for review.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "85yeBesaw7k",
+            "ts": "1:07:18",
+            "retrievedISO": "2026-10-13T06:35:24.034Z",
+            "endTs": "1:07:48"
+          },
+          "body": "Maui MPO Technical Advisory Committee"
+        },
+        {
+          "dateISO": "2026-07-01",
+          "text": "State staff said they expect a final plan report by August.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "85yeBesaw7k",
+            "ts": "1:02:49",
+            "retrievedISO": "2026-10-13T06:35:24.034Z",
+            "endTs": "1:03:19"
+          },
+          "body": "Maui MPO Technical Advisory Committee"
+        },
+        {
+          "dateISO": "2026-07-01",
+          "text": "The chair said they could not back the full plan without seeing it.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "85yeBesaw7k",
+            "ts": "0:58:08",
+            "retrievedISO": "2026-10-13T06:35:24.034Z",
+            "endTs": "0:58:47"
+          },
+          "body": "Maui MPO Technical Advisory Committee"
+        },
+        {
+          "dateISO": "2026-07-01",
+          "text": "Staff said they expect about 20% less funding for these bridges.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "85yeBesaw7k",
+            "ts": "0:53:26",
+            "retrievedISO": "2026-10-13T06:35:24.034Z",
+            "endTs": "0:54:09"
+          },
+          "body": "Maui MPO Technical Advisory Committee"
+        },
+        {
+          "dateISO": "2026-07-01",
+          "text": "Proposed bridge targets are 30% good and 4% poor.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "85yeBesaw7k",
+            "ts": "0:43:59",
+            "retrievedISO": "2026-10-13T06:35:24.034Z",
+            "endTs": "0:44:34"
+          },
+          "body": "Maui MPO Technical Advisory Committee"
+        },
+        {
+          "dateISO": "2026-07-01",
+          "text": "Proposed two-year targets for national highway system pavement are 25% good and 4% poor.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "85yeBesaw7k",
+            "ts": "0:41:28",
+            "retrievedISO": "2026-10-13T06:35:24.034Z",
+            "endTs": "0:41:58"
+          },
+          "body": "Maui MPO Technical Advisory Committee"
+        },
+        {
+          "dateISO": "2026-07-01",
+          "text": "State highway staff presented a 2026 update to the state's Transportation Asset Management Plan.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "85yeBesaw7k",
+            "ts": "0:29:35",
+            "retrievedISO": "2026-10-13T06:35:24.034Z",
+            "endTs": "0:30:14"
+          },
+          "body": "Maui MPO Technical Advisory Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "talk-story-agenda-item-and-the-sunshine-law",
+      "title": "Talk story agenda item and the Sunshine Law",
+      "summary": "At the December 8 meeting, the lawyer said an open-ended \"talk story\" item would make it hard to follow the Sunshine Law, the open-meeting rules. Staff suggested a strategic planning session in January and a goal-setting discussion on the January agenda. In November, a deputy corporation counsel said the law requires topics to be on the agenda so the public knows what will be discussed.",
+      "topics": [
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-11-10",
+      "lastSeenISO": "2026-12-08",
+      "signals": {
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 3,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-12-08",
+          "text": "Staff suggested putting a goal-setting discussion on the January agenda.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "FGQPfNQiI5U",
+            "ts": "0:54:22",
+            "retrievedISO": "2026-12-12T07:35:07.739Z",
+            "endTs": "0:54:52"
+          },
+          "body": "Maui County Council"
+        },
+        {
+          "dateISO": "2026-12-08",
+          "text": "Staff suggested a strategic planning session in January.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "FGQPfNQiI5U",
+            "ts": "0:53:49",
+            "retrievedISO": "2026-12-12T07:35:07.739Z",
+            "endTs": "0:54:19"
+          },
+          "body": "Maui County Council"
+        },
+        {
+          "dateISO": "2026-12-08",
+          "text": "The lawyer said an open-ended \"talk story\" item would make it hard to follow the Sunshine Law (open-meeting rules).",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "FGQPfNQiI5U",
+            "ts": "0:49:50",
+            "retrievedISO": "2026-12-12T07:35:07.739Z",
+            "endTs": "0:50:20"
+          },
+          "body": "Maui County Council"
+        },
+        {
+          "dateISO": "2026-11-10",
+          "text": "A deputy corporation counsel said the Sunshine Law requires topics to be on the agenda so the public knows what will be discussed.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "u7UZ1_uGDcE",
+            "ts": "1:15:41",
+            "retrievedISO": "2026-11-14T07:30:04.283Z",
+            "endTs": "1:16:15"
+          },
+          "body": "Maui County Council"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "union-complaint-over-travel-language-in-agreement",
+      "title": "Union complaint over travel language in agreement",
+      "summary": "A union has filed a formal complaint against the employer group over proposed travel language in an agreement. A deputy corporation counsel attorney has been assigned to handle the complaint. Both developments were reported at the October 7, 2026 meeting.",
+      "topics": [
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-10-07",
+      "lastSeenISO": "2026-10-07",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Civil Service Commission",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-10-07",
+          "text": "A deputy corporation counsel attorney has been assigned to the union complaint.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "yMbc5cKnAGk",
+            "ts": "0:14:29",
+            "retrievedISO": "2026-10-11T05:47:59.118Z",
+            "endTs": "0:14:59"
+          },
+          "body": "Civil Service Commission"
+        },
+        {
+          "dateISO": "2026-10-07",
+          "text": "A union filed a formal complaint against the employer group over proposed travel language in an agreement.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "yMbc5cKnAGk",
+            "ts": "0:14:05",
+            "retrievedISO": "2026-10-11T05:47:59.118Z",
+            "endTs": "0:14:44"
+          },
+          "body": "Civil Service Commission"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "water-board-letter-to-mayor-on-officials-cooperation",
+      "title": "Water board letter to mayor on officials' cooperation",
+      "summary": "On November 19, the board unanimously approved a revised letter to the mayor about getting cooperation from officials, keeping the word \"misapprehension.\" Counsel asked that a separate proposed letter to the commission about the board's role wait for the December agenda. The mayor letter had been raised in October, when the board's lawyer said it could come up as a future agenda item.",
+      "topics": [
+        "water",
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-10-15",
+      "lastSeenISO": "2026-11-19",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Maui Board of Water Supply",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Board of Water Supply",
+          "group": "board",
+          "short": [
+            "BWS"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-11-19",
+          "text": "Counsel asked that a proposed letter to the commission about the board's role wait for the December agenda.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "CbfC0FY-mww",
+            "ts": "0:51:29",
+            "retrievedISO": "2026-11-24T07:30:05.102Z",
+            "endTs": "0:52:08"
+          },
+          "body": "Maui Board of Water Supply"
+        },
+        {
+          "dateISO": "2026-11-19",
+          "text": "Motion to approve the draft letter to the mayor: The board approved the revised letter to the mayor, keeping the word \"misapprehension.\"",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "CbfC0FY-mww",
+            "ts": "0:08:18",
+            "retrievedISO": "2026-11-24T07:30:05.102Z",
+            "endTs": "0:09:10"
+          },
+          "body": "Maui Board of Water Supply"
+        },
+        {
+          "dateISO": "2026-11-19",
+          "text": "The board took up a draft letter to the mayor about getting cooperation from officials.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "CbfC0FY-mww",
+            "ts": "0:03:39",
+            "retrievedISO": "2026-11-24T07:30:05.102Z",
+            "endTs": "0:04:09"
+          },
+          "body": "Maui Board of Water Supply"
+        },
+        {
+          "dateISO": "2026-10-15",
+          "text": "The board's lawyer said a future agenda item could discuss sending a letter to the mayor, if the board approves it.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Qe82vmTlsAk",
+            "ts": "0:32:45",
+            "retrievedISO": "2026-11-04T07:35:02.969Z",
+            "endTs": "0:33:15"
+          },
+          "body": "Board of Water Supply"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "water-supply-role-in-county-planning-and-subdivisions",
+      "title": "Water supply role in county planning and subdivisions",
+      "summary": "On October 15 the board put off its discussion with the water supply and planning directors on securing water for subdivision applications until its next meeting. The planning director will be asked to return then, and a member asked that the item go at the top of the agenda. In September the board voted to ask both directors to jointly explain their roles and to have the planning director respond to its letter, which it had approved in August.",
+      "topics": [
+        "water",
+        "land-use"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-07-16",
+      "lastSeenISO": "2026-10-15",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Board of Water Supply",
+          "group": "board",
+          "short": [
+            "BWS"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-10-15",
+          "text": "A member asked that the planning item be placed at the top of the next agenda, and the chair said she would discuss it.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Qe82vmTlsAk",
+            "ts": "0:15:35",
+            "retrievedISO": "2026-11-04T07:35:02.969Z",
+            "endTs": "0:16:17"
+          },
+          "body": "Board of Water Supply"
+        },
+        {
+          "dateISO": "2026-10-15",
+          "text": "The chair said the planning director will be asked to come back at the next meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Qe82vmTlsAk",
+            "ts": "0:13:38",
+            "retrievedISO": "2026-11-04T07:35:02.969Z",
+            "endTs": "0:14:10"
+          },
+          "body": "Board of Water Supply"
+        },
+        {
+          "dateISO": "2026-10-15",
+          "text": "Item 6B: discussion with the water supply and planning directors on securing water supply for subdivision applications: The board agreed to put the item off to its next meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Qe82vmTlsAk",
+            "ts": "0:11:51",
+            "retrievedISO": "2026-11-04T07:35:02.969Z",
+            "endTs": "0:13:18"
+          },
+          "body": "Board of Water Supply"
+        },
+        {
+          "dateISO": "2026-09-17",
+          "text": "Motion to request the planning director and the water supply director jointly attend a board meeting: The board voted to ask the planning director and the water supply director to jointly attend a meeting to explain their roles in securing water supply for subdivision applications.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "mJyIAre9As4",
+            "ts": "1:23:16",
+            "retrievedISO": "2026-10-07T23:03:55.224Z",
+            "endTs": "1:24:38"
+          },
+          "body": "Board of Water Supply"
+        },
+        {
+          "dateISO": "2026-09-17",
+          "text": "Motion to have the planning director respond to the board's letter: The board voted to ask the planning director to respond to the board's letter.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "mJyIAre9As4",
+            "ts": "1:20:38",
+            "retrievedISO": "2026-10-07T23:03:55.224Z",
+            "endTs": "1:21:40"
+          },
+          "body": "Board of Water Supply"
+        },
+        {
+          "dateISO": "2026-08-20",
+          "text": "Attachments to the letter: problem statement and discussion questions: The board unanimously approved the problem statement and discussion questions attached to the letter.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "UjHForbD6sQ",
+            "ts": "0:46:24",
+            "retrievedISO": "2026-10-07T23:26:10.862Z",
+            "endTs": "0:47:29"
+          },
+          "body": "Board of Water Supply"
+        },
+        {
+          "dateISO": "2026-08-20",
+          "text": "Draft letter to the planning department on considering the water supply in the county's planning process: The board unanimously approved the draft letter to the planning department.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "UjHForbD6sQ",
+            "ts": "0:46:08",
+            "retrievedISO": "2026-10-07T23:26:10.862Z",
+            "endTs": "0:46:38"
+          },
+          "body": "Board of Water Supply"
+        },
+        {
+          "dateISO": "2026-07-16",
+          "text": "A board member asked to add an item on the need for a Department of Water Supply verification letter for subdivision development.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "zjBo8277OWs",
+            "ts": "0:34:36",
+            "retrievedISO": "2026-10-09T06:35:03.270Z",
+            "endTs": "0:35:10"
+          },
+          "body": "Board of Water Supply"
+        },
+        {
+          "dateISO": "2026-07-16",
+          "text": "A member of the public asked the water and planning departments to meet on a regular basis.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "zjBo8277OWs",
+            "ts": "0:03:53",
+            "retrievedISO": "2026-10-09T06:35:03.270Z",
+            "endTs": "0:04:33"
+          },
+          "body": "Board of Water Supply"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "womens-conference-tied-to-fire-anniversary",
+      "title": "Women's conference tied to fire anniversary",
+      "summary": "On November 17, 2026, a member proposed raising the women's conference budget from $8,000 to $15,000. The committee held its conference in July 2026 with a little over $5,000 and invited fire survivors to attend free. It voted to combine the Women of Excellence event with the next conference, planned for July 2027, just before the anniversary of the fires.",
+      "topics": [
+        "health",
+        "disaster-recovery"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2024-11-19",
+      "lastSeenISO": "2026-11-17",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Maui Committee on the Status of Women",
+          "group": "council",
+          "short": []
+        },
+        {
+          "name": "Committee on the Status Of Women",
+          "group": "council",
+          "short": []
+        },
+        {
+          "name": "Committee on the Status of Women",
+          "group": "council",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-11-17",
+          "text": "A member proposed raising the women's conference budget from $8,000 to $15,000.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "bScdMp2z2cs",
+            "ts": "1:09:53",
+            "retrievedISO": "2026-11-24T07:30:06.263Z",
+            "endTs": "1:10:23"
+          },
+          "body": "Maui Committee on the Status of Women"
+        },
+        {
+          "dateISO": "2026-07-21",
+          "text": "Motion to combine the Women of Excellence event with the women's conference being planned for July 2027: The committee voted to combine the Women of Excellence event with the women's conference planned for July 2027.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ci_wpSc8AlI",
+            "ts": "0:53:37",
+            "retrievedISO": "2026-10-13T06:35:10.688Z",
+            "endTs": "0:54:37"
+          },
+          "body": "Committee on the Status Of Women"
+        },
+        {
+          "dateISO": "2026-07-21",
+          "text": "The chair said the next women's conference is intended for July, right before the anniversary of the fires.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ci_wpSc8AlI",
+            "ts": "0:53:01",
+            "retrievedISO": "2026-10-13T06:35:10.688Z",
+            "endTs": "0:53:31"
+          },
+          "body": "Committee on the Status Of Women"
+        },
+        {
+          "dateISO": "2026-07-21",
+          "text": "The chair said another women's conference is in the committee's budget.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ci_wpSc8AlI",
+            "ts": "0:46:21",
+            "retrievedISO": "2026-10-13T06:35:10.688Z",
+            "endTs": "0:46:51"
+          },
+          "body": "Committee on the Status Of Women"
+        },
+        {
+          "dateISO": "2026-07-21",
+          "text": "The chair said video from the women's conference will be shared at or before the August meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ci_wpSc8AlI",
+            "ts": "0:45:35",
+            "retrievedISO": "2026-10-13T06:35:10.688Z",
+            "endTs": "0:46:17"
+          },
+          "body": "Committee on the Status Of Women"
+        },
+        {
+          "dateISO": "2026-07-21",
+          "text": "The vice chair opened day two of the conference with a disaster preparedness presentation for the Maui Emergency Management Agency.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ci_wpSc8AlI",
+            "ts": "0:43:47",
+            "retrievedISO": "2026-10-13T06:35:10.688Z",
+            "endTs": "0:44:20"
+          },
+          "body": "Committee on the Status Of Women"
+        },
+        {
+          "dateISO": "2026-07-21",
+          "text": "The chair said inviting fire survivors helped with their healing and gathered their responses.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ci_wpSc8AlI",
+            "ts": "0:43:11",
+            "retrievedISO": "2026-10-13T06:35:10.688Z",
+            "endTs": "0:43:41"
+          },
+          "body": "Committee on the Status Of Women"
+        },
+        {
+          "dateISO": "2026-07-21",
+          "text": "Fire survivors were invited to the committee's women's conference for free.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ci_wpSc8AlI",
+            "ts": "0:42:56",
+            "retrievedISO": "2026-10-13T06:35:10.688Z",
+            "endTs": "0:43:26"
+          },
+          "body": "Committee on the Status Of Women"
+        },
+        {
+          "dateISO": "2026-07-21",
+          "text": "The committee sponsored its women's conference with a little over $5,000.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ci_wpSc8AlI",
+            "ts": "0:41:33",
+            "retrievedISO": "2026-10-13T06:35:10.688Z",
+            "endTs": "0:42:03"
+          },
+          "body": "Committee on the Status Of Women"
+        },
+        {
+          "dateISO": "2024-11-19",
+          "text": "She said the timing would connect to the August 8th wildfire commemoration.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tDYjWoM1H-o",
+            "ts": "0:12:56",
+            "retrievedISO": "2026-10-15T06:35:20.761Z",
+            "endTs": "0:13:26"
+          },
+          "body": "Committee on the Status of Women"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "yearly-review-of-the-personnel-services-director",
+      "title": "Yearly review of the personnel services director",
+      "summary": "On October 7, 2026, discussion of the personnel services director's performance evaluation timetable and procedure was put off until a new director is chosen. Earlier, in December 2024, review questions were being written to go to staff, who would share them with department directors and Personnel Services employees. That review was due in March, and in November 2024 a commissioner had suggested seeking input from about three department leaders.",
+      "topics": [
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2024-11-06",
+      "lastSeenISO": "2026-10-07",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Civil Service Commission",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-10-07",
+          "text": "Old business item 5B: performance evaluation timetable and procedure for the director of personnel services: The discussion of the director's performance evaluation timetable was deferred until a new director is selected.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "yMbc5cKnAGk",
+            "ts": "0:07:24",
+            "retrievedISO": "2026-10-11T05:47:59.118Z",
+            "endTs": "0:08:05"
+          },
+          "body": "Civil Service Commission"
+        },
+        {
+          "dateISO": "2024-12-04",
+          "text": "The review was described as due at the end of the first quarter of the calendar year, in March.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "L68I6n73wWs",
+            "ts": "0:03:02",
+            "retrievedISO": "2026-10-12T06:30:23.392Z",
+            "endTs": "0:03:51"
+          },
+          "body": "Civil Service Commission"
+        },
+        {
+          "dateISO": "2024-12-04",
+          "text": "The review questions will go to staff to share with department directors and Personnel Services employees.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "L68I6n73wWs",
+            "ts": "0:02:37",
+            "retrievedISO": "2026-10-12T06:30:23.392Z",
+            "endTs": "0:03:13"
+          },
+          "body": "Civil Service Commission"
+        },
+        {
+          "dateISO": "2024-12-04",
+          "text": "Questions for the yearly review of the personnel services director are being written.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "L68I6n73wWs",
+            "ts": "0:02:20",
+            "retrievedISO": "2026-10-12T06:30:23.392Z",
+            "endTs": "0:02:55"
+          },
+          "body": "Civil Service Commission"
+        },
+        {
+          "dateISO": "2024-11-06",
+          "text": "A commissioner suggested also getting input from about three department leaders.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "iEkzGiAP0Q4",
+            "ts": "0:17:30",
+            "retrievedISO": "2026-10-15T06:35:33.026Z",
+            "endTs": "0:18:40"
+          },
+          "body": "Civil Service Commission"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "youth-commission-brochure-and-web-page-updates",
+      "title": "Youth commission brochure and web page updates",
+      "summary": "On August 24, commissioners approved sending the department a list of recommended updates to the commission's county web page. They also approved moving forward with the brochure, with a revision adding how to testify. The chair will make that revision and send the final version to the commission secretary to distribute.",
+      "topics": [
+        "government",
+        "education"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-07-20",
+      "lastSeenISO": "2026-08-24",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Commission on Children & Youth",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Maui Commission on Children & Youth",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-08-24",
+          "text": "Motion to send recommended website updates to the department: Commissioners approved sending a list of recommended updates for the commission's county web page.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "_jJfabaKzgo",
+            "ts": "1:13:11",
+            "retrievedISO": "2026-10-09T06:35:13.605Z",
+            "endTs": "1:14:12"
+          },
+          "body": "Commission on Children & Youth"
+        },
+        {
+          "dateISO": "2026-08-24",
+          "text": "The chair will make the brochure revision and send the final version to the commission secretary to distribute.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "_jJfabaKzgo",
+            "ts": "0:53:14",
+            "retrievedISO": "2026-10-09T06:35:13.605Z",
+            "endTs": "0:53:44"
+          },
+          "body": "Commission on Children & Youth"
+        },
+        {
+          "dateISO": "2026-08-24",
+          "text": "Motion to move forward with the brochure with the requested revision: Commissioners approved moving forward with the brochure, with a revision adding how to testify.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "_jJfabaKzgo",
+            "ts": "0:51:56",
+            "retrievedISO": "2026-10-09T06:35:13.605Z",
+            "endTs": "0:53:12"
+          },
+          "body": "Commission on Children & Youth"
+        },
+        {
+          "dateISO": "2026-07-20",
+          "text": "The chair will develop a list of website changes for approval at the next meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9Qn8uXAUEl0",
+            "ts": "1:26:11",
+            "retrievedISO": "2026-10-12T06:30:17.159Z",
+            "endTs": "1:26:41"
+          },
+          "body": "Maui Commission on Children & Youth"
+        },
+        {
+          "dateISO": "2026-07-20",
+          "text": "A new brochure draft will be prepared for the next meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9Qn8uXAUEl0",
+            "ts": "1:19:22",
+            "retrievedISO": "2026-10-12T06:30:17.159Z",
+            "endTs": "1:19:53"
+          },
+          "body": "Maui Commission on Children & Youth"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "youth-commission-fiscal-2028-budget-request",
+      "title": "Youth commission fiscal 2028 budget request",
+      "summary": "The Mayor's proposed budget is expected in March 2027, after which the County Council will take it up for approval. Commissioners approved the fiscal year 2028 budget request to the Department of Human Concerns in August. It asks for $1,000 so commissioners can attend the Hawaiʻi Children and Youth Summit on Oʻahu in October 2027.",
+      "topics": [
+        "government",
+        "education"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-07-20",
+      "lastSeenISO": "2026-10-19",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Maui Council on Children & Youth",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Maui Children & Youth Commission",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Commission on Children & Youth",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Maui Commission on Children & Youth",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-10-19",
+          "text": "The Mayor's proposed budget is expected in March 2027, and then it goes through the County Council's approval process.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "eE6ByjrRAdE",
+            "ts": "0:02:46",
+            "retrievedISO": "2026-12-06T07:30:05.695Z",
+            "endTs": "0:03:16"
+          },
+          "body": "Maui Council on Children & Youth"
+        },
+        {
+          "dateISO": "2026-09-21",
+          "text": "The budget request will stay on the agenda to check its status at the next meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "R72ep6UsQvk",
+            "ts": "0:05:34",
+            "retrievedISO": "2026-10-07T23:03:53.466Z",
+            "endTs": "0:06:04"
+          },
+          "body": "Maui Children & Youth Commission"
+        },
+        {
+          "dateISO": "2026-08-24",
+          "text": "Motion to accept the proposed fiscal year 2028 budget request: Commissioners approved the proposed fiscal year 2028 budget request as presented.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "_jJfabaKzgo",
+            "ts": "0:10:15",
+            "retrievedISO": "2026-10-09T06:35:13.605Z",
+            "endTs": "0:11:20"
+          },
+          "body": "Commission on Children & Youth"
+        },
+        {
+          "dateISO": "2026-08-24",
+          "text": "It asks for $1,000 so commissioners can attend the Hawaiʻi Children and Youth Summit on Oʻahu in October 2027.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "_jJfabaKzgo",
+            "ts": "0:05:00",
+            "retrievedISO": "2026-10-09T06:35:13.605Z",
+            "endTs": "0:05:31"
+          },
+          "body": "Commission on Children & Youth"
+        },
+        {
+          "dateISO": "2026-08-24",
+          "text": "The chair drafted a fiscal year 2028 budget request to the Department of Human Concerns.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "_jJfabaKzgo",
+            "ts": "0:04:01",
+            "retrievedISO": "2026-10-09T06:35:13.605Z",
+            "endTs": "0:04:52"
+          },
+          "body": "Commission on Children & Youth"
+        },
+        {
+          "dateISO": "2026-07-20",
+          "text": "The chair offered to draft a letter requesting funds for printed materials and training.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9Qn8uXAUEl0",
+            "ts": "0:17:21",
+            "retrievedISO": "2026-10-12T06:30:17.159Z",
+            "endTs": "0:18:09"
+          },
+          "body": "Maui Commission on Children & Youth"
+        },
+        {
+          "dateISO": "2026-07-20",
+          "text": "The secretary said any commission budget request paperwork is due by the end of September.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9Qn8uXAUEl0",
+            "ts": "0:09:00",
+            "retrievedISO": "2026-10-12T06:30:17.159Z",
+            "endTs": "0:09:30"
+          },
+          "body": "Maui Commission on Children & Youth"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "youth-commission-press-release-on-child-abuse-reporting",
+      "title": "Youth commission press release on child abuse reporting",
+      "summary": "The county communications team will now make a social media post in place of the commission's planned press release. Once it appears, the commission can return the item to its agenda for review. The commission approved a revised press release on child abuse reporting training in July, and a commissioner said in September that it had been sent to the county communications team.",
+      "topics": [
+        "health",
+        "public-safety"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-07-20",
+      "lastSeenISO": "2026-10-19",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-21",
+      "boards": [
+        {
+          "name": "Maui Council on Children & Youth",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Maui Children & Youth Commission",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Maui Commission on Children & Youth",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-10-19",
+          "text": "Once the communications team's social media post appears, the commission can bring it back to its agenda to review.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "eE6ByjrRAdE",
+            "ts": "0:04:55",
+            "retrievedISO": "2026-12-06T07:30:05.695Z",
+            "endTs": "0:05:25"
+          },
+          "body": "Maui Council on Children & Youth"
+        },
+        {
+          "dateISO": "2026-10-19",
+          "text": "The county communications team will make a social media post instead of the commission's planned press release.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "eE6ByjrRAdE",
+            "ts": "0:04:09",
+            "retrievedISO": "2026-12-06T07:30:05.695Z",
+            "endTs": "0:04:42"
+          },
+          "body": "Maui Council on Children & Youth"
+        },
+        {
+          "dateISO": "2026-09-21",
+          "text": "The press release item will stay on the agenda for a status update at the next meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "R72ep6UsQvk",
+            "ts": "0:07:46",
+            "retrievedISO": "2026-10-07T23:03:53.466Z",
+            "endTs": "0:08:16"
+          },
+          "body": "Maui Children & Youth Commission"
+        },
+        {
+          "dateISO": "2026-09-21",
+          "text": "A commissioner said a press release about reporting was sent to the county communications team.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "R72ep6UsQvk",
+            "ts": "0:06:50",
+            "retrievedISO": "2026-10-07T23:03:53.466Z",
+            "endTs": "0:07:31"
+          },
+          "body": "Maui Children & Youth Commission"
+        },
+        {
+          "dateISO": "2026-07-20",
+          "text": "Motion on the revised press release about child abuse reporting training: The commission approved sending the revised press release forward, with the drafting commissioner able to work with the department's communications staff.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "9Qn8uXAUEl0",
+            "ts": "0:37:41",
+            "retrievedISO": "2026-10-12T06:30:17.159Z",
+            "endTs": "0:38:37"
+          },
+          "body": "Maui Commission on Children & Youth"
         }
       ],
       "sourceTypes": [
