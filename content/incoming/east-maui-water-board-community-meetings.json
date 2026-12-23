@@ -1,0 +1,101 @@
+{
+  "slug": "east-maui-water-board-community-meetings",
+  "title": "East Maui water board community meetings",
+  "summary": "The board held its first community meeting in Kula, as the director reported on November 6. It is gathering input on water from community and stakeholder meetings, and staff will start reviewing a report compiled from the stakeholder meeting minutes. A planned Upcountry and Kula meeting had been canceled after a tropical storm in August and was to be rescheduled.",
+  "topics": [
+    "water",
+    "government"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2026-05-15",
+  "lastSeenISO": "2026-11-06",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-23",
+  "timeline": [
+    {
+      "dateISO": "2026-11-06",
+      "text": "Staff will start reviewing a report compiled from the stakeholder meeting minutes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ddYnwU1uHAk",
+        "ts": "0:45:36",
+        "endTs": "0:46:06",
+        "retrievedISO": "2026-12-04T07:30:06.708Z"
+      },
+      "body": "East Maui Water Authority"
+    },
+    {
+      "dateISO": "2026-11-06",
+      "text": "The board is gathering input on water from community and stakeholder meetings.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ddYnwU1uHAk",
+        "ts": "0:44:47",
+        "endTs": "0:45:22",
+        "retrievedISO": "2026-12-04T07:30:06.708Z"
+      },
+      "body": "East Maui Water Authority"
+    },
+    {
+      "dateISO": "2026-11-06",
+      "text": "The director said the board held its first community meeting in Kula.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ddYnwU1uHAk",
+        "ts": "0:06:11",
+        "endTs": "0:06:41",
+        "retrievedISO": "2026-12-04T07:30:06.708Z"
+      },
+      "body": "East Maui Water Authority"
+    },
+    {
+      "dateISO": "2026-08-20",
+      "text": "A planned community meeting in Upcountry and Kula was canceled after a tropical storm.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "9vFQege7xis",
+        "ts": "0:00:37",
+        "endTs": "0:01:07",
+        "retrievedISO": "2026-10-07T23:26:09.917Z"
+      },
+      "body": "East Maui Regional Community Board"
+    },
+    {
+      "dateISO": "2026-05-15",
+      "text": "Staff may work with the parks department on timing for the community meetings.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6QAT7xS4o6U",
+        "ts": "0:50:48",
+        "endTs": "0:51:18",
+        "retrievedISO": "2026-10-09T06:35:05.182Z"
+      },
+      "body": "East Maui Regional Community Board"
+    }
+  ],
+  "boards": [
+    {
+      "name": "East Maui Water Authority",
+      "group": "board",
+      "short": []
+    },
+    {
+      "name": "East Maui Regional Community Board",
+      "group": "board",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
