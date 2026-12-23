@@ -17,6 +17,16 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-23",
+  "boards": [
+    {
+      "name": "Housing and Land Use Committee",
+      "group": "council",
+      "short": [
+        "HLU"
+      ]
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2023-11-29",
@@ -26,8 +36,8 @@
         "type": "meeting",
         "videoId": "Ye2pfVtAgzs",
         "ts": "0:57:26",
-        "endTs": "0:57:56",
-        "retrievedISO": "2026-10-22T17:27:05.459Z"
+        "retrievedISO": "2026-10-22T17:27:05.459Z",
+        "endTs": "0:57:56"
       },
       "body": "County Council Housing and Land Use Committee"
     },
@@ -39,8 +49,8 @@
         "type": "meeting",
         "videoId": "Ye2pfVtAgzs",
         "ts": "0:15:00",
-        "endTs": "0:15:31",
-        "retrievedISO": "2026-10-22T17:27:05.459Z"
+        "retrievedISO": "2026-10-22T17:27:05.459Z",
+        "endTs": "0:15:31"
       },
       "body": "County Council Housing and Land Use Committee"
     },
@@ -52,21 +62,14 @@
         "type": "meeting",
         "videoId": "Ye2pfVtAgzs",
         "ts": "0:05:53",
-        "endTs": "0:06:24",
-        "retrievedISO": "2026-10-22T17:27:05.459Z"
+        "retrievedISO": "2026-10-22T17:27:05.459Z",
+        "endTs": "0:06:24"
       },
       "body": "County Council Housing and Land Use Committee"
     }
   ],
-  "boards": [
-    {
-      "name": "Housing and Land Use Committee",
-      "group": "council",
-      "short": [
-        "HLU"
-      ]
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

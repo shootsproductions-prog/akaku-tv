@@ -17,21 +17,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-23",
-  "timeline": [
-    {
-      "dateISO": "2023-04-21",
-      "text": "A testifier asked for a text system to help voters fix ballot problems, at $6,000 per election cycle.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "qHDhAYsjjmE",
-        "ts": "0:18:22",
-        "endTs": "0:18:56",
-        "retrievedISO": "2026-10-23T01:48:23.500Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    }
-  ],
   "boards": [
     {
       "name": "Budget, Finance, and Economic Development Committee",
@@ -42,5 +27,23 @@
     }
   ],
   "bills": [],
+  "timeline": [
+    {
+      "dateISO": "2023-04-21",
+      "text": "A testifier asked for a text system to help voters fix ballot problems, at $6,000 per election cycle.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "qHDhAYsjjmE",
+        "ts": "0:18:22",
+        "retrievedISO": "2026-10-23T01:48:23.500Z",
+        "endTs": "0:18:56"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
+  ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

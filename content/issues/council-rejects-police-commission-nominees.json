@@ -17,21 +17,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-23",
-  "timeline": [
-    {
-      "dateISO": "2025-12-19",
-      "text": "Amendment to Resolution 25-223 placing the nominee on exhibit C for disapproval: The council voted 8-0 to place the nominee on the list for disapproval.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "3kFWco0N0Qo",
-        "ts": "1:42:47",
-        "endTs": "1:44:04",
-        "retrievedISO": "2026-12-22T06:08:44.848Z"
-      },
-      "body": "County Council Meeting"
-    }
-  ],
   "boards": [
     {
       "name": "Maui County Council",
@@ -41,6 +26,24 @@
   ],
   "bills": [
     "Resolution 25-223"
+  ],
+  "timeline": [
+    {
+      "dateISO": "2025-12-19",
+      "text": "Amendment to Resolution 25-223 placing the nominee on exhibit C for disapproval: The council voted 8-0 to place the nominee on the list for disapproval.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3kFWco0N0Qo",
+        "ts": "1:42:47",
+        "retrievedISO": "2026-12-22T06:08:44.848Z",
+        "endTs": "1:44:04"
+      },
+      "body": "County Council Meeting"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

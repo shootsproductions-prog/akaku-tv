@@ -18,73 +18,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-23",
-  "timeline": [
-    {
-      "dateISO": "2026-04-16",
-      "text": "The grants director said more grant staff would get money to struggling farms faster and enhance food security.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "6B2pNZLPNUM",
-        "ts": "0:45:36",
-        "endTs": "0:46:06",
-        "retrievedISO": "2026-10-17T03:22:27.828Z"
-      },
-      "body": "County Council Public Hearing"
-    },
-    {
-      "dateISO": "2026-04-16",
-      "text": "A farm's grants director spoke in support of the Department of Agriculture's fiscal year 2027 budget request.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "6B2pNZLPNUM",
-        "ts": "0:43:58",
-        "endTs": "0:44:28",
-        "retrievedISO": "2026-10-17T03:22:27.828Z"
-      },
-      "body": "County Council Public Hearing"
-    },
-    {
-      "dateISO": "2026-03-12",
-      "text": "The agriculture director said the department needs more grants staff, including an accountant or two and another grant manager.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "-sRGkSAXeXI",
-        "ts": "1:16:28",
-        "endTs": "1:16:59",
-        "retrievedISO": "2026-10-17T06:26:27.073Z"
-      },
-      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
-    },
-    {
-      "dateISO": "2026-03-12",
-      "text": "The Department of Agriculture's total budget is $16,421,152, a 99.5% increase from fiscal year 2025.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "-sRGkSAXeXI",
-        "ts": "0:09:19",
-        "endTs": "0:09:49",
-        "retrievedISO": "2026-10-17T06:26:27.073Z"
-      },
-      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
-    },
-    {
-      "dateISO": "2025-04-16",
-      "text": "The personnel director said the council could add an agriculture grants position with about eight months of funding.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "hEW7_Y9Y_Dw",
-        "ts": "4:26:38",
-        "endTs": "4:27:19",
-        "retrievedISO": "2026-10-22T07:45:15.569Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    }
-  ],
   "boards": [
     {
       "name": "Maui County Council",
@@ -107,5 +40,75 @@
     }
   ],
   "bills": [],
+  "timeline": [
+    {
+      "dateISO": "2026-04-16",
+      "text": "The grants director said more grant staff would get money to struggling farms faster and enhance food security.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6B2pNZLPNUM",
+        "ts": "0:45:36",
+        "retrievedISO": "2026-10-17T03:22:27.828Z",
+        "endTs": "0:46:06"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2026-04-16",
+      "text": "A farm's grants director spoke in support of the Department of Agriculture's fiscal year 2027 budget request.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6B2pNZLPNUM",
+        "ts": "0:43:58",
+        "retrievedISO": "2026-10-17T03:22:27.828Z",
+        "endTs": "0:44:28"
+      },
+      "body": "County Council Public Hearing"
+    },
+    {
+      "dateISO": "2026-03-12",
+      "text": "The agriculture director said the department needs more grants staff, including an accountant or two and another grant manager.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-sRGkSAXeXI",
+        "ts": "1:16:28",
+        "retrievedISO": "2026-10-17T06:26:27.073Z",
+        "endTs": "1:16:59"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2026-03-12",
+      "text": "The Department of Agriculture's total budget is $16,421,152, a 99.5% increase from fiscal year 2025.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "-sRGkSAXeXI",
+        "ts": "0:09:19",
+        "retrievedISO": "2026-10-17T06:26:27.073Z",
+        "endTs": "0:09:49"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2025-04-16",
+      "text": "The personnel director said the council could add an agriculture grants position with about eight months of funding.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "hEW7_Y9Y_Dw",
+        "ts": "4:26:38",
+        "retrievedISO": "2026-10-22T07:45:15.569Z",
+        "endTs": "4:27:19"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
+  ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

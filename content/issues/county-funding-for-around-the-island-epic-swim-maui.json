@@ -17,6 +17,16 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-23",
+  "boards": [
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2023-04-25",
@@ -26,8 +36,8 @@
         "type": "meeting",
         "videoId": "_msag2794oo",
         "ts": "2:17:21",
-        "endTs": "2:18:16",
-        "retrievedISO": "2026-10-23T01:31:28.180Z"
+        "retrievedISO": "2026-10-23T01:31:28.180Z",
+        "endTs": "2:18:16"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },
@@ -39,21 +49,14 @@
         "type": "meeting",
         "videoId": "uel6Nf01Moo",
         "ts": "0:12:03",
-        "endTs": "0:12:33",
-        "retrievedISO": "2026-10-23T01:27:51.250Z"
+        "retrievedISO": "2026-10-23T01:27:51.250Z",
+        "endTs": "0:12:33"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
-  "boards": [
-    {
-      "name": "Budget, Finance, and Economic Development Committee",
-      "group": "council",
-      "short": [
-        "BFED"
-      ]
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

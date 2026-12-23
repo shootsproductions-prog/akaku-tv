@@ -16,6 +16,16 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-23",
+  "boards": [
+    {
+      "name": "Budget, Finance, and Economic Development Committee",
+      "group": "council",
+      "short": [
+        "BFED"
+      ]
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2023-04-24",
@@ -25,8 +35,8 @@
         "type": "meeting",
         "videoId": "T6O6NzdbG6c",
         "ts": "7:23:30",
-        "endTs": "7:24:00",
-        "retrievedISO": "2026-12-22T07:06:45.507Z"
+        "retrievedISO": "2026-12-22T07:06:45.507Z",
+        "endTs": "7:24:00"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },
@@ -38,8 +48,8 @@
         "type": "meeting",
         "videoId": "T6O6NzdbG6c",
         "ts": "7:21:57",
-        "endTs": "7:22:27",
-        "retrievedISO": "2026-12-22T07:06:45.507Z"
+        "retrievedISO": "2026-12-22T07:06:45.507Z",
+        "endTs": "7:22:27"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },
@@ -51,8 +61,8 @@
         "type": "meeting",
         "videoId": "T6O6NzdbG6c",
         "ts": "7:20:47",
-        "endTs": "7:21:26",
-        "retrievedISO": "2026-12-22T07:06:45.507Z"
+        "retrievedISO": "2026-12-22T07:06:45.507Z",
+        "endTs": "7:21:26"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },
@@ -64,8 +74,8 @@
         "type": "meeting",
         "videoId": "T6O6NzdbG6c",
         "ts": "7:18:39",
-        "endTs": "7:19:09",
-        "retrievedISO": "2026-12-22T07:06:45.507Z"
+        "retrievedISO": "2026-12-22T07:06:45.507Z",
+        "endTs": "7:19:09"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },
@@ -77,8 +87,8 @@
         "type": "meeting",
         "videoId": "RrN6AVHDe2M",
         "ts": "0:11:34",
-        "endTs": "0:12:09",
-        "retrievedISO": "2026-10-23T02:07:14.894Z"
+        "retrievedISO": "2026-10-23T02:07:14.894Z",
+        "endTs": "0:12:09"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     },
@@ -90,21 +100,14 @@
         "type": "meeting",
         "videoId": "RrN6AVHDe2M",
         "ts": "0:08:11",
-        "endTs": "0:08:41",
-        "retrievedISO": "2026-10-23T02:07:14.894Z"
+        "retrievedISO": "2026-10-23T02:07:14.894Z",
+        "endTs": "0:08:41"
       },
       "body": "County Council Budget, Finance, and Economic Development Committee"
     }
   ],
-  "boards": [
-    {
-      "name": "Budget, Finance, and Economic Development Committee",
-      "group": "council",
-      "short": [
-        "BFED"
-      ]
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

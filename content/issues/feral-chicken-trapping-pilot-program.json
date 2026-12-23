@@ -16,6 +16,16 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-23",
+  "boards": [
+    {
+      "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
+      "group": "council",
+      "short": [
+        "ADEPT"
+      ]
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2026-03-12",
@@ -25,8 +35,8 @@
         "type": "meeting",
         "videoId": "-sRGkSAXeXI",
         "ts": "0:35:57",
-        "endTs": "0:36:27",
-        "retrievedISO": "2026-10-17T06:26:27.073Z"
+        "retrievedISO": "2026-10-17T06:26:27.073Z",
+        "endTs": "0:36:27"
       },
       "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
     },
@@ -38,21 +48,14 @@
         "type": "meeting",
         "videoId": "-sRGkSAXeXI",
         "ts": "0:35:27",
-        "endTs": "0:36:05",
-        "retrievedISO": "2026-10-17T06:26:27.073Z"
+        "retrievedISO": "2026-10-17T06:26:27.073Z",
+        "endTs": "0:36:05"
       },
       "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
     }
   ],
-  "boards": [
-    {
-      "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
-      "group": "council",
-      "short": [
-        "ADEPT"
-      ]
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

@@ -16,6 +16,16 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-23",
+  "boards": [
+    {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
+      ]
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2026-03-10",
@@ -25,8 +35,8 @@
         "type": "meeting",
         "videoId": "TkHgEq0mPU4",
         "ts": "3:05:35",
-        "endTs": "3:06:35",
-        "retrievedISO": "2026-10-17T07:05:38.684Z"
+        "retrievedISO": "2026-10-17T07:05:38.684Z",
+        "endTs": "3:06:35"
       },
       "body": "County Council Government Relations, Ethics, and Transparency Committee"
     },
@@ -38,8 +48,8 @@
         "type": "meeting",
         "videoId": "TkHgEq0mPU4",
         "ts": "3:03:44",
-        "endTs": "3:04:14",
-        "retrievedISO": "2026-10-17T07:05:38.684Z"
+        "retrievedISO": "2026-10-17T07:05:38.684Z",
+        "endTs": "3:04:14"
       },
       "body": "County Council Government Relations, Ethics, and Transparency Committee"
     },
@@ -51,8 +61,8 @@
         "type": "meeting",
         "videoId": "TkHgEq0mPU4",
         "ts": "2:50:13",
-        "endTs": "2:50:45",
-        "retrievedISO": "2026-10-17T07:05:38.684Z"
+        "retrievedISO": "2026-10-17T07:05:38.684Z",
+        "endTs": "2:50:45"
       },
       "body": "County Council Government Relations, Ethics, and Transparency Committee"
     },
@@ -64,8 +74,8 @@
         "type": "meeting",
         "videoId": "mr5mC6lnrgo",
         "ts": "1:50:42",
-        "endTs": "1:51:12",
-        "retrievedISO": "2026-10-17T07:23:30.629Z"
+        "retrievedISO": "2026-10-17T07:23:30.629Z",
+        "endTs": "1:51:12"
       },
       "body": "County Council Government Relations, Ethics, and Transparency Committee"
     },
@@ -77,8 +87,8 @@
         "type": "meeting",
         "videoId": "mr5mC6lnrgo",
         "ts": "1:13:27",
-        "endTs": "1:13:57",
-        "retrievedISO": "2026-10-17T07:23:30.629Z"
+        "retrievedISO": "2026-10-17T07:23:30.629Z",
+        "endTs": "1:13:57"
       },
       "body": "County Council Government Relations, Ethics, and Transparency Committee"
     },
@@ -90,21 +100,14 @@
         "type": "meeting",
         "videoId": "mr5mC6lnrgo",
         "ts": "0:28:00",
-        "endTs": "0:28:30",
-        "retrievedISO": "2026-10-17T07:23:30.629Z"
+        "retrievedISO": "2026-10-17T07:23:30.629Z",
+        "endTs": "0:28:30"
       },
       "body": "County Council Government Relations, Ethics, and Transparency Committee"
     }
   ],
-  "boards": [
-    {
-      "name": "Government Relations, Ethics, and Transparency Committee",
-      "group": "council",
-      "short": [
-        "GREAT"
-      ]
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }
