@@ -1,0 +1,88 @@
+{
+  "slug": "police-commissions-own-budget-request",
+  "title": "Police Commission's own budget request",
+  "summary": "On October 7, 2026, the commission created a budget working group to prepare its own budget and review the department's budget. In November 2024, a commissioner said the commission was asking for $351,500 for its own budget, and the commission voted to let a commissioner draft the budget letter for the chair to sign. Separately, the chair tentatively set April 2025 to resume in-person meetings, without a vote.",
+  "topics": [
+    "government",
+    "public-safety"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2024-11-06",
+  "lastSeenISO": "2026-10-07",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-24",
+  "timeline": [
+    {
+      "dateISO": "2026-10-07",
+      "text": "Motion to create the budget permitted interaction group: The commission created a budget working group to prepare the commission's budget and review the department's budget.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "JURbN1Cr2OE",
+        "ts": "0:29:18",
+        "endTs": "0:30:31",
+        "retrievedISO": "2026-10-13T06:35:02.100Z"
+      },
+      "body": "Police Commission"
+    },
+    {
+      "dateISO": "2024-11-20",
+      "text": "A commissioner said the commission is asking for $351,500 for its own budget.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "TxzLnQKaEY0",
+        "ts": "1:18:25",
+        "endTs": "1:18:55",
+        "retrievedISO": "2026-10-15T06:35:19.562Z"
+      },
+      "body": "Police Commission"
+    },
+    {
+      "dateISO": "2024-11-20",
+      "text": "The commission voted to let a commissioner draft its budget letter for the chair to sign.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "TxzLnQKaEY0",
+        "ts": "1:16:59",
+        "endTs": "1:18:10",
+        "retrievedISO": "2026-10-15T06:35:19.562Z"
+      },
+      "body": "Police Commission"
+    },
+    {
+      "dateISO": "2024-11-06",
+      "text": "Resuming in-person Civil Service Commission meetings: The chair set April 2025 as a tentative date to resume in-person meetings, without a vote.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "iEkzGiAP0Q4",
+        "ts": "0:04:10",
+        "endTs": "0:05:10",
+        "retrievedISO": "2026-10-15T06:35:33.026Z"
+      },
+      "body": "Civil Service Commission"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Police Commission",
+      "group": "board",
+      "short": []
+    },
+    {
+      "name": "Civil Service Commission",
+      "group": "board",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}

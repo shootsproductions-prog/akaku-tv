@@ -1,0 +1,90 @@
+{
+  "slug": "board-of-water-supply-requests-for-department-reports",
+  "title": "Board of Water Supply requests for department reports",
+  "summary": "A board member has asked that the status of the report releases stay on the agenda. In November, a member said they would email the secretary a list of reports to track. In October, the water director said one requested report cannot be released, one is being prepared for release, and one is unfinished.",
+  "topics": [
+    "water",
+    "government"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2026-09-17",
+  "lastSeenISO": "2026-12-17",
+  "signals": {
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 3,
+    "mentionsLast30d": 1,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-24",
+  "timeline": [
+    {
+      "dateISO": "2026-12-17",
+      "text": "A board member asked to keep the status of the report releases on the agenda.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wi3gajmKzKY",
+        "ts": "1:51:29",
+        "endTs": "1:51:59",
+        "retrievedISO": "2026-12-19T07:30:10.241Z"
+      },
+      "body": "Maui Board of Water Supply"
+    },
+    {
+      "dateISO": "2026-11-19",
+      "text": "A member will email the secretary a list of reports to track on the next agenda.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "CbfC0FY-mww",
+        "ts": "0:54:11",
+        "endTs": "0:54:41",
+        "retrievedISO": "2026-11-24T07:30:05.102Z"
+      },
+      "body": "Maui Board of Water Supply"
+    },
+    {
+      "dateISO": "2026-10-15",
+      "text": "The water director said one requested report cannot be released, one is being prepared for release, and one is unfinished.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "Qe82vmTlsAk",
+        "ts": "0:34:27",
+        "endTs": "0:35:13",
+        "retrievedISO": "2026-11-04T07:35:02.969Z"
+      },
+      "body": "Board of Water Supply"
+    },
+    {
+      "dateISO": "2026-09-17",
+      "text": "The chair said she will talk with the director about the list of requested reports and when they can be put on an agenda.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "mJyIAre9As4",
+        "ts": "0:16:14",
+        "endTs": "0:16:50",
+        "retrievedISO": "2026-10-07T23:03:55.224Z"
+      },
+      "body": "Board of Water Supply"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Maui Board of Water Supply",
+      "group": "board",
+      "short": []
+    },
+    {
+      "name": "Board of Water Supply",
+      "group": "board",
+      "short": [
+        "BWS"
+      ]
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
