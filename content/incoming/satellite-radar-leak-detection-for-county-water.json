@@ -1,0 +1,69 @@
+{
+  "slug": "satellite-radar-leak-detection-for-county-water",
+  "title": "Satellite radar leak detection for county water",
+  "summary": "At the December 17 meeting, a department staff member said a company was hired in 2021 to find hidden pipe leaks using satellite images. At the previous meeting on November 19, the director suggested engineering staff present on the satellite radar leak detection project at the next meeting.",
+  "topics": [
+    "water"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2026-11-19",
+  "lastSeenISO": "2026-12-17",
+  "signals": {
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 1,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-25",
+  "timeline": [
+    {
+      "dateISO": "2026-12-17",
+      "text": "A department staff member said a company was hired in 2021 to find hidden pipe leaks using satellite images.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wi3gajmKzKY",
+        "ts": "0:09:04",
+        "endTs": "0:09:57",
+        "retrievedISO": "2026-12-19T07:30:10.241Z"
+      },
+      "body": "Maui Board of Water Supply"
+    },
+    {
+      "dateISO": "2026-11-19",
+      "text": "The next board meeting is December 17th at 1:30.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "CbfC0FY-mww",
+        "ts": "0:54:22",
+        "endTs": "0:54:52",
+        "retrievedISO": "2026-11-24T07:30:05.102Z"
+      },
+      "body": "Maui Board of Water Supply"
+    },
+    {
+      "dateISO": "2026-11-19",
+      "text": "The director suggested engineering staff present on the satellite radar leak project at the next meeting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "CbfC0FY-mww",
+        "ts": "0:44:59",
+        "endTs": "0:45:35",
+        "retrievedISO": "2026-11-24T07:30:05.102Z"
+      },
+      "body": "Maui Board of Water Supply"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Maui Board of Water Supply",
+      "group": "board",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
