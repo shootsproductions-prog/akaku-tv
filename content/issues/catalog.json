@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:26:18.537Z",
+  "updatedAt": "2026-12-25T12:36:18.762Z",
   "count": 612,
   "issues": [
     {
@@ -2951,7 +2951,16 @@
         "meetingsLast30d": 1,
         "meetingsLast90d": 5,
         "mentionsLast30d": 2,
-        "upcomingEvent": null
+        "upcomingEvent": {
+          "dateISO": "2027-08-04",
+          "what": "committee has one year to act on the plan",
+          "source": {
+            "type": "meeting",
+            "videoId": "BWLtvQRgdm0",
+            "ts": "2:33:23",
+            "retrievedISO": "2026-10-16T12:22:11.918Z"
+          }
+        }
       },
       "asOfISO": "2026-12-25",
       "boards": [
@@ -54523,16 +54532,7 @@
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
         "mentionsLast30d": 0,
-        "upcomingEvent": {
-          "dateISO": "2030-12-31",
-          "what": "A bill would pause new private swimming pools in the West Maui Community Plan Area until December 31, 2030.",
-          "source": {
-            "type": "meeting",
-            "videoId": "3S90aI2m3-k",
-            "ts": "0:08:56",
-            "retrievedISO": "2026-10-19T11:21:58.937Z"
-          }
-        }
+        "upcomingEvent": null
       },
       "asOfISO": "2026-12-25",
       "boards": [
