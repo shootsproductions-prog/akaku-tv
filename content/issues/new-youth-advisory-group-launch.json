@@ -9,15 +9,20 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-07-20",
-  "lastSeenISO": "2026-12-01",
+  "lastSeenISO": "2026-12-21",
   "signals": {
-    "meetingsLast30d": 1,
-    "meetingsLast90d": 2,
-    "mentionsLast30d": 1,
+    "meetingsLast30d": 2,
+    "meetingsLast90d": 3,
+    "mentionsLast30d": 4,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-24",
   "boards": [
+    {
+      "name": "Commission on Children & Youth",
+      "group": "board",
+      "short": []
+    },
     {
       "name": "Government Relations, Ethics, and Transparency Committee",
       "group": "council",
@@ -36,11 +41,6 @@
       "short": []
     },
     {
-      "name": "Commission on Children & Youth",
-      "group": "board",
-      "short": []
-    },
-    {
       "name": "Maui Commission on Children & Youth",
       "group": "board",
       "short": []
@@ -48,6 +48,45 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-21",
+      "text": "A speaker suggested next month's agenda cover what support the youth group needs.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ONcUpLWdqQY",
+        "ts": "0:13:59",
+        "retrievedISO": "2026-12-25T07:30:13.086Z",
+        "endTs": "0:14:29"
+      },
+      "body": "Commission on Children & Youth"
+    },
+    {
+      "dateISO": "2026-12-21",
+      "text": "The commissioner said a member proposed a YAG website where young people can keep sharing their voice.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ONcUpLWdqQY",
+        "ts": "0:10:52",
+        "retrievedISO": "2026-12-25T07:30:13.086Z",
+        "endTs": "0:11:26"
+      },
+      "body": "Commission on Children & Youth"
+    },
+    {
+      "dateISO": "2026-12-21",
+      "text": "A commissioner said the youth advisory group, called YAG, has held four meetings so far.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ONcUpLWdqQY",
+        "ts": "0:09:05",
+        "retrievedISO": "2026-12-25T07:30:13.086Z",
+        "endTs": "0:09:46"
+      },
+      "body": "Commission on Children & Youth"
+    },
     {
       "dateISO": "2026-12-01",
       "text": "She said the commission's new youth advisory group held its first meeting in October.",

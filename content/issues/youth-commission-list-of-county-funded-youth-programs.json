@@ -9,15 +9,20 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-09-21",
-  "lastSeenISO": "2026-11-16",
+  "lastSeenISO": "2026-12-21",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 2,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 3,
+    "mentionsLast30d": 1,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-24",
   "boards": [
+    {
+      "name": "Commission on Children & Youth",
+      "group": "board",
+      "short": []
+    },
     {
       "name": "Maui Council on Children & Youth",
       "group": "board",
@@ -31,6 +36,19 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-21",
+      "text": "A speaker said the commission updated its list of County grantees with contact details and whether a referral is needed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ONcUpLWdqQY",
+        "ts": "0:07:49",
+        "retrievedISO": "2026-12-25T07:30:13.086Z",
+        "endTs": "0:08:41"
+      },
+      "body": "Commission on Children & Youth"
+    },
     {
       "dateISO": "2026-11-16",
       "text": "The vice chair will add locations, ages and access points to the list of funded youth programs.",

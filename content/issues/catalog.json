@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:42:15.618Z",
+  "updatedAt": "2026-12-25T07:44:18.237Z",
   "count": 612,
   "issues": [
     {
@@ -10498,15 +10498,20 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-08-24",
-      "lastSeenISO": "2026-11-16",
+      "lastSeenISO": "2026-12-21",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 2,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 3,
+        "mentionsLast30d": 3,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-24",
       "boards": [
+        {
+          "name": "Commission on Children & Youth",
+          "group": "board",
+          "short": []
+        },
         {
           "name": "Maui Council on Children & Youth",
           "group": "board",
@@ -10516,15 +10521,49 @@
           "name": "Maui Children & Youth Commission",
           "group": "board",
           "short": []
-        },
-        {
-          "name": "Commission on Children & Youth",
-          "group": "board",
-          "short": []
         }
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-12-21",
+          "text": "Discussion of the commission's family survey results was moved to January because the presenting commissioner was absent.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ONcUpLWdqQY",
+            "ts": "0:15:23",
+            "retrievedISO": "2026-12-25T07:30:13.086Z",
+            "endTs": "0:15:57"
+          },
+          "body": "Commission on Children & Youth"
+        },
+        {
+          "dateISO": "2026-12-21",
+          "text": "A speaker said the commission will work in the new year on increasing surveys at community outreach programs.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ONcUpLWdqQY",
+            "ts": "0:07:24",
+            "retrievedISO": "2026-12-25T07:30:13.086Z",
+            "endTs": "0:07:58"
+          },
+          "body": "Commission on Children & Youth"
+        },
+        {
+          "dateISO": "2026-12-21",
+          "text": "A speaker said surveys found a lack of mental health support for youth and families.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ONcUpLWdqQY",
+            "ts": "0:06:37",
+            "retrievedISO": "2026-12-25T07:30:13.086Z",
+            "endTs": "0:07:20"
+          },
+          "body": "Commission on Children & Youth"
+        },
         {
           "dateISO": "2026-11-16",
           "text": "A commissioner will update the survey slideshow and send it to the commission.",
@@ -24267,15 +24306,20 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-09-21",
-      "lastSeenISO": "2026-11-16",
+      "lastSeenISO": "2026-12-21",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 2,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 3,
+        "mentionsLast30d": 1,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-24",
       "boards": [
+        {
+          "name": "Commission on Children & Youth",
+          "group": "board",
+          "short": []
+        },
         {
           "name": "Maui Council on Children & Youth",
           "group": "board",
@@ -24289,6 +24333,19 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-12-21",
+          "text": "A speaker said the commission updated its list of County grantees with contact details and whether a referral is needed.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ONcUpLWdqQY",
+            "ts": "0:07:49",
+            "retrievedISO": "2026-12-25T07:30:13.086Z",
+            "endTs": "0:08:41"
+          },
+          "body": "Commission on Children & Youth"
+        },
         {
           "dateISO": "2026-11-16",
           "text": "The vice chair will add locations, ages and access points to the list of funded youth programs.",
@@ -33202,15 +33259,20 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-07-20",
-      "lastSeenISO": "2026-12-01",
+      "lastSeenISO": "2026-12-21",
       "signals": {
-        "meetingsLast30d": 1,
-        "meetingsLast90d": 2,
-        "mentionsLast30d": 1,
+        "meetingsLast30d": 2,
+        "meetingsLast90d": 3,
+        "mentionsLast30d": 4,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-24",
       "boards": [
+        {
+          "name": "Commission on Children & Youth",
+          "group": "board",
+          "short": []
+        },
         {
           "name": "Government Relations, Ethics, and Transparency Committee",
           "group": "council",
@@ -33229,11 +33291,6 @@
           "short": []
         },
         {
-          "name": "Commission on Children & Youth",
-          "group": "board",
-          "short": []
-        },
-        {
           "name": "Maui Commission on Children & Youth",
           "group": "board",
           "short": []
@@ -33241,6 +33298,45 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-12-21",
+          "text": "A speaker suggested next month's agenda cover what support the youth group needs.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ONcUpLWdqQY",
+            "ts": "0:13:59",
+            "retrievedISO": "2026-12-25T07:30:13.086Z",
+            "endTs": "0:14:29"
+          },
+          "body": "Commission on Children & Youth"
+        },
+        {
+          "dateISO": "2026-12-21",
+          "text": "The commissioner said a member proposed a YAG website where young people can keep sharing their voice.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ONcUpLWdqQY",
+            "ts": "0:10:52",
+            "retrievedISO": "2026-12-25T07:30:13.086Z",
+            "endTs": "0:11:26"
+          },
+          "body": "Commission on Children & Youth"
+        },
+        {
+          "dateISO": "2026-12-21",
+          "text": "A commissioner said the youth advisory group, called YAG, has held four meetings so far.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ONcUpLWdqQY",
+            "ts": "0:09:05",
+            "retrievedISO": "2026-12-25T07:30:13.086Z",
+            "endTs": "0:09:46"
+          },
+          "body": "Commission on Children & Youth"
+        },
         {
           "dateISO": "2026-12-01",
           "text": "She said the commission's new youth advisory group held its first meeting in October.",

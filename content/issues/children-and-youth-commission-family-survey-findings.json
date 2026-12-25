@@ -10,15 +10,20 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-08-24",
-  "lastSeenISO": "2026-11-16",
+  "lastSeenISO": "2026-12-21",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 2,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 3,
+    "mentionsLast30d": 3,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-24",
   "boards": [
+    {
+      "name": "Commission on Children & Youth",
+      "group": "board",
+      "short": []
+    },
     {
       "name": "Maui Council on Children & Youth",
       "group": "board",
@@ -28,15 +33,49 @@
       "name": "Maui Children & Youth Commission",
       "group": "board",
       "short": []
-    },
-    {
-      "name": "Commission on Children & Youth",
-      "group": "board",
-      "short": []
     }
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-21",
+      "text": "Discussion of the commission's family survey results was moved to January because the presenting commissioner was absent.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ONcUpLWdqQY",
+        "ts": "0:15:23",
+        "retrievedISO": "2026-12-25T07:30:13.086Z",
+        "endTs": "0:15:57"
+      },
+      "body": "Commission on Children & Youth"
+    },
+    {
+      "dateISO": "2026-12-21",
+      "text": "A speaker said the commission will work in the new year on increasing surveys at community outreach programs.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ONcUpLWdqQY",
+        "ts": "0:07:24",
+        "retrievedISO": "2026-12-25T07:30:13.086Z",
+        "endTs": "0:07:58"
+      },
+      "body": "Commission on Children & Youth"
+    },
+    {
+      "dateISO": "2026-12-21",
+      "text": "A speaker said surveys found a lack of mental health support for youth and families.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "ONcUpLWdqQY",
+        "ts": "0:06:37",
+        "retrievedISO": "2026-12-25T07:30:13.086Z",
+        "endTs": "0:07:20"
+      },
+      "body": "Commission on Children & Youth"
+    },
     {
       "dateISO": "2026-11-16",
       "text": "A commissioner will update the survey slideshow and send it to the commission.",
