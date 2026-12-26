@@ -1,0 +1,74 @@
+{
+  "slug": "plan-for-a-new-fire-department-dispatch-center",
+  "title": "Plan for a new fire department dispatch center",
+  "summary": "The fire chief presented the department's FY28 budget request on October 15. It includes two captain positions to help build a new fire dispatch center. In September, an assistant chief said a study on a fire department dispatch center should report later this year or early next year.",
+  "topics": [
+    "public-safety"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2026-09-17",
+  "lastSeenISO": "2026-10-15",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 0,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-26",
+  "timeline": [
+    {
+      "dateISO": "2026-10-15",
+      "text": "The request includes two captain positions to help build a new fire dispatch center.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6fIOWfH2zPA",
+        "ts": "1:25:01",
+        "endTs": "1:25:31",
+        "retrievedISO": "2026-11-04T07:35:07.900Z"
+      },
+      "body": "Fire Commission"
+    },
+    {
+      "dateISO": "2026-10-15",
+      "text": "The chief presented the department's FY28 budget request.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "6fIOWfH2zPA",
+        "ts": "1:23:45",
+        "endTs": "1:24:15",
+        "retrievedISO": "2026-11-04T07:35:07.900Z"
+      },
+      "body": "Fire Commission"
+    },
+    {
+      "dateISO": "2026-09-17",
+      "text": "An assistant chief said a study on a fire department dispatch center should report later this year or early next year.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "fDPADbFyXaI",
+        "ts": "0:57:03",
+        "endTs": "0:58:07",
+        "retrievedISO": "2026-10-07T23:03:52.575Z"
+      },
+      "body": "Maui Fire & Public Safety Commission"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Fire Commission",
+      "group": "board",
+      "short": []
+    },
+    {
+      "name": "Maui Fire & Public Safety Commission",
+      "group": "board",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}

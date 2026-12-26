@@ -1,0 +1,102 @@
+{
+  "slug": "winding-down-water-meters-lent-to-temporary-fire-housing",
+  "title": "Winding down water meters lent to temporary fire housing",
+  "summary": "As of December 2026, a board member said water meters temporarily assigned to temporary housing after the fire must now be wound down and shifted back as residents rebuild. He said this reflects a disconnect between water allocation and land use planning. In October 2024, the County began approving water for temporary housing, expecting it to phase out as permanent homes return.",
+  "topics": [
+    "water",
+    "disaster-recovery",
+    "housing"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2024-10-09",
+  "lastSeenISO": "2026-12-17",
+  "signals": {
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 3,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-26",
+  "timeline": [
+    {
+      "dateISO": "2026-12-17",
+      "text": "He said this reflects a disconnect between water allocation and land use planning.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wi3gajmKzKY",
+        "ts": "1:36:08",
+        "endTs": "1:36:38",
+        "retrievedISO": "2026-12-19T07:30:10.241Z"
+      },
+      "body": "Maui Board of Water Supply"
+    },
+    {
+      "dateISO": "2026-12-17",
+      "text": "He said meters moved to temporary housing after the fire must now be shifted back as residents rebuild.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wi3gajmKzKY",
+        "ts": "1:35:24",
+        "endTs": "1:36:21",
+        "retrievedISO": "2026-12-19T07:30:10.241Z"
+      },
+      "body": "Maui Board of Water Supply"
+    },
+    {
+      "dateISO": "2026-12-17",
+      "text": "A board member said water meters temporarily assigned to temporary housing during post-fire recovery must now be wound down.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wi3gajmKzKY",
+        "ts": "1:35:16",
+        "endTs": "1:35:52",
+        "retrievedISO": "2026-12-19T07:30:10.241Z"
+      },
+      "body": "Maui Board of Water Supply"
+    },
+    {
+      "dateISO": "2024-10-09",
+      "text": "Temporary projects that want to become permanent must apply again as new permanent requests.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "XFOvEpVuIu0",
+        "ts": "2:18:11",
+        "endTs": "2:18:44",
+        "retrievedISO": "2026-10-21T13:44:06.198Z"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    },
+    {
+      "dateISO": "2024-10-09",
+      "text": "The County is approving water for temporary housing, expecting it to phase out as permanent homes return.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "XFOvEpVuIu0",
+        "ts": "2:14:00",
+        "endTs": "2:14:47",
+        "retrievedISO": "2026-10-21T13:44:06.198Z"
+      },
+      "body": "County Council Disaster, Resilience, International Affairs, and Planning Committee"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Maui Board of Water Supply",
+      "group": "board",
+      "short": []
+    },
+    {
+      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
+      "group": "council",
+      "short": []
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
