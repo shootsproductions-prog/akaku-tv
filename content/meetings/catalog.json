@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25T22:35:46.238Z",
-  "etag": "32d83d9e4374b7cafcb9b27a67d8fbf0619201d506a46445ce0625cbddb54bd6",
-  "count": 1144,
+  "updatedAt": "2026-12-27T08:35:25.852Z",
+  "etag": "138828c4f0f8a751ad776f747743fa24ccdf65eb13f2e3da0c2c0ac0ae94cf1b",
+  "count": 1145,
   "meetings": [
     {
       "videoId": "DaB5gr6qX_g",
@@ -17,6 +17,24 @@
       "issues": [],
       "updatedAt": "2026-12-25T22:35:46.238Z",
       "sha256": "425abef3792f55f9e73aa1d3064a4e6f7e8e8fdd98957c800c0c85359112322d"
+    },
+    {
+      "videoId": "dSUZhqVc4jA",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-23",
+      "bodyType": "board",
+      "body": "Cost of Government Commission",
+      "headline": "Cost of Government Commission",
+      "summary": "Seven members were present and one was excused.",
+      "dur": "2 h 53 m",
+      "voteCount": 0,
+      "momentCount": 4,
+      "issues": [
+        "county-cyber-security-after-malware-disruption",
+        "cost-of-government-review-of-county-boards"
+      ],
+      "updatedAt": "2026-12-27T08:35:25.852Z",
+      "sha256": "d8d77b6a52ce410a942c1b5e2d474e40ddd9857a0b2e8352d385b37b9c589d38"
     },
     {
       "videoId": "ONcUpLWdqQY",
