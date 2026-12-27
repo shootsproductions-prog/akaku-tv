@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:36:15.119Z",
+  "updatedAt": "2026-12-27T07:38:17.027Z",
   "count": 612,
   "issues": [
     {
@@ -2951,7 +2951,16 @@
         "meetingsLast30d": 1,
         "meetingsLast90d": 5,
         "mentionsLast30d": 2,
-        "upcomingEvent": null
+        "upcomingEvent": {
+          "dateISO": "2027-08-04",
+          "what": "one year to act on the plan",
+          "source": {
+            "type": "meeting",
+            "videoId": "BWLtvQRgdm0",
+            "ts": "2:33:23",
+            "retrievedISO": "2026-10-16T12:22:11.918Z"
+          }
+        }
       },
       "asOfISO": "2026-12-26",
       "boards": [
@@ -37376,7 +37385,7 @@
     {
       "slug": "cost-of-government-review-of-county-boards",
       "title": "Cost of Government review of county boards",
-      "summary": "On November 12, 2026, the Cost of Government Commission voted to keep studying board membership rules and how residency requirements make quorum hard to reach. A Planning Department supervisor recommended five-member boards for Molokaʻi and Lānaʻi, which struggle to fill their boards. The study began after a 2024 County Council resolution; by October 2026 the commission had reviewed 15 of 37 boards.",
+      "summary": "On November 12, 2026, the Cost of Government Commission approved continuing its study of boards and commissions, focusing on membership and residency rules that strain quorum. A Planning Department supervisor recommended five-member boards for Molokaʻi and Lānaʻi, which struggle to fill seats. By October 2026 the commission had reviewed 15 of the 37 boards listed on the county website.",
       "topics": [
         "government"
       ],
@@ -39659,7 +39668,7 @@
     {
       "slug": "county-cyber-security-after-malware-disruption",
       "title": "County cyber security after malware disruption",
-      "summary": "On October 8, the county's chief technology officer told the commission the county uses a multi-layered cybersecurity approach and said a list of its cybersecurity certifications would be provided. The council services director said someone tried to hack the council's website that morning and that staff should not use personal email or phones for county business. This followed an August 13 request to invite IT staff from both the administration and council sides to discuss cyber security.",
+      "summary": "At the October 8 meeting, the council services director said someone tried to hack the council's website that morning, and that staff should not use personal email or phones for county business. The chief technology officer said the county uses a multi-layered cybersecurity approach and that a list of its cybersecurity certifications would be provided. In August, IT staff from both the administration and council sides were to be invited to speak with the commission about cyber security.",
       "topics": [
         "government"
       ],
@@ -39671,7 +39680,16 @@
         "meetingsLast30d": 0,
         "meetingsLast90d": 1,
         "mentionsLast30d": 0,
-        "upcomingEvent": null
+        "upcomingEvent": {
+          "dateISO": "2027-01-05",
+          "what": "Commissioners' ideas for the IT scope are due",
+          "source": {
+            "type": "meeting",
+            "videoId": "dSUZhqVc4jA",
+            "ts": "2:51:00",
+            "retrievedISO": "2026-12-27T07:30:12.269Z"
+          }
+        }
       },
       "asOfISO": "2026-12-26",
       "boards": [
@@ -54523,7 +54541,16 @@
         "meetingsLast30d": 0,
         "meetingsLast90d": 0,
         "mentionsLast30d": 0,
-        "upcomingEvent": null
+        "upcomingEvent": {
+          "dateISO": "2030-12-31",
+          "what": "A bill would pause new private swimming pools in the West Maui Community Plan Area until December 31, 2030.",
+          "source": {
+            "type": "meeting",
+            "videoId": "3S90aI2m3-k",
+            "ts": "0:08:56",
+            "retrievedISO": "2026-10-19T11:21:58.937Z"
+          }
+        }
       },
       "asOfISO": "2026-12-26",
       "boards": [
@@ -148106,12 +148133,12 @@
         "mentionsLast30d": 0,
         "upcomingEvent": {
           "dateISO": "2027-01-02",
-          "what": "Appointment would start",
+          "what": "Andrew Martin continuing as prosecuting attorney starting",
           "source": {
             "type": "meeting",
-            "videoId": "89nsEAXqlNE",
-            "ts": "0:06:06",
-            "retrievedISO": "2026-11-23T22:47:28.746Z"
+            "videoId": "J9Dx5_Exi2o",
+            "ts": "0:03:12",
+            "retrievedISO": "2026-11-12T23:41:43.371Z"
           }
         }
       },
