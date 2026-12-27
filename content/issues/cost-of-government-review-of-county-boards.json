@@ -1,18 +1,18 @@
 {
   "slug": "cost-of-government-review-of-county-boards",
   "title": "Cost of Government review of county boards",
-  "summary": "On November 12, 2026, the Cost of Government Commission approved continuing its study of boards and commissions, focusing on membership and residency rules that strain quorum. A Planning Department supervisor recommended five-member boards for Molokaʻi and Lānaʻi, which struggle to fill seats. By October 2026 the commission had reviewed 15 of the 37 boards listed on the county website.",
+  "summary": "On December 23, 2026, an item on consolidating the powers of certain boards was deferred to the next meeting, and a planning department staff member said the department still wants fewer members on all boards. The Cost of Government Commission has been studying Maui County boards since late 2024, and in November it voted to keep studying membership rules and quorum problems tied to residency requirements. A Planning Department supervisor recommended five-member boards for Molokaʻi and Lānaʻi.",
   "topics": [
     "government"
   ],
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2024-09-24",
-  "lastSeenISO": "2026-11-12",
+  "lastSeenISO": "2026-12-23",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 2,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 3,
+    "mentionsLast30d": 2,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-26",
@@ -42,6 +42,32 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-23",
+      "text": "The chair said an item on consolidating the powers of certain boards was deferred to the next meeting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "dSUZhqVc4jA",
+        "ts": "1:01:16",
+        "retrievedISO": "2026-12-27T07:30:12.269Z",
+        "endTs": "1:01:56"
+      },
+      "body": "Cost of Government Commission"
+    },
+    {
+      "dateISO": "2026-12-23",
+      "text": "A planning department staff member said the department still wants fewer members on all boards.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "dSUZhqVc4jA",
+        "ts": "0:33:23",
+        "retrievedISO": "2026-12-27T07:30:12.269Z",
+        "endTs": "0:33:53"
+      },
+      "body": "Cost of Government Commission"
+    },
     {
       "dateISO": "2026-11-12",
       "text": "Motion to continue the boards and commissions study on membership requirements and quorum pressure from residency requirements: The commission approved continuing its boards and commissions study on membership and residency rules that affect quorum.",
