@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:26:22.921Z",
+  "updatedAt": "2026-12-28T12:36:18.189Z",
   "count": 612,
   "issues": [
     {
@@ -87018,7 +87018,16 @@
         "meetingsLast30d": 1,
         "meetingsLast90d": 1,
         "mentionsLast30d": 3,
-        "upcomingEvent": null
+        "upcomingEvent": {
+          "dateISO": "2027-01-02",
+          "what": "Council Chair term starting January 2, 2027",
+          "source": {
+            "type": "meeting",
+            "videoId": "Xzp0QHwQgug",
+            "ts": "0:24:54",
+            "retrievedISO": "2026-12-03T00:42:06.212Z"
+          }
+        }
       },
       "asOfISO": "2026-12-28",
       "boards": [
@@ -148175,12 +148184,12 @@
         "mentionsLast30d": 0,
         "upcomingEvent": {
           "dateISO": "2027-01-02",
-          "what": "Andrew Martin continuing as prosecuting attorney starting",
+          "what": "The appointment would start",
           "source": {
             "type": "meeting",
-            "videoId": "J9Dx5_Exi2o",
-            "ts": "0:03:12",
-            "retrievedISO": "2026-11-12T23:41:43.371Z"
+            "videoId": "89nsEAXqlNE",
+            "ts": "0:06:06",
+            "retrievedISO": "2026-11-23T22:47:28.746Z"
           }
         }
       },
