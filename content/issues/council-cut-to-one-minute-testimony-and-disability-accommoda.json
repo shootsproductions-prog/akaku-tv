@@ -17,6 +17,16 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-28",
+  "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    }
+  ],
+  "bills": [
+    "Bill 183 (2026)"
+  ],
   "timeline": [
     {
       "dateISO": "2026-12-23",
@@ -26,8 +36,8 @@
         "type": "meeting",
         "videoId": "DaB5gr6qX_g",
         "ts": "0:55:02",
-        "endTs": "0:55:32",
-        "retrievedISO": "2026-12-24T00:21:19.116Z"
+        "retrievedISO": "2026-12-24T00:21:19.116Z",
+        "endTs": "0:55:32"
       },
       "body": "County Council Meeting"
     },
@@ -39,8 +49,8 @@
         "type": "meeting",
         "videoId": "DaB5gr6qX_g",
         "ts": "0:43:03",
-        "endTs": "0:43:33",
-        "retrievedISO": "2026-12-24T00:21:19.116Z"
+        "retrievedISO": "2026-12-24T00:21:19.116Z",
+        "endTs": "0:43:33"
       },
       "body": "County Council Meeting"
     },
@@ -52,8 +62,8 @@
         "type": "meeting",
         "videoId": "DaB5gr6qX_g",
         "ts": "0:23:42",
-        "endTs": "0:24:12",
-        "retrievedISO": "2026-12-24T00:21:19.116Z"
+        "retrievedISO": "2026-12-24T00:21:19.116Z",
+        "endTs": "0:24:12"
       },
       "body": "County Council Meeting"
     },
@@ -65,21 +75,14 @@
         "type": "meeting",
         "videoId": "DaB5gr6qX_g",
         "ts": "0:20:38",
-        "endTs": "0:21:16",
-        "retrievedISO": "2026-12-24T00:21:19.116Z"
+        "retrievedISO": "2026-12-24T00:21:19.116Z",
+        "endTs": "0:21:16"
       },
       "body": "County Council Meeting"
     }
   ],
-  "boards": [
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
-    }
-  ],
-  "bills": [
-    "Bill 183 (2026)"
+  "sourceTypes": [
+    "meeting"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }
