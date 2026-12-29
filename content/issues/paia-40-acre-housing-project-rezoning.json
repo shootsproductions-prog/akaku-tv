@@ -1,7 +1,7 @@
 {
   "slug": "paia-40-acre-housing-project-rezoning",
   "title": "Pāʻia 40-acre housing project rezoning",
-  "summary": "On December 9 the council passed the EC Pāʻia zoning bill on first reading, as amended, five to three with one excused. It needs a second and final reading before it can become law; no date is confirmed. The project would also need State Land Use Commission approval. The council rejected a cap on private water and sewer rates for workforce units but required yearly reports on gap and workforce housing.",
+  "summary": "On December 24, at about 3:49 a.m., the council passed Bill 168, the zoning change for the Pāʻia project, on second and final reading, five to three with one excused. The first reading was on December 9, also five to three. The new zoning takes effect only if the State Land Use Commission also approves. That decision is still to come.",
   "topics": [
     "housing",
     "land-use",
@@ -10,11 +10,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2025-11-06",
-  "lastSeenISO": "2026-12-09",
+  "lastSeenISO": "2026-12-24",
   "signals": {
-    "meetingsLast30d": 2,
-    "meetingsLast90d": 4,
-    "mentionsLast30d": 6,
+    "meetingsLast30d": 3,
+    "meetingsLast90d": 5,
+    "mentionsLast30d": 8,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-29",
@@ -56,6 +56,32 @@
     "Resolution 26-84"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-24",
+      "text": "The council passed Bill 168, the zoning change, on second and final reading by roll call: five ayes, three noes, one excused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HwwiOk2AzuY",
+        "ts": "1:33:26",
+        "retrievedISO": "2026-12-24T22:44:10.033Z",
+        "endTs": "1:35:12"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-24",
+      "text": "The council passed Bill 167, the Pāʻia-Haʻikū Community Plan change for the Pāʻia town project, on second and final reading, seven ayes, one no, one excused.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HwwiOk2AzuY",
+        "ts": "1:31:23",
+        "retrievedISO": "2026-12-24T22:44:10.033Z",
+        "endTs": "1:32:43"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-12-09",
       "text": "The developer's attorney said 60 of the project's 170 units would be workforce or gap housing.",
