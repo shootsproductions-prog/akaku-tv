@@ -1,8 +1,25 @@
 {
-  "updatedAt": "2026-12-29T03:26:35.150Z",
-  "etag": "ecfbf523c64e76dac5821962a9ec8dd9e9add74b873a9005200c766f4e5f27ad",
-  "count": 1145,
+  "updatedAt": "2026-12-29T03:35:33.784Z",
+  "etag": "31df19680d59859b4ba2a4f0b2093b2783d56d74bae240d6b906b60040cbe236",
+  "count": 1147,
   "meetings": [
+    {
+      "videoId": "AE-XX2pgMIw",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-23",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Council votes 9-0 to consult legal counsel in executive session on pending item",
+      "summary": "About 10 people were waiting to testify on the item, and members weighed continuing, moving it to the end of the agenda or deferring it to next year. The chair called up the bill, and the council recessed for executive session.",
+      "dur": "32 m",
+      "voteCount": 2,
+      "momentCount": 3,
+      "issues": [
+        "council-cut-to-one-minute-testimony-and-disability-accommoda"
+      ],
+      "updatedAt": "2026-12-29T03:35:33.784Z",
+      "sha256": "d5d15f5020b5f18a1a5fd3a3a3ce50c162c44a65bdf8fd78c7234bb393157693"
+    },
     {
       "videoId": "DaB5gr6qX_g",
       "status": "reviewed",
@@ -38,6 +55,24 @@
       ],
       "updatedAt": "2026-12-29T03:00:33.325Z",
       "sha256": "00d8eb618a7921fbfedb6c2de2836ca0da1e823a44ade03797b9ee28f64e60c0"
+    },
+    {
+      "videoId": "h17m8LYKp_o",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-23",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Council takes testimony on outdoor lighting bill, considers FD2 revision and deferral",
+      "summary": "Public testimony closed on Bill 183, FD1, which amends the County code on outdoor lighting. The vice chair moved to replace it with a revised draft, FD2. Members voted by show of hands on a change to the exemption, a council member moved to defer, and the Council took a five-minute recess.",
+      "dur": "2 h 46 m",
+      "voteCount": 2,
+      "momentCount": 4,
+      "issues": [
+        "outdoor-lighting-rules-and-seabird-protection",
+        "council-cut-to-one-minute-testimony-and-disability-accommoda"
+      ],
+      "updatedAt": "2026-12-29T03:35:33.784Z",
+      "sha256": "02f58f0005474c32fbfe6a93ab99f0694a7d3b6e37a8a2658621f938a365c684"
     },
     {
       "videoId": "ONcUpLWdqQY",
