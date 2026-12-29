@@ -17,6 +17,8 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-28",
+  "boards": [],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2026-07-07",
@@ -26,8 +28,8 @@
         "type": "meeting",
         "videoId": "Q2s_7Nsckqw",
         "ts": "0:55:31",
-        "endTs": "0:56:27",
-        "retrievedISO": "2026-10-13T06:35:21.322Z"
+        "retrievedISO": "2026-10-13T06:35:21.322Z",
+        "endTs": "0:56:27"
       }
     },
     {
@@ -38,8 +40,8 @@
         "type": "meeting",
         "videoId": "Q2s_7Nsckqw",
         "ts": "0:54:20",
-        "endTs": "0:54:55",
-        "retrievedISO": "2026-10-13T06:35:21.322Z"
+        "retrievedISO": "2026-10-13T06:35:21.322Z",
+        "endTs": "0:54:55"
       }
     },
     {
@@ -50,8 +52,8 @@
         "type": "meeting",
         "videoId": "Q2s_7Nsckqw",
         "ts": "0:39:35",
-        "endTs": "0:40:05",
-        "retrievedISO": "2026-10-13T06:35:21.322Z"
+        "retrievedISO": "2026-10-13T06:35:21.322Z",
+        "endTs": "0:40:05"
       }
     },
     {
@@ -62,8 +64,8 @@
         "type": "meeting",
         "videoId": "Q2s_7Nsckqw",
         "ts": "0:04:04",
-        "endTs": "0:04:43",
-        "retrievedISO": "2026-10-13T06:35:21.322Z"
+        "retrievedISO": "2026-10-13T06:35:21.322Z",
+        "endTs": "0:04:43"
       }
     },
     {
@@ -74,12 +76,13 @@
         "type": "meeting",
         "videoId": "Q2s_7Nsckqw",
         "ts": "0:01:10",
-        "endTs": "0:01:58",
-        "retrievedISO": "2026-10-13T06:35:21.322Z"
+        "retrievedISO": "2026-10-13T06:35:21.322Z",
+        "endTs": "0:01:58"
       }
     }
   ],
-  "boards": [],
-  "bills": [],
+  "sourceTypes": [
+    "meeting"
+  ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

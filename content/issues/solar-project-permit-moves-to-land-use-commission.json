@@ -17,6 +17,14 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-28",
+  "boards": [
+    {
+      "name": "Maui Planning Commission",
+      "group": "board",
+      "short": []
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2026-07-14",
@@ -26,8 +34,8 @@
         "type": "meeting",
         "videoId": "Ail920zTE4c",
         "ts": "2:27:36",
-        "endTs": "2:28:47",
-        "retrievedISO": "2026-10-13T06:35:14.575Z"
+        "retrievedISO": "2026-10-13T06:35:14.575Z",
+        "endTs": "2:28:47"
       },
       "body": "Maui Planning Commission"
     },
@@ -39,8 +47,8 @@
         "type": "meeting",
         "videoId": "Ail920zTE4c",
         "ts": "2:24:56",
-        "endTs": "2:25:26",
-        "retrievedISO": "2026-10-13T06:35:14.575Z"
+        "retrievedISO": "2026-10-13T06:35:14.575Z",
+        "endTs": "2:25:26"
       },
       "body": "Maui Planning Commission"
     },
@@ -52,19 +60,14 @@
         "type": "meeting",
         "videoId": "Ail920zTE4c",
         "ts": "2:23:59",
-        "endTs": "2:24:36",
-        "retrievedISO": "2026-10-13T06:35:14.575Z"
+        "retrievedISO": "2026-10-13T06:35:14.575Z",
+        "endTs": "2:24:36"
       },
       "body": "Maui Planning Commission"
     }
   ],
-  "boards": [
-    {
-      "name": "Maui Planning Commission",
-      "group": "board",
-      "short": []
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

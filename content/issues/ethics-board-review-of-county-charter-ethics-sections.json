@@ -16,47 +16,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-28",
-  "timeline": [
-    {
-      "dateISO": "2026-07-08",
-      "text": "The board voted to form a permitted interaction group (a small group of members) to review Charter section 10-4.4.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "YK2UGucRt-Q",
-        "ts": "0:32:54",
-        "endTs": "0:33:52",
-        "retrievedISO": "2026-10-13T06:35:18.488Z"
-      },
-      "body": "Maui Board of Ethics"
-    },
-    {
-      "dateISO": "2026-07-08",
-      "text": "A working group's report on County Charter section 10-4.3 was shared for information only.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "YK2UGucRt-Q",
-        "ts": "0:29:41",
-        "endTs": "0:30:17",
-        "retrievedISO": "2026-10-13T06:35:18.488Z"
-      },
-      "body": "Maui Board of Ethics"
-    },
-    {
-      "dateISO": "2025-03-25",
-      "text": "Voters amended the County charter to let the Board of Ethics hire staff starting July 1, 2025.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "iGJVGEukRFg",
-        "ts": "0:06:38",
-        "endTs": "0:07:08",
-        "retrievedISO": "2026-10-19T04:08:35.590Z"
-      },
-      "body": "County Council Budget, Finance, and Economic Development Committee"
-    }
-  ],
   "boards": [
     {
       "name": "Maui Board of Ethics",
@@ -72,5 +31,49 @@
     }
   ],
   "bills": [],
+  "timeline": [
+    {
+      "dateISO": "2026-07-08",
+      "text": "The board voted to form a permitted interaction group (a small group of members) to review Charter section 10-4.4.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YK2UGucRt-Q",
+        "ts": "0:32:54",
+        "retrievedISO": "2026-10-13T06:35:18.488Z",
+        "endTs": "0:33:52"
+      },
+      "body": "Maui Board of Ethics"
+    },
+    {
+      "dateISO": "2026-07-08",
+      "text": "A working group's report on County Charter section 10-4.3 was shared for information only.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YK2UGucRt-Q",
+        "ts": "0:29:41",
+        "retrievedISO": "2026-10-13T06:35:18.488Z",
+        "endTs": "0:30:17"
+      },
+      "body": "Maui Board of Ethics"
+    },
+    {
+      "dateISO": "2025-03-25",
+      "text": "Voters amended the County charter to let the Board of Ethics hire staff starting July 1, 2025.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "iGJVGEukRFg",
+        "ts": "0:06:38",
+        "retrievedISO": "2026-10-19T04:08:35.590Z",
+        "endTs": "0:07:08"
+      },
+      "body": "County Council Budget, Finance, and Economic Development Committee"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
+  ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

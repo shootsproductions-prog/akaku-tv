@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T02:58:25.785Z",
-  "count": 613,
+  "updatedAt": "2026-12-29T02:59:39.934Z",
+  "count": 626,
   "issues": [
     {
       "slug": "2027-mass-nominations-for-county-boards",
@@ -181067,6 +181067,2432 @@
             "endTs": "2:00:09"
           },
           "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "coastal-permits-for-rebuilding-burned-lahaina-shoreline-home",
+      "title": "Coastal permits for rebuilding burned Lahaina shoreline homes",
+      "summary": "Fire-destroyed Lahaina homes in the special management area need design review and coastal-zone permits, including a home at 1191 Front Street that the design board approved and a shoreline rebuild the Planning Commission approved with eight votes over a testifier's concern about trapping the beach. In 2024 staff said 22 commercial and 64 residential shoreline parcels had damaged buildings, and the Planning Commission voted to visit the closed area to help it decide rebuild permits.",
+      "topics": [
+        "disaster-recovery",
+        "land-use",
+        "environment"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2024-04-08",
+      "lastSeenISO": "2026-11-10",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 3,
+        "mentionsLast30d": 0,
+        "upcomingEvent": {
+          "dateISO": "2036-08-31",
+          "what": "first state-certified shoreline survey due",
+          "source": {
+            "type": "meeting",
+            "videoId": "tpJYo1iZdE4",
+            "ts": "2:54:43",
+            "retrievedISO": "2026-10-12T06:30:08.220Z"
+          }
+        }
+      },
+      "asOfISO": "2026-12-28",
+      "boards": [
+        {
+          "name": "Maui Planning Commission",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Urban Design Review Board",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Disaster Recovery, International Affairs, and Planning Committee",
+          "group": "council",
+          "short": [
+            "DRIP"
+          ]
+        },
+        {
+          "name": "Budget, Finance, and Economic Development Committee",
+          "group": "council",
+          "short": [
+            "BFED"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-11-10",
+          "text": "The commission approved the permit with six yes votes.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "LhsRYNUJqFI",
+            "ts": "5:00:49",
+            "retrievedISO": "2026-11-18T07:30:30.679Z",
+            "endTs": "5:01:30"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-10",
+          "text": "Another requires removing any part of a structure within 20 feet of the shoreline within 180 days.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "LhsRYNUJqFI",
+            "ts": "4:58:28",
+            "retrievedISO": "2026-11-18T07:30:30.679Z",
+            "endTs": "4:59:26"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-10",
+          "text": "Commissioners added a condition requiring a state-certified shoreline survey every 10 years.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "LhsRYNUJqFI",
+            "ts": "4:58:01",
+            "retrievedISO": "2026-11-18T07:30:30.679Z",
+            "endTs": "4:58:39"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-10",
+          "text": "A condition requires a vegetation plan prepared with a University of Hawaiʻi coastal dune specialist within 12 months of the permit.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "LhsRYNUJqFI",
+            "ts": "4:30:47",
+            "retrievedISO": "2026-11-18T07:30:30.679Z",
+            "endTs": "4:31:22"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-10",
+          "text": "The architect said the home is being pulled back toward Front Street as managed retreat (moving away from the shore).",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "LhsRYNUJqFI",
+            "ts": "3:56:05",
+            "retrievedISO": "2026-11-18T07:30:30.679Z",
+            "endTs": "3:56:35"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-10",
+          "text": "The department received nine letters of support.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "LhsRYNUJqFI",
+            "ts": "3:51:44",
+            "retrievedISO": "2026-11-18T07:30:30.679Z",
+            "endTs": "3:52:14"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-10",
+          "text": "The new home would sit outside the erosion hazard line, with the ohana above the garage.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "LhsRYNUJqFI",
+            "ts": "3:51:35",
+            "retrievedISO": "2026-11-18T07:30:30.679Z",
+            "endTs": "3:52:05"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The board approved the design in a roll-call vote.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:22:51",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:23:47"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The architect said beach naupaka, a plant a board member questioned for dune protection, was removed from the landscape plan.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:19:01",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:19:59"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The planner said a recovery directive a board member asked about does not apply to this lot.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:15:52",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:16:22"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The architect said the design follows National Historic Landmark District rules, including a standing seam roof and divided-light windows.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:11:23",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:11:53"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The architect said the new house must fit in a 40 by 48 foot area set back from the street.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:10:37",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:11:07"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The previous house was closer to the ocean.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:10:23",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:10:53"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The architect said the house will sit one foot above the base flood elevation of 8 feet.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:09:36",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:10:06"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The planner said the board's recommendations will be forwarded to the Maui Planning Commission as part of the Special Management Area (SMA) permit.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:06:45",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:07:15"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The project will go before the Maui Planning Commission for an Special Management Area (SMA) major use permit with public testimony at a future date.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:05:41",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:06:12"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "A county planner said the home cannot be rebuilt in the same spot because of shoreline rules tied to projected sea level rise and coastal erosion.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:04:31",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:05:04"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The home is at the south end of Baby Beach in Lāhainā.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:04:13",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:04:43"
+          }
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "The board reviewed plans to rebuild a two-story single-family home destroyed in the August 8th wildfire.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "AZ9hCcf02xk",
+            "ts": "0:02:20",
+            "retrievedISO": "2026-12-05T07:30:09.865Z",
+            "endTs": "0:02:55"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "The board voted to defer, or postpone, its review until more accurate drawings are ready.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "2:01:51",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "2:02:59"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "The owner said he will make sure the drawings are redone.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "2:00:59",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "2:01:33"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "The chair said one plan sheet shows the home at 10.2 feet above sea level, but the owner described 14.2 feet.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "1:56:48",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "1:57:19"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "The owner said he was told in writing that the county sewer line would not be extended down Front Street.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "1:27:30",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "1:28:00"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "A board member said the drawings show the 40-foot shoreline setback line landing in the middle of the main house.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "1:23:23",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "1:23:53"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "The planner said the setback variance is a discretionary permit the Maui Planning Commission could vote down or change.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "1:21:28",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "1:21:59"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "Staff said a new on-site wastewater system must go in the corner where parking will be, which limits where the house can sit.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "1:10:37",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "1:11:16"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "The owner plans to raise the home above flood level plus 3.2 feet for projected sea level rise and one foot more.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "0:49:00",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "0:49:35"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "Staff said the board's design recommendations on the second item go to the Maui Planning Commission, which will take public testimony at a future date.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "0:46:39",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "0:47:10"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "The second project also asks for a shoreline setback variance, which is permission to build closer to the ocean than rules allow.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "0:44:47",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "0:45:17"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "The board voted to approve the first project.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "0:43:39",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "0:44:46"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "A board member asked for a more detailed list of exterior colors and materials.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "0:29:57",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "0:30:27"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "The first item was a new single-family home at 1191 Front Street.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "0:03:02",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "0:03:32"
+          }
+        },
+        {
+          "dateISO": "2026-10-06",
+          "text": "Staff said the first project needs board review because it sits in the special management area, a coastal zone.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ea2l7ovZtF8",
+            "ts": "0:02:16",
+            "retrievedISO": "2026-10-09T06:35:10.693Z",
+            "endTs": "0:02:46"
+          }
+        },
+        {
+          "dateISO": "2026-08-11",
+          "text": "The commission approved the permit with eight votes.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tpJYo1iZdE4",
+            "ts": "2:58:41",
+            "retrievedISO": "2026-10-12T06:30:08.220Z",
+            "endTs": "2:59:17"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-08-11",
+          "text": "Amendment adding \"or more frequently at the discretion of the department\": Commissioners added that the planning department may require shoreline surveys more often.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tpJYo1iZdE4",
+            "ts": "2:56:40",
+            "retrievedISO": "2026-10-12T06:30:08.220Z",
+            "endTs": "2:57:46"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-08-11",
+          "text": "Amendment adding a 10-year shoreline survey condition: Commissioners added a condition requiring a state-certified shoreline survey every 10 years, first due by August 31, 2036.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tpJYo1iZdE4",
+            "ts": "2:54:43",
+            "retrievedISO": "2026-10-12T06:30:08.220Z",
+            "endTs": "2:55:41"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-08-11",
+          "text": "The owner said he is open to a bond for future removal but wants a lawyer to review it.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tpJYo1iZdE4",
+            "ts": "1:24:12",
+            "retrievedISO": "2026-10-12T06:30:08.220Z",
+            "endTs": "1:24:42"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-08-11",
+          "text": "A testifier opposed the permit, saying the house, pool and landscaping would eventually trap the beach as it moves inland.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tpJYo1iZdE4",
+            "ts": "0:44:42",
+            "retrievedISO": "2026-10-12T06:30:08.220Z",
+            "endTs": "0:45:12"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-08-11",
+          "text": "A testifier said rebuilding on the shoreline means thinking about what will happen to the beach in the decades ahead.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tpJYo1iZdE4",
+            "ts": "0:43:38",
+            "retrievedISO": "2026-10-12T06:30:08.220Z",
+            "endTs": "0:44:08"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-08-11",
+          "text": "The architect said the new home's footprint is 34% smaller than the home that burned.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tpJYo1iZdE4",
+            "ts": "0:32:06",
+            "retrievedISO": "2026-10-12T06:30:08.220Z",
+            "endTs": "0:32:36"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-08-11",
+          "text": "Staff said the department received 20 letters of support and one letter recommending denial.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tpJYo1iZdE4",
+            "ts": "0:06:38",
+            "retrievedISO": "2026-10-12T06:30:08.220Z",
+            "endTs": "0:07:08"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-08-11",
+          "text": "The commission heard a request for a coastal-zone permit (special management area permit) to rebuild a Lahaina home destroyed in the August 8, 2023 fire.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tpJYo1iZdE4",
+            "ts": "0:02:31",
+            "retrievedISO": "2026-10-12T06:30:08.220Z",
+            "endTs": "0:03:01"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "The board voted to approve the rebuild design.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "k9sST0HTG-0",
+            "ts": "0:49:08",
+            "retrievedISO": "2026-10-13T06:35:09.670Z",
+            "endTs": "0:50:10"
+          },
+          "body": "Urban Design Review Board"
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "The chair said the board had no comments or recommendations on the rebuild.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "k9sST0HTG-0",
+            "ts": "0:48:44",
+            "retrievedISO": "2026-10-13T06:35:09.670Z",
+            "endTs": "0:49:14"
+          },
+          "body": "Urban Design Review Board"
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "The applicant said the new home is under the 3,500 square foot maximum.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "k9sST0HTG-0",
+            "ts": "0:36:56",
+            "retrievedISO": "2026-10-13T06:35:09.670Z",
+            "endTs": "0:37:26"
+          },
+          "body": "Urban Design Review Board"
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "The applicant said the number of bedrooms and bathrooms matches the home that was lost.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "k9sST0HTG-0",
+            "ts": "0:36:51",
+            "retrievedISO": "2026-10-13T06:35:09.670Z",
+            "endTs": "0:37:21"
+          },
+          "body": "Urban Design Review Board"
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "The applicant said the ʻohana now sits above the garage to stay outside the shoreline setback.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "k9sST0HTG-0",
+            "ts": "0:36:27",
+            "retrievedISO": "2026-10-13T06:35:09.670Z",
+            "endTs": "0:36:58"
+          },
+          "body": "Urban Design Review Board"
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "Staff said the board's recommendations on the rebuild go to the Maui Planning Commission.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "k9sST0HTG-0",
+            "ts": "0:35:13",
+            "retrievedISO": "2026-10-13T06:35:09.670Z",
+            "endTs": "0:35:43"
+          },
+          "body": "Urban Design Review Board"
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "Board members said they had no questions or comments on the design.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Tu1l4SAF6Tg",
+            "ts": "0:14:30",
+            "retrievedISO": "2026-10-13T06:35:05.979Z",
+            "endTs": "0:15:00"
+          }
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "No one signed up for public testimony.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Tu1l4SAF6Tg",
+            "ts": "0:12:08",
+            "retrievedISO": "2026-10-13T06:35:05.979Z",
+            "endTs": "0:12:38"
+          }
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "The civil engineering plan keeps storm water on site with a retention area in the front yard.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Tu1l4SAF6Tg",
+            "ts": "0:11:05",
+            "retrievedISO": "2026-10-13T06:35:05.979Z",
+            "endTs": "0:11:35"
+          }
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "The architect said the team is working with the County on dune restoration in front of the home.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Tu1l4SAF6Tg",
+            "ts": "0:09:10",
+            "retrievedISO": "2026-10-13T06:35:05.979Z",
+            "endTs": "0:09:44"
+          }
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "The architect said the family who lived in the ohana before the fire wants to move back in.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Tu1l4SAF6Tg",
+            "ts": "0:07:45",
+            "retrievedISO": "2026-10-13T06:35:05.979Z",
+            "endTs": "0:08:15"
+          }
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "A historic rock wall about 2 feet high on the property will not be touched.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Tu1l4SAF6Tg",
+            "ts": "0:06:22",
+            "retrievedISO": "2026-10-13T06:35:05.979Z",
+            "endTs": "0:07:01"
+          }
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "After the fire, gravel was placed on the lot to protect it from wind and erosion.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Tu1l4SAF6Tg",
+            "ts": "0:05:45",
+            "retrievedISO": "2026-10-13T06:35:05.979Z",
+            "endTs": "0:06:15"
+          }
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "The only change is that the ohana, once detached, is now attached above the garage so the home stays outside the shoreline setback.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Tu1l4SAF6Tg",
+            "ts": "0:02:11",
+            "retrievedISO": "2026-10-13T06:35:05.979Z",
+            "endTs": "0:02:44"
+          }
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "The applicant said the plan copies the design and floor plan of the home that was lost.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Tu1l4SAF6Tg",
+            "ts": "0:02:01",
+            "retrievedISO": "2026-10-13T06:35:05.979Z",
+            "endTs": "0:02:31"
+          }
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "Staff said the board may give its design recommendations to the planning commission.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Tu1l4SAF6Tg",
+            "ts": "0:00:59",
+            "retrievedISO": "2026-10-13T06:35:05.979Z",
+            "endTs": "0:01:29"
+          }
+        },
+        {
+          "dateISO": "2026-08-04",
+          "text": "Staff said the board must review the design because the site is in the special management area (SMA), which has its own permit rules.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Tu1l4SAF6Tg",
+            "ts": "0:00:44",
+            "retrievedISO": "2026-10-13T06:35:05.979Z",
+            "endTs": "0:01:14"
+          }
+        },
+        {
+          "dateISO": "2026-07-07",
+          "text": "Staff said a Lāhainā wildfire rebuild of a single-family home will come before the board.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Q2s_7Nsckqw",
+            "ts": "2:02:04",
+            "retrievedISO": "2026-10-13T06:35:21.322Z",
+            "endTs": "2:02:35"
+          }
+        },
+        {
+          "dateISO": "2026-06-03",
+          "text": "A planning official said some Lahaina shoreline rebuilds must file hold harmless agreements (agreements that release others from liability).",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "PRYnrhhYtuc",
+            "ts": "2:26:13",
+            "retrievedISO": "2026-10-16T21:10:11.743Z",
+            "endTs": "2:26:43"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2024-11-26",
+          "text": "Six commissioners voted in favor of the request.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "4qrvA2fgh0s",
+            "ts": "0:18:14",
+            "retrievedISO": "2026-10-12T06:30:26.201Z",
+            "endTs": "0:18:46"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2024-11-26",
+          "text": "Staff will contact commissioners to schedule a date for the site visit.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "4qrvA2fgh0s",
+            "ts": "0:17:23",
+            "retrievedISO": "2026-10-12T06:30:26.201Z",
+            "endTs": "0:17:53"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2024-11-26",
+          "text": "Staff said 22 commercial and 64 residential shoreline parcels have damaged buildings.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "4qrvA2fgh0s",
+            "ts": "0:09:00",
+            "retrievedISO": "2026-10-12T06:30:26.201Z",
+            "endTs": "0:09:30"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2024-11-26",
+          "text": "Staff said public attendance was impractical because the area remains closed for security and debris removal.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "4qrvA2fgh0s",
+            "ts": "0:06:36",
+            "retrievedISO": "2026-10-12T06:30:26.201Z",
+            "endTs": "0:07:17"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2024-11-26",
+          "text": "Staff said seeing the area will help the commission decide on permits that return residents home and rebuild.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "4qrvA2fgh0s",
+            "ts": "0:05:57",
+            "retrievedISO": "2026-10-12T06:30:26.201Z",
+            "endTs": "0:06:36"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2024-11-26",
+          "text": "No decisions can be made at the site visit.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "4qrvA2fgh0s",
+            "ts": "0:04:53",
+            "retrievedISO": "2026-10-12T06:30:26.201Z",
+            "endTs": "0:05:23"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2024-11-26",
+          "text": "The public could not attend but could view the agenda and submit written testimony.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "4qrvA2fgh0s",
+            "ts": "0:04:09",
+            "retrievedISO": "2026-10-12T06:30:26.201Z",
+            "endTs": "0:04:39"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2024-04-08",
+          "text": "Planning said a team is working on faster special management area permits for shoreline lots in the burn zone, with no decision yet.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "pYA87jeDIGk",
+            "ts": "2:22:29",
+            "retrievedISO": "2026-10-22T03:28:58.167Z",
+            "endTs": "2:23:07"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "cost-of-government-commission-letter-on-charter-amendments",
+      "title": "Cost of Government Commission letter on charter amendments",
+      "summary": "The county auditor has raised a concern that taking a consulting role on charter amendments could compromise his independent assessment. Earlier, on November 12, the chair said he would draft a letter on charter amendments for the commission to review and finalize at its next meeting.",
+      "topics": [
+        "government",
+        "elections"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-11-12",
+      "lastSeenISO": "2026-11-12",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-28",
+      "boards": [
+        {
+          "name": "Cost of Government Commission",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-11-12",
+          "text": "The chair will draft a letter on charter amendments for the commission to review and finalize at its next meeting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "f37kPJOWuRY",
+            "ts": "0:30:22",
+            "retrievedISO": "2026-12-06T07:30:07.795Z",
+            "endTs": "0:30:52"
+          },
+          "body": "Cost of Government Commission"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "county-insurance-gap-program-for-lahaina-rebuilders",
+      "title": "County insurance gap program for Lahaina rebuilders",
+      "summary": "On Sept. 30, 2026, a council member said the County has started an insurance gap program to help Lahaina homeowners rebuild, with gaps often $300,000 to $500,000. It uses deed restrictions so homes aren't quickly resold for profit. In April 2026, the council set $2 million in the homeowner programs revolving fund for the voluntary deed restriction program.",
+      "topics": [
+        "disaster-recovery",
+        "housing"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2025-04-23",
+      "lastSeenISO": "2026-09-30",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-28",
+      "boards": [
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
+        {
+          "name": "Budget, Finance, and Economic Development Committee",
+          "group": "council",
+          "short": [
+            "BFED"
+          ]
+        },
+        {
+          "name": "Disaster Recovery, International Affairs, and Planning Committee",
+          "group": "council",
+          "short": [
+            "DRIP"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-09-30",
+          "text": "The program uses deed restrictions, limits written into the property deed, so homes are not quickly resold for profit.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ygVQPiP4ARw",
+            "ts": "0:35:29",
+            "retrievedISO": "2026-10-16T04:03:27.140Z",
+            "endTs": "0:36:10"
+          },
+          "body": "County Council Special Meeting"
+        },
+        {
+          "dateISO": "2026-09-30",
+          "text": "The member said the gap is often $300,000 to $500,000.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "oZNc2fyyOPE",
+            "ts": "0:35:07",
+            "retrievedISO": "2026-10-16T03:41:33.571Z",
+            "endTs": "0:35:37"
+          },
+          "body": "County Council Special Meeting"
+        },
+        {
+          "dateISO": "2026-09-30",
+          "text": "A council member said the County started an insurance gap program to help homeowners rebuild.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "oZNc2fyyOPE",
+            "ts": "0:34:41",
+            "retrievedISO": "2026-10-16T03:41:33.571Z",
+            "endTs": "0:35:22"
+          },
+          "body": "County Council Special Meeting"
+        },
+        {
+          "dateISO": "2026-09-30",
+          "text": "A council member said many Lahaina homes were old family plantation houses, often without insurance.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "ygVQPiP4ARw",
+            "ts": "0:33:42",
+            "retrievedISO": "2026-10-16T04:03:27.140Z",
+            "endTs": "0:34:26"
+          },
+          "body": "County Council Special Meeting"
+        },
+        {
+          "dateISO": "2026-09-30",
+          "text": "A council member said federal paperwork makes it hard for families to get rebuilding money.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "oZNc2fyyOPE",
+            "ts": "0:25:59",
+            "retrievedISO": "2026-10-16T03:41:33.571Z",
+            "endTs": "0:27:02"
+          },
+          "body": "County Council Special Meeting"
+        },
+        {
+          "dateISO": "2026-04-21",
+          "text": "Condition $2 million in the homeowner programs revolving fund for the voluntary deed restriction program: The motion carried.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "iRjah0zHtLw",
+            "ts": "4:49:56",
+            "retrievedISO": "2026-10-17T01:44:37.372Z",
+            "endTs": "4:51:25"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-04-21",
+          "text": "A member said the voluntary deed restriction program should announce its launch soon after a bill passed on Friday.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "8TlgSTvR8EI",
+            "ts": "1:08:32",
+            "retrievedISO": "2026-10-17T02:06:31.130Z",
+            "endTs": "1:09:02"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-08-06",
+          "text": "The land trust said families without rebuild support would have to sell and leave Lahaina.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T3k2MhiEp70",
+            "ts": "0:26:22",
+            "retrievedISO": "2026-10-21T19:22:00.609Z",
+            "endTs": "0:26:52"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-08-06",
+          "text": "The land trust said the average insurance gap is around $400,000.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T3k2MhiEp70",
+            "ts": "0:24:30",
+            "retrievedISO": "2026-10-21T19:22:00.609Z",
+            "endTs": "0:25:00"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-08-06",
+          "text": "The land trust said the council started the program with $3.5 million.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T3k2MhiEp70",
+            "ts": "0:19:47",
+            "retrievedISO": "2026-10-21T19:22:00.609Z",
+            "endTs": "0:20:17"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-08-06",
+          "text": "Protected homes can rise in value 1.5% a year and can only be bought by the land trust or another qualified Lahaina buyer.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T3k2MhiEp70",
+            "ts": "0:17:32",
+            "retrievedISO": "2026-10-21T19:22:00.609Z",
+            "endTs": "0:18:02"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-08-06",
+          "text": "In exchange, families accept a deed restriction (a permanent rule on the land) keeping it owner-occupied, with value rising 1.5% a year.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T3k2MhiEp70",
+            "ts": "0:17:21",
+            "retrievedISO": "2026-10-21T19:22:00.609Z",
+            "endTs": "0:18:00"
+          },
+          "body": "County Council Disaster Recovery, International Affairs, and Planning Committee"
+        },
+        {
+          "dateISO": "2025-07-22",
+          "text": "The land trust program also helps owners keep housing in community hands for good.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "FxCXYpXRAio",
+            "ts": "1:50:35",
+            "retrievedISO": "2026-10-21T11:06:20.771Z",
+            "endTs": "1:51:05"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-07-22",
+          "text": "The budget director said county money goes to a Lahaina land trust to help cover gaps between insurance and rebuild costs.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "FxCXYpXRAio",
+            "ts": "1:50:12",
+            "retrievedISO": "2026-10-21T11:06:20.771Z",
+            "endTs": "1:50:50"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-04-23",
+          "text": "The grant increase passed with nine ayes.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "w90QupH8FPw",
+            "ts": "2:07:40",
+            "retrievedISO": "2026-10-22T11:24:07.072Z",
+            "endTs": "2:08:10"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-04-23",
+          "text": "Staff said the motion would raise the Lahaina Community Land Trust grant from $3 million to $6 million.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "w90QupH8FPw",
+            "ts": "2:04:31",
+            "retrievedISO": "2026-10-22T11:24:07.072Z",
+            "endTs": "2:05:03"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-04-23",
+          "text": "She said $3 million more would help another 10 to 12 families.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "w90QupH8FPw",
+            "ts": "1:15:56",
+            "retrievedISO": "2026-10-22T11:24:07.072Z",
+            "endTs": "1:16:26"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-04-23",
+          "text": "The testifier said the average insurance gap is between $300,000 and $400,000 per family.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "w90QupH8FPw",
+            "ts": "1:15:50",
+            "retrievedISO": "2026-10-22T11:24:07.072Z",
+            "endTs": "1:16:20"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-04-23",
+          "text": "A testifier said about 300 Lahaina families face insurance gaps that make it impossible to rebuild on their own.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "w90QupH8FPw",
+            "ts": "1:15:37",
+            "retrievedISO": "2026-10-22T11:24:07.072Z",
+            "endTs": "1:16:07"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-04-23",
+          "text": "A testifier asked for $3 million more to help about 300 Lahaina families facing insurance gaps rebuild.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "w90QupH8FPw",
+            "ts": "1:15:23",
+            "retrievedISO": "2026-10-22T11:24:07.072Z",
+            "endTs": "1:15:59"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "emergency-food-and-preparedness-for-kupuna",
+      "title": "Emergency food and preparedness for kūpuna",
+      "summary": "After a hurricane, the office helped check on people on the Big Island and is likely to be asked to help on Kauaʻi too. State aging executives are likely to meet within days on emergency preparedness, and a Maui emergency group may be invited to present. Earlier, the office ordered 15,000 ready-to-eat meals so Meals on Wheels participants can have at least a five-day emergency supply.",
+      "topics": [
+        "health",
+        "public-safety",
+        "food-security"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2024-12-10",
+      "lastSeenISO": "2026-09-08",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-28",
+      "boards": [
+        {
+          "name": "Council on Aging",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-09-08",
+          "text": "It was suggested that a Maui emergency group be invited to give an emergency preparedness presentation.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Cqu5kcGNyBc",
+            "ts": "1:20:48",
+            "retrievedISO": "2026-10-07T23:04:01.841Z",
+            "endTs": "1:21:20"
+          },
+          "body": "Council on Aging"
+        },
+        {
+          "dateISO": "2026-09-08",
+          "text": "State aging executives are likely to meet in the next couple of days on emergency preparedness.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Cqu5kcGNyBc",
+            "ts": "1:19:22",
+            "retrievedISO": "2026-10-07T23:04:01.841Z",
+            "endTs": "1:19:52"
+          },
+          "body": "Council on Aging"
+        },
+        {
+          "dateISO": "2026-09-08",
+          "text": "The office is likely to be called on to help with Kauaʻi as well.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Cqu5kcGNyBc",
+            "ts": "1:18:42",
+            "retrievedISO": "2026-10-07T23:04:01.841Z",
+            "endTs": "1:19:12"
+          },
+          "body": "Council on Aging"
+        },
+        {
+          "dateISO": "2026-09-08",
+          "text": "The office helped check on people on the Big Island after a hurricane.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Cqu5kcGNyBc",
+            "ts": "1:18:18",
+            "retrievedISO": "2026-10-07T23:04:01.841Z",
+            "endTs": "1:18:55"
+          },
+          "body": "Council on Aging"
+        },
+        {
+          "dateISO": "2024-12-10",
+          "text": "The meals can be sent to participants during an emergency.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tIlhGGGNiiQ",
+            "ts": "0:38:44",
+            "retrievedISO": "2026-10-15T06:35:14.494Z",
+            "endTs": "0:39:14"
+          },
+          "body": "Maui County Council"
+        },
+        {
+          "dateISO": "2024-12-10",
+          "text": "The office ordered 15,000 ready-to-eat meals for seniors to use in emergencies.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tIlhGGGNiiQ",
+            "ts": "0:38:33",
+            "retrievedISO": "2026-10-15T06:35:14.494Z",
+            "endTs": "0:39:05"
+          },
+          "body": "Maui County Council"
+        },
+        {
+          "dateISO": "2024-12-10",
+          "text": "The goal is for Meals on Wheels participants to have at least a five-day emergency food supply.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tIlhGGGNiiQ",
+            "ts": "0:38:28",
+            "retrievedISO": "2026-10-15T06:35:14.494Z",
+            "endTs": "0:38:58"
+          },
+          "body": "Maui County Council"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "ethics-board-review-of-county-charter-ethics-sections",
+      "title": "Ethics board review of County Charter ethics sections",
+      "summary": "At its July 8, 2026 meeting, the board received a working group's report on County Charter section 10-4.3 for information only, and voted to form a permitted interaction group to review Charter section 10-4.4. Earlier, in March 2025, voters amended the County charter so the Board of Ethics can hire staff starting July 1, 2025.",
+      "topics": [
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2025-03-25",
+      "lastSeenISO": "2026-07-08",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-28",
+      "boards": [
+        {
+          "name": "Maui Board of Ethics",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Budget, Finance, and Economic Development Committee",
+          "group": "council",
+          "short": [
+            "BFED"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-07-08",
+          "text": "The board voted to form a permitted interaction group (a small group of members) to review Charter section 10-4.4.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "YK2UGucRt-Q",
+            "ts": "0:32:54",
+            "retrievedISO": "2026-10-13T06:35:18.488Z",
+            "endTs": "0:33:52"
+          },
+          "body": "Maui Board of Ethics"
+        },
+        {
+          "dateISO": "2026-07-08",
+          "text": "A working group's report on County Charter section 10-4.3 was shared for information only.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "YK2UGucRt-Q",
+            "ts": "0:29:41",
+            "retrievedISO": "2026-10-13T06:35:18.488Z",
+            "endTs": "0:30:17"
+          },
+          "body": "Maui Board of Ethics"
+        },
+        {
+          "dateISO": "2025-03-25",
+          "text": "Voters amended the County charter to let the Board of Ethics hire staff starting July 1, 2025.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "iGJVGEukRFg",
+            "ts": "0:06:38",
+            "retrievedISO": "2026-10-19T04:08:35.590Z",
+            "endTs": "0:07:08"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "halau-building-construction-funds-and-management-plan",
+      "title": "Hālau building construction funds and management plan",
+      "summary": "Council staff will send the administration written questions on the Hālau funds, including a full cost breakdown, before second reading. A management plan for the Hālau building will also come back to the Council. The budget change would restore items cut from the contract, such as kitchen equipment and rooftop solar.",
+      "topics": [
+        "culture",
+        "government"
+      ],
+      "status": "quiet",
+      "pinned": false,
+      "firstSeenISO": "2026-05-19",
+      "lastSeenISO": "2026-05-19",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-28",
+      "boards": [
+        {
+          "name": "Budget, Finance, and Economic Development Committee",
+          "group": "council",
+          "short": [
+            "BFED"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-05-19",
+          "text": "Staff will send the administration written questions on the Hālau funds, including a full cost breakdown, ahead of second reading.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "MwEGyy1Tcr4",
+            "ts": "1:14:22",
+            "retrievedISO": "2026-10-17T00:26:25.587Z",
+            "endTs": "1:15:15"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-05-19",
+          "text": "A management plan for the Hālau building will be brought back to the Council.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "MwEGyy1Tcr4",
+            "ts": "1:05:37",
+            "retrievedISO": "2026-10-17T00:26:25.587Z",
+            "endTs": "1:06:07"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2026-05-19",
+          "text": "The budget change would restore items cut from the contract, like kitchen equipment and rooftop solar.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "MwEGyy1Tcr4",
+            "ts": "0:38:21",
+            "retrievedISO": "2026-10-17T00:26:25.587Z",
+            "endTs": "0:39:15"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "historic-register-nomination-for-lahainas-fleetwood-building",
+      "title": "Historic register nomination for Lahaina's Fleetwood building",
+      "summary": "Staff plan to nominate the Fleetwood building for the historic register. The building survived largely intact and will be rehabilitated. A commissioner said about 18 commercial property owners are lined up to come before the commission.",
+      "topics": [
+        "culture",
+        "disaster-recovery"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-08-06",
+      "lastSeenISO": "2026-08-06",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-28",
+      "boards": [
+        {
+          "name": "Cultural Resources Commission",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-08-06",
+          "text": "Staff plan a historic register nomination for the Fleetwood building, which survived largely intact and will be rehabilitated.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "1EOFZJD_EGw",
+            "ts": "3:00:41",
+            "retrievedISO": "2026-10-13T06:35:07.755Z",
+            "endTs": "3:01:23"
+          },
+          "body": "Cultural Resources Commission"
+        },
+        {
+          "dateISO": "2026-08-06",
+          "text": "A commissioner said about 18 commercial property owners are lined up to come before the commission.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "1EOFZJD_EGw",
+            "ts": "1:26:23",
+            "retrievedISO": "2026-10-13T06:35:07.755Z",
+            "endTs": "1:26:59"
+          },
+          "body": "Cultural Resources Commission"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "maalaea-shoreline-home-heads-to-planning-commission",
+      "title": "Māʻalaea shoreline home heads to Planning Commission",
+      "summary": "A proposed new home with a detached garage, ohana and pool on a Māʻalaea shoreline lot got a review on July 7, and the group passed two recommendations with five votes in favor and one abstention. They urge considering a Class A fire-rated roof and keeping tree canopies from hanging over neighboring lots. The lawn would be watered from an existing well on the site, not county water.",
+      "topics": [
+        "land-use",
+        "environment"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-07-07",
+      "lastSeenISO": "2026-07-07",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-28",
+      "boards": [],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-07-07",
+          "text": "The recommendations passed with five votes in favor and one abstention.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Q2s_7Nsckqw",
+            "ts": "0:55:31",
+            "retrievedISO": "2026-10-13T06:35:21.322Z",
+            "endTs": "0:56:27"
+          }
+        },
+        {
+          "dateISO": "2026-07-07",
+          "text": "The chair listed two recommendations: consider a Class A fire-rated roof, and keep tree canopies from hanging over neighboring lots.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Q2s_7Nsckqw",
+            "ts": "0:54:20",
+            "retrievedISO": "2026-10-13T06:35:21.322Z",
+            "endTs": "0:54:55"
+          }
+        },
+        {
+          "dateISO": "2026-07-07",
+          "text": "The Māʻalaea home's lawn would be watered from an existing well on the site, not county water.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Q2s_7Nsckqw",
+            "ts": "0:39:35",
+            "retrievedISO": "2026-10-13T06:35:21.322Z",
+            "endTs": "0:40:05"
+          }
+        },
+        {
+          "dateISO": "2026-07-07",
+          "text": "The Māʻalaea home's Special Management Area (SMA) permit will go before the Maui Planning Commission for public testimony at a future date.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Q2s_7Nsckqw",
+            "ts": "0:04:04",
+            "retrievedISO": "2026-10-13T06:35:21.322Z",
+            "endTs": "0:04:43"
+          }
+        },
+        {
+          "dateISO": "2026-07-07",
+          "text": "First up was a new home with a detached garage, ohana and pool on a Māʻalaea shoreline lot.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Q2s_7Nsckqw",
+            "ts": "0:01:10",
+            "retrievedISO": "2026-10-13T06:35:21.322Z",
+            "endTs": "0:01:58"
+          }
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "old-county-courthouse-renovation",
+      "title": "Old county courthouse renovation",
+      "summary": "Commissioners approved the old county courthouse renovation plans by voice vote on July 2. The project will go out to bid once its building permit is approved.",
+      "topics": [
+        "culture",
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-07-02",
+      "lastSeenISO": "2026-07-02",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-28",
+      "boards": [
+        {
+          "name": "Maui Cultural Resources Commission",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-07-02",
+          "text": "Commissioners approved the old county courthouse renovation plans by voice vote.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "F1fUs_ROA_Q",
+            "ts": "0:26:02",
+            "retrievedISO": "2026-10-13T06:35:22.251Z",
+            "endTs": "0:26:46"
+          },
+          "body": "Maui Cultural Resources Commission"
+        },
+        {
+          "dateISO": "2026-07-02",
+          "text": "The courthouse project will go to bid once its building permit is approved.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "F1fUs_ROA_Q",
+            "ts": "0:22:19",
+            "retrievedISO": "2026-10-13T06:35:22.251Z",
+            "endTs": "0:22:49"
+          },
+          "body": "Maui Cultural Resources Commission"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "proposed-community-resilience-and-youth-development-campus",
+      "title": "Proposed community resilience and youth development campus",
+      "summary": "On June 1, the committee deferred the overview of a proposed community resilience and youth development campus with no objections. Presenters asked for no approvals or funding, and said they would seek a special use permit rather than a full rezoning. A council member warned such permits usually need renewal and may make funding harder.",
+      "topics": [
+        "education",
+        "land-use"
+      ],
+      "status": "quiet",
+      "pinned": false,
+      "firstSeenISO": "2026-06-01",
+      "lastSeenISO": "2026-06-01",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-28",
+      "boards": [
+        {
+          "name": "Water Authority, Social Services, and Parks Committee",
+          "group": "council",
+          "short": [
+            "WASSP"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-06-01",
+          "text": "Defer the overview of the proposed community resilience and youth development campus: The committee deferred the proposed youth development campus item with no objections.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tgrcJwPj39Y",
+            "ts": "1:58:44",
+            "retrievedISO": "2026-10-16T21:27:19.698Z",
+            "endTs": "1:59:14"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-06-01",
+          "text": "A presenter said they would seek guidance from professionals and make a specific plan.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tgrcJwPj39Y",
+            "ts": "1:56:13",
+            "retrievedISO": "2026-10-16T21:27:19.698Z",
+            "endTs": "1:56:43"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-06-01",
+          "text": "A presenter estimated the project would take three to five years once permits and funding are in place.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tgrcJwPj39Y",
+            "ts": "1:54:00",
+            "retrievedISO": "2026-10-16T21:27:19.698Z",
+            "endTs": "1:54:30"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-06-01",
+          "text": "Another council member urged the presenters to work with professional planners.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tgrcJwPj39Y",
+            "ts": "1:35:01",
+            "retrievedISO": "2026-10-16T21:27:19.698Z",
+            "endTs": "1:35:31"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-06-01",
+          "text": "A council member said a special use permit usually must be renewed and may make funding harder to get.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tgrcJwPj39Y",
+            "ts": "1:23:07",
+            "retrievedISO": "2026-10-16T21:27:19.698Z",
+            "endTs": "1:23:42"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-06-01",
+          "text": "A presenter said the group would seek a special use permit instead of a full rezoning.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tgrcJwPj39Y",
+            "ts": "1:19:08",
+            "retrievedISO": "2026-10-16T21:27:19.698Z",
+            "endTs": "1:19:38"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-06-01",
+          "text": "The presenters said they were not asking for approvals or funding.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tgrcJwPj39Y",
+            "ts": "1:15:00",
+            "retrievedISO": "2026-10-16T21:27:19.698Z",
+            "endTs": "1:15:30"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-06-01",
+          "text": "The committee had two items: youth mental health crisis support, and a proposed community resilience and youth development campus.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "tgrcJwPj39Y",
+            "ts": "0:03:00",
+            "retrievedISO": "2026-10-16T21:27:19.698Z",
+            "endTs": "0:03:31"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "settling-federal-lawsuit-over-officers-retirement-contributi",
+      "title": "Settling federal lawsuit over officer's retirement contributions",
+      "summary": "On September 4, the Council voted 8–0 to approve Resolution 26-141, settling a federal lawsuit over a military member's job rights, on terms discussed in closed session. It took the measure from committee to act that day. The suit says the County failed to make required retirement contributions after the plaintiff's four years of Air Force service.",
+      "topics": [
+        "government",
+        "public-safety"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-09-01",
+      "lastSeenISO": "2026-09-04",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-28",
+      "boards": [
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
+        {
+          "name": "Government Relations, Ethics, and Transparency Committee",
+          "group": "council",
+          "short": [
+            "GREAT"
+          ]
+        }
+      ],
+      "bills": [
+        "Resolution 26-141"
+      ],
+      "timeline": [
+        {
+          "dateISO": "2026-09-04",
+          "text": "The Council voted 8–0 to settle a lawsuit over military members' job rights, on terms discussed in executive session (a closed-door meeting).",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "UsJUbzdqBgw",
+            "ts": "1:41:09",
+            "retrievedISO": "2026-10-16T16:08:54.867Z",
+            "endTs": "1:41:51"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-09-04",
+          "text": "Motion to discharge committee from Resolution 26-141: The Council took Resolution 26-141 away from committee so it could act on it the same day.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "UsJUbzdqBgw",
+            "ts": "1:40:27",
+            "retrievedISO": "2026-10-16T16:08:54.867Z",
+            "endTs": "1:41:04"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "Member Sugimura was excused from the vote.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "hr7FPO2COaY",
+            "ts": "0:56:00",
+            "retrievedISO": "2026-10-16T05:23:56.781Z",
+            "endTs": "0:56:30"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "The motion passed with 8 ayes and 0 noes.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "hr7FPO2COaY",
+            "ts": "0:55:53",
+            "retrievedISO": "2026-10-16T05:23:56.781Z",
+            "endTs": "0:56:23"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "Member Cook made the motion, and it was seconded.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "hr7FPO2COaY",
+            "ts": "0:55:45",
+            "retrievedISO": "2026-10-16T05:23:56.781Z",
+            "endTs": "0:56:15"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "It also covered settlement authority and settlement efforts to date.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "hr7FPO2COaY",
+            "ts": "0:55:22",
+            "retrievedISO": "2026-10-16T05:23:56.781Z",
+            "endTs": "0:55:52"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "The closed talk also covered case strategy, including the strengths and weaknesses of the case.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "hr7FPO2COaY",
+            "ts": "0:55:17",
+            "retrievedISO": "2026-10-16T05:23:56.781Z",
+            "endTs": "0:55:47"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "The summary said the committee met with its attorney to discuss the county's powers, duties, privileges, immunities, and liabilities.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "hr7FPO2COaY",
+            "ts": "0:55:06",
+            "retrievedISO": "2026-10-16T05:23:56.781Z",
+            "endTs": "0:55:36"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "The chair asked for a public summary of the closed session, as required under a section of state law.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "hr7FPO2COaY",
+            "ts": "0:54:59",
+            "retrievedISO": "2026-10-16T05:23:56.781Z",
+            "endTs": "0:55:29"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "Members had just finished an executive session (a closed-door discussion) on Resolution 26-141.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "hr7FPO2COaY",
+            "ts": "0:54:52",
+            "retrievedISO": "2026-10-16T05:23:56.781Z",
+            "endTs": "0:55:22"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "Staff said the vice chair could be moved into the closed session once she logs on.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_5uCKhGjko",
+            "ts": "0:29:55",
+            "retrievedISO": "2026-10-16T05:22:54.812Z",
+            "endTs": "0:30:25"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "The vice chair said she would join the closed session once she is home and alone.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_5uCKhGjko",
+            "ts": "0:27:47",
+            "retrievedISO": "2026-10-16T05:22:54.812Z",
+            "endTs": "0:28:26"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "He confirmed the alleged missing contributions cover four years.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_5uCKhGjko",
+            "ts": "0:25:19",
+            "retrievedISO": "2026-10-16T05:22:54.812Z",
+            "endTs": "0:25:49"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "A deputy corporation counsel said the plaintiff spent four years in the military.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_5uCKhGjko",
+            "ts": "0:24:26",
+            "retrievedISO": "2026-10-16T05:22:54.812Z",
+            "endTs": "0:24:56"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "A County official said workers who do not plan to reach 10 years can withdraw the contributions they made.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_5uCKhGjko",
+            "ts": "0:22:29",
+            "retrievedISO": "2026-10-16T05:22:54.812Z",
+            "endTs": "0:23:00"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "A deputy corporation counsel said that after the lawsuit, the County learned the plaintiff had cashed out his ERS retirement account.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_5uCKhGjko",
+            "ts": "0:19:56",
+            "retrievedISO": "2026-10-16T05:22:54.812Z",
+            "endTs": "0:20:27"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "Asked about the claim that the County acted \"willfully and knowingly,\" the answer given was that the plaintiff would have to prove it.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "21q9EmLvpwE",
+            "ts": "0:15:56",
+            "retrievedISO": "2026-10-16T05:21:39.967Z",
+            "endTs": "0:16:29"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "He said he submitted the resolution on August 14th.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_5uCKhGjko",
+            "ts": "0:11:07",
+            "retrievedISO": "2026-10-16T05:22:54.812Z",
+            "endTs": "0:11:37"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "He said the County received a confidential settlement demand from the plaintiff's side.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_5uCKhGjko",
+            "ts": "0:10:42",
+            "retrievedISO": "2026-10-16T05:22:54.812Z",
+            "endTs": "0:11:12"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "A deputy corporation counsel said the plaintiff was employed by the Maui Police Department.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_5uCKhGjko",
+            "ts": "0:09:58",
+            "retrievedISO": "2026-10-16T05:22:54.812Z",
+            "endTs": "0:10:28"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "The lawsuit claims the County failed to make required retirement contributions after the plaintiff's military service with the U.S. Air Force.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_5uCKhGjko",
+            "ts": "0:08:39",
+            "retrievedISO": "2026-10-16T05:22:54.812Z",
+            "endTs": "0:09:22"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2026-09-01",
+          "text": "The committee took up Resolution 26-141, which would let the Department of the Corporation Counsel (the County's lawyers) settle a federal lawsuit.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T_5uCKhGjko",
+            "ts": "0:08:28",
+            "retrievedISO": "2026-10-16T05:22:54.812Z",
+            "endTs": "0:08:58"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "solar-project-permit-moves-to-land-use-commission",
+      "title": "Solar project permit moves to Land Use Commission",
+      "summary": "The commission adopted its written findings of fact, conclusions of law, and decision and order on the solar project's permits on July 14, and the motion carried. The project's state permit now moves to the Land Use Commission.",
+      "topics": [
+        "land-use",
+        "environment"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-07-14",
+      "lastSeenISO": "2026-07-14",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-28",
+      "boards": [
+        {
+          "name": "Maui Planning Commission",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-07-14",
+          "text": "Adoption of findings of fact, conclusions of law, and decision and order for a solar project's permits: The commission adopted the written decision and the motion carried.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Ail920zTE4c",
+            "ts": "2:27:36",
+            "retrievedISO": "2026-10-13T06:35:14.575Z",
+            "endTs": "2:28:47"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-07-14",
+          "text": "The solar project's state permit moves to the Land Use Commission.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Ail920zTE4c",
+            "ts": "2:24:56",
+            "retrievedISO": "2026-10-13T06:35:14.575Z",
+            "endTs": "2:25:26"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-07-14",
+          "text": "The commission took up its written decision on permits for a solar project.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "Ail920zTE4c",
+            "ts": "2:23:59",
+            "retrievedISO": "2026-10-13T06:35:14.575Z",
+            "endTs": "2:24:36"
+          },
+          "body": "Maui Planning Commission"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "update-on-mauis-first-kauhale-tiny-home-village",
+      "title": "Update on Maui's first kauhale tiny-home village",
+      "summary": "A nonprofit runs a 64-home tiny-home village for homeless people that received 538 applications in eight months, charges a $450 monthly program fee and has moved three residents into permanent housing. The committee deferred the update with no objections, and a question on who paid for the village is pending.",
+      "topics": [
+        "housing",
+        "health"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-07-27",
+      "lastSeenISO": "2026-07-27",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-28",
+      "boards": [
+        {
+          "name": "Water Authority, Social Services, and Parks Committee",
+          "group": "council",
+          "short": [
+            "WASSP"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-07-27",
+          "text": "Update on Maui's first kauhale (tiny-home village) community: The committee deferred the update on the tiny-home village with no objections.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "bNJZc33FonA",
+            "ts": "1:28:06",
+            "retrievedISO": "2026-10-16T17:05:01.192Z",
+            "endTs": "1:28:36"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-07-27",
+          "text": "Three residents have moved into permanent housing so far.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "bNJZc33FonA",
+            "ts": "1:27:19",
+            "retrievedISO": "2026-10-16T17:05:01.192Z",
+            "endTs": "1:27:49"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-07-27",
+          "text": "Residents pay a program fee of $450 a month, all included.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "bNJZc33FonA",
+            "ts": "1:08:10",
+            "retrievedISO": "2026-10-16T17:05:01.192Z",
+            "endTs": "1:08:40"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-07-27",
+          "text": "The nonprofit's chief executive officer said he can get the breakdown of who paid for the village.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "bNJZc33FonA",
+            "ts": "0:50:48",
+            "retrievedISO": "2026-10-16T17:05:01.192Z",
+            "endTs": "0:51:18"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-07-27",
+          "text": "The village received 538 applications in its first eight months.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "bNJZc33FonA",
+            "ts": "0:26:20",
+            "retrievedISO": "2026-10-16T17:05:01.192Z",
+            "endTs": "0:26:50"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-07-27",
+          "text": "The committee heard an update on a 64-home tiny-home village for people who are homeless.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "bNJZc33FonA",
+            "ts": "0:13:29",
+            "retrievedISO": "2026-10-16T17:05:01.192Z",
+            "endTs": "0:13:59"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
         }
       ],
       "sourceTypes": [
