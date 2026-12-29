@@ -1,0 +1,85 @@
+{
+  "slug": "council-cut-to-one-minute-testimony-and-disability-accommoda",
+  "title": "Council cut to one-minute testimony and disability accommodation",
+  "summary": "On Dec. 23, the council met in executive session on Bill 183, FD1, the outdoor lighting bill, after a dispute over testimony time. A morning vote cut testimony from three minutes to one per item. Testifiers objected, and the chair gave some two minutes as a disability accommodation.",
+  "topics": [
+    "government",
+    "health"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2026-12-23",
+  "lastSeenISO": "2026-12-23",
+  "signals": {
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 3,
+    "upcomingEvent": null
+  },
+  "asOfISO": "2026-12-28",
+  "timeline": [
+    {
+      "dateISO": "2026-12-23",
+      "text": "Another testifier formally objected to the shortened testimony time.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DaB5gr6qX_g",
+        "ts": "0:55:02",
+        "endTs": "0:55:32",
+        "retrievedISO": "2026-12-24T00:21:19.116Z"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-23",
+      "text": "One testifier asked the chair to change her mind about shortening testimony time.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DaB5gr6qX_g",
+        "ts": "0:43:03",
+        "endTs": "0:43:33",
+        "retrievedISO": "2026-12-24T00:21:19.116Z"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-23",
+      "text": "The Director of Council Services said the agenda lists three minutes but quotes a council rule that allows the time to be changed.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DaB5gr6qX_g",
+        "ts": "0:23:42",
+        "endTs": "0:24:12",
+        "retrievedISO": "2026-12-24T00:21:19.116Z"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-23",
+      "text": "The chair moved to let each person testify for up to one minute on each item.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "DaB5gr6qX_g",
+        "ts": "0:20:38",
+        "endTs": "0:21:16",
+        "retrievedISO": "2026-12-24T00:21:19.116Z"
+      },
+      "body": "County Council Meeting"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    }
+  ],
+  "bills": [
+    "Bill 183 (2026)"
+  ],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
