@@ -4,14 +4,12 @@
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes.",
   "generatedAt": "2026-12-29T02:05:57.773Z",
   "meetingDateISO": "2026-12-23",
-  "source": {
-    "youtubeUrl": "https://youtu.be/YFLoNEkGd5I"
-  },
   "headline": "Council sends wetlands, food security items to next term, approves housing resolutions",
   "topics": [
     "Housing",
     "Food Security"
   ],
+  "bodyType": "council",
   "meeting": {
     "id": "YFLoNEkGd5I",
     "mon": "Dec",
@@ -173,5 +171,7 @@
       ]
     }
   ],
-  "bodyType": "council"
+  "source": {
+    "youtubeUrl": "https://youtu.be/YFLoNEkGd5I"
+  }
 }
