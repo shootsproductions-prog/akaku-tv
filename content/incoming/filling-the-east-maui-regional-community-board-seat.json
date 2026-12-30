@@ -1,0 +1,72 @@
+{
+  "slug": "filling-the-east-maui-regional-community-board-seat",
+  "title": "Filling the East Maui Regional Community Board seat",
+  "summary": "A recommendation to fill an East Maui Regional Community Board seat left vacant by a resignation is due February 3, 2027. Separately, in 2024 the council chair said the council had until November 3, 2024, to make the clerk appointment because the independent nomination board missed its deadline.",
+  "topics": [
+    "government"
+  ],
+  "status": "active",
+  "pinned": false,
+  "firstSeenISO": "2024-10-22",
+  "lastSeenISO": "2026-11-23",
+  "signals": {
+    "meetingsLast30d": 0,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 0,
+    "upcomingEvent": {
+      "dateISO": "2027-02-03",
+      "what": "Recommendation due to fill East Maui Regional Community Board seat",
+      "source": {
+        "type": "meeting",
+        "videoId": "wjQD2OzGHTk",
+        "ts": "0:07:28",
+        "retrievedISO": "2026-11-26T07:30:08.465Z"
+      }
+    }
+  },
+  "asOfISO": "2026-12-30",
+  "timeline": [
+    {
+      "dateISO": "2026-11-23",
+      "text": "A recommendation to fill an East Maui Regional Community Board seat left by a resignation is due February 3, 2027.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "wjQD2OzGHTk",
+        "ts": "0:07:28",
+        "endTs": "0:07:58",
+        "retrievedISO": "2026-11-26T07:30:08.465Z"
+      },
+      "body": "Boards & Commissions Nominating Board"
+    },
+    {
+      "dateISO": "2024-10-22",
+      "text": "The chair said the council has until November 3, 2024, to make the clerk appointment because the independent nomination board missed its deadline.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "e01YjpROuNQ",
+        "ts": "1:59:02",
+        "endTs": "2:00:09",
+        "retrievedISO": "2026-10-21T13:07:41.856Z"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    }
+  ],
+  "boards": [
+    {
+      "name": "Boards & Commissions Nominating Board",
+      "group": "board",
+      "short": []
+    },
+    {
+      "name": "Government Relations, Ethics, and Transparency Committee",
+      "group": "council",
+      "short": [
+        "GREAT"
+      ]
+    }
+  ],
+  "bills": [],
+  "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+}
