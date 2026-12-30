@@ -14,9 +14,18 @@
     "meetingsLast30d": 3,
     "meetingsLast90d": 3,
     "mentionsLast30d": 9,
-    "upcomingEvent": null
+    "upcomingEvent": {
+      "dateISO": "2027-12-31",
+      "what": "Members voted nine to zero to delay enforcement to December 31, 2027 for lights installed before October 13, 2025.",
+      "source": {
+        "type": "meeting",
+        "videoId": "g7lgqWM26WY",
+        "ts": "4:43:22",
+        "retrievedISO": "2026-12-30T01:25:37.085Z"
+      }
+    }
   },
-  "asOfISO": "2026-12-29",
+  "asOfISO": "2026-12-30",
   "boards": [
     {
       "name": "Maui County Council",
