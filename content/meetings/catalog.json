@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T03:35:33.784Z",
-  "etag": "31df19680d59859b4ba2a4f0b2093b2783d56d74bae240d6b906b60040cbe236",
+  "updatedAt": "2026-12-30T07:36:27.466Z",
+  "etag": "697f44bd50486bd8ba80e76015dc11944b68552c031dded972d5baf1be7d45aa",
   "count": 1147,
   "meetings": [
     {
@@ -174,9 +174,11 @@
       "dur": "2 h 14 m",
       "voteCount": 1,
       "momentCount": 3,
-      "issues": [],
-      "updatedAt": "2026-12-22T08:26:21.637Z",
-      "sha256": "216f54b824a4067ccdf7985b0623b6c4c4840f67bf35e76184b04298a4f3b727"
+      "issues": [
+        "mokuula-restoration-master-plan"
+      ],
+      "updatedAt": "2026-12-30T07:36:27.466Z",
+      "sha256": "99ef653dedcd0c6cc79eb93f922dee1d5fafff808f2bbd328d8afac26a00cf0c"
     },
     {
       "videoId": "z7Q9Gw9XEDM",
