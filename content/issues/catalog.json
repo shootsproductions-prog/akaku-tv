@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:40:17.575Z",
+  "updatedAt": "2026-12-30T19:26:17.222Z",
   "count": 627,
   "issues": [
     {
@@ -13222,32 +13222,58 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-07-24",
-      "lastSeenISO": "2026-11-30",
+      "lastSeenISO": "2026-12-23",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 1,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 2,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-30",
       "boards": [
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
         {
           "name": "Water and Infrastructure Committee",
           "group": "council",
           "short": [
             "WAI"
           ]
-        },
-        {
-          "name": "Maui County Council",
-          "group": "council",
-          "short": []
         }
       ],
       "bills": [
         "Resolution 26-123"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-23",
+          "text": "A council member said she plans to send questions raised in herbicide testimony to Public Works.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "YFLoNEkGd5I",
+            "ts": "3:18:08",
+            "retrievedISO": "2026-12-29T02:05:57.747Z",
+            "endTs": "3:18:38"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-23",
+          "text": "A council member said the committee limited a two-year Public Works herbicide waiver to a few roads and intersections.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "YFLoNEkGd5I",
+            "ts": "3:14:02",
+            "retrievedISO": "2026-12-29T02:05:57.747Z",
+            "endTs": "3:15:13"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-11-30",
           "text": "Amendment to remove a Lānaʻi highway from the herbicide waiver: Members approved an amendment to remove a Lānaʻi highway from the waiver.",
@@ -27016,7 +27042,7 @@
     {
       "slug": "future-of-the-commission-on-children-and-youth",
       "title": "Future of the Commission on Children and Youth",
-      "summary": "On December 1, 2026, the commission's chair, speaking as an individual, testified on Bill 118, which would repeal the County Code part that sets up the Commission on Children and Youth. The testifier said the commission had a quorum all year and missed no meetings. In October, a Maui High School student urged making it youth-led.",
+      "summary": "On Dec. 23, 2026, the Council adopted a committee report recommending referral of bills, including Bill 118, which would repeal the County Code chapter creating the Commission on Children and Youth. The commission's chair, testifying as an individual, said it met with a quorum all year and missed no meetings. In October, students asked to make the commission youth-led.",
       "topics": [
         "government",
         "education"
@@ -27024,32 +27050,45 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2025-08-26",
-      "lastSeenISO": "2026-12-01",
+      "lastSeenISO": "2026-12-23",
       "signals": {
-        "meetingsLast30d": 1,
-        "meetingsLast90d": 2,
-        "mentionsLast30d": 3,
+        "meetingsLast30d": 2,
+        "meetingsLast90d": 3,
+        "mentionsLast30d": 4,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-30",
       "boards": [
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
         {
           "name": "Government Relations, Ethics, and Transparency Committee",
           "group": "council",
           "short": [
             "GREAT"
           ]
-        },
-        {
-          "name": "Maui County Council",
-          "group": "council",
-          "short": []
         }
       ],
       "bills": [
         "Bill 118 (2026)"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-23",
+          "text": "Committee Report 26-89: The Council adopted a committee's recommendation to refer bills, including one on disbanding the Commission on Children and Youth.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "YFLoNEkGd5I",
+            "ts": "3:00:34",
+            "retrievedISO": "2026-12-29T02:05:57.747Z",
+            "endTs": "3:01:41"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-12-01",
           "text": "The testifier said the commission met with a quorum all year and did not miss one meeting.",
@@ -28435,7 +28474,7 @@
       "signals": {
         "meetingsLast30d": 3,
         "meetingsLast90d": 5,
-        "mentionsLast30d": 8,
+        "mentionsLast30d": 9,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-30",
@@ -28500,6 +28539,19 @@
             "ts": "1:31:23",
             "retrievedISO": "2026-12-24T22:44:10.033Z",
             "endTs": "1:32:43"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-23",
+          "text": "Bill 168 changes zoning on the same 40.392 acres to apartment, residential, business and public districts.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "aIcIxFsQ-kU",
+            "ts": "1:50:43",
+            "retrievedISO": "2026-12-29T01:43:07.312Z",
+            "endTs": "1:51:25"
           },
           "body": "County Council Meeting"
         },
@@ -40652,11 +40704,11 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2025-06-09",
-      "lastSeenISO": "2026-12-17",
+      "lastSeenISO": "2026-12-23",
       "signals": {
-        "meetingsLast30d": 5,
-        "meetingsLast90d": 11,
-        "mentionsLast30d": 15,
+        "meetingsLast30d": 6,
+        "meetingsLast90d": 12,
+        "mentionsLast30d": 18,
         "upcomingEvent": {
           "dateISO": "2028-12-31",
           "what": "Bill 9 ends vacation rentals in West Maui apartment districts",
@@ -40721,6 +40773,110 @@
         "Resolution 26-194"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-23",
+          "text": "A person asked how to handle the access wording said they could talk to folks really quickly.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "y6ZFO41-ux4",
+            "ts": "0:32:13",
+            "retrievedISO": "2026-12-29T01:44:17.471Z",
+            "endTs": "0:32:43"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-23",
+          "text": "A person asked how to handle the wording said no planner was needed, only a policy to develop.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "y6ZFO41-ux4",
+            "ts": "0:32:02",
+            "retrievedISO": "2026-12-29T01:44:17.471Z",
+            "endTs": "0:32:37"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-23",
+          "text": "The member who proposed the access wording said, \"If you want my vote, we'll just add it in now.\"",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "y6ZFO41-ux4",
+            "ts": "0:31:39",
+            "retrievedISO": "2026-12-29T01:44:17.471Z",
+            "endTs": "0:32:09"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-23",
+          "text": "She said members would still seek a code change for all hotel-zone properties in the new term.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "y6ZFO41-ux4",
+            "ts": "0:26:11",
+            "retrievedISO": "2026-12-29T01:44:17.471Z",
+            "endTs": "0:26:41"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-23",
+          "text": "A council member proposed changing the amendment so those properties \"shall provide public access to the shoreline.\"",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "y6ZFO41-ux4",
+            "ts": "0:25:54",
+            "retrievedISO": "2026-12-29T01:44:17.471Z",
+            "endTs": "0:26:26"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-23",
+          "text": "The council member who had listed Lahaina Beach Club asked to drop it because it is not right on the shoreline.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "y6ZFO41-ux4",
+            "ts": "0:22:08",
+            "retrievedISO": "2026-12-29T01:44:17.471Z",
+            "endTs": "0:22:38"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-23",
+          "text": "The Council was considering a spoken amendment to remove certain properties from the bills.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "y6ZFO41-ux4",
+            "ts": "0:19:39",
+            "retrievedISO": "2026-12-29T01:44:17.471Z",
+            "endTs": "0:20:12"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-23",
+          "text": "Members returned to work on Bills 173 through 176.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "y6ZFO41-ux4",
+            "ts": "0:19:25",
+            "retrievedISO": "2026-12-29T01:44:17.471Z",
+            "endTs": "0:19:55"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-12-17",
           "text": "Another owner said her building was essentially built as a motel with a front desk.",
@@ -71990,19 +72146,19 @@
     {
       "slug": "climate-action-revolving-fund-from-hotel-tax",
       "title": "Climate action revolving fund from hotel tax",
-      "summary": "The budget director has estimated about $13 million in fiscal year 27 for the fund proposed in Bill 66 (2026). The bill would create a Climate Action and Resiliency Revolving Fund starting at 20 percent of TAT revenue. The committee deferred the item on May 21, and its chair expects the bill back within a few meetings.",
+      "summary": "On December 23, 2026, a committee report recommended sending proposals on wetlands, food security and a climate fund to the term starting January 2, 2027. It also referred a wetlands map review and a Climate Action and Resiliency Revolving Fund bill. Bill 66 (2026) would start the fund at 20 percent of TAT revenue, which the budget director put at about $13 million in fiscal year 27.",
       "topics": [
         "environment",
         "economy"
       ],
-      "status": "quiet",
+      "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-04-24",
-      "lastSeenISO": "2026-06-16",
+      "lastSeenISO": "2026-12-23",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 0,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 1,
         "upcomingEvent": {
           "dateISO": "2027-01-02",
           "what": "Term starting January 2, 2027",
@@ -72016,6 +72172,11 @@
       },
       "asOfISO": "2026-12-30",
       "boards": [
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
         {
           "name": "Government Relations, Ethics, and Transparency Committee",
           "group": "council",
@@ -72043,6 +72204,19 @@
         "Bill 67 (2026)"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-23",
+          "text": "A committee report recommended sending proposals on wetlands, food security and a climate fund to the term starting January 2, 2027.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "YFLoNEkGd5I",
+            "ts": "2:54:42",
+            "retrievedISO": "2026-12-29T02:05:57.747Z",
+            "endTs": "2:55:36"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-06-16",
           "text": "The budget director said that would be about $13 million in fiscal year 27.",
@@ -85405,7 +85579,7 @@
     {
       "slug": "ohana-assistance-program-for-building-family-units",
       "title": "ʻOhana assistance program for building family units",
-      "summary": "On December 16, 2026, the county opened a second round of ʻOhana Assistance Program grants, with $3 million set aside in fiscal year 2027 to serve about 30 more households. Eight ʻohana units are finished, and $1.7 million is committed to 17 of 20 applicants. The program began with $2 million and offers up to $100,000 per homeowner; the department asked the council to consider removing that limit from county code.",
+      "summary": "A second round of ʻOhana Assistance Program applications opened December 15 and runs through January 15, 2027, with $3 million set aside in fiscal year 2027 for about 30 more households. Grants go up to $100,000 to help homeowners build ʻohana units; $1.7 million is committed to 17 of 20 first-round applicants and eight units are finished. The housing department asked the council to consider removing the $100,000 cap from county code.",
       "topics": [
         "housing",
         "disaster-recovery"
@@ -85413,11 +85587,11 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2023-04-19",
-      "lastSeenISO": "2026-12-16",
+      "lastSeenISO": "2026-12-23",
       "signals": {
-        "meetingsLast30d": 1,
-        "meetingsLast90d": 1,
-        "mentionsLast30d": 3,
+        "meetingsLast30d": 2,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 4,
         "upcomingEvent": {
           "dateISO": "2027-01-15",
           "what": "A second round of applications opened December 15 and runs through January 15, 2027.",
@@ -85432,6 +85606,11 @@
       "asOfISO": "2026-12-30",
       "boards": [
         {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
+        {
           "name": "Housing and Land Use Committee",
           "group": "council",
           "short": [
@@ -85444,11 +85623,6 @@
           "short": [
             "BFED"
           ]
-        },
-        {
-          "name": "Maui County Council",
-          "group": "council",
-          "short": []
         },
         {
           "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
@@ -85467,6 +85641,19 @@
         "Resolution 23-131"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-23",
+          "text": "The resolution for the council chair credits her with the ʻohana assistance program, which offers grants up to $100,000 for extra homes rented at affordable rates.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "iy6fqY4lG6U",
+            "ts": "1:16:01",
+            "retrievedISO": "2026-12-24T00:23:15.371Z",
+            "endTs": "1:16:31"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-12-16",
           "text": "The department said it will also report unit details such as attached or detached and number of bedrooms.",
@@ -133065,19 +133252,19 @@
     {
       "slug": "draft-wetlands-overlay-map",
       "title": "Draft wetlands overlay map",
-      "summary": "As of March 2026, the acting planning director said she will talk to the administration about acting on the County wetlands map. In 2025 the Planning Department said it lacks the expertise and capacity to act on specific parcels, and the committee considered asking the Conservation Planning Committee to recommend parcel priorities. The map was created under a Planning Department contract.",
+      "summary": "On December 23, 2026, a committee report recommended sending the wetlands, food security and climate fund proposals to the council term starting January 2, 2027. It also referred a wetlands map review and a Climate Action and Resiliency Revolving Fund bill. The County wetlands map was made under a Planning Department contract, and the department says it lacks the capacity to act on specific parcels.",
       "topics": [
         "environment",
         "land-use"
       ],
-      "status": "quiet",
+      "status": "active",
       "pinned": false,
       "firstSeenISO": "2024-05-13",
-      "lastSeenISO": "2026-03-18",
+      "lastSeenISO": "2026-12-23",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 0,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 1,
         "upcomingEvent": {
           "dateISO": "2027-01-02",
           "what": "Term starting January 2, 2027",
@@ -133091,6 +133278,11 @@
       },
       "asOfISO": "2026-12-30",
       "boards": [
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
         {
           "name": "Housing and Land Use Committee",
           "group": "council",
@@ -133108,6 +133300,19 @@
       ],
       "bills": [],
       "timeline": [
+        {
+          "dateISO": "2026-12-23",
+          "text": "A committee report recommended sending proposals on wetlands, food security and a climate fund to the term starting January 2, 2027.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "YFLoNEkGd5I",
+            "ts": "2:54:42",
+            "retrievedISO": "2026-12-29T02:05:57.747Z",
+            "endTs": "2:55:36"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-03-18",
           "text": "The acting planning director said she will talk to the administration about acting on the wetlands map.",
@@ -149441,7 +149646,7 @@
     {
       "slug": "outdoor-lighting-rules-and-seabird-protection",
       "title": "Outdoor lighting rules and seabird protection",
-      "summary": "On Dec. 23, the council was considering a motion to replace Bill 183, FD1, with an FD2 version that would give all lights until December 31, 2028 to meet two subsections. Another motion would limit the exemption to lights legally installed before October 2025, and a roll call began on a motion to defer. Bill 183 would amend the outdoor lighting law; wildlife groups oppose it over blue light, and a County lawyer noted active litigation.",
+      "summary": "On December 23, 2026, the Council passed Bill 183 as amended on second and final reading, seven to two. The amendment delays enforcement until December 31, 2027 for lights installed before October 13, 2025. The chair said she would write to Public Works asking for a list of compliant lights.",
       "topics": [
         "environment",
         "public-safety"
@@ -149614,6 +149819,19 @@
             "ts": "1:40:07",
             "retrievedISO": "2026-12-24T06:22:11.689Z",
             "endTs": "1:40:42"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-23",
+          "text": "A testifier asked the Council to leave the lighting law, Ordinance 5434, as it stands.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "iy6fqY4lG6U",
+            "ts": "1:31:36",
+            "retrievedISO": "2026-12-24T00:23:15.371Z",
+            "endTs": "1:32:29"
           },
           "body": "County Council Meeting"
         },
@@ -150649,7 +150867,7 @@
     {
       "slug": "bill-181-on-removing-abandoned-vehicles",
       "title": "Bill 181 on removing abandoned vehicles",
-      "summary": "Bill 181-2026, on removing abandoned and derelict vehicles, is still on first reading. A committee approved an amended draft that changes \"produce a debris report\" to \"document the debris in and immediately around the vehicle.\" No vote has been taken on recommending the bill or on replacing it with the CD1 version. The bill would let county funds pay to tow vehicles from private property.",
+      "summary": "On December 23, the Council adopted, nine to zero, a committee report recommending first reading of Bill 181-2026 on vehicles abandoned on private property. The bill would let county funds pay to tow abandoned and derelict vehicles from private property, which people cannot now get done. In committee on November 30, members changed the wording on debris from a debris report to documenting the debris in and around the vehicle.",
       "topics": [
         "public-safety",
         "environment"
@@ -150657,15 +150875,20 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-11-30",
-      "lastSeenISO": "2026-11-30",
+      "lastSeenISO": "2026-12-23",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 1,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 1,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-30",
       "boards": [
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
         {
           "name": "Water Authority, Social Services, and Parks Committee",
           "group": "council",
@@ -150678,6 +150901,19 @@
         "Bill 181 (2026)"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-23",
+          "text": "A committee report recommended first reading of a bill on vehicles abandoned on private property.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "YFLoNEkGd5I",
+            "ts": "3:25:32",
+            "retrievedISO": "2026-12-29T02:05:57.747Z",
+            "endTs": "3:26:43"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-11-30",
           "text": "Members will read the revised version of the bill during the recess.",
@@ -154628,7 +154864,7 @@
     {
       "slug": "bill-53-animal-management-fund-sent-to-next-council",
       "title": "Bill 53 animal management fund sent to next council",
-      "summary": "On November 30, 2026, the committee voted five to zero, with four excused, to refer four pending bills to the Council Chair for the term beginning January 2nd, 2027. The bills cover an animal management fund, naloxone at certain businesses, a community gardens program, and storing personal property found on public property. One testifier backed Bill 53, saying animal management is very important.",
+      "summary": "On December 23, 2026, the Council voted to refer four pending bills to the next term: one on a feral animal fund, one on naloxone, one on community gardens, and one on personal property on public property. The committee had voted on November 30 to send them to the Council Chair for the term beginning January 2nd, 2027. One testifier supported Bill 53, saying animal management is very important.",
       "topics": [
         "government",
         "environment"
@@ -154636,15 +154872,20 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2026-11-30",
-      "lastSeenISO": "2026-11-30",
+      "lastSeenISO": "2026-12-23",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 1,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 1,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-30",
       "boards": [
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
         {
           "name": "Water Authority, Social Services, and Parks Committee",
           "group": "council",
@@ -154657,6 +154898,19 @@
         "Bill 53 (2026)"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-23",
+          "text": "Committee Report 26-94: The Council voted to refer bills on a feral animal fund, naloxone, community gardens and personal property on public property to the next term.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "YFLoNEkGd5I",
+            "ts": "3:28:41",
+            "retrievedISO": "2026-12-29T02:05:57.747Z",
+            "endTs": "3:30:08"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-11-30",
           "text": "Motion to refer four pending bills to the Council Chair for the term beginning January 2nd, 2027: The committee voted to send four pending bills to the Council Chair for the next term, five to zero with four excused.",
@@ -183791,7 +184045,7 @@
     {
       "slug": "council-cut-to-one-minute-testimony-and-disability-accommoda",
       "title": "Council cut to one-minute testimony and disability accommodation",
-      "summary": "On December 23, the council took up Bill 183, FD1, but disputes over testimony time slowed it. It voted nine to zero to meet in closed executive session with legal counsel, and the staff attorney later reported that the session took place. The chair had moved to limit testimony to one minute per item, though some testifiers got two minutes as an accommodation, and one objected formally.",
+      "summary": "On December 23, the council voted five to four to limit each testifier to one minute per item, cutting the three minutes on the agenda. This came amid a dispute over disability accommodations while it took testimony on Bill 183, FD1, outdoor lighting legislation, and it met in executive session on the bill. The chair gave some testifiers two minutes as an accommodation, and several testifiers objected.",
       "topics": [
         "government",
         "health"
@@ -183818,6 +184072,32 @@
         "Bill 183 (2026)"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-23",
+          "text": "A council member called the request reasonable and supported giving three minutes per item.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "iy6fqY4lG6U",
+            "ts": "1:57:21",
+            "retrievedISO": "2026-12-24T00:23:15.371Z",
+            "endTs": "1:57:52"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-23",
+          "text": "A testifier asked for extra time because of a disability.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "iy6fqY4lG6U",
+            "ts": "1:53:30",
+            "retrievedISO": "2026-12-24T00:23:15.371Z",
+            "endTs": "1:54:00"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-12-23",
           "text": "The chair gave some testifiers double time, two minutes per item, as a reasonable accommodation.",
@@ -183867,6 +184147,19 @@
             "ts": "0:43:03",
             "retrievedISO": "2026-12-24T00:21:19.116Z",
             "endTs": "0:43:33"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-23",
+          "text": "One testifier objected to public testimony being limited to one minute per item.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "iy6fqY4lG6U",
+            "ts": "0:41:47",
+            "retrievedISO": "2026-12-24T00:23:15.371Z",
+            "endTs": "0:42:17"
           },
           "body": "County Council Meeting"
         },

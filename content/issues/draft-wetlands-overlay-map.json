@@ -1,19 +1,19 @@
 {
   "slug": "draft-wetlands-overlay-map",
   "title": "Draft wetlands overlay map",
-  "summary": "As of March 2026, the acting planning director said she will talk to the administration about acting on the County wetlands map. In 2025 the Planning Department said it lacks the expertise and capacity to act on specific parcels, and the committee considered asking the Conservation Planning Committee to recommend parcel priorities. The map was created under a Planning Department contract.",
+  "summary": "On December 23, 2026, a committee report recommended sending the wetlands, food security and climate fund proposals to the council term starting January 2, 2027. It also referred a wetlands map review and a Climate Action and Resiliency Revolving Fund bill. The County wetlands map was made under a Planning Department contract, and the department says it lacks the capacity to act on specific parcels.",
   "topics": [
     "environment",
     "land-use"
   ],
-  "status": "quiet",
+  "status": "active",
   "pinned": false,
   "firstSeenISO": "2024-05-13",
-  "lastSeenISO": "2026-03-18",
+  "lastSeenISO": "2026-12-23",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 1,
     "upcomingEvent": {
       "dateISO": "2027-01-02",
       "what": "Term starting January 2, 2027",
@@ -27,6 +27,11 @@
   },
   "asOfISO": "2026-12-30",
   "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Housing and Land Use Committee",
       "group": "council",
@@ -44,6 +49,19 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2026-12-23",
+      "text": "A committee report recommended sending proposals on wetlands, food security and a climate fund to the term starting January 2, 2027.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YFLoNEkGd5I",
+        "ts": "2:54:42",
+        "retrievedISO": "2026-12-29T02:05:57.747Z",
+        "endTs": "2:55:36"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-03-18",
       "text": "The acting planning director said she will talk to the administration about acting on the wetlands map.",

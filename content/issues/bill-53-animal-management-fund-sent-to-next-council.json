@@ -1,7 +1,7 @@
 {
   "slug": "bill-53-animal-management-fund-sent-to-next-council",
   "title": "Bill 53 animal management fund sent to next council",
-  "summary": "On November 30, 2026, the committee voted five to zero, with four excused, to refer four pending bills to the Council Chair for the term beginning January 2nd, 2027. The bills cover an animal management fund, naloxone at certain businesses, a community gardens program, and storing personal property found on public property. One testifier backed Bill 53, saying animal management is very important.",
+  "summary": "On December 23, 2026, the Council voted to refer four pending bills to the next term: one on a feral animal fund, one on naloxone, one on community gardens, and one on personal property on public property. The committee had voted on November 30 to send them to the Council Chair for the term beginning January 2nd, 2027. One testifier supported Bill 53, saying animal management is very important.",
   "topics": [
     "government",
     "environment"
@@ -9,15 +9,20 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-11-30",
-  "lastSeenISO": "2026-11-30",
+  "lastSeenISO": "2026-12-23",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 1,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-30",
   "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Water Authority, Social Services, and Parks Committee",
       "group": "council",
@@ -30,6 +35,19 @@
     "Bill 53 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-23",
+      "text": "Committee Report 26-94: The Council voted to refer bills on a feral animal fund, naloxone, community gardens and personal property on public property to the next term.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YFLoNEkGd5I",
+        "ts": "3:28:41",
+        "retrievedISO": "2026-12-29T02:05:57.747Z",
+        "endTs": "3:30:08"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-11-30",
       "text": "Motion to refer four pending bills to the Council Chair for the term beginning January 2nd, 2027: The committee voted to send four pending bills to the Council Chair for the next term, five to zero with four excused.",

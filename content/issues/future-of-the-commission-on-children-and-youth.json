@@ -1,7 +1,7 @@
 {
   "slug": "future-of-the-commission-on-children-and-youth",
   "title": "Future of the Commission on Children and Youth",
-  "summary": "On December 1, 2026, the commission's chair, speaking as an individual, testified on Bill 118, which would repeal the County Code part that sets up the Commission on Children and Youth. The testifier said the commission had a quorum all year and missed no meetings. In October, a Maui High School student urged making it youth-led.",
+  "summary": "On Dec. 23, 2026, the Council adopted a committee report recommending referral of bills, including Bill 118, which would repeal the County Code chapter creating the Commission on Children and Youth. The commission's chair, testifying as an individual, said it met with a quorum all year and missed no meetings. In October, students asked to make the commission youth-led.",
   "topics": [
     "government",
     "education"
@@ -9,32 +9,45 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2025-08-26",
-  "lastSeenISO": "2026-12-01",
+  "lastSeenISO": "2026-12-23",
   "signals": {
-    "meetingsLast30d": 1,
-    "meetingsLast90d": 2,
-    "mentionsLast30d": 3,
+    "meetingsLast30d": 2,
+    "meetingsLast90d": 3,
+    "mentionsLast30d": 4,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-30",
   "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Government Relations, Ethics, and Transparency Committee",
       "group": "council",
       "short": [
         "GREAT"
       ]
-    },
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
     }
   ],
   "bills": [
     "Bill 118 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-23",
+      "text": "Committee Report 26-89: The Council adopted a committee's recommendation to refer bills, including one on disbanding the Commission on Children and Youth.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YFLoNEkGd5I",
+        "ts": "3:00:34",
+        "retrievedISO": "2026-12-29T02:05:57.747Z",
+        "endTs": "3:01:41"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-12-01",
       "text": "The testifier said the commission met with a quorum all year and did not miss one meeting.",

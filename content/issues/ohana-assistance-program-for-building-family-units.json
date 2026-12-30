@@ -1,7 +1,7 @@
 {
   "slug": "ohana-assistance-program-for-building-family-units",
   "title": "ʻOhana assistance program for building family units",
-  "summary": "On December 16, 2026, the county opened a second round of ʻOhana Assistance Program grants, with $3 million set aside in fiscal year 2027 to serve about 30 more households. Eight ʻohana units are finished, and $1.7 million is committed to 17 of 20 applicants. The program began with $2 million and offers up to $100,000 per homeowner; the department asked the council to consider removing that limit from county code.",
+  "summary": "A second round of ʻOhana Assistance Program applications opened December 15 and runs through January 15, 2027, with $3 million set aside in fiscal year 2027 for about 30 more households. Grants go up to $100,000 to help homeowners build ʻohana units; $1.7 million is committed to 17 of 20 first-round applicants and eight units are finished. The housing department asked the council to consider removing the $100,000 cap from county code.",
   "topics": [
     "housing",
     "disaster-recovery"
@@ -9,11 +9,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2023-04-19",
-  "lastSeenISO": "2026-12-16",
+  "lastSeenISO": "2026-12-23",
   "signals": {
-    "meetingsLast30d": 1,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 3,
+    "meetingsLast30d": 2,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 4,
     "upcomingEvent": {
       "dateISO": "2027-01-15",
       "what": "A second round of applications opened December 15 and runs through January 15, 2027.",
@@ -28,6 +28,11 @@
   "asOfISO": "2026-12-30",
   "boards": [
     {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
+    {
       "name": "Housing and Land Use Committee",
       "group": "council",
       "short": [
@@ -40,11 +45,6 @@
       "short": [
         "BFED"
       ]
-    },
-    {
-      "name": "Maui County Council",
-      "group": "council",
-      "short": []
     },
     {
       "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
@@ -63,6 +63,19 @@
     "Resolution 23-131"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-23",
+      "text": "The resolution for the council chair credits her with the ʻohana assistance program, which offers grants up to $100,000 for extra homes rented at affordable rates.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "iy6fqY4lG6U",
+        "ts": "1:16:01",
+        "retrievedISO": "2026-12-24T00:23:15.371Z",
+        "endTs": "1:16:31"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-12-16",
       "text": "The department said it will also report unit details such as attached or detached and number of bedrooms.",

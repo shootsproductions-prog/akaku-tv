@@ -1,19 +1,19 @@
 {
   "slug": "climate-action-revolving-fund-from-hotel-tax",
   "title": "Climate action revolving fund from hotel tax",
-  "summary": "The budget director has estimated about $13 million in fiscal year 27 for the fund proposed in Bill 66 (2026). The bill would create a Climate Action and Resiliency Revolving Fund starting at 20 percent of TAT revenue. The committee deferred the item on May 21, and its chair expects the bill back within a few meetings.",
+  "summary": "On December 23, 2026, a committee report recommended sending proposals on wetlands, food security and a climate fund to the term starting January 2, 2027. It also referred a wetlands map review and a Climate Action and Resiliency Revolving Fund bill. Bill 66 (2026) would start the fund at 20 percent of TAT revenue, which the budget director put at about $13 million in fiscal year 27.",
   "topics": [
     "environment",
     "economy"
   ],
-  "status": "quiet",
+  "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-04-24",
-  "lastSeenISO": "2026-06-16",
+  "lastSeenISO": "2026-12-23",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 0,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 1,
+    "mentionsLast30d": 1,
     "upcomingEvent": {
       "dateISO": "2027-01-02",
       "what": "Term starting January 2, 2027",
@@ -27,6 +27,11 @@
   },
   "asOfISO": "2026-12-30",
   "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Government Relations, Ethics, and Transparency Committee",
       "group": "council",
@@ -54,6 +59,19 @@
     "Bill 67 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-23",
+      "text": "A committee report recommended sending proposals on wetlands, food security and a climate fund to the term starting January 2, 2027.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YFLoNEkGd5I",
+        "ts": "2:54:42",
+        "retrievedISO": "2026-12-29T02:05:57.747Z",
+        "endTs": "2:55:36"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-06-16",
       "text": "The budget director said that would be about $13 million in fiscal year 27.",

@@ -14,7 +14,7 @@
   "signals": {
     "meetingsLast30d": 3,
     "meetingsLast90d": 5,
-    "mentionsLast30d": 8,
+    "mentionsLast30d": 9,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-30",
@@ -79,6 +79,19 @@
         "ts": "1:31:23",
         "retrievedISO": "2026-12-24T22:44:10.033Z",
         "endTs": "1:32:43"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-23",
+      "text": "Bill 168 changes zoning on the same 40.392 acres to apartment, residential, business and public districts.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "aIcIxFsQ-kU",
+        "ts": "1:50:43",
+        "retrievedISO": "2026-12-29T01:43:07.312Z",
+        "endTs": "1:51:25"
       },
       "body": "County Council Meeting"
     },
