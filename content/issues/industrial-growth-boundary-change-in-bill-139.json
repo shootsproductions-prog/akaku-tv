@@ -1,18 +1,18 @@
 {
   "slug": "industrial-growth-boundary-change-in-bill-139",
   "title": "Industrial growth boundary change in Bill 139",
-  "summary": "Bill 139, which would add 85.57 acres in North Kīhei to the urban growth boundary, had its public hearing on December 8, 2026, and the hearing was then adjourned. Michelle Del Rosario testified against it, and residents asked where the land is and what light industrial use would mean for the environment and water. The Maui Planning Commission earlier recommended approval, and the land would be used for recycling, waste processing and light industry.",
+  "summary": "Bill 139, CD1, passed second and final reading on December 23, 2026, with eight ayes. It adds 85.57 acres in North Kīhei, near the wastewater plant, to the urban growth boundary. The land is meant for recycling and light industrial uses.",
   "topics": [
     "land-use"
   ],
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2024-09-27",
-  "lastSeenISO": "2026-12-10",
+  "lastSeenISO": "2026-12-23",
   "signals": {
-    "meetingsLast30d": 2,
-    "meetingsLast90d": 4,
-    "mentionsLast30d": 4,
+    "meetingsLast30d": 3,
+    "meetingsLast90d": 5,
+    "mentionsLast30d": 5,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-30",
@@ -32,9 +32,23 @@
   ],
   "bills": [
     "Bill 139 (2024)",
-    "Bill 139 (2026)"
+    "Bill 139 (2026)",
+    "Bill 2026 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-23",
+      "text": "Bill 139, CD1, 2026: Bill 139, adding land near the Kīhei wastewater plant to the urban growth boundary, passed on second and final reading with eight ayes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HwwiOk2AzuY",
+        "ts": "1:27:35",
+        "retrievedISO": "2026-12-30T01:25:37.085Z",
+        "endTs": "1:29:17"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-12-10",
       "text": "Bill 139 would add 85.57 acres in North Kīhei to the urban growth boundary.",

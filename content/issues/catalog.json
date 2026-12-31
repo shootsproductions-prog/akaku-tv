@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:26:20.289Z",
+  "updatedAt": "2026-12-31T02:38:19.170Z",
   "count": 639,
   "issues": [
     {
@@ -1155,11 +1155,11 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2024-02-22",
-      "lastSeenISO": "2026-12-10",
+      "lastSeenISO": "2026-12-23",
       "signals": {
-        "meetingsLast30d": 2,
-        "meetingsLast90d": 3,
-        "mentionsLast30d": 4,
+        "meetingsLast30d": 3,
+        "meetingsLast90d": 4,
+        "mentionsLast30d": 5,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-30",
@@ -1198,6 +1198,19 @@
         "Bill 152 (2026)"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-23",
+          "text": "Bill 152, FD1, 2026: Bill 152, establishing a county ferry system, passed on second and final reading with eight ayes.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "HwwiOk2AzuY",
+            "ts": "1:30:14",
+            "retrievedISO": "2026-12-30T01:25:37.085Z",
+            "endTs": "1:31:07"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-12-10",
           "text": "A ferry bill amendment lets county employees and uniformed first responders ride free.",
@@ -52662,18 +52675,18 @@
     {
       "slug": "industrial-growth-boundary-change-in-bill-139",
       "title": "Industrial growth boundary change in Bill 139",
-      "summary": "Bill 139, which would add 85.57 acres in North Kīhei to the urban growth boundary, had its public hearing on December 8, 2026, and the hearing was then adjourned. Michelle Del Rosario testified against it, and residents asked where the land is and what light industrial use would mean for the environment and water. The Maui Planning Commission earlier recommended approval, and the land would be used for recycling, waste processing and light industry.",
+      "summary": "Bill 139, CD1, passed second and final reading on December 23, 2026, with eight ayes. It adds 85.57 acres in North Kīhei, near the wastewater plant, to the urban growth boundary. The land is meant for recycling and light industrial uses.",
       "topics": [
         "land-use"
       ],
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2024-09-27",
-      "lastSeenISO": "2026-12-10",
+      "lastSeenISO": "2026-12-23",
       "signals": {
-        "meetingsLast30d": 2,
-        "meetingsLast90d": 4,
-        "mentionsLast30d": 4,
+        "meetingsLast30d": 3,
+        "meetingsLast90d": 5,
+        "mentionsLast30d": 5,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-30",
@@ -52693,9 +52706,23 @@
       ],
       "bills": [
         "Bill 139 (2024)",
-        "Bill 139 (2026)"
+        "Bill 139 (2026)",
+        "Bill 2026 (2026)"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-23",
+          "text": "Bill 139, CD1, 2026: Bill 139, adding land near the Kīhei wastewater plant to the urban growth boundary, passed on second and final reading with eight ayes.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "HwwiOk2AzuY",
+            "ts": "1:27:35",
+            "retrievedISO": "2026-12-30T01:25:37.085Z",
+            "endTs": "1:29:17"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-12-10",
           "text": "Bill 139 would add 85.57 acres in North Kīhei to the urban growth boundary.",
@@ -135608,7 +135635,7 @@
     {
       "slug": "ev-charging-stall-requirements-for-parking-lots",
       "title": "EV charging stall requirements for parking lots",
-      "summary": "On November 16, 2026, a council committee moved to recommend Bill 121, the electric vehicle charger-ready parking bill, on first reading, and it will go on to the full council. Members adopted changes, including letting multi-use and commercial buildings swap up to seven Level 2 chargers for one fast charger of at least 40 kilowatts. The Molokaʻi Planning Commission recommended denying the bill, citing grid capacity and small business costs.",
+      "summary": "The council passed Bill 121, CD1 (2026), on electric vehicle parking, on second and final reading on December 23, with eight ayes and one excused. In November, the committee amended the bill, cutting charger-ready rules for affordable housing and letting commercial buildings swap seven Level 2 chargers for one fast charger of at least 40 kilowatts. The bill began as a 2024 proposal requiring chargers at lots with 50 or more spaces.",
       "topics": [
         "transportation",
         "environment"
@@ -135616,26 +135643,26 @@
       "status": "active",
       "pinned": false,
       "firstSeenISO": "2024-07-24",
-      "lastSeenISO": "2026-11-16",
+      "lastSeenISO": "2026-12-23",
       "signals": {
-        "meetingsLast30d": 0,
-        "meetingsLast90d": 1,
-        "mentionsLast30d": 0,
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 1,
         "upcomingEvent": null
       },
       "asOfISO": "2026-12-30",
       "boards": [
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
         {
           "name": "Water and Infrastructure Committee",
           "group": "council",
           "short": [
             "WAI"
           ]
-        },
-        {
-          "name": "Maui County Council",
-          "group": "council",
-          "short": []
         },
         {
           "name": "Disaster Recovery, International Affairs, and Planning Committee",
@@ -135652,9 +135679,23 @@
       ],
       "bills": [
         "Bill 121 (2026)",
+        "Bill 2026 (2026)",
         "Resolution 23-163"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-23",
+          "text": "Bill 121, CD1, 2026: Bill 121 on electric vehicle parking passed on second and final reading with eight ayes.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "HwwiOk2AzuY",
+            "ts": "1:25:47",
+            "retrievedISO": "2026-12-30T01:25:37.085Z",
+            "endTs": "1:27:19"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-11-16",
           "text": "The chair said he would talk with staff about the best way to continue the bill.",
@@ -156476,9 +156517,23 @@
         }
       ],
       "bills": [
-        "Bill 185 (2026)"
+        "Bill 185 (2026)",
+        "Bill 2026 (2026)"
       ],
       "timeline": [
+        {
+          "dateISO": "2026-12-23",
+          "text": "Bill 185, 2026: Bill 185, on distributing affordable housing fund grants or loans to affiliated organizations, passed on second and final reading with seven ayes.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "HwwiOk2AzuY",
+            "ts": "3:21:30",
+            "retrievedISO": "2026-12-30T01:25:37.085Z",
+            "endTs": "3:22:35"
+          },
+          "body": "County Council Meeting"
+        },
         {
           "dateISO": "2026-12-23",
           "text": "A member said the council reviews these projects several times and there are many guardrails in place.",

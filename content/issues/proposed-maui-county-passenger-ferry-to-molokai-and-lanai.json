@@ -8,11 +8,11 @@
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2024-02-22",
-  "lastSeenISO": "2026-12-10",
+  "lastSeenISO": "2026-12-23",
   "signals": {
-    "meetingsLast30d": 2,
-    "meetingsLast90d": 3,
-    "mentionsLast30d": 4,
+    "meetingsLast30d": 3,
+    "meetingsLast90d": 4,
+    "mentionsLast30d": 5,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-30",
@@ -51,6 +51,19 @@
     "Bill 152 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-23",
+      "text": "Bill 152, FD1, 2026: Bill 152, establishing a county ferry system, passed on second and final reading with eight ayes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HwwiOk2AzuY",
+        "ts": "1:30:14",
+        "retrievedISO": "2026-12-30T01:25:37.085Z",
+        "endTs": "1:31:07"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-12-10",
       "text": "A ferry bill amendment lets county employees and uniformed first responders ride free.",

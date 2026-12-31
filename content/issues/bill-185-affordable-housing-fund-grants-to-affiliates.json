@@ -25,9 +25,23 @@
     }
   ],
   "bills": [
-    "Bill 185 (2026)"
+    "Bill 185 (2026)",
+    "Bill 2026 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-23",
+      "text": "Bill 185, 2026: Bill 185, on distributing affordable housing fund grants or loans to affiliated organizations, passed on second and final reading with seven ayes.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "HwwiOk2AzuY",
+        "ts": "3:21:30",
+        "retrievedISO": "2026-12-30T01:25:37.085Z",
+        "endTs": "3:22:35"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-12-23",
       "text": "A member said the council reviews these projects several times and there are many guardrails in place.",
