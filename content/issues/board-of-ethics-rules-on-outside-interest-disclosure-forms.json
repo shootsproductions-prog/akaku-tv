@@ -25,6 +25,14 @@
     }
   },
   "asOfISO": "2026-12-30",
+  "boards": [
+    {
+      "name": "Maui Board of Ethics",
+      "group": "board",
+      "short": []
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2026-11-04",
@@ -34,8 +42,8 @@
         "type": "meeting",
         "videoId": "COZSeMAHJy0",
         "ts": "1:11:56",
-        "endTs": "1:12:30",
-        "retrievedISO": "2026-12-05T07:30:08.903Z"
+        "retrievedISO": "2026-12-05T07:30:08.903Z",
+        "endTs": "1:12:30"
       },
       "body": "Maui Board of Ethics"
     },
@@ -47,19 +55,14 @@
         "type": "meeting",
         "videoId": "COZSeMAHJy0",
         "ts": "1:04:01",
-        "endTs": "1:04:31",
-        "retrievedISO": "2026-12-05T07:30:08.903Z"
+        "retrievedISO": "2026-12-05T07:30:08.903Z",
+        "endTs": "1:04:31"
       },
       "body": "Maui Board of Ethics"
     }
   ],
-  "boards": [
-    {
-      "name": "Maui Board of Ethics",
-      "group": "board",
-      "short": []
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

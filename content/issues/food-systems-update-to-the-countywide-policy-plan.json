@@ -26,138 +26,6 @@
     }
   },
   "asOfISO": "2026-12-30",
-  "timeline": [
-    {
-      "dateISO": "2026-12-23",
-      "text": "A committee report recommended sending proposals on wetlands, food security and a climate fund to the term starting January 2, 2027.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "YFLoNEkGd5I",
-        "ts": "2:54:42",
-        "endTs": "2:55:36",
-        "retrievedISO": "2026-12-29T02:05:57.747Z"
-      },
-      "body": "County Council Meeting"
-    },
-    {
-      "dateISO": "2026-12-23",
-      "text": "A testifier said the future council will be able to address food security in a more substantive way.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "YFLoNEkGd5I",
-        "ts": "0:28:28",
-        "endTs": "0:28:58",
-        "retrievedISO": "2026-12-29T02:05:57.747Z"
-      },
-      "body": "County Council Meeting"
-    },
-    {
-      "dateISO": "2026-12-03",
-      "text": "One of those items is a resolution about food systems and food security in the Countywide Policy Plan.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "98f4owTRc5k",
-        "ts": "0:12:44",
-        "endTs": "0:13:14",
-        "retrievedISO": "2026-12-04T16:26:49.504Z"
-      },
-      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
-    },
-    {
-      "dateISO": "2026-08-31",
-      "text": "Presenters said they had not reviewed the food security plan but are happy to review it and give comments.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "iWO4pTUu848",
-        "ts": "0:39:37",
-        "endTs": "0:40:07",
-        "retrievedISO": "2026-10-16T11:06:52.616Z"
-      },
-      "body": "County Council Water Authority, Social Services, and Parks Committee"
-    },
-    {
-      "dateISO": "2026-08-25",
-      "text": "A council member said a plan is important to help the community stay healthy by eating healthy.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "pRcBgWNK6vM",
-        "ts": "1:05:56",
-        "endTs": "1:06:26",
-        "retrievedISO": "2026-10-16T15:11:48.128Z"
-      },
-      "body": "County Council Meeting"
-    },
-    {
-      "dateISO": "2026-08-25",
-      "text": "An online dashboard on the County website would track the plan's progress.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "pRcBgWNK6vM",
-        "ts": "1:05:19",
-        "endTs": "1:05:49",
-        "retrievedISO": "2026-10-16T15:11:48.128Z"
-      },
-      "body": "County Council Meeting"
-    },
-    {
-      "dateISO": "2026-08-25",
-      "text": "The managing director would manage and help update the plan.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "pRcBgWNK6vM",
-        "ts": "1:05:10",
-        "endTs": "1:05:40",
-        "retrievedISO": "2026-10-16T15:11:48.128Z"
-      },
-      "body": "County Council Meeting"
-    },
-    {
-      "dateISO": "2025-12-19",
-      "text": "The proposed bill would amend Chapter 2.80B of the Maui County Code to address food systems and food security in the countywide policy plan.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "3kFWco0N0Qo",
-        "ts": "1:45:57",
-        "endTs": "1:46:27",
-        "retrievedISO": "2026-12-22T06:08:44.848Z"
-      },
-      "body": "County Council Meeting"
-    },
-    {
-      "dateISO": "2025-12-19",
-      "text": "Resolution 25-225, referring a food systems and food security bill to the planning commissions: The food security resolution was referred to the Agriculture, Diversification, Environment, and Public Transportation Committee with no objections.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "3kFWco0N0Qo",
-        "ts": "1:45:53",
-        "endTs": "1:46:32",
-        "retrievedISO": "2026-12-22T06:08:44.848Z"
-      },
-      "body": "County Council Meeting"
-    },
-    {
-      "dateISO": "2025-08-07",
-      "text": "The chair said the committee will discuss whether to put the food plan in the countywide policy plan, adopt it by resolution, or codify it.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "O-r9XNVhtUE",
-        "ts": "1:10:40",
-        "endTs": "1:11:20",
-        "retrievedISO": "2026-10-22T05:21:51.816Z"
-      },
-      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
-    }
-  ],
   "boards": [
     {
       "name": "Maui County Council",
@@ -181,6 +49,141 @@
   ],
   "bills": [
     "Resolution 25-225"
+  ],
+  "timeline": [
+    {
+      "dateISO": "2026-12-23",
+      "text": "A committee report recommended sending proposals on wetlands, food security and a climate fund to the term starting January 2, 2027.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YFLoNEkGd5I",
+        "ts": "2:54:42",
+        "retrievedISO": "2026-12-29T02:05:57.747Z",
+        "endTs": "2:55:36"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-23",
+      "text": "A testifier said the future council will be able to address food security in a more substantive way.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "YFLoNEkGd5I",
+        "ts": "0:28:28",
+        "retrievedISO": "2026-12-29T02:05:57.747Z",
+        "endTs": "0:28:58"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-03",
+      "text": "One of those items is a resolution about food systems and food security in the Countywide Policy Plan.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "98f4owTRc5k",
+        "ts": "0:12:44",
+        "retrievedISO": "2026-12-04T16:26:49.504Z",
+        "endTs": "0:13:14"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    },
+    {
+      "dateISO": "2026-08-31",
+      "text": "Presenters said they had not reviewed the food security plan but are happy to review it and give comments.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "iWO4pTUu848",
+        "ts": "0:39:37",
+        "retrievedISO": "2026-10-16T11:06:52.616Z",
+        "endTs": "0:40:07"
+      },
+      "body": "County Council Water Authority, Social Services, and Parks Committee"
+    },
+    {
+      "dateISO": "2026-08-25",
+      "text": "A council member said a plan is important to help the community stay healthy by eating healthy.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "pRcBgWNK6vM",
+        "ts": "1:05:56",
+        "retrievedISO": "2026-10-16T15:11:48.128Z",
+        "endTs": "1:06:26"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-08-25",
+      "text": "An online dashboard on the County website would track the plan's progress.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "pRcBgWNK6vM",
+        "ts": "1:05:19",
+        "retrievedISO": "2026-10-16T15:11:48.128Z",
+        "endTs": "1:05:49"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-08-25",
+      "text": "The managing director would manage and help update the plan.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "pRcBgWNK6vM",
+        "ts": "1:05:10",
+        "retrievedISO": "2026-10-16T15:11:48.128Z",
+        "endTs": "1:05:40"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-12-19",
+      "text": "The proposed bill would amend Chapter 2.80B of the Maui County Code to address food systems and food security in the countywide policy plan.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3kFWco0N0Qo",
+        "ts": "1:45:57",
+        "retrievedISO": "2026-12-22T06:08:44.848Z",
+        "endTs": "1:46:27"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-12-19",
+      "text": "Resolution 25-225, referring a food systems and food security bill to the planning commissions: The food security resolution was referred to the Agriculture, Diversification, Environment, and Public Transportation Committee with no objections.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3kFWco0N0Qo",
+        "ts": "1:45:53",
+        "retrievedISO": "2026-12-22T06:08:44.848Z",
+        "endTs": "1:46:32"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2025-08-07",
+      "text": "The chair said the committee will discuss whether to put the food plan in the countywide policy plan, adopt it by resolution, or codify it.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "O-r9XNVhtUE",
+        "ts": "1:10:40",
+        "retrievedISO": "2026-10-22T05:21:51.816Z",
+        "endTs": "1:11:20"
+      },
+      "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
   ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

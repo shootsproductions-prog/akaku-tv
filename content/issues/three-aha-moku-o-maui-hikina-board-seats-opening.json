@@ -17,6 +17,14 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-30",
+  "boards": [
+    {
+      "name": "ʻAha Moku o Maui Hikina",
+      "group": "board",
+      "short": []
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2026-09-18",
@@ -26,8 +34,8 @@
         "type": "meeting",
         "videoId": "jggU3kzKFQI",
         "ts": "1:12:49",
-        "endTs": "1:13:19",
-        "retrievedISO": "2026-10-07T23:03:54.314Z"
+        "retrievedISO": "2026-10-07T23:03:54.314Z",
+        "endTs": "1:13:19"
       },
       "body": "ʻAha Moku o Maui Hikina"
     },
@@ -39,19 +47,14 @@
         "type": "meeting",
         "videoId": "jggU3kzKFQI",
         "ts": "0:51:36",
-        "endTs": "0:52:06",
-        "retrievedISO": "2026-10-07T23:03:54.314Z"
+        "retrievedISO": "2026-10-07T23:03:54.314Z",
+        "endTs": "0:52:06"
       },
       "body": "ʻAha Moku o Maui Hikina"
     }
   ],
-  "boards": [
-    {
-      "name": "ʻAha Moku o Maui Hikina",
-      "group": "board",
-      "short": []
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

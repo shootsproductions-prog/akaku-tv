@@ -17,6 +17,14 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-30",
+  "boards": [
+    {
+      "name": "Board of Variance Appeals",
+      "group": "board",
+      "short": []
+    }
+  ],
+  "bills": [],
   "timeline": [
     {
       "dateISO": "2026-10-22",
@@ -26,8 +34,8 @@
         "type": "meeting",
         "videoId": "PNpcD-RC7lc",
         "ts": "0:13:12",
-        "endTs": "0:13:42",
-        "retrievedISO": "2026-11-04T07:35:04.729Z"
+        "retrievedISO": "2026-11-04T07:35:04.729Z",
+        "endTs": "0:13:42"
       },
       "body": "Board of Variance Appeals"
     },
@@ -39,8 +47,8 @@
         "type": "meeting",
         "videoId": "PNpcD-RC7lc",
         "ts": "0:12:34",
-        "endTs": "0:13:27",
-        "retrievedISO": "2026-11-04T07:35:04.729Z"
+        "retrievedISO": "2026-11-04T07:35:04.729Z",
+        "endTs": "0:13:27"
       },
       "body": "Board of Variance Appeals"
     },
@@ -52,19 +60,14 @@
         "type": "meeting",
         "videoId": "PNpcD-RC7lc",
         "ts": "0:10:37",
-        "endTs": "0:11:37",
-        "retrievedISO": "2026-11-04T07:35:04.729Z"
+        "retrievedISO": "2026-11-04T07:35:04.729Z",
+        "endTs": "0:11:37"
       },
       "body": "Board of Variance Appeals"
     }
   ],
-  "boards": [
-    {
-      "name": "Board of Variance Appeals",
-      "group": "board",
-      "short": []
-    }
+  "sourceTypes": [
+    "meeting"
   ],
-  "bills": [],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

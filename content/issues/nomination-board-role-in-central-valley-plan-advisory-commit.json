@@ -17,33 +17,6 @@
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-30",
-  "timeline": [
-    {
-      "dateISO": "2026-09-23",
-      "text": "Staff will update the board on whether it needs to be involved with the Central Valley community plan advisory committee.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "3Jc9Mp68Wcs",
-        "ts": "0:05:09",
-        "endTs": "0:05:39",
-        "retrievedISO": "2026-10-07T23:03:48.406Z"
-      }
-    },
-    {
-      "dateISO": "2024-09-12",
-      "text": "Members discussed the Independent Nomination Board's procedures, duties and responsibilities.",
-      "basis": "said-at-meeting",
-      "source": {
-        "type": "meeting",
-        "videoId": "c7KoV345P0o",
-        "ts": "0:04:55",
-        "endTs": "0:05:25",
-        "retrievedISO": "2026-10-19T00:22:05.885Z"
-      },
-      "body": "County Council Government Relations, Ethics, and Transparency Committee"
-    }
-  ],
   "boards": [
     {
       "name": "Government Relations, Ethics, and Transparency Committee",
@@ -54,5 +27,35 @@
     }
   ],
   "bills": [],
+  "timeline": [
+    {
+      "dateISO": "2026-09-23",
+      "text": "Staff will update the board on whether it needs to be involved with the Central Valley community plan advisory committee.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "3Jc9Mp68Wcs",
+        "ts": "0:05:09",
+        "retrievedISO": "2026-10-07T23:03:48.406Z",
+        "endTs": "0:05:39"
+      }
+    },
+    {
+      "dateISO": "2024-09-12",
+      "text": "Members discussed the Independent Nomination Board's procedures, duties and responsibilities.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "c7KoV345P0o",
+        "ts": "0:04:55",
+        "retrievedISO": "2026-10-19T00:22:05.885Z",
+        "endTs": "0:05:25"
+      },
+      "body": "County Council Government Relations, Ethics, and Transparency Committee"
+    }
+  ],
+  "sourceTypes": [
+    "meeting"
+  ],
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
 }

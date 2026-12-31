@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T19:26:17.222Z",
-  "count": 627,
+  "updatedAt": "2026-12-31T01:37:56.779Z",
+  "count": 639,
   "issues": [
     {
       "slug": "2027-mass-nominations-for-county-boards",
@@ -184357,6 +184357,1323 @@
             "endTs": "0:18:20"
           },
           "body": "County Council Meeting"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "2021-police-commission-interviews-of-police-chief-finalists",
+      "title": "2021 Police Commission interviews of police chief finalists",
+      "summary": "The commission finished interviewing its final police chief candidates on October 1, 2021. Each candidate answered the same 15 questions, with up to five minutes per answer, in open session. Topics included how the department should respond to homelessness on Maui, balancing openness and secrecy, and overtime spending of 12.8 percent of a roughly $63 million budget.",
+      "topics": [
+        "public-safety",
+        "government"
+      ],
+      "status": "quiet",
+      "pinned": false,
+      "firstSeenISO": "2021-10-01",
+      "lastSeenISO": "2021-10-01",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-30",
+      "boards": [
+        {
+          "name": "Police Commission",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2021-10-01",
+          "text": "The chair said this completed the interviews of the final candidates.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "_06Lk0CC6Dc",
+            "ts": "3:50:53",
+            "retrievedISO": "2026-11-04T07:35:19.771Z",
+            "endTs": "3:51:23"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2021-10-01",
+          "text": "The last question asked whether a background check, the next step if a candidate is offered the job, would show any past problems.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "_06Lk0CC6Dc",
+            "ts": "3:40:00",
+            "retrievedISO": "2026-11-04T07:35:19.771Z",
+            "endTs": "3:40:37"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2021-10-01",
+          "text": "Candidates were asked how they would balance openness and secrecy and speed up posting the department's general orders (written rules) on its website.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "_06Lk0CC6Dc",
+            "ts": "2:54:20",
+            "retrievedISO": "2026-11-04T07:35:19.771Z",
+            "endTs": "2:54:50"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2021-10-01",
+          "text": "Another candidate said he would create a homeless assistance response task force.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "_06Lk0CC6Dc",
+            "ts": "2:38:00",
+            "retrievedISO": "2026-11-04T07:35:19.771Z",
+            "endTs": "2:38:30"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2021-10-01",
+          "text": "Another candidate said police are not the answer but are part of the solution, working with other agencies to find better ways to house people.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "_06Lk0CC6Dc",
+            "ts": "2:30:47",
+            "retrievedISO": "2026-11-04T07:35:19.771Z",
+            "endTs": "2:31:19"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2021-10-01",
+          "text": "One candidate said county and private groups worked for several months at a recent homeless site to find housing for people.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "_06Lk0CC6Dc",
+            "ts": "2:26:42",
+            "retrievedISO": "2026-11-04T07:35:19.771Z",
+            "endTs": "2:27:15"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2021-10-01",
+          "text": "The commission asked each police chief candidate how the department should respond to homelessness on Maui.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "_06Lk0CC6Dc",
+            "ts": "2:23:52",
+            "retrievedISO": "2026-11-04T07:35:19.771Z",
+            "endTs": "2:24:22"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2021-10-01",
+          "text": "Candidates were asked what they would do about a made-up unwritten policy that gives special treatment to off-duty officers, elected officials and officers' families.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "_06Lk0CC6Dc",
+            "ts": "1:52:00",
+            "retrievedISO": "2026-11-04T07:35:19.771Z",
+            "endTs": "1:52:53"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2021-10-01",
+          "text": "One question said the police department's budget is about $63 million, with 12.8 percent spent on overtime.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "_06Lk0CC6Dc",
+            "ts": "1:03:10",
+            "retrievedISO": "2026-11-04T07:35:19.771Z",
+            "endTs": "1:03:48"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2021-10-01",
+          "text": "Each candidate answered the same 15 questions, with up to five minutes per answer.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "_06Lk0CC6Dc",
+            "ts": "0:06:40",
+            "retrievedISO": "2026-11-04T07:35:19.771Z",
+            "endTs": "0:07:13"
+          },
+          "body": "Police Commission"
+        },
+        {
+          "dateISO": "2021-10-01",
+          "text": "The chair said the interviews would be held in open session unless private matters came up.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "_06Lk0CC6Dc",
+            "ts": "0:05:22",
+            "retrievedISO": "2026-11-04T07:35:19.771Z",
+            "endTs": "0:05:52"
+          },
+          "body": "Police Commission"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "board-of-ethics-rules-on-outside-interest-disclosure-forms",
+      "title": "Board of Ethics rules on outside-interest disclosure forms",
+      "summary": "Staff will return with rules on the forms used to disclose outside interests, a step announced at the November 4, 2026 meeting. The next meeting is set for January 13, 2027, at 12 p.m.",
+      "topics": [
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-11-04",
+      "lastSeenISO": "2026-11-04",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": {
+          "dateISO": "2027-01-13",
+          "what": "The next meeting at 12 p.m.",
+          "source": {
+            "type": "meeting",
+            "videoId": "COZSeMAHJy0",
+            "ts": "1:11:56",
+            "retrievedISO": "2026-12-05T07:30:08.903Z"
+          }
+        }
+      },
+      "asOfISO": "2026-12-30",
+      "boards": [
+        {
+          "name": "Maui Board of Ethics",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-11-04",
+          "text": "The next meeting is January 13, 2027, at 12 p.m.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "COZSeMAHJy0",
+            "ts": "1:11:56",
+            "retrievedISO": "2026-12-05T07:30:08.903Z",
+            "endTs": "1:12:30"
+          },
+          "body": "Maui Board of Ethics"
+        },
+        {
+          "dateISO": "2026-11-04",
+          "text": "Staff will come back with rules on forms for disclosing outside interests.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "COZSeMAHJy0",
+            "ts": "1:04:01",
+            "retrievedISO": "2026-12-05T07:30:08.903Z",
+            "endTs": "1:04:31"
+          },
+          "body": "Maui Board of Ethics"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "budget-support-for-west-maui-green-cycle-school-composting",
+      "title": "Budget support for West Maui Green Cycle school composting",
+      "summary": "A school composting program said in April 2024 that it diverted 93,000 pounds of waste from Maui schools last year, up from over 65,000 pounds of food waste over three semesters reported in 2023. In 2023, a West Maui Green Cycle representative asked for budget support, and a recycling specialist suggested a separate budget line item as a more direct way to fund the group.",
+      "topics": [
+        "environment",
+        "education"
+      ],
+      "status": "quiet",
+      "pinned": false,
+      "firstSeenISO": "2023-04-04",
+      "lastSeenISO": "2024-04-08",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-30",
+      "boards": [
+        {
+          "name": "Budget, Finance, and Economic Development Committee",
+          "group": "council",
+          "short": [
+            "BFED"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2024-04-08",
+          "text": "A composting program said it diverted 93,000 pounds of waste from Maui schools last year.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "eXw1GIn_gVo",
+            "ts": "0:42:10",
+            "retrievedISO": "2026-10-19T04:43:53.641Z",
+            "endTs": "0:42:40"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2023-04-05",
+          "text": "She said the program diverted over 65,000 pounds of food waste in three semesters.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "z5my-Tclnu0",
+            "ts": "0:08:43",
+            "retrievedISO": "2026-10-23T03:04:12.688Z",
+            "endTs": "0:09:13"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2023-04-05",
+          "text": "A West Maui Green Cycle representative asked for budget support for school food waste composting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "z5my-Tclnu0",
+            "ts": "0:08:11",
+            "retrievedISO": "2026-10-23T03:04:12.688Z",
+            "endTs": "0:08:46"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2023-04-04",
+          "text": "A recycling specialist said a separate budget line item would be a more direct way to fund that group.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "P0LL_dILTGQ",
+            "ts": "4:12:02",
+            "retrievedISO": "2026-10-23T03:07:16.916Z",
+            "endTs": "4:12:32"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2023-04-04",
+          "text": "A council member said West Maui Green Cycle is the only one with a Department of Health permit to make compost.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "P0LL_dILTGQ",
+            "ts": "4:10:21",
+            "retrievedISO": "2026-10-23T03:07:16.916Z",
+            "endTs": "4:10:58"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "county-film-office-and-maui-film-economy-plan",
+      "title": "County film office and Maui film economy plan",
+      "summary": "On Dec. 17, 2026, a council committee deferred the film item after a briefing on Maui's film economy. The County film commissioner said his office is in year two of a five-year plan, wants County money spent on local film infrastructure rather than more incentives, and will move the Wailuku Film Festival outside his office next fiscal year. The festival grows from five to 11 days.",
+      "topics": [
+        "economy",
+        "culture"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2023-04-18",
+      "lastSeenISO": "2026-12-17",
+      "signals": {
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 3,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-30",
+      "boards": [
+        {
+          "name": "Kōmike Aloha ʻĀina",
+          "group": "council",
+          "short": []
+        },
+        {
+          "name": "Budget, Finance, and Economic Development Committee",
+          "group": "council",
+          "short": [
+            "BFED"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-12-17",
+          "text": "He said the festival will move outside his office in the next fiscal year.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "VQt3fwqszZE",
+            "ts": "0:57:13",
+            "retrievedISO": "2026-12-17T22:01:19.583Z",
+            "endTs": "0:57:43"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
+        },
+        {
+          "dateISO": "2026-12-17",
+          "text": "He said the office budget is about $250,000, including the festival.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "VQt3fwqszZE",
+            "ts": "0:56:40",
+            "retrievedISO": "2026-12-17T22:01:19.583Z",
+            "endTs": "0:57:10"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
+        },
+        {
+          "dateISO": "2026-12-17",
+          "text": "A visiting producer said productions need clear and simple permitting.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "VQt3fwqszZE",
+            "ts": "0:42:34",
+            "retrievedISO": "2026-12-17T22:01:19.583Z",
+            "endTs": "0:43:36"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
+        },
+        {
+          "dateISO": "2026-12-17",
+          "text": "Close oral testimony on the Maui film economy item: Public testimony on the film item was closed with no objections.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "VQt3fwqszZE",
+            "ts": "0:36:25",
+            "retrievedISO": "2026-12-17T22:01:19.583Z",
+            "endTs": "0:36:55"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
+        },
+        {
+          "dateISO": "2026-12-17",
+          "text": "One resident testified in support of the film industry.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "VQt3fwqszZE",
+            "ts": "0:32:53",
+            "retrievedISO": "2026-12-17T22:01:19.583Z",
+            "endTs": "0:33:46"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
+        },
+        {
+          "dateISO": "2026-12-17",
+          "text": "He said the festival is adding two categories: ocean conservancy and animation.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "VQt3fwqszZE",
+            "ts": "0:25:44",
+            "retrievedISO": "2026-12-17T22:01:19.583Z",
+            "endTs": "0:26:15"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
+        },
+        {
+          "dateISO": "2026-12-17",
+          "text": "The county film commissioner said his office is in year two of a five-year plan.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "VQt3fwqszZE",
+            "ts": "0:19:33",
+            "retrievedISO": "2026-12-17T22:01:19.583Z",
+            "endTs": "0:20:03"
+          },
+          "body": "County Council Kōmike Aloha ʻĀina"
+        },
+        {
+          "dateISO": "2025-04-16",
+          "text": "Maui's film commissioner said the budget has a $345,000 line item for the film office and a new Wailuku film festival.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "XIhBn_JZrjE",
+            "ts": "0:15:25",
+            "retrievedISO": "2026-10-20T01:08:24.624Z",
+            "endTs": "0:15:57"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-03-11",
+          "text": "Members asked for a written answer on how the film commissioner positions are being paid.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "dMDYRDqhhNU",
+            "ts": "2:45:17",
+            "retrievedISO": "2026-10-21T19:46:47.024Z",
+            "endTs": "2:45:48"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2023-04-18",
+          "text": "Staff requested an amendment to make the film industry its own line item again.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "wgEWqgk3XnI",
+            "ts": "4:26:10",
+            "retrievedISO": "2026-10-23T02:09:25.701Z",
+            "endTs": "4:26:40"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2023-04-18",
+          "text": "Staff found film industry funds in the budget details, but not as a separate line item.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "wgEWqgk3XnI",
+            "ts": "4:25:51",
+            "retrievedISO": "2026-10-23T02:09:25.701Z",
+            "endTs": "4:26:22"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "county-grant-to-the-maui-food-bank",
+      "title": "County grant to the Maui Food Bank",
+      "summary": "At an April 2025 meeting, a testifier backed a bill for the Maui Food Bank, calling it a crucial line of sustenance. She said people want fresh local produce, and that 4,000 pounds of food given out each Thursday is gone in an hour. Last May, the council cut the food bank's grant from $400,000 to $100,000, nine to zero, after the food bank said it could accept less.",
+      "topics": [
+        "food-security",
+        "government"
+      ],
+      "status": "quiet",
+      "pinned": false,
+      "firstSeenISO": "2023-04-10",
+      "lastSeenISO": "2025-04-25",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-30",
+      "boards": [
+        {
+          "name": "Budget, Finance, and Economic Development Committee",
+          "group": "council",
+          "short": [
+            "BFED"
+          ]
+        },
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2025-04-25",
+          "text": "She said 4,000 pounds of food given out each Thursday is gone in an hour.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "0KHDYvxivrs",
+            "ts": "1:08:21",
+            "retrievedISO": "2026-10-22T17:04:34.959Z",
+            "endTs": "1:08:51"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-04-25",
+          "text": "She said people want fresh local produce.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "0KHDYvxivrs",
+            "ts": "1:07:23",
+            "retrievedISO": "2026-10-22T17:04:34.959Z",
+            "endTs": "1:07:53"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-04-25",
+          "text": "She said the food bank is a crucial line of sustenance.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "0KHDYvxivrs",
+            "ts": "1:06:46",
+            "retrievedISO": "2026-10-22T17:04:34.959Z",
+            "endTs": "1:07:16"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2025-04-25",
+          "text": "A testifier said the Maui Food Bank is a crucial source of food.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "0KHDYvxivrs",
+            "ts": "1:06:28",
+            "retrievedISO": "2026-10-22T17:04:34.959Z",
+            "endTs": "1:07:08"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2024-05-21",
+          "text": "The food bank amendment passed nine to zero.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "r3xqnPYUaUM",
+            "ts": "5:20:50",
+            "retrievedISO": "2026-12-22T06:35:36.197Z",
+            "endTs": "5:21:20"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2024-05-21",
+          "text": "A council member read a food bank letter saying strong donations let it accept a smaller grant.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "r3xqnPYUaUM",
+            "ts": "5:17:25",
+            "retrievedISO": "2026-12-22T06:35:36.197Z",
+            "endTs": "5:18:13"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2024-05-21",
+          "text": "A council member proposed cutting the Maui Food Bank grant from $400,000 to $100,000.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "r3xqnPYUaUM",
+            "ts": "5:15:36",
+            "retrievedISO": "2026-12-22T06:35:36.197Z",
+            "endTs": "5:16:25"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2023-04-10",
+          "text": "The department said the food bank's regular county funding was lowered while federal relief money was available.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "yw5ePqs9xVY",
+            "ts": "4:01:16",
+            "retrievedISO": "2026-10-23T02:49:12.067Z",
+            "endTs": "4:01:46"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2023-04-10",
+          "text": "Food bank funding returns to its usual level because the department was not offered federal pandemic relief money.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "yw5ePqs9xVY",
+            "ts": "4:01:03",
+            "retrievedISO": "2026-10-23T02:49:12.067Z",
+            "endTs": "4:01:33"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "filling-maui-planning-commission-seats-after-east-maui-resig",
+      "title": "Filling Maui Planning Commission seats after East Maui resignation",
+      "summary": "The commission's East Maui member has resigned, staff announced in December 2026. In June 2026, staff said they would ask management for an update on newly interviewed commission members and report back in August. Earlier, in July 2024, a Maui Planning Commission nominee failed 2–5 and a meeting could not proceed for lack of a quorum.",
+      "topics": [
+        "government",
+        "land-use"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2024-07-09",
+      "lastSeenISO": "2026-12-08",
+      "signals": {
+        "meetingsLast30d": 1,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 1,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-30",
+      "boards": [
+        {
+          "name": "Maui Planning Commission",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Molokaʻi Planning Commission",
+          "group": "board",
+          "short": []
+        },
+        {
+          "name": "Government Relations, Ethics, and Transparency Committee",
+          "group": "council",
+          "short": [
+            "GREAT"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-12-08",
+          "text": "Staff announced that the commission's East Maui member has resigned.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "4y-VBEFrico",
+            "ts": "0:01:12",
+            "retrievedISO": "2026-12-19T07:30:12.803Z",
+            "endTs": "0:01:45"
+          },
+          "body": "Maui Planning Commission"
+        },
+        {
+          "dateISO": "2026-06-24",
+          "text": "Staff will ask management for an update on new commission members who were interviewed and report back in August.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "S6g6qYGt6OI",
+            "ts": "0:26:15",
+            "retrievedISO": "2026-10-14T06:40:09.011Z",
+            "endTs": "0:26:50"
+          },
+          "body": "Molokaʻi Planning Commission"
+        },
+        {
+          "dateISO": "2024-07-09",
+          "text": "A motion to approve a Maui Planning Commission nominee failed 2–5.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "YoLYueWLo64",
+            "ts": "2:30:21",
+            "retrievedISO": "2026-10-21T22:04:54.541Z",
+            "endTs": "2:31:57"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        },
+        {
+          "dateISO": "2024-07-09",
+          "text": "The Planning Director said a Maui Planning Commission meeting could not go forward that day because of quorum issues (not enough members present).",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "YoLYueWLo64",
+            "ts": "1:56:56",
+            "retrievedISO": "2026-10-21T22:04:54.541Z",
+            "endTs": "1:57:34"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "food-systems-update-to-the-countywide-policy-plan",
+      "title": "Food systems update to the Countywide Policy Plan",
+      "summary": "On December 23, 2026, the food systems and food security update to the countywide policy plan was sent to the next council term, which begins January 2, 2027, and goes to that term's council chair. A committee recommended this, along with wetlands and climate fund proposals. The measure was referred to a committee in December 2025 and would amend Chapter 2.80B of the Maui County Code.",
+      "topics": [
+        "food-security",
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2025-08-07",
+      "lastSeenISO": "2026-12-23",
+      "signals": {
+        "meetingsLast30d": 2,
+        "meetingsLast90d": 2,
+        "mentionsLast30d": 3,
+        "upcomingEvent": {
+          "dateISO": "2027-01-02",
+          "what": "Council term starting January 2, 2027",
+          "source": {
+            "type": "meeting",
+            "videoId": "YFLoNEkGd5I",
+            "ts": "2:54:42",
+            "retrievedISO": "2026-12-29T02:05:57.747Z"
+          }
+        }
+      },
+      "asOfISO": "2026-12-30",
+      "boards": [
+        {
+          "name": "Maui County Council",
+          "group": "council",
+          "short": []
+        },
+        {
+          "name": "Agriculture, Diversification, Environment, and Public Transportation Committee",
+          "group": "council",
+          "short": [
+            "ADEPT"
+          ]
+        },
+        {
+          "name": "Water Authority, Social Services, and Parks Committee",
+          "group": "council",
+          "short": [
+            "WASSP"
+          ]
+        }
+      ],
+      "bills": [
+        "Resolution 25-225"
+      ],
+      "timeline": [
+        {
+          "dateISO": "2026-12-23",
+          "text": "A committee report recommended sending proposals on wetlands, food security and a climate fund to the term starting January 2, 2027.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "YFLoNEkGd5I",
+            "ts": "2:54:42",
+            "retrievedISO": "2026-12-29T02:05:57.747Z",
+            "endTs": "2:55:36"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-23",
+          "text": "A testifier said the future council will be able to address food security in a more substantive way.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "YFLoNEkGd5I",
+            "ts": "0:28:28",
+            "retrievedISO": "2026-12-29T02:05:57.747Z",
+            "endTs": "0:28:58"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-12-03",
+          "text": "One of those items is a resolution about food systems and food security in the Countywide Policy Plan.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "98f4owTRc5k",
+            "ts": "0:12:44",
+            "retrievedISO": "2026-12-04T16:26:49.504Z",
+            "endTs": "0:13:14"
+          },
+          "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+        },
+        {
+          "dateISO": "2026-08-31",
+          "text": "Presenters said they had not reviewed the food security plan but are happy to review it and give comments.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "iWO4pTUu848",
+            "ts": "0:39:37",
+            "retrievedISO": "2026-10-16T11:06:52.616Z",
+            "endTs": "0:40:07"
+          },
+          "body": "County Council Water Authority, Social Services, and Parks Committee"
+        },
+        {
+          "dateISO": "2026-08-25",
+          "text": "A council member said a plan is important to help the community stay healthy by eating healthy.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "pRcBgWNK6vM",
+            "ts": "1:05:56",
+            "retrievedISO": "2026-10-16T15:11:48.128Z",
+            "endTs": "1:06:26"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-08-25",
+          "text": "An online dashboard on the County website would track the plan's progress.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "pRcBgWNK6vM",
+            "ts": "1:05:19",
+            "retrievedISO": "2026-10-16T15:11:48.128Z",
+            "endTs": "1:05:49"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2026-08-25",
+          "text": "The managing director would manage and help update the plan.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "pRcBgWNK6vM",
+            "ts": "1:05:10",
+            "retrievedISO": "2026-10-16T15:11:48.128Z",
+            "endTs": "1:05:40"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-12-19",
+          "text": "The proposed bill would amend Chapter 2.80B of the Maui County Code to address food systems and food security in the countywide policy plan.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "3kFWco0N0Qo",
+            "ts": "1:45:57",
+            "retrievedISO": "2026-12-22T06:08:44.848Z",
+            "endTs": "1:46:27"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-12-19",
+          "text": "Resolution 25-225, referring a food systems and food security bill to the planning commissions: The food security resolution was referred to the Agriculture, Diversification, Environment, and Public Transportation Committee with no objections.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "3kFWco0N0Qo",
+            "ts": "1:45:53",
+            "retrievedISO": "2026-12-22T06:08:44.848Z",
+            "endTs": "1:46:32"
+          },
+          "body": "County Council Meeting"
+        },
+        {
+          "dateISO": "2025-08-07",
+          "text": "The chair said the committee will discuss whether to put the food plan in the countywide policy plan, adopt it by resolution, or codify it.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "O-r9XNVhtUE",
+            "ts": "1:10:40",
+            "retrievedISO": "2026-10-22T05:21:51.816Z",
+            "endTs": "1:11:20"
+          },
+          "body": "County Council Agriculture, Diversification, Environment, & Public Transportation Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "manning-variance-appeal-continued-pending-new-appeal",
+      "title": "Manning variance appeal continued pending new appeal",
+      "summary": "The Board of Variance Appeals continued the Manning appeal by unanimous consent to the day the appellant's new appeal is heard, after a County representative suggested postponing it. The matter is set to return when the new appeal comes before the board.",
+      "topics": [
+        "land-use",
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-10-22",
+      "lastSeenISO": "2026-10-22",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 1,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-30",
+      "boards": [
+        {
+          "name": "Board of Variance Appeals",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-10-22",
+          "text": "A County attorney said she will tell the assigned County lawyer so the appellant can be told the new date.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "PNpcD-RC7lc",
+            "ts": "0:13:12",
+            "retrievedISO": "2026-11-04T07:35:04.729Z",
+            "endTs": "0:13:42"
+          },
+          "body": "Board of Variance Appeals"
+        },
+        {
+          "dateISO": "2026-10-22",
+          "text": "Motion to continue the Manning appeal: The board continued the Manning appeal by unanimous consent to the day his new appeal is heard.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "PNpcD-RC7lc",
+            "ts": "0:12:34",
+            "retrievedISO": "2026-11-04T07:35:04.729Z",
+            "endTs": "0:13:27"
+          },
+          "body": "Board of Variance Appeals"
+        },
+        {
+          "dateISO": "2026-10-22",
+          "text": "A County representative suggested continuing (postponing) the matter until the appellant's new appeal is heard.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "PNpcD-RC7lc",
+            "ts": "0:10:37",
+            "retrievedISO": "2026-11-04T07:35:04.729Z",
+            "endTs": "0:11:37"
+          },
+          "body": "Board of Variance Appeals"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "molokai-animal-control-kennels-and-humane-society-funding",
+      "title": "Molokaʻi animal control kennels and humane society funding",
+      "summary": "On April 24, 2023, a member moved to raise Maui Humane Society funding for Molokaʻi from $172,000 to $372,000. That day, a Maui Humane Society veterinarian called Molokaʻi's animal control kennels the worst she had seen. Earlier, on April 10, a Molokaʻi resident said the Molokaʻi Humane Society gets no money in the proposed 2024 budget.",
+      "topics": [
+        "government",
+        "health"
+      ],
+      "status": "quiet",
+      "pinned": false,
+      "firstSeenISO": "2023-04-10",
+      "lastSeenISO": "2023-04-24",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-30",
+      "boards": [
+        {
+          "name": "Budget, Finance, and Economic Development Committee",
+          "group": "council",
+          "short": [
+            "BFED"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2023-04-24",
+          "text": "A member moved to raise Maui Humane Society funding for Molokaʻi from $172,000 to $372,000.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T6O6NzdbG6c",
+            "ts": "7:13:19",
+            "retrievedISO": "2026-12-22T07:06:45.507Z",
+            "endTs": "7:13:49"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2023-04-24",
+          "text": "A Maui Humane Society veterinarian called Molokaʻi's animal control kennels the worst she had seen.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "T6O6NzdbG6c",
+            "ts": "0:11:49",
+            "retrievedISO": "2026-12-22T07:06:45.507Z",
+            "endTs": "0:12:40"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        },
+        {
+          "dateISO": "2023-04-10",
+          "text": "A Molokaʻi resident said the Molokaʻi Humane Society gets no money in the proposed 2024 budget.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "yw5ePqs9xVY",
+            "ts": "1:16:12",
+            "retrievedISO": "2026-10-23T02:49:12.067Z",
+            "endTs": "1:16:43"
+          },
+          "body": "County Council Budget, Finance, and Economic Development Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "nomination-board-role-in-central-valley-plan-advisory-commit",
+      "title": "Nomination board role in Central Valley plan advisory committee",
+      "summary": "Staff will update the board on whether it needs to be involved with the Central Valley community plan advisory committee. Earlier, in September 2024, members discussed the Independent Nomination Board's procedures, duties and responsibilities.",
+      "topics": [
+        "land-use",
+        "government"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2024-09-12",
+      "lastSeenISO": "2026-09-23",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-30",
+      "boards": [
+        {
+          "name": "Government Relations, Ethics, and Transparency Committee",
+          "group": "council",
+          "short": [
+            "GREAT"
+          ]
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-09-23",
+          "text": "Staff will update the board on whether it needs to be involved with the Central Valley community plan advisory committee.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "3Jc9Mp68Wcs",
+            "ts": "0:05:09",
+            "retrievedISO": "2026-10-07T23:03:48.406Z",
+            "endTs": "0:05:39"
+          }
+        },
+        {
+          "dateISO": "2024-09-12",
+          "text": "Members discussed the Independent Nomination Board's procedures, duties and responsibilities.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "c7KoV345P0o",
+            "ts": "0:04:55",
+            "retrievedISO": "2026-10-19T00:22:05.885Z",
+            "endTs": "0:05:25"
+          },
+          "body": "County Council Government Relations, Ethics, and Transparency Committee"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "three-aha-moku-o-maui-hikina-board-seats-opening",
+      "title": "Three Aha Moku o Maui Hikina board seats opening",
+      "summary": "ʻAha Moku o Maui Hikina has opened applications for three board seats that will open in spring 2027. The group's next public meeting is October 13 at the Kula Community Center.",
+      "topics": [
+        "government",
+        "culture"
+      ],
+      "status": "active",
+      "pinned": false,
+      "firstSeenISO": "2026-09-18",
+      "lastSeenISO": "2026-09-18",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-30",
+      "boards": [
+        {
+          "name": "ʻAha Moku o Maui Hikina",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2026-09-18",
+          "text": "Applications are open for three board seats that will open in spring 2027.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "jggU3kzKFQI",
+            "ts": "1:12:49",
+            "retrievedISO": "2026-10-07T23:03:54.314Z",
+            "endTs": "1:13:19"
+          },
+          "body": "ʻAha Moku o Maui Hikina"
+        },
+        {
+          "dateISO": "2026-09-18",
+          "text": "The next meeting is a public meeting on October 13 at the Kula Community Center.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "jggU3kzKFQI",
+            "ts": "0:51:36",
+            "retrievedISO": "2026-10-07T23:03:54.314Z",
+            "endTs": "0:52:06"
+          },
+          "body": "ʻAha Moku o Maui Hikina"
+        }
+      ],
+      "sourceTypes": [
+        "meeting"
+      ],
+      "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes."
+    },
+    {
+      "slug": "whether-class-5-liquor-licenses-can-hold-multiple-categories",
+      "title": "Whether class 5 liquor licenses can hold multiple categories",
+      "summary": "The Liquor Control Department said no rule or law limits a class 5 dispenser license to one category, and a motion stated the same, while the deputy corporation counsel suggested deferring the dual-category question. An attorney said he may send a letter asking for the question of dropping a license category to come back before the commission.",
+      "topics": [
+        "government",
+        "economy"
+      ],
+      "status": "quiet",
+      "pinned": false,
+      "firstSeenISO": "2024-10-09",
+      "lastSeenISO": "2024-10-09",
+      "signals": {
+        "meetingsLast30d": 0,
+        "meetingsLast90d": 0,
+        "mentionsLast30d": 0,
+        "upcomingEvent": null
+      },
+      "asOfISO": "2026-12-30",
+      "boards": [
+        {
+          "name": "Liquor Control Commission",
+          "group": "board",
+          "short": []
+        }
+      ],
+      "bills": [],
+      "timeline": [
+        {
+          "dateISO": "2024-10-09",
+          "text": "A motion stated that class 5 licenses are not limited to one category.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "V3SSqyhfcjk",
+            "ts": "0:25:19",
+            "retrievedISO": "2026-11-04T07:35:16.021Z",
+            "endTs": "0:26:04"
+          },
+          "body": "Liquor Control Commission"
+        },
+        {
+          "dateISO": "2024-10-09",
+          "text": "The attorney said he may send a letter asking for the question of dropping a license category to come before the commission.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "V3SSqyhfcjk",
+            "ts": "0:13:52",
+            "retrievedISO": "2026-11-04T07:35:16.021Z",
+            "endTs": "0:14:22"
+          },
+          "body": "Liquor Control Commission"
+        },
+        {
+          "dateISO": "2024-10-09",
+          "text": "The department said no rule or law limits a class 5 dispenser license to one category.",
+          "basis": "said-at-meeting",
+          "source": {
+            "type": "meeting",
+            "videoId": "V3SSqyhfcjk",
+            "ts": "0:07:31",
+            "retrievedISO": "2026-11-04T07:35:16.021Z",
+            "endTs": "0:08:46"
+          },
+          "body": "Liquor Control Commission"
         }
       ],
       "sourceTypes": [
