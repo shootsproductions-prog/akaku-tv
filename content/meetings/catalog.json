@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T02:26:20.424Z",
-  "etag": "b972bbfb901d50867aa2ad4a0e9a0a035b074acd1deaeb7f2ddde6a437a08e36",
-  "count": 1151,
+  "updatedAt": "2026-12-31T02:35:48.033Z",
+  "etag": "c1562434f83482f030b012cc5b28ec4257b91d154914891b508f0febe284534a",
+  "count": 1155,
   "meetings": [
     {
       "videoId": "AE-XX2pgMIw",
@@ -115,6 +115,42 @@
       "sha256": "ffa3da78307ad45ed7aa313f2490d3239c159722902efa9c1285923b8c032159"
     },
     {
+      "videoId": "PclUEYT5evI",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-23",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Council amends Bill 174 for shoreline access, passes Affordable Housing Fund bill",
+      "summary": "An amendment to Bill 174 requiring shoreline access for certain properties granted hotel zoning passed, and the main motion as amended carried six to one. Bill 185-2026 on Affordable Housing Fund money passed second and final reading.",
+      "dur": "32 m",
+      "voteCount": 2,
+      "momentCount": 3,
+      "issues": [
+        "ending-apartment-vacation-rentals-and-hotel-rezoning-of-48-p",
+        "bill-185-affordable-housing-fund-grants-to-affiliates"
+      ],
+      "updatedAt": "2026-12-31T02:35:48.033Z",
+      "sha256": "98387ad47581ed33c81a555566539db7e1df0a58397636b997af86b15787cf0e"
+    },
+    {
+      "videoId": "VCjmN9UPGTM",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-23",
+      "bodyType": "council",
+      "body": "Maui County Council Meeting",
+      "headline": "Council discusses testimony time accommodation request, recesses until two o'clock",
+      "summary": "The Council discussed a request for extra testimony time after a morning vote cut testimony from three minutes to one, including written testimony as an accommodation. The chair recessed the meeting until two o'clock.",
+      "dur": "41 m",
+      "voteCount": 0,
+      "momentCount": 2,
+      "issues": [
+        "outdoor-lighting-rules-and-seabird-protection",
+        "council-cut-to-one-minute-testimony-and-disability-accommoda"
+      ],
+      "updatedAt": "2026-12-31T02:35:48.033Z",
+      "sha256": "e77a4eb3228d7d07b0e2a2b59c9363bcec56dcccc337fbda333e8242b4704162"
+    },
+    {
       "videoId": "y6ZFO41-ux4",
       "status": "reviewed",
       "meetingDateISO": "2026-12-23",
@@ -207,6 +243,23 @@
       ],
       "updatedAt": "2026-12-22T04:10:28.044Z",
       "sha256": "268a75f4f95f5ea20c97c5e80dfca17d35f962079c96fedb4c6311ab5f0cc0fa"
+    },
+    {
+      "videoId": "RIu7-JQNcno",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-17",
+      "bodyType": "council",
+      "body": "Maui County Council County Council",
+      "headline": "Council takes testimony on bills moving apartment-district properties to hotel districts",
+      "summary": "At a public hearing, the Council heard testimony on Bills 169, 170, 173, 175 and 176. Testimony on Bills 169, 170 and 175 was closed with no objections, and the hearing adjourned with no further business.",
+      "dur": "18 m",
+      "voteCount": 3,
+      "momentCount": 3,
+      "issues": [
+        "ending-apartment-vacation-rentals-and-hotel-rezoning-of-48-p"
+      ],
+      "updatedAt": "2026-12-31T02:35:48.033Z",
+      "sha256": "eb6b534a3c83c241afb530903ce84c77a08eefc02a6158a82ce3d87a818958b9"
     },
     {
       "videoId": "VQt3fwqszZE",
@@ -757,6 +810,23 @@
       ],
       "updatedAt": "2026-12-22T04:10:28.044Z",
       "sha256": "f24f1d365038dc1146508752b434546adcb213ceeee5a6657bd3334a06ebfe1c"
+    },
+    {
+      "videoId": "5kbCpW8TmMs",
+      "status": "reviewed",
+      "meetingDateISO": "2026-12-04",
+      "bodyType": "council",
+      "body": "Maui County Council County Council",
+      "headline": "Council hears public testimony on Bills 167 CD1 and 168 CD1",
+      "summary": "Testifiers raised water supply, traffic, evacuation and housing. The council did not vote or deliberate, and written testimony was accepted. First reading is set for December 9 and second reading for December 23.",
+      "dur": "3 h 12 m",
+      "voteCount": 1,
+      "momentCount": 4,
+      "issues": [
+        "paia-40-acre-housing-project-rezoning"
+      ],
+      "updatedAt": "2026-12-31T02:35:48.033Z",
+      "sha256": "0e1d613e8c7548858af852bad6218f4b4afdf2e30f29b8d5fe3c1af446b939dd"
     },
     {
       "videoId": "lVEx1B4fmQc",

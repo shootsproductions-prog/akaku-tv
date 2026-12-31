@@ -4,13 +4,11 @@
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes.",
   "generatedAt": "2026-12-30T00:21:50.339Z",
   "meetingDateISO": "2026-12-17",
-  "source": {
-    "youtubeUrl": "https://youtu.be/RIu7-JQNcno"
-  },
   "headline": "Council takes testimony on bills moving apartment-district properties to hotel districts",
   "topics": [
     "Housing"
   ],
+  "bodyType": "council",
   "meeting": {
     "id": "RIu7-JQNcno",
     "mon": "Dec",
@@ -116,5 +114,7 @@
       ]
     }
   ],
-  "bodyType": "council"
+  "source": {
+    "youtubeUrl": "https://youtu.be/RIu7-JQNcno"
+  }
 }

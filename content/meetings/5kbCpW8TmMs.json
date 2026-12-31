@@ -4,14 +4,12 @@
   "disclaimer": "Summarized by Akakū Intelligence. It can make mistakes.",
   "generatedAt": "2026-12-30T00:41:53.770Z",
   "meetingDateISO": "2026-12-04",
-  "source": {
-    "youtubeUrl": "https://youtu.be/5kbCpW8TmMs"
-  },
   "headline": "Council hears public testimony on Bills 167 CD1 and 168 CD1",
   "topics": [
     "Water",
     "Housing"
   ],
+  "bodyType": "council",
   "meeting": {
     "id": "5kbCpW8TmMs",
     "mon": "Dec",
@@ -173,5 +171,7 @@
       ]
     }
   ],
-  "bodyType": "council"
+  "source": {
+    "youtubeUrl": "https://youtu.be/5kbCpW8TmMs"
+  }
 }
