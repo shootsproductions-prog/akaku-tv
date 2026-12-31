@@ -14,18 +14,9 @@
     "meetingsLast30d": 0,
     "meetingsLast90d": 1,
     "mentionsLast30d": 0,
-    "upcomingEvent": {
-      "dateISO": "2026-12-31",
-      "what": "The department director said he will retire, with December 31 as his last day.",
-      "source": {
-        "type": "meeting",
-        "videoId": "vp8RrdPVBC0",
-        "ts": "1:37:11",
-        "retrievedISO": "2026-10-07T23:03:59.641Z"
-      }
-    }
+    "upcomingEvent": null
   },
-  "asOfISO": "2026-12-30",
+  "asOfISO": "2026-12-31",
   "boards": [
     {
       "name": "Liquor Control Commission",
