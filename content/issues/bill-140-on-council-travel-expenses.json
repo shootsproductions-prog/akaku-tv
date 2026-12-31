@@ -1,22 +1,27 @@
 {
   "slug": "bill-140-on-council-travel-expenses",
   "title": "Bill 140 on council travel expenses",
-  "summary": "On November 17, 2026, a committee voted nine ayes to recommend passing Bill 140-2026 on first reading, as amended. The amendment requires Council member review and comment before the Council Chair approves legislative branch travel policies. The bill ties travel reimbursement to federal rates, which are higher than current payments, and was prompted by Finance Department policies issued June 15, 2026.",
+  "summary": "The council passed Bill 140, CD1, on second and final reading on December 23, with eight ayes and one excused. The bill changes County Code rules on legislative branch travel expenses to follow federal reimbursement rates, which are higher than current payments, especially for island travel. It also requires council member review and comment before the Council Chair approves travel policies.",
   "topics": [
     "government"
   ],
   "status": "active",
   "pinned": false,
   "firstSeenISO": "2026-11-17",
-  "lastSeenISO": "2026-11-17",
+  "lastSeenISO": "2026-12-09",
   "signals": {
-    "meetingsLast30d": 0,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 0,
+    "meetingsLast30d": 1,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 1,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-30",
   "boards": [
+    {
+      "name": "Maui County Council",
+      "group": "council",
+      "short": []
+    },
     {
       "name": "Budget, Finance, and Economic Development Committee",
       "group": "council",
@@ -29,6 +34,19 @@
     "Bill 140 (2026)"
   ],
   "timeline": [
+    {
+      "dateISO": "2026-12-09",
+      "text": "The council passed Bill 140, setting travel rules for the legislative branch, on first reading.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "7hUMhs4g2os",
+        "ts": "7:15:34",
+        "retrievedISO": "2026-12-19T03:03:06.110Z",
+        "endTs": "7:17:17"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2026-11-17",
       "text": "The committee voted nine ayes to recommend passing the amended bill on first reading.",

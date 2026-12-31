@@ -11,9 +11,9 @@
   "firstSeenISO": "2025-09-02",
   "lastSeenISO": "2026-12-23",
   "signals": {
-    "meetingsLast30d": 2,
-    "meetingsLast90d": 3,
-    "mentionsLast30d": 6,
+    "meetingsLast30d": 3,
+    "meetingsLast90d": 4,
+    "mentionsLast30d": 7,
     "upcomingEvent": {
       "dateISO": "2027-12-31",
       "what": "Members voted nine to zero to delay enforcement to December 31, 2027 for lights installed before October 13, 2025.",
@@ -204,6 +204,19 @@
       "body": "County Council Meeting"
     },
     {
+      "dateISO": "2026-12-23",
+      "text": "A council member said written testimony sent now would likely arrive after the vote on the outdoor lighting legislation.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "VCjmN9UPGTM",
+        "ts": "0:37:21",
+        "retrievedISO": "2026-12-24T00:03:53.885Z",
+        "endTs": "0:38:21"
+      },
+      "body": "County Council Meeting"
+    },
+    {
       "dateISO": "2026-12-10",
       "text": "Members voted five to three to keep only the compliance-date change, now December 31, 2028.",
       "basis": "said-at-meeting",
@@ -213,6 +226,19 @@
         "ts": "2:50:58",
         "retrievedISO": "2026-12-11T04:04:04.902Z",
         "endTs": "2:52:34"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-10",
+      "text": "Discharge of Bill 183 from committee: The Council took Bill 183 out of the Water and Infrastructure Committee so the full Council could act on it.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "PGNwgimsGac",
+        "ts": "2:48:03",
+        "retrievedISO": "2026-12-30T01:04:11.437Z",
+        "endTs": "2:49:16"
       },
       "body": "County Council Meeting"
     },
@@ -239,6 +265,19 @@
         "ts": "5:12:26",
         "retrievedISO": "2026-12-11T04:42:24.935Z",
         "endTs": "5:13:11"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-09",
+      "text": "A sea turtle project coordinator testified against weakening the county's outdoor lighting rules.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "7hUMhs4g2os",
+        "ts": "2:16:47",
+        "retrievedISO": "2026-12-19T03:03:06.110Z",
+        "endTs": "2:17:17"
       },
       "body": "County Council Meeting"
     },

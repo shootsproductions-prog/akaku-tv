@@ -1,7 +1,7 @@
 {
   "slug": "proposed-west-maui-critical-access-hospital",
   "title": "Proposed West Maui critical access hospital",
-  "summary": "The West Maui hospital item was deferred without objection on Oct. 30, and the committee chair suggested referring the hospital resolution to the committee at the next council meeting rather than passing it. A preliminary bond counsel opinion found no express state law letting Maui guarantee another entity's debt, and a county attorney sees no legal authority to do so. Project backers cite a 2023 state law allowing $20 million in special purpose revenue bonds and suggest the county buying the land could work instead.",
+  "summary": "A West Maui critical access hospital drew more support on Nov. 15, when a testifier urged the council to back it. On Oct. 30 the committee deferred the item without a vote. Backers want the County to guarantee $20 million in state special purpose revenue bonds, but a county attorney sees no legal authority for that, and the acting mayor warned a default would put the county in the hospital business.",
   "topics": [
     "health",
     "economy"
@@ -9,7 +9,7 @@
   "status": "quiet",
   "pinned": false,
   "firstSeenISO": "2024-10-10",
-  "lastSeenISO": "2024-10-30",
+  "lastSeenISO": "2024-11-15",
   "signals": {
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
@@ -19,12 +19,12 @@
   "asOfISO": "2026-12-30",
   "boards": [
     {
-      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
+      "name": "Maui County Council",
       "group": "council",
       "short": []
     },
     {
-      "name": "Maui County Council",
+      "name": "County Council Disaster, Resilience, International Affairs, and Planning Committee",
       "group": "council",
       "short": []
     },
@@ -36,6 +36,19 @@
   ],
   "bills": [],
   "timeline": [
+    {
+      "dateISO": "2024-11-15",
+      "text": "A testifier urged support for a West Maui critical access hospital.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "M-kE8ETT0Ck",
+        "ts": "0:32:16",
+        "retrievedISO": "2026-10-22T05:52:24.990Z",
+        "endTs": "0:32:46"
+      },
+      "body": "County Council Meeting"
+    },
     {
       "dateISO": "2024-10-30",
       "text": "The hospital item was deferred without objection.",

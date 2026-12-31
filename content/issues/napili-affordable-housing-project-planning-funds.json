@@ -39,7 +39,8 @@
     }
   ],
   "bills": [
-    "Bill 33 (2025)"
+    "Bill 33 (2025)",
+    "Resolution 24-179"
   ],
   "timeline": [
     {
@@ -174,6 +175,19 @@
     },
     {
       "dateISO": "2024-11-15",
+      "text": "The resolution passed nine to zero.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "M-kE8ETT0Ck",
+        "ts": "4:57:22",
+        "retrievedISO": "2026-10-22T05:52:24.990Z",
+        "endTs": "4:57:52"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-11-15",
       "text": "The chair questioned why Lānaʻi and Lahaina housing projects were joined in one resolution.",
       "basis": "said-at-meeting",
       "source": {
@@ -182,6 +196,19 @@
         "ts": "4:56:17",
         "retrievedISO": "2026-11-10T18:46:15.458Z",
         "endTs": "4:56:50"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2024-11-15",
+      "text": "Resolution 24-179 states the county's plan to work with a developer on affordable housing on county land on Lānaʻi and in Nāpili.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "M-kE8ETT0Ck",
+        "ts": "2:59:35",
+        "retrievedISO": "2026-10-22T05:52:24.990Z",
+        "endTs": "3:00:06"
       },
       "body": "County Council Meeting"
     },

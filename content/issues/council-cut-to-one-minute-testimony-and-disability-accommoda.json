@@ -11,9 +11,9 @@
   "firstSeenISO": "2026-12-23",
   "lastSeenISO": "2026-12-23",
   "signals": {
-    "meetingsLast30d": 1,
-    "meetingsLast90d": 1,
-    "mentionsLast30d": 3,
+    "meetingsLast30d": 2,
+    "meetingsLast90d": 2,
+    "mentionsLast30d": 6,
     "upcomingEvent": null
   },
   "asOfISO": "2026-12-30",
@@ -121,6 +121,71 @@
     },
     {
       "dateISO": "2026-12-23",
+      "text": "The chair recessed the meeting until two o'clock.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "VCjmN9UPGTM",
+        "ts": "0:40:21",
+        "retrievedISO": "2026-12-24T00:03:53.885Z",
+        "endTs": "0:40:51"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-23",
+      "text": "A council member said a state disability board's March 19, 2026 meeting kept a three-minute limit but gave reasonable accommodation.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "VCjmN9UPGTM",
+        "ts": "0:39:18",
+        "retrievedISO": "2026-12-24T00:03:53.885Z",
+        "endTs": "0:39:56"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-23",
+      "text": "A council member said written testimony sent now would likely arrive after the vote on the outdoor lighting legislation.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "VCjmN9UPGTM",
+        "ts": "0:37:21",
+        "retrievedISO": "2026-12-24T00:03:53.885Z",
+        "endTs": "0:38:21"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-23",
+      "text": "He suggested taking a break now to get more guidance from the OIP.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "VCjmN9UPGTM",
+        "ts": "0:36:05",
+        "retrievedISO": "2026-12-24T00:03:53.885Z",
+        "endTs": "0:36:35"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-23",
+      "text": "A deputy corporation counsel (a county attorney) said anyone can submit written testimony, which could serve as the accommodation.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "VCjmN9UPGTM",
+        "ts": "0:34:57",
+        "retrievedISO": "2026-12-24T00:03:53.885Z",
+        "endTs": "0:35:45"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-23",
       "text": "The council recessed so it could convene the executive session.",
       "basis": "said-at-meeting",
       "source": {
@@ -142,6 +207,19 @@
         "ts": "0:30:25",
         "retrievedISO": "2026-12-24T06:01:25.925Z",
         "endTs": "0:31:04"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-23",
+      "text": "Another council member said the next 30 people could raise the same concern.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "VCjmN9UPGTM",
+        "ts": "0:29:26",
+        "retrievedISO": "2026-12-24T00:03:53.885Z",
+        "endTs": "0:29:56"
       },
       "body": "County Council Meeting"
     },
@@ -225,6 +303,19 @@
     },
     {
       "dateISO": "2026-12-23",
+      "text": "The chair said giving one person extra time could mean giving it to every person after.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "VCjmN9UPGTM",
+        "ts": "0:21:26",
+        "retrievedISO": "2026-12-24T00:03:53.885Z",
+        "endTs": "0:21:56"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-23",
       "text": "The chair moved to let each person testify for up to one minute on each item.",
       "basis": "said-at-meeting",
       "source": {
@@ -290,6 +381,19 @@
     },
     {
       "dateISO": "2026-12-23",
+      "text": "A council member said a testifier needed more time after a vote that morning cut testimony from three minutes to one.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "VCjmN9UPGTM",
+        "ts": "0:18:25",
+        "retrievedISO": "2026-12-24T00:03:53.885Z",
+        "endTs": "0:19:05"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-23",
       "text": "The clerk said three of those people were asking for special accommodations.",
       "basis": "said-at-meeting",
       "source": {
@@ -311,6 +415,19 @@
         "ts": "0:17:50",
         "retrievedISO": "2026-12-24T06:01:25.925Z",
         "endTs": "0:18:20"
+      },
+      "body": "County Council Meeting"
+    },
+    {
+      "dateISO": "2026-12-23",
+      "text": "He said the county clerk got no accommodation request before the meeting.",
+      "basis": "said-at-meeting",
+      "source": {
+        "type": "meeting",
+        "videoId": "VCjmN9UPGTM",
+        "ts": "0:17:10",
+        "retrievedISO": "2026-12-24T00:03:53.885Z",
+        "endTs": "0:17:40"
       },
       "body": "County Council Meeting"
     }
