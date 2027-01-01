@@ -14,7 +14,16 @@
     "meetingsLast30d": 0,
     "meetingsLast90d": 0,
     "mentionsLast30d": 0,
-    "upcomingEvent": null
+    "upcomingEvent": {
+      "dateISO": "2028-01-01",
+      "what": "Director of Finance would receive injury and damage claims",
+      "source": {
+        "type": "meeting",
+        "videoId": "NJzgJmRuAug",
+        "ts": "2:37:21",
+        "retrievedISO": "2026-10-16T20:08:41.455Z"
+      }
+    }
   },
   "asOfISO": "2027-01-01",
   "boards": [
