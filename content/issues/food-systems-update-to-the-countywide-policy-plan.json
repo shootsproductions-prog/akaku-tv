@@ -14,18 +14,9 @@
     "meetingsLast30d": 2,
     "meetingsLast90d": 2,
     "mentionsLast30d": 3,
-    "upcomingEvent": {
-      "dateISO": "2027-01-02",
-      "what": "Council term starting January 2, 2027",
-      "source": {
-        "type": "meeting",
-        "videoId": "YFLoNEkGd5I",
-        "ts": "2:54:42",
-        "retrievedISO": "2026-12-29T02:05:57.747Z"
-      }
-    }
+    "upcomingEvent": null
   },
-  "asOfISO": "2027-01-01",
+  "asOfISO": "2027-01-02",
   "boards": [
     {
       "name": "Maui County Council",
